@@ -1,0 +1,14 @@
+# Backups de Twine
+*.tws.backup
+*.tw.backup
+*.tws.bak
+*.tw.bak
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+
+# Caché del sistema
+*.log
+*.tmp
+.cache/
