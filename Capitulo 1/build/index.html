@@ -22,17 +22,28 @@ tw-story tw-passage{
 }
 
 /* Solo cuando el pasaje tiene la etiqueta 'escena' */
-tw-story tw-passage[tags~="escena"]{
-  width:92vw !important;
-  margin:0 auto !important;
-  padding:0 4vw !important;
-  box-sizing:border-box !important;
-  text-align:justify !important;
-  text-justify:inter-word !important;
-  hyphens:auto; -webkit-hyphens:auto;
+tw-story tw-passage[tags~="escena-principal"],
+tw-story tw-passage[tags~="escena-sin-titulo"] {
+  width: 92vw !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+
+  /* Solo laterales → no tocamos top ni bottom */
+  padding-left: 4vw !important;
+  padding-right: 4vw !important;
+
+  text-align: justify !important;
+  text-justify: inter-word !important;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
-tw-story tw-passage[tags~="escena"] .titulo {
+/* Ajuste para 'escena-sin-titulo': añade espacio arriba */
+tw-story tw-passage[tags~="escena-sin-titulo"] {
+  padding-top: 6vh !important;
+}
+
+tw-story tw-passage[tags~="escena-principal"] .titulo {
   display:block;
   font-size:clamp(2rem,4vw,3.2rem);
   font-weight:700;
@@ -41,7 +52,7 @@ tw-story tw-passage[tags~="escena"] .titulo {
   letter-spacing:.06em;
   line-height:1.15;
   margin:6vh 0 4vh;
-}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="Cheshire_Primera_Aparicion" color="purple"></tw-tag><tw-tag name="escena" color="orange"></tw-tag><tw-tag name="startup" color="red"></tw-tag><tw-passagedata pid="1" name="Inicio" tags="escena" position="975,75" size="100,100">&lt;span class=&quot;titulo&quot;&gt;CAPÍTULO 1 - EL DESPERTAR&lt;/span&gt;
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="Cheshire_Primera_Aparicion" color="purple"></tw-tag><tw-tag name="startup" color="red"></tw-tag><tw-tag name="escena-sin-titulo" color="orange"></tw-tag><tw-tag name="escena-principal" color="orange"></tw-tag><tw-passagedata pid="1" name="Inicio" tags="escena-principal" position="975,75" size="100,100">&lt;span class=&quot;titulo&quot;&gt;CAPÍTULO 1 - EL DESPERTAR&lt;/span&gt;
 
 La penumbra domina el lugar, apenas rota por la luz blanquecina que se filtra a través de una pequeña ventana con barrotes, situada demasiado alta para ver el exterior. Las paredes, de un gris pálido, muestran manchas difusas y grietas finas, como cicatrices antiguas en la piel de un edificio que ha visto demasiadas historias. Una bombilla colgante, apagada, se mece levemente, aunque el aire está quieto.
 El suelo es de baldosas frías y gastadas, algunas con esquinas saltadas. No hay alfombra, ni decoración, ni rastro de pertenencias personales. Solo un escritorio metálico pegado a la pared, con una silla de respaldo recto, ambos mostrando el óxido en las juntas. Encima del escritorio, un vaso de plástico vacío y un cuaderno cerrado con las esquinas dobladas.
@@ -188,7 +199,7 @@ Un detalle capta la atención de Samantha: colgando de una pequeña cadena sujet
 La chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.
 
 [[Interaccionar con la chica]]
-[[Salir de la Habitación]]</tw-passagedata><tw-passagedata pid="11" name="Variables Globales" tags="startup" position="50,50" size="100,100">(set:$cheshire to false)</tw-passagedata><tw-passagedata pid="12" name="Escritorio" tags="escena" position="1675,225" size="100,100">Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la planta de sus pies. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.
+[[Salir de la Habitación]]</tw-passagedata><tw-passagedata pid="11" name="Variables Globales" tags="startup" position="50,50" size="100,100">(set:$cheshire to false)</tw-passagedata><tw-passagedata pid="12" name="Escritorio" tags="escena-sin-titulo" position="1675,225" size="100,100">Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la planta de sus pies. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.
 Cuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.
 El borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.
 En el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.
