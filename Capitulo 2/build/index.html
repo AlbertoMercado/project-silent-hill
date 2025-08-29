@@ -9,7 +9,7 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Capitulo 2 - ¿Qué es este lugar?.</tw-noscript></noscript></tw-story>
-<tw-storydata name="Capitulo 2 - ¿Qué es este lugar?" startnode="12" creator="Twine" creator-version="2.10.0" format="Harlowe" format-version="3.3.9" ifid="C2EA9ED7-C017-4010-9040-04C108704594" options="" tags="" zoom="0.6" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">/* Quita límites globales que pone Harlowe */
+<tw-storydata name="Capitulo 2 - ¿Qué es este lugar?" startnode="19" creator="Twine" creator-version="2.10.0" format="Harlowe" format-version="3.3.9" ifid="C2EA9ED7-C017-4010-9040-04C108704594" options="" tags="" zoom="0.6" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">/* Quita límites globales que pone Harlowe */
 tw-story{
   max-width:none !important;
   width:100vw !important;
@@ -173,40 +173,6 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
 
 .pagina-libro{ text-shadow: 0 .03em 0 rgba(255,255,255,.35); }
 
-.cartel-hospital {
-  background: linear-gradient(180deg, #f8f8f8 0%, #e0e0e0 100%);
-  color: #111;
-  border: 3px solid #666;
-  border-radius: 6px;
-  padding: 1em;
-  margin: 1.5em auto;
-  max-width: 22em;
-  box-shadow:
-    2px 4px 12px rgba(0,0,0,.6),
-    inset 0 0 6px rgba(0,0,0,.2);
-  font-family: "Arial", "Helvetica", sans-serif;
-  font-weight: bold;
-  text-align: center;
-  letter-spacing: 0.05em;
-  line-height: 1.6;
-  position: relative;
-}
-
-/* Tornillos en esquinas */
-.cartel-hospital::before,
-.cartel-hospital::after {
-  content: "●";
-  font-size: 1.1em;
-  color: #444;
-  position: absolute;
-}
-.cartel-hospital::before {
-  top: .4em; left: .6em;
-}
-.cartel-hospital::after {
-  top: .4em; right: .6em;
-}
-
 /* contenedor que simula una pared */
 .pared {
   position: relative;
@@ -266,7 +232,107 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
   border: 6px solid #3a2e2e;
   box-shadow: 0 0 18px rgba(0,0,0,.7);
 }
-</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="startup" color="red"></tw-tag><tw-tag name="escena-principal" color="orange"></tw-tag><tw-tag name="escena-sin-titulo" color="orange"></tw-tag><tw-tag name="Planta-2" color="yellow"></tw-tag><tw-passagedata pid="1" name="Aceptar cuchillo y salir" tags="" position="1250,2525" size="100,100">Samantha fija la vista en el cuchillo que Cheshire sostiene con total naturalidad, como si se tratara de un objeto cotidiano y no de un arma. El brillo metálico del filo capta la luz de la ventana y la refleja en un destello frío que parece recorrerle la piel.
+
+.nav-libro{
+  display:flex; justify-content:space-between; align-items:center;
+  max-width:40rem; margin:0 auto; gap:1rem;
+}
+.nav-libro a{ font-weight:600; }</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="startup" color="red"></tw-tag><tw-tag name="escena-principal" color="orange"></tw-tag><tw-tag name="escena-sin-titulo" color="orange"></tw-tag><tw-tag name="Planta-2" color="yellow"></tw-tag><tw-tag name="Especiales" color="red"></tw-tag><tw-passagedata pid="1" name="&quot;207&quot; Planta 2" tags="escena-sin-titulo" position="1600,500" size="100,100">Samantha se detiene frente a la puerta, con la mano a medio camino hacia el pomo. Una sensación extraña —como una advertencia susurrada en lo más profundo de su mente— le dice que no debería entrar. Su pulgar roza el metal frío… y, sin pensarlo demasiado, lo gira.
+La cerradura cede con un clic suave, y la puerta se abre lentamente con un chirrido seco.
+Por un instante, Samantha cree estar de vuelta en su propia habitación: misma disposición, mismo tamaño, la cama junto a la pared, el escritorio frente a ella y la puerta lateral que lleva al baño.
+Pero pronto nota las diferencias.
+El suelo, aunque cubierto por las mismas baldosas gastadas, está cubierto de una fina capa de polvo, y el aire huele a encierro, como si nadie hubiera respirado allí en años. Las paredes, que en su habitación eran de un gris apagado, aquí tienen un amarillo cobrizo sucio, con manchas oscuras que trepan hacia el techo como raíces podridas.
+Y entonces ve las pintadas.
+No hay un solo muro libre: garabatos apresurados, frases repetidas una y otra vez en diferentes trazos, algunas desvaídas, otras frescas, casi húmedas.
+
+&lt;div class=&quot;pared&quot;&gt;
+  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:4%;  left:6%;   transform:rotate(-4deg); font-size:1.4em;&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:9%;  left:28%;  transform:rotate(3deg);  opacity:.35;&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:12%; left:55%;  transform:rotate(-2deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:16%; left:78%;  transform:rotate(5deg);&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:22%; left:10%;  transform:rotate(-6deg); font-size:1.3em;&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:24%; left:36%;  transform:rotate(-1deg);&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:26%; left:63%;  transform:rotate(7deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:29%; left:83%;  transform:rotate(-8deg); opacity:.6;&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:35%; left:3%;   transform:rotate(2deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:37%; left:24%;  transform:rotate(-5deg); font-size:1.35em;&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:39%; left:48%;  transform:rotate(4deg);&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:42%; left:70%;  transform:rotate(-3deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:44%; left:88%;  transform:rotate(8deg); opacity:.25;&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:50%; left:8%;   transform:rotate(1deg);&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:52%; left:30%;  transform:rotate(-7deg); font-size:1.45em;&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:54%; left:56%;  transform:rotate(6deg);&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:57%; left:79%;  transform:rotate(-2deg);&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:63%; left:5%;   transform:rotate(-9deg); opacity:.7;&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:65%; left:23%;  transform:rotate(3deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:67%; left:44%;  transform:rotate(-4deg); font-size:1.25em;&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:69%; left:68%;  transform:rotate(2deg);&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:71%; left:90%;  transform:rotate(-6deg); opacity:.55;&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:77%; left:11%;  transform:rotate(4deg);&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:79%; left:33%;  transform:rotate(-8deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:81%; left:58%;  transform:rotate(5deg); font-size:1.35em;&quot;&gt;No debería estar aquí&lt;/div&gt;
+  &lt;div class=&quot;frase&quot;          style=&quot;top:83%; left:80%;  transform:rotate(-3deg);&quot;&gt;Es un error&lt;/div&gt;
+  &lt;!-- superposiciones “raspadas” --&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:24%; left:36%; transform:rotate(-1deg); letter-spacing:.08em; opacity:.2;&quot;&gt;Es un error&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:52%; left:30%; transform:rotate(-7deg); letter-spacing:.06em; opacity:.18;&quot;&gt;Yo no hice nada&lt;/div&gt;
+  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:37%; left:24%; transform:rotate(-5deg); letter-spacing:.1em;  opacity:.22;&quot;&gt;No debería estar aquí&lt;/div&gt;
+&lt;/div&gt;
+
+Algunas frases se amontonan unas sobre otras, formando capas de desesperación, mientras que otras parecen escritas con una calma perturbadora, como si fueran el único pensamiento ordenado de quien las dejó.
+La habitación está en silencio, pero Samantha siente que, si se queda demasiado tiempo, esas palabras empezarán a susurrarle directamente al oído.
+
+[[Inspeccionar Baño|Baño]]
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]
+[[Inspeccionar Escritorio|Escritorio]]</tw-passagedata><tw-passagedata pid="2" name="207" tags="escena-sin-titulo" position="1500,400" size="100,100">{
+(set:$rutas_disponibles to (a:
+&#39;[[Bajar Planta 1|Planta 1]]&#39;,
+&#39;[[Subir Planta 3|Planta 3]]&#39;))
+
+(unless:$libro_207_planta_2) [
+(set:$cheshire_207 to true)
+(set:$rutas_disponibles to it + (a: &#39;[[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]&#39;))
+(display:&quot;207 Cheshire&quot;)]
+
+(else:) [(display:&quot;207 Nota Cheshire&quot;)]
+}
+
+(for:each _o, ...$rutas_disponibles) [(print:_o) &lt;br&gt;]</tw-passagedata><tw-passagedata pid="3" name="207 Cheshire" tags="Planta-2" position="300,100" size="100,100">Samantha retrocede por el pasillo, siguiendo el mismo recorrido que había hecho hace unos minutos. El silencio es tan denso que cada paso suyo sobre el suelo parece más ruidoso de lo que debería. Finalmente, se detiene frente a la puerta de la 207, la misma en la que despertó.
+Empuja el pomo y entra. La habitación está exactamente igual que antes: la cama deshecha, el escritorio con su cuaderno cerrado… y sobre la cama, la joven gótica. Cheshire sigue allí, tumbada boca arriba, las piernas cruzadas, sosteniendo el libro de Alicia en el País de las Maravillas sobre su rostro.
+Cuando Samantha cierra la puerta, la chica aparta el libro lo justo para verla y arquea una ceja con evidente curiosidad.
+
+(text-colour:purple)[Cheshire: ] —¿Tantas ganas tienes de quedarte en esta habitación?
+(text-colour:yellow)[Samantha:]  —No sé dónde estoy… ni dónde debería ir…
+
+Cheshire ladea la cabeza y, por un instante, parece que sopesa su respuesta.
+
+(text-colour:purple)[Cheshire: ] —¿Y cuál es el plan entonces?
+(text-colour:yellow)[Samantha:]  —¿Podrías echarme una mano?
+
+La sonrisa de Cheshire es breve, casi imperceptible.
+
+(text-colour:purple)[Cheshire: ] —Bueno… El camino a seguir depende de lo que esperes conseguir…
+(text-colour:yellow)[Samantha:]  —Quiero salir de aquí…
+
+Cheshire se encoge de hombros, como si la respuesta fuera obvia.
+
+(text-colour:purple)[Cheshire: ] —¿Entonces no crees que deberías ir a la primera planta? ¿O pretendes saltar por la azotea?
+ 
+Samantha suspira, agotada. No espera más aclaraciones; gira sobre sus talones y vuelve a salir de la habitación, cerrando la puerta tras ella.</tw-passagedata><tw-passagedata pid="4" name="207 Nota Cheshire" tags="Planta-2" position="300,200" size="100,100">Samantha regresa por el pasillo izquierdo de la planta 2. Recorre con la mirada los números de las puertas, esta vez con más atención que antes. Pasa junto a la 206 y se detiene ante la siguiente. No hay duda: la placa metálica, atornillada y con las esquinas oxidadas, muestra el número 207. Es su puerta. Aquí sí está donde debería.
+
+Lleva la mano al pomo. Un pinchazo de incomodidad le sube por el estómago hasta la garganta, como si algo en su cuerpo intentara advertirle. Lo ignora, gira el metal frío y entra.
+
+La habitación es la misma de la que salió: la cama individual, el escritorio, la ventana alta con barrotes, el baño al fondo. Todo parece quieto, inalterado… salvo por un detalle. La chica gótica ya no está. Ningún rastro de su perfume, de sus botas, del libro abierto. Solo el silencio denso.
+
+Samantha se acerca a la cama. Sobre la sábana, perfectamente centrada, hay una nota doblada en dos. La abre. La caligrafía es rápida, angulosa, como escrita de pie y con prisa:
+
+&lt;div class=&quot;pagina-libro normas-juego&quot;&gt;
+Si quieres salir de aquí, mejor que te des prisa o este lugar… te atrapará por completo…
+&lt;/div&gt;
+
+Samantha relee la frase un par de veces, como si pudiera extraer de la tinta alguna certeza que no llega. ¿La habrá escrito aquella chica? El llavero del gato le cruza fugazmente la mente.
+
+Dobla la nota, la guarda en el bolsillo casi sin pensar y sale de la habitación, cerrando la puerta con un clic que resuena más fuerte de lo esperado en el pasillo vacío.</tw-passagedata><tw-passagedata pid="5" name="Aceptar cuchillo y salir" tags="" position="1250,2525" size="100,100">Samantha fija la vista en el cuchillo que Cheshire sostiene con total naturalidad, como si se tratara de un objeto cotidiano y no de un arma. El brillo metálico del filo capta la luz de la ventana y la refleja en un destello frío que parece recorrerle la piel.
 
 De pronto, una punzada aguda le atraviesa la sien. La migraña llega como una descarga eléctrica, obligándola a cerrar un instante los ojos. Cuando los abre, la sensación extraña que impregna ese lugar la empuja a actuar casi sin pensar.
 
@@ -284,7 +350,7 @@ Un escalofrío recorre a Samantha al cerrar la puerta, sin saber si aquellas pal
 
 (set:$cuchillo to true)
 
-[[Avanzar]]</tw-passagedata><tw-passagedata pid="2" name="Aceptar propuesta de Cheshire para crear una distracción" tags="" position="3625,1700" size="100,100">Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.
+[[Avanzar]]</tw-passagedata><tw-passagedata pid="6" name="Aceptar propuesta de Cheshire para crear una distracción" tags="" position="3625,1700" size="100,100">Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.
 
 Finalmente, Samantha aparta la mano del pomo y asiente en silencio.
 Cheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.
@@ -313,7 +379,7 @@ Samantha permanece paralizada, con la respiración entrecortada, incapaz de reac
 Cheshire: —¡Ahora! ¿A qué esperas?
 
 [[Negarse y entrar en la Sala de Consultas]]
-[[Correr hacía la Puerta Principal]]</tw-passagedata><tw-passagedata pid="3" name="Avanzar" tags="" position="2000,2950" size="100,100">(if:$ataque is true) [
+[[Correr hacía la Puerta Principal]]</tw-passagedata><tw-passagedata pid="7" name="Avanzar" tags="" position="2000,2950" size="100,100">(if:$ataque is true) [
 Samantha cierra la puerta de la habitación con cautela, todavía con el recuerdo fresco del enfrentamiento en la sala contigua. El aire del pasillo está más denso de lo que recordaba, como si algo invisible se hubiera extendido desde su huida. Da un par de pasos fuera, intentando calmar su respiración, pero entonces lo escucha.
 
 Un sonido irregular, húmedo y seco a la vez. Pasos. No son pasos humanos. Golpes contra el suelo como si alguien arrastrara las extremidades de forma descompasada.
@@ -366,7 +432,7 @@ Algo —o alguien— está ahí dentro.
 [[Inspeccionar el ruido]]
 [[Bajar a la Planta 1]]
 
-]</tw-passagedata><tw-passagedata pid="4" name="Bajar a la Planta 1" tags="" position="2875,1800" size="100,100">Samantha comienza a descender las escaleras, el sonido metálico de sus pisadas resonando en el hueco como un metrónomo inquietante. Al llegar al entresuelo, algo llama su atención: una ventana con barrotes más anchos que las demás. El cristal está ligeramente empañado, pero lo suficiente para que pueda distinguir lo que hay al otro lado.
+]</tw-passagedata><tw-passagedata pid="8" name="Bajar a la Planta 1" tags="" position="2875,1800" size="100,100">Samantha comienza a descender las escaleras, el sonido metálico de sus pisadas resonando en el hueco como un metrónomo inquietante. Al llegar al entresuelo, algo llama su atención: una ventana con barrotes más anchos que las demás. El cristal está ligeramente empañado, pero lo suficiente para que pueda distinguir lo que hay al otro lado.
 Abajo, un patio de cemento gris se abre entre muros altos. En él, varias personas caminan en círculos o permanecen sentadas en bancos de hierro. La mayoría viste largas batas blancas que les cubren hasta los tobillos. Un par de ellos llevan trajes de enfermería azul claro, observando a los demás con atención. No hay risas, ni conversaciones. Solo un silencio extraño, roto por algún murmullo ocasional y el arrastre de pies contra el suelo.
 Samantha siente un nudo en el estómago. Algo en aquel lugar parece… fuera de lugar.
 Continúa bajando y finalmente llega al rellano de la Planta 1. Apenas ha dado dos pasos en el pasillo cuando una voz cortante la sobresalta, una mujer de mediana edad, con el cabello recogido en un moño apretado y un uniforme blanco impecable. Su placa la identifica como Enfermera Marta.
@@ -379,7 +445,25 @@ Enfermera Marta: —¡No hagas esperar al doctor!
 
 [[Entrar en la Sala de Consulta]]
 [[Subir Escaleras]]
-[[Ir a la Puerta Principal]]</tw-passagedata><tw-passagedata pid="5" name="Correr hacía la Planta 1" tags="" position="2850,2325" size="100,100">Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
+[[Ir a la Puerta Principal]]</tw-passagedata><tw-passagedata pid="9" name="Baño" tags="escena-sin-titulo" position="2000,700" size="100,100">Samantha gira el pomo de la puerta lateral, y esta se abre con un chirrido húmedo, como si las bisagras estuvieran impregnadas de óxido y humedad.
+En cuanto el hueco es lo suficientemente amplio, un hedor espeso y rancio le golpea con fuerza. El aire es pesado, casi tangible, y le provoca un reflejo inmediato: se cubre nariz y boca con ambas manos, intentando contener las arcadas que suben desde el estómago.
+Da un paso dentro, y lo primero que nota es que todo parece detenido en el tiempo, pero no en el buen sentido. El suelo está manchado por charcos secos de un tono marrón rojizo, como si el agua se hubiera mezclado con algo más denso… algo que no quiere identificar. Las baldosas están agrietadas, y en las juntas se acumula un moho oscuro que sube por las paredes.
+Sobre el lavabo cuelga lo que queda de un espejo: apenas tres fragmentos irregulares encajados en el marco, cada uno deformando el reflejo como un rompecabezas roto. Entre los pedazos caídos, pegados aún con una fina película de polvo y suciedad, se distingue una frase escrita con lo que parece ser sangre, ahora seca:
+
+&lt;img src=&quot;resources/images/espejo-roto.png&quot; class=&quot;espejo-img&quot;&gt;
+
+Las letras son irregulares, pero lo suficientemente cuidadas como para que no sean fruto del azar. La tinta oscura, casi negra por el paso del tiempo, parece absorber la poca luz que entra en el lugar.
+Samantha traga saliva, con la sensación de que no importa quién lo escribió: esas palabras se sienten dirigidas a ella.
+
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]
+[[Inspeccionar Escritorio|Escritorio]]</tw-passagedata><tw-passagedata pid="10" name="Cama" tags="escena-sin-titulo" position="1600,700" size="100,100">Samantha se acerca lentamente, como si el mero hecho de aproximarse le provocara cierta incomodidad. Observa la cama: las sábanas, de un tono indefinido entre gris y amarillo, están arrugadas y salpicadas de pequeñas manchas antiguas. El colchón, visible por una esquina desgarrada de la tela, asoma una espuma ennegrecida por el tiempo.
+Al posar la mano sobre él, Samantha nota que el centro está profundamente hundido, como si alguien hubiera pasado días —quizá semanas— dando vueltas sobre sí mismo sin levantarse. El olor que desprende no es fuerte, pero tiene un deje rancio que le revuelve el estómago.
+Se aparta un paso, sin saber si es más inquietante el estado de la cama… o la idea de la persona que pudo haber dormido allí.
+
+[[Inspeccionar Baño|Baño]]
+[[Salir de la habitación|Salir]]
+[[Inspeccionar Escritorio|Escritorio]]</tw-passagedata><tw-passagedata pid="11" name="Correr hacía la Planta 1" tags="" position="2850,2325" size="100,100">Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
 
 Al llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.
 
@@ -393,7 +477,7 @@ Apenas caminaron unos metros antes de detenerse frente a una puerta con una plac
 
 —Deja de hacerle perder el tiempo al doctor —soltó, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
 
-[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="6" name="Correr hacía la Puerta Principal" tags="" position="3625,2025" size="100,100">Samantha no lo piensa dos veces: aprovecha el caos del vestíbulo y echa a correr. Sus pasos resuenan contra el suelo de baldosas mientras esquiva enfermeros agachados, papeles volando y cajas volcadas. Por un instante cree que lo logrará… hasta que una mano firme la detiene en seco.
+[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="12" name="Correr hacía la Puerta Principal" tags="" position="3625,2025" size="100,100">Samantha no lo piensa dos veces: aprovecha el caos del vestíbulo y echa a correr. Sus pasos resuenan contra el suelo de baldosas mientras esquiva enfermeros agachados, papeles volando y cajas volcadas. Por un instante cree que lo logrará… hasta que una mano firme la detiene en seco.
 
 La enfermera Marta la ha interceptado. Sus dedos, fuertes como grilletes, se cierran en torno a su muñeca. Samantha se estremece de dolor.
 
@@ -434,7 +518,7 @@ Cheshire: —Tsk… siempre tan dócil…
 
 (set:$intento_huir to true)
 
-[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="7" name="Enfrentar a la extraña mujer" tags="" position="1750,2625" size="100,100">(if:$cuchillo is true) [
+[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="13" name="Enfrentar a la extraña mujer" tags="" position="1750,2625" size="100,100">(if:$cuchillo is true) [
 La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.
 
 Todo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.
@@ -498,7 +582,7 @@ Reuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcanc
 
 ]
 
-[[Correr hacía la Planta 1]]</tw-passagedata><tw-passagedata pid="8" name="Entrar en la Habitación &quot;207&quot;, Planta 3" tags="" position="1375,2250" size="100,100">(unless:$charla_cheshire_207 is true) [
+[[Correr hacía la Planta 1]]</tw-passagedata><tw-passagedata pid="14" name="Entrar en la Habitación &quot;207&quot;, Planta 3" tags="" position="1375,2250" size="100,100">(unless:$charla_cheshire_207 is true) [
 Samantha cruza el umbral de la habitación y, por un instante, siente que ha vuelto al punto de partida. El mobiliario es prácticamente idéntico al de la estancia en la que despertó: el escritorio metálico pegado a la pared, la cama individual con sábanas blancas, la ventana con barrotes demasiado alta para asomarse, y una puerta lateral que probablemente conduzca a un baño.
 
 Da unos pasos hacia el centro, intentando encontrar algo que justifique la sensación de desasosiego que le recorre la espalda. El aire aquí parece más denso, cargado de un olor a polvo y metal.
@@ -588,7 +672,7 @@ La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo 
 (set:$habitacion_207_planta_3 to true)
 
 [[Aceptar cuchillo y salir]]
-[[Rechazar cuchillo y salir]]</tw-passagedata><tw-passagedata pid="9" name="Entrar en la Sala de Consulta" tags="" position="3225,1750" size="100,100">Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice “Sala de Consultas” con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
+[[Rechazar cuchillo y salir]]</tw-passagedata><tw-passagedata pid="15" name="Entrar en la Sala de Consulta" tags="" position="3225,1750" size="100,100">Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice “Sala de Consultas” con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
 Mira de reojo hacia el mostrador de recepción. Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella. No parece estar haciendo nada… excepto mirarla fijamente. Esa mirada severa e inmóvil provoca que Samantha se tense aún más.
 Se acerca un poco más a la puerta, pero antes de tocar el pomo, una voz conocida y juguetona rompe el silencio:
 (if:$charla_cheshire_207 is true)[
@@ -610,12 +694,21 @@ Cheshire sigue la dirección de su cabeza, clavando la vista en la recepción. A
 Cheshire: —Yo podría distraerla… si quieres.
 
 [[Ignorar a Cheshire y entrar en la Sala de Consultas]]
-[[Aceptar propuesta de Cheshire para crear una distracción]]</tw-passagedata><tw-passagedata pid="10" name="Entregar el cuchillo" tags="" position="3250,2600" size="100,100">Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
+[[Aceptar propuesta de Cheshire para crear una distracción]]</tw-passagedata><tw-passagedata pid="16" name="Entregar el cuchillo" tags="" position="3250,2600" size="100,100">Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
 Dr. Hartmann (suavemente): —Gracias, Samantha… es lo mejor.
 Él guarda el cuchillo en un cajón de la mesa con un gesto medido, como si quisiera apartar cualquier peligro de la vista. Samantha asiente en silencio, luego agarra el pomo de la puerta y se marcha.
 Detrás de ella, el doctor la observa, sus dedos reposando un instante sobre el cajón cerrado.
 
-FIN DEL CAPITULO 2!</tw-passagedata><tw-passagedata pid="11" name="Ignorar a Cheshire y entrar en la Sala de Consultas" tags="" position="3225,1950" size="100,100">Samantha se mantiene frente a la puerta de la Sala de Consultas, con la mano apoyada sobre el pomo frío. A su lado, apoyada con desparpajo contra la pared, Cheshire la observa como quien disfruta de un secreto que los demás no comprenden. Sus labios pintados de negro se curvan en una sonrisa traviesa, y mueve la cabeza con un ligero balanceo, como un gato jugando con su presa.
+FIN DEL CAPITULO 2!</tw-passagedata><tw-passagedata pid="17" name="Escritorio" tags="escena-sin-titulo" position="1700,1100" size="100,100">Samantha se aproxima al escritorio, idéntico en forma y tamaño al de su propia habitación, pero con una presencia mucho más inquietante. La pintura metálica está desconchada en varias esquinas, y una fina capa de polvo cubre toda la superficie, excepto algunos huecos donde parece que unos dedos temblorosos han borrado líneas o palabras, dejando huellas desordenadas.
+Sobre el tablero, las mismas frases que cubren las paredes se repiten una y otra vez, grabadas con fuerza sobre la pintura con algún objeto afilado: “Yo no hice nada”, “Es un error”, “No debería estar aquí”. Algunas letras parecen torcidas, como si quien las hubiera escrito estuviese demasiado nervioso o débil para mantener la mano firme.
+En el centro del escritorio, reposando sobre una mancha oscura y seca que podría ser café… o algo peor, hay un pequeño libro de cuero, con las esquinas gastadas y sin título ni marca alguna en la cubierta. Su mera presencia destaca, como si no perteneciera a esta habitación olvidada.
+Samantha se sienta lentamente en la silla del escritorio. El metal cruje bajo su peso. Con ambas manos toma el pequeño libro de cuero, sintiendo bajo los dedos las grietas de una encuadernación que ha visto mejores días. Es muy parecido al que había encontrado en su propia habitación, pero este parece… más usado, más íntimo.
+Al abrirlo, el olor a papel envejecido y tinta reseca le golpea de inmediato. Las primeras páginas están escritas con una letra apretada, nerviosa, como si la mano que la trazó temblara constantemente.
+
+[[Leer Libro|Libro]]
+[[Inspeccionar Baño|Baño]]
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]</tw-passagedata><tw-passagedata pid="18" name="Ignorar a Cheshire y entrar en la Sala de Consultas" tags="" position="3225,1950" size="100,100">Samantha se mantiene frente a la puerta de la Sala de Consultas, con la mano apoyada sobre el pomo frío. A su lado, apoyada con desparpajo contra la pared, Cheshire la observa como quien disfruta de un secreto que los demás no comprenden. Sus labios pintados de negro se curvan en una sonrisa traviesa, y mueve la cabeza con un ligero balanceo, como un gato jugando con su presa.
 
 Cheshire: —¿Y bien?—susurra, señalando con un leve gesto de la barbilla hacia la enfermera Marta, que vigila desde recepción—. Es un buen, ¿no? Yo montó barullo, tú aprovechas el lío y sales corriendo. Fácil.
 
@@ -632,7 +725,7 @@ Samantha inspira hondo, sintiendo el peso de esa desaprobación sobre los hombro
 
 Antes de que la puerta se cierre tras ella, alcanza a ver por el rabillo del ojo la expresión de Cheshire: una mezcla de enfado y desilusión, como si acabara de perder un juego que solo ella entendía.
 
-[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="12" name="Inicio" tags="escena-principal" position="1700,100" size="100,100">&lt;span class=&quot;titulo&quot;&gt;CAPÍTULO 2 - ¿QUÉ ES ESTE LUGAR?&lt;/span&gt;
+[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="19" name="Inicio" tags="escena-principal" position="1700,100" size="100,100">&lt;span class=&quot;titulo&quot;&gt;CAPÍTULO 2 - ¿QUÉ ES ESTE LUGAR?&lt;/span&gt;
 
 Samantha sale de la habitación y, antes de dar siquiera dos pasos, un impulso la hace girarse para mirar la puerta desde fuera. El número grabado sobre una pequeña placa metálica, atornillada y oxidada por las esquinas, la observa con fría indiferencia: 207. Lo contempla un instante, como si pudiera encontrar en esas cifras algún significado oculto… pero nada viene a su mente, solo un vago malestar que la hace apartar la vista.
 
@@ -651,40 +744,7 @@ En la parte inferior, un pequeño mapa en relieve confirma su ubicación: Planta
 [[Bajar a la Planta 1|Planta 1]]
 [[Subir a la Planta 3|Planta 3]]
 [[Volver a la Habitación 207|207]]
-[[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]</tw-passagedata><tw-passagedata pid="13" name="Inspeccionar Cama" tags="" position="675,2250" size="100,100">Samantha se acerca lentamente, como si el mero hecho de aproximarse le provocara cierta incomodidad. Observa la cama: las sábanas, de un tono indefinido entre gris y amarillo, están arrugadas y salpicadas de pequeñas manchas antiguas. El colchón, visible por una esquina desgarrada de la tela, asoma una espuma ennegrecida por el tiempo.
-Al posar la mano sobre él, Samantha nota que el centro está profundamente hundido, como si alguien hubiera pasado días —quizá semanas— dando vueltas sobre sí mismo sin levantarse. El olor que desprende no es fuerte, pero tiene un deje rancio que le revuelve el estómago.
-Se aparta un paso, sin saber si es más inquietante el estado de la cama… o la idea de la persona que pudo haber dormido allí.
-
-[[Inspeccionar Baño]]
-[[Inspeccionar Escritorio]]
-[[Salir de la habitación]]</tw-passagedata><tw-passagedata pid="14" name="Inspeccionar Escritorio" tags="" position="100,2025" size="100,100">Samantha se aproxima al escritorio, idéntico en forma y tamaño al de su propia habitación, pero con una presencia mucho más inquietante. La pintura metálica está desconchada en varias esquinas, y una fina capa de polvo cubre toda la superficie, excepto algunos huecos donde parece que unos dedos temblorosos han borrado líneas o palabras, dejando huellas desordenadas.
-Sobre el tablero, las mismas frases que cubren las paredes se repiten una y otra vez, grabadas con fuerza sobre la pintura con algún objeto afilado: “Yo no hice nada”, “Es un error”, “No debería estar aquí”. Algunas letras parecen torcidas, como si quien las hubiera escrito estuviese demasiado nervioso o débil para mantener la mano firme.
-En el centro del escritorio, reposando sobre una mancha oscura y seca que podría ser café… o algo peor, hay un pequeño libro de cuero, con las esquinas gastadas y sin título ni marca alguna en la cubierta. Su mera presencia destaca, como si no perteneciera a esta habitación olvidada.
-
-[[Inspeccionar Libro]]
-[[Inspeccionar Cama]]
-[[Inspeccionar Baño]]
-[[Salir de la habitación]]</tw-passagedata><tw-passagedata pid="15" name="Inspeccionar Libro" tags="" position="300,2175" size="100,100">Samantha se sienta lentamente en la silla del escritorio. El metal cruje bajo su peso. Con ambas manos toma el pequeño libro de cuero, sintiendo bajo los dedos las grietas de una encuadernación que ha visto mejores días. Es muy parecido al que había encontrado en su propia habitación, pero este parece… más usado, más íntimo.
-Al abrirlo, el olor a papel envejecido y tinta reseca le golpea de inmediato. Las primeras páginas están escritas con una letra apretada, nerviosa, como si la mano que la trazó temblara constantemente.
-
-Página 1:
- No sé cuántos días llevo aquí… Aún no me han querido decir por qué… Solo me repiten que “ya sé el motivo”. Que debo aceptarlo…
-Página 2:
- “Acéptalo”. Todos los días es lo mismo… ¿Pero qué tengo que aceptar? Nadie me lo dice… Solo escriben en su libro cada vez que pregunto…
-Página 3:
- Este lugar… No sé qué es… pero algo está mal aquí. Está en la comida… Cuando más como, menos me reconozco…
-Página 4:
- He dejado de comer… Esa imagen del espejo… Esa no soy yo… He tenido que romper el espejo para no seguir viéndolo… No van a engañarme… Esa no soy yo
-Página 5:
- No soy yo… no soy yo… no soy yo… Yo no hice nada… no hice nada… nada… nada… nada…
-
-Samantha cierra el libro de golpe. El ruido seco resuena en la habitación, amplificando el latido acelerado en su pecho. Una presión incómoda se instala en su estómago; siente que el aire se vuelve más denso. La necesidad de salir de allí se vuelve casi insoportable.
-
-(set:$libro_habitacion_207 to true)
-
-[[Inspeccionar Cama]]
-[[Inspeccionar Baño]]
-[[Salir de la habitación]]</tw-passagedata><tw-passagedata pid="16" name="Inspeccionar el ruido" tags="" position="1575,2350" size="100,100">Samantha se detiene frente a la habitación contigua a la misteriosa “207”. Del interior llega un sonido seco, como un golpe contra la pared, seguido del tintineo apagado de algo metálico rodando por el suelo.
+[[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]</tw-passagedata><tw-passagedata pid="20" name="Inspeccionar el ruido" tags="" position="1575,2350" size="100,100">Samantha se detiene frente a la habitación contigua a la misteriosa “207”. Del interior llega un sonido seco, como un golpe contra la pared, seguido del tintineo apagado de algo metálico rodando por el suelo.
 
 Conteniendo la respiración, apoya la palma contra la puerta. Para su sorpresa, esta se abre con apenas un leve empuje, emitiendo un chirrido que se pierde en el silencio del pasillo.
 
@@ -716,7 +776,7 @@ Con un esfuerzo desesperado, levanta las piernas y, apoyando los pies contra el 
 
 [[Enfrentar a la extraña mujer]]
 [[Correr hacía la Planta 1]]
-(unless:$habitacion_207_planta_3 is true)[ [[Refugiarse en la Habitación &quot;207&quot;, Planta 3]] ]</tw-passagedata><tw-passagedata pid="17" name="Ir a la Puerta Principal" tags="" position="3075,2025" size="100,100">Samantha avanza con paso rápido por el pasillo de la primera planta. El rótulo “Sala de Consultas” queda atrás a su derecha, pero ella mantiene la vista al frente. El eco de sus pasos resuena en el suelo encerado.
+(unless:$habitacion_207_planta_3 is true)[ [[Refugiarse en la Habitación &quot;207&quot;, Planta 3]] ]</tw-passagedata><tw-passagedata pid="21" name="Ir a la Puerta Principal" tags="" position="3075,2025" size="100,100">Samantha avanza con paso rápido por el pasillo de la primera planta. El rótulo “Sala de Consultas” queda atrás a su derecha, pero ella mantiene la vista al frente. El eco de sus pasos resuena en el suelo encerado.
 
 Al pasar frente al mostrador de recepción, sus ojos se cruzan un instante con los de la enfermera Marta. El ceño fruncido de la mujer y el gesto de desaprobación le bastan para sentir un escalofrío en la espalda. Marta parece a punto de decir algo, pero antes de darle tiempo, Samantha acelera el paso.
 
@@ -742,7 +802,7 @@ Samantha baja la vista hacia aquella mano tendida. Sus dedos tiemblan sobre el p
 
 (set:$intento_huir to true)
 
-[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="18" name="Ir al Pasillo de las habitaciones 301-305" tags="" position="2075,1825" size="100,100">Samantha avanza con paso cauteloso por el pasillo. La iluminación parpadea de forma irregular, como si las lámparas estuvieran a punto de fundirse. Al fondo, la figura que vio antes cierra una puerta y se gira. A medida que se acerca, Samantha distingue que se trata de una enfermera: uniforme blanco perfectamente planchado, zapatos relucientes que resuenan contra el suelo encerado.
+[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="22" name="Ir al Pasillo de las habitaciones 301-305" tags="" position="2075,1825" size="100,100">Samantha avanza con paso cauteloso por el pasillo. La iluminación parpadea de forma irregular, como si las lámparas estuvieran a punto de fundirse. Al fondo, la figura que vio antes cierra una puerta y se gira. A medida que se acerca, Samantha distingue que se trata de una enfermera: uniforme blanco perfectamente planchado, zapatos relucientes que resuenan contra el suelo encerado.
 Samantha: —Disculpe.
 La enfermera levanta la vista… y se sobresalta, como si no esperara encontrarla allí.
 Enfermera: —¿Qué estás haciendo aquí? —su tono es brusco, casi acusador—. Los pacientes no pueden moverse libremente por el hospital.
@@ -758,7 +818,7 @@ Samantha se queda inmóvil. Una extraña mezcla de confusión y ansiedad le reco
 (set: $enfermera to true)
 
 [[Ir al Pasillo de las habitaciones 306-310]]
-[[Bajar a la Planta 1]]</tw-passagedata><tw-passagedata pid="19" name="Ir al Pasillo de las habitaciones 306-310" tags="" position="1625,1850" size="100,100">Samantha avanza por el pasillo izquierdo de la tercera planta. Aquí, la iluminación es más tenue, como si las bombillas estuvieran al límite de su vida útil. Las paredes, aunque limpias, tienen un tono más apagado que en los pisos inferiores. El silencio es absoluto, roto solo por el eco suave de sus pasos.
+[[Bajar a la Planta 1]]</tw-passagedata><tw-passagedata pid="23" name="Ir al Pasillo de las habitaciones 306-310" tags="" position="1625,1850" size="100,100">Samantha avanza por el pasillo izquierdo de la tercera planta. Aquí, la iluminación es más tenue, como si las bombillas estuvieran al límite de su vida útil. Las paredes, aunque limpias, tienen un tono más apagado que en los pisos inferiores. El silencio es absoluto, roto solo por el eco suave de sus pasos.
 Todo parece normal… hasta que, a mitad del pasillo, algo llama su atención: una puerta ligeramente entreabierta. La luz del interior dibuja una fina línea en el suelo de baldosas.
 Intrigada, Samantha se acerca. Levanta la vista hacia el número que hay sobre la puerta… y frunce el ceño.
 207.
@@ -771,13 +831,32 @@ Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la hab
 
 [[Entrar en la Habitación &quot;207&quot;, Planta 3]]
 [[Bajar a la Planta 1]]
-(if:$enfermera is true)[ [[Inspeccionar el ruido]] ]</tw-passagedata><tw-passagedata pid="20" name="Negarse" tags="" position="3550,2575" size="100,100">Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el ataque y la mirada lunática de aquella mujer. Traga saliva, revive el miedo, y entonces lo ve claro: necesita defenderse, tal y como le había dicho Cheshire.
+(if:$enfermera is true)[ [[Inspeccionar el ruido]] ]</tw-passagedata><tw-passagedata pid="24" name="Libro" tags="escena-sin-titulo" position="1600,900" size="100,100">{
+(display:&quot;Página &quot; + (str:$pagina_libro))
+}
+
+&lt;div class=&quot;nav-libro&quot;&gt;
+  (if: $pagina_libro &gt; 1)[
+    (link: &quot;← Anterior&quot;)[
+      (set: $pagina_libro to $pagina_libro - 1)
+      (goto: &quot;Libro&quot;)
+    ]
+  ]
+  (if: $pagina_libro &lt; $total_paginas)[
+    (link: &quot;Siguiente →&quot;)[
+      (set: $pagina_libro to $pagina_libro + 1)
+      (goto: &quot;Libro&quot;)
+    ]
+  ]
+&lt;/div&gt;
+[[Cerrar Libro|Cerrar]]
+(if:$pagina_libro is $total_paginas)[(set:$libro_207_planta_2 to true)]</tw-passagedata><tw-passagedata pid="25" name="Negarse" tags="" position="3550,2575" size="100,100">Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el ataque y la mirada lunática de aquella mujer. Traga saliva, revive el miedo, y entonces lo ve claro: necesita defenderse, tal y como le había dicho Cheshire.
 Samantha (tensa): —No…
 El doctor la observa con el ceño fruncido, como si una sombra de decepción le cruzara el rostro. Samantha se guarda el cuchillo de nuevo, agarra el pomo de la puerta y se marcha sin volver a mirarlo.
 Dr. Hartmann (alzando la voz): —¡Sam!
 Pero ella no se detiene. Su mano aprieta con fuerza el arma escondida, como si fuera lo único real en aquel lugar.
 
-FIN DEL CAPITULO 2!</tw-passagedata><tw-passagedata pid="21" name="Negarse y entrar en la Sala de Consultas" tags="" position="3500,1875" size="100,100">El caos reina en el vestíbulo: cajas desparramadas, carpetas deslizándose por el suelo y voces airadas de los enfermeros tratando de poner orden. La enfermera Marta corre desde recepción, dando órdenes a gritos, mientras varias personas se agachan para recoger los documentos desperdigados.
+FIN DEL CAPITULO 2!</tw-passagedata><tw-passagedata pid="26" name="Negarse y entrar en la Sala de Consultas" tags="" position="3500,1875" size="100,100">El caos reina en el vestíbulo: cajas desparramadas, carpetas deslizándose por el suelo y voces airadas de los enfermeros tratando de poner orden. La enfermera Marta corre desde recepción, dando órdenes a gritos, mientras varias personas se agachan para recoger los documentos desperdigados.
 
 Samantha se queda inmóvil unos segundos, con el corazón en un puño. Es su oportunidad… pero lo único que siente es un nudo de vergüenza apretándole el pecho. No puede evitar mirar hacia la esquina, donde Cheshire sigue agazapada, con una sonrisa traviesa y expectante.
 
@@ -795,7 +874,78 @@ Cheshire: —Cobarde…
 
 La puerta se cierra de golpe, aislando a Samantha del bullicio y de la mirada cargada de reproche de su extraña compañera.
 
-[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="22" name="Rechazar cuchillo y salir" tags="" position="1700,2375" size="100,100">Samantha fija la vista en el cuchillo que Cheshire sostiene, el brillo del filo cortando el aire entre ambas como una línea invisible. Por un instante, extiende la mano hacia él… pero algo en su interior se lo impide. Nota que sus dedos tiemblan, y pronto descubre que no es solo la mano: todo su cuerpo está sacudido por un temblor involuntario.
+[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="27" name="Pasillo Derecho" tags="escena-sin-titulo" position="2000,300" size="100,100">Samantha avanza con paso cauteloso, notando cómo la sensación de déjà vu se intensifica con cada metro recorrido. Las paredes, de un blanco sucio con vetas grisáceas, parecen cerrarse sobre ella, como si el pasillo se estirara y encogiera al mismo tiempo. El aire aquí es un poco más frío y huele vagamente a desinfectante añejo.
+Pasa junto a la habitación 205, su puerta cerrada y anodina. Luego la habitación 204, igual de impasible. La habitación 203 se muestra idéntica: una plancha de metal pintada, con un número remachado sobre ella. Todo parece predecible… hasta que se detiene frente a la siguiente.
+Aquí debería estar la habitación 202.
+Pero el número que se ve grabado en la placa es 207.
+Samantha frunce el ceño, desconcertada. No es solo el número lo que la inquieta: la puerta es distinta a todas las demás. Está hecha de un metal más oscuro, con la pintura desconchada en los bordes, dejando ver un óxido rojizo que recuerda demasiado al color de la sangre seca. En la mirilla, más grande de lo normal, el cristal está ligeramente empañado, como si al otro lado hubiera alguien respirando, aunque el pasillo está en absoluto silencio.
+La manilla está gastada, como si se hubiera usado cientos de veces, y una ligera marca oscura se extiende desde el pomo hacia abajo, como si unas manos sucias la hubieran tocado repetidamente. La mera visión provoca una sensación extraña: inquietud… y una atracción difícil de explicar, como si algo al otro lado la estuviera llamando.
+
+[[Bajar a la Planta 1|Planta 1]]
+[[Subir a la Planta 3|Planta 3]]
+[[Volver a la Habitación 207|207]]
+[[Entrar en la Habitación &quot;207&quot;|&quot;207&quot; Planta 2]]</tw-passagedata><tw-passagedata pid="28" name="Planta 1" tags="" position="2400,200" size="100,100"></tw-passagedata><tw-passagedata pid="29" name="Planta 3" tags="escena-sin-titulo" position="1500,200" size="100,100">Samantha comienza a subir los escalones de metal pintados de blanco, desgastados en los bordes por el paso de incontables pies. El eco de sus pasos se mezcla con un silencio denso, casi pegajoso.
+Al llegar al entresuelo, una ventana alargada interrumpe la monotonía de la pared. Sus barrotes oxidados proyectan sombras irregulares sobre el suelo, como dedos que intentan atrapar algo. Samantha se detiene frente a ella, apoyando la mano en el cristal frío. Le recorre una incomodidad extraña, acompañada de una pregunta que no puede apartar de su cabeza:
+ “¿Por qué tanto empeño en que nadie pueda saltar por aquí?”
+ De inmediato, una segunda duda le hiela la espalda:
+ “¿Quién querría hacerlo… desde esta altura?”
+Sacude la cabeza, apartando esos pensamientos, y sigue ascendiendo.
+La tercera planta se despliega ante ella con una distribución casi idéntica a la anterior: un pasillo central y dos alas opuestas. De frente, un cartel metálico, torcido en su soporte, indica:
+
+&lt;img src=&quot;resources/images/cartel-planta-3.png&quot; class=&quot;espejo-img&quot;&gt;
+
+Samantha gira la vista hacia el pasillo derecho. A lo lejos, una puerta se cierra con un leve golpe y una figura humana —borrosa a la distancia— sale de una de las habitaciones, caminando con paso lento.
+Al mirar hacia el pasillo izquierdo, no hay nada. Ningún movimiento. Ningún ruido. Solo la quietud y la luz mortecina filtrándose por las pequeñas ventanas del pasillo.</tw-passagedata><tw-passagedata pid="30" name="Página 1" tags="Planta-2" position="300,400" size="100,100">&lt;div class=&quot;pagina-libro&quot;&gt;
+&lt;div class=&quot;normas-juego&quot;&gt;&lt;h3&gt;Página 1&lt;/h3&gt;&lt;/div&gt;
+No sé cuántos días llevo aquí.
+Las luces no cambian, las horas no existen, y lo único que me repiten es siempre lo mismo:
+“Ya sabes el motivo.”
+Pero no lo sé.
+Si lo supiera, ¿qué sentido tendría seguir encerrada en esta rutina sofocante?
+No me dan respuestas. Solo me obligan a escribir… a escribir sobre algo que no entiendo.
+Me dicen que debo aceptarlo. ¿Aceptar qué?
+La palabra pesa más cada vez que la escucho, como un eco que se incrusta en mi cabeza.
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="31" name="Página 2" tags="Planta-2" position="300,500" size="100,100">&lt;div class=&quot;pagina-libro&quot;&gt;
+&lt;div class=&quot;normas-juego&quot;&gt;&lt;h3&gt;Página 2&lt;/h3&gt;&lt;/div&gt;
+“Acéptalo.”
+Cada mañana, cada sesión, cada mirada suya cargada de paciencia falsa… es siempre lo mismo.
+Pero ¿qué se supone que tengo que aceptar?
+¿Mi encierro? ¿Mi soledad? ¿Un crimen que no recuerdo haber cometido?
+Pregunto, insisto, ruego por una explicación, pero nunca responden.
+Solo bajan la mirada hacia su cuaderno, escriben unas palabras que no me dejan leer, y siguen adelante como si yo no existiera.
+Me siento como un experimento. Como si alguien esperara que, tarde o temprano, termine por creerles.
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="32" name="Página 3" tags="Planta-2" position="300,600" size="100,100">&lt;div class=&quot;pagina-libro&quot;&gt;
+&lt;div class=&quot;normas-juego&quot;&gt;&lt;h3&gt;Página 3&lt;/h3&gt;&lt;/div&gt;
+Este lugar está mal.
+Lo noto en cada esquina, en cada grieta de las paredes que parecen vigilarme.
+Incluso en la comida.
+Hay algo en ella… algo que me hace sentir extraña, como si estuviera perdiendo partes de mí cada vez que la trago.
+Cuanto más como, menos me reconozco. Mi reflejo se deforma, mis gestos se desdibujan, mis pensamientos se vuelven ajenos.
+Siento que algo se arrastra dentro de mí, como si quisieran cambiarme desde adentro.
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="33" name="Página 4" tags="Planta-2" position="300,700" size="100,100">&lt;div class=&quot;pagina-libro&quot;&gt;
+&lt;div class=&quot;normas-juego&quot;&gt;&lt;h3&gt;Página 4&lt;/h3&gt;&lt;/div&gt;
+He dejado de comer.
+El hambre retuerce mis entrañas, pero al menos sigo siendo yo… o eso quiero creer.
+El espejo.
+La imagen que devolvía ya no era la mía. Esa piel pálida, esos ojos hundidos, esos huesos que asomaban bajo la carne… no podía ser yo.
+Tuve que romperlo.
+El sonido del cristal quebrándose aún resuena en mi cabeza, pero fue la única forma de callarlo.
+Si no existe reflejo, no hay mentira.
+No van a engañarme.
+Esa no soy yo.
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="34" name="Página 5" tags="Planta-2" position="300,800" size="100,100">&lt;div class=&quot;pagina-libro&quot;&gt;
+&lt;div class=&quot;normas-juego&quot;&gt;&lt;h3&gt;Página 5&lt;/h3&gt;&lt;/div&gt;
+No soy yo.
+No soy yo.
+No soy yo.
+Las paredes parecen susurrarlo, como si intentaran convencerme de lo contrario, pero no lo conseguirán.
+Yo no hice nada.
+Nada.
+Nada.
+Nada.
+Las palabras se deshacen en mi boca, pero me aferro a ellas como a lo único real que me queda.
+Si repito lo suficiente… tal vez logre convencerme. Tal vez logre sobrevivir.
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="35" name="Rechazar cuchillo y salir" tags="" position="1700,2375" size="100,100">Samantha fija la vista en el cuchillo que Cheshire sostiene, el brillo del filo cortando el aire entre ambas como una línea invisible. Por un instante, extiende la mano hacia él… pero algo en su interior se lo impide. Nota que sus dedos tiemblan, y pronto descubre que no es solo la mano: todo su cuerpo está sacudido por un temblor involuntario.
 
 Con un respingo, retira la mano y la aprieta contra su pecho, como si así pudiera contener el latido acelerado que golpea contra sus costillas. Su respiración se ha vuelto entrecortada, irregular. Cierra los ojos un momento, intentando recuperar el control, hasta que el temblor comienza a remitir.
 
@@ -813,7 +963,7 @@ Samantha cierra la puerta tras de sí, pero las palabras quedan suspendidas en e
 
 (set:$cuchillo to false)
 
-[[Avanzar]]</tw-passagedata><tw-passagedata pid="23" name="Refugiarse en la Habitación &quot;207&quot;, Planta 3" tags="" position="1575,2500" size="100,100">Samantha irrumpe en la habitación y empuja la puerta con todas sus fuerzas hasta cerrarla de golpe. Su respiración es agitada, el corazón le late tan fuerte que cree oírlo retumbar en sus oídos. Siente cómo el sudor frío le resbala por la nuca y la espalda, pegándole la camiseta a la piel.
+[[Avanzar]]</tw-passagedata><tw-passagedata pid="36" name="Refugiarse en la Habitación &quot;207&quot;, Planta 3" tags="" position="1575,2500" size="100,100">Samantha irrumpe en la habitación y empuja la puerta con todas sus fuerzas hasta cerrarla de golpe. Su respiración es agitada, el corazón le late tan fuerte que cree oírlo retumbar en sus oídos. Siente cómo el sudor frío le resbala por la nuca y la espalda, pegándole la camiseta a la piel.
 
 Por un instante, el silencio del interior le da la ilusión de estar a salvo… hasta que un estruendo seco golpea contra la puerta. El marco vibra, y un segundo impacto, más fuerte, la hace retroceder instintivamente. Tropieza con sus propios pies y cae sentada en el suelo, con las manos apoyadas para evitar darse de espaldas.
 
@@ -846,7 +996,7 @@ Cheshire —¿Acaso eso importa?
 (set:$habitacion_207_planta_3 to true)
 
 [[Aceptar cuchillo y salir]]
-[[Rechazar cuchillo y salir]]</tw-passagedata><tw-passagedata pid="24" name="Sala de Consultas" tags="" position="3350,2325" size="100,100">(if:$herida is true)[
+[[Rechazar cuchillo y salir]]</tw-passagedata><tw-passagedata pid="37" name="Sala de Consultas" tags="" position="3350,2325" size="100,100">(if:$herida is true)[
 Samantha se encuentra en la Sala de Consultas, un espacio sobrio y ordenado: un diván tapizado en cuero, una mesa baja de madera clara, y un sillón frente a él, ocupado por papeles y carpetas. El resto de la sala está dominado por estanterías repletas de libros médicos y archivos. Una amplia ventana, que ocupa casi toda una pared, baña la estancia con una luz fría.
 
 Frente a ella, de pie junto a la ventana, está el doctor Samuel Hartmann. Un hombre de mediana edad, entre los cuarenta y los cuarenta y cinco años, de porte sereno y aspecto cuidado. Su bata blanca resplandece bajo la luz, impecable, y las gafas rectangulares sobre su nariz le otorgan un aire intelectual. Su expresión transmite calma, casi paternal.
@@ -1172,14 +1322,14 @@ Antes de salir, lanza una última mirada al doctor: él permanece sentado, obser
 
 (unless:$cuchillo_usado is true) [
 FIN DEL CAPITULO 2!
-]</tw-passagedata><tw-passagedata pid="25" name="Salir de la habitación" tags="" position="975,1900" size="100,100">Samantha agarra el pomo y lo gira con cuidado. La puerta se abre sin resistencia, dejando escapar un leve chirrido que parece demasiado alto para el silencio del pasillo.
+]</tw-passagedata><tw-passagedata pid="38" name="Salir" tags="escena-sin-titulo" position="2000,500" size="100,100">Samantha agarra el pomo y lo gira con cuidado. La puerta se abre sin resistencia, dejando escapar un leve chirrido que parece demasiado alto para el silencio del pasillo.
 Antes de cruzar el umbral, echa una última mirada a la habitación. Las pintadas siguen ahí, sus frases repetidas y caóticas manchando cada pared como un eco de una mente atrapada. La sensación de incomodidad es evidente, pero no llega a convertirse en verdadero miedo… aún.
 Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la espalda. Algo en este lugar no encaja, pero no sabe si quiere averiguarlo.
 
-[[Volver a la Habitación 207]]
-[[Entrar en la Habitación &quot;207&quot;]]
-[[Subir a la Planta 3]]
-[[Bajar a la Planta 1]]</tw-passagedata><tw-passagedata pid="26" name="Subir Escaleras" tags="" position="3000,2175" size="100,100">Samantha se detiene frente a la puerta con el letrero metálico: Sala de Consultas. La pintura descascarada alrededor del marco y el pomo frío bajo su mano le provocan un escalofrío.
+[[Bajar a la Planta 1|Planta 1]]
+[[Subir a la Planta 3|Planta 3]]
+[[Volver a la Habitación 207|207]]
+[[Entrar en la Habitación &quot;207&quot;|&quot;207&quot; Planta 2]]</tw-passagedata><tw-passagedata pid="39" name="Subir Escaleras" tags="" position="3000,2175" size="100,100">Samantha se detiene frente a la puerta con el letrero metálico: Sala de Consultas. La pintura descascarada alrededor del marco y el pomo frío bajo su mano le provocan un escalofrío.
 
 Recuerda las palabras de la enfermera que la trajo hasta aquí: “El doctor te está esperando”. Sin embargo, no hay en su memoria ningún acuerdo, ninguna cita… solo un vacío incómodo que, al intentar llenarlo, le provoca un punzante dolor en la sien.
 
@@ -1197,7 +1347,7 @@ Samantha intenta zafarse, pero el agarre de Marta es implacable. Sin más palabr
 
 El portazo resuena como un golpe de martillo, dejando a Samantha sola, atrapada al otro lado.
 
-[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="27" name="Subir a la Planta 3" tags="" position="1675,1650" size="100,100">Samantha comienza a subir los escalones de metal pintados de blanco, desgastados en los bordes por el paso de incontables pies. El eco de sus pasos se mezcla con un silencio denso, casi pegajoso.
+[[Sala de Consultas]]</tw-passagedata><tw-passagedata pid="40" name="Subir a la Planta 3" tags="" position="1675,1650" size="100,100">Samantha comienza a subir los escalones de metal pintados de blanco, desgastados en los bordes por el paso de incontables pies. El eco de sus pasos se mezcla con un silencio denso, casi pegajoso.
 Al llegar al entresuelo, una ventana alargada interrumpe la monotonía de la pared. Sus barrotes oxidados proyectan sombras irregulares sobre el suelo, como dedos que intentan atrapar algo. Samantha se detiene frente a ella, apoyando la mano en el cristal frío. Le recorre una incomodidad extraña, acompañada de una pregunta que no puede apartar de su cabeza:
  “¿Por qué tanto empeño en que nadie pueda saltar por aquí?”
  De inmediato, una segunda duda le hiela la espalda:
@@ -1211,137 +1361,21 @@ Al mirar hacia el pasillo izquierdo, no hay nada. Ningún movimiento. Ningún ru
 
 [[Ir al Pasillo de las habitaciones 301-305]]
 [[Ir al Pasillo de las habitaciones 306-310]]
-[[Bajar a la Planta 1]]</tw-passagedata><tw-passagedata pid="28" name="Variables Globales" tags="startup" position="100,100" size="100,100">{
+[[Bajar a la Planta 1]]</tw-passagedata><tw-passagedata pid="41" name="Variables Globales" tags="startup" position="100,100" size="100,100">{
 (set:$cheshire_207 to false)
 (set:$cuchillo to false)
 (set:$ataque_planta_3 to false)
 (set:$herida to false)
 (set:$libro_207_planta_2 to false)
-}</tw-passagedata><tw-passagedata pid="29" name="207" tags="escena-sin-titulo" position="1700,300" size="100,100">{
-(set:$rutas_disponibles to (a:
-&#39;[[Bajar Planta 1|Planta 1]]&#39;,
-&#39;[[Subir Planta 3|Planta 3]]&#39;))
+(set:$pagina_libro to 1)
+(set:$total_paginas to 5)
+}</tw-passagedata><tw-passagedata pid="42" name="Cerrar" tags="escena-sin-titulo" position="1900,900" size="100,100">{(set:$pagina_libro to 1)}
+Samantha cierra el libro de golpe. El ruido seco resuena en la habitación, amplificando el latido acelerado en su pecho. Una presión incómoda se instala en su estómago; siente que el aire se vuelve más denso. La necesidad de salir de allí se vuelve casi insoportable.
 
-(unless:$libro_207_planta_2) [
-(set:$cheshire_207 to true)
-(set:$rutas_disponibles to it + (a: &#39;[[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]&#39;))
-(display:&quot;207 Cheshire&quot;)]
-
-(else:) [(display:&quot;207 Nota Cheshire&quot;)]
-}
-
-(for:each _o, ...$rutas_disponibles) [(print:_o) &lt;br&gt;]</tw-passagedata><tw-passagedata pid="30" name="Planta 3" tags="" position="1500,200" size="100,100"></tw-passagedata><tw-passagedata pid="31" name="Pasillo Derecho" tags="escena-sin-titulo" position="2000,300" size="100,100">Samantha avanza con paso cauteloso, notando cómo la sensación de déjà vu se intensifica con cada metro recorrido. Las paredes, de un blanco sucio con vetas grisáceas, parecen cerrarse sobre ella, como si el pasillo se estirara y encogiera al mismo tiempo. El aire aquí es un poco más frío y huele vagamente a desinfectante añejo.
-Pasa junto a la habitación 205, su puerta cerrada y anodina. Luego la habitación 204, igual de impasible. La habitación 203 se muestra idéntica: una plancha de metal pintada, con un número remachado sobre ella. Todo parece predecible… hasta que se detiene frente a la siguiente.
-Aquí debería estar la habitación 202.
-Pero el número que se ve grabado en la placa es 207.
-Samantha frunce el ceño, desconcertada. No es solo el número lo que la inquieta: la puerta es distinta a todas las demás. Está hecha de un metal más oscuro, con la pintura desconchada en los bordes, dejando ver un óxido rojizo que recuerda demasiado al color de la sangre seca. En la mirilla, más grande de lo normal, el cristal está ligeramente empañado, como si al otro lado hubiera alguien respirando, aunque el pasillo está en absoluto silencio.
-La manilla está gastada, como si se hubiera usado cientos de veces, y una ligera marca oscura se extiende desde el pomo hacia abajo, como si unas manos sucias la hubieran tocado repetidamente. La mera visión provoca una sensación extraña: inquietud… y una atracción difícil de explicar, como si algo al otro lado la estuviera llamando.
-
-[[Bajar a la Planta 1|Planta 1]]
-[[Subir a la Planta 3|Planta 3]]
-[[Volver a la Habitación 207|207]]
-[[Entrar en la Habitación &quot;207&quot;|&quot;207&quot; Planta 2]]</tw-passagedata><tw-passagedata pid="32" name="Planta 1" tags="" position="2200,200" size="100,100"></tw-passagedata><tw-passagedata pid="33" name="207 Cheshire" tags="Planta-2" position="300,100" size="100,100">Samantha retrocede por el pasillo, siguiendo el mismo recorrido que había hecho hace unos minutos. El silencio es tan denso que cada paso suyo sobre el suelo parece más ruidoso de lo que debería. Finalmente, se detiene frente a la puerta de la 207, la misma en la que despertó.
-Empuja el pomo y entra. La habitación está exactamente igual que antes: la cama deshecha, el escritorio con su cuaderno cerrado… y sobre la cama, la joven gótica. Cheshire sigue allí, tumbada boca arriba, las piernas cruzadas, sosteniendo el libro de Alicia en el País de las Maravillas sobre su rostro.
-Cuando Samantha cierra la puerta, la chica aparta el libro lo justo para verla y arquea una ceja con evidente curiosidad.
-
-(text-colour:purple)[Cheshire: ] —¿Tantas ganas tienes de quedarte en esta habitación?
-(text-colour:yellow)[Samantha:]  —No sé dónde estoy… ni dónde debería ir…
-
-Cheshire ladea la cabeza y, por un instante, parece que sopesa su respuesta.
-
-(text-colour:purple)[Cheshire: ] —¿Y cuál es el plan entonces?
-(text-colour:yellow)[Samantha:]  —¿Podrías echarme una mano?
-
-La sonrisa de Cheshire es breve, casi imperceptible.
-
-(text-colour:purple)[Cheshire: ] —Bueno… El camino a seguir depende de lo que esperes conseguir…
-(text-colour:yellow)[Samantha:]  —Quiero salir de aquí…
-
-Cheshire se encoge de hombros, como si la respuesta fuera obvia.
-
-(text-colour:purple)[Cheshire: ] —¿Entonces no crees que deberías ir a la primera planta? ¿O pretendes saltar por la azotea?
- 
-Samantha suspira, agotada. No espera más aclaraciones; gira sobre sus talones y vuelve a salir de la habitación, cerrando la puerta tras ella.</tw-passagedata><tw-passagedata pid="34" name="207 Nota Cheshire" tags="Planta-2" position="300,300" size="100,100">Samantha regresa por el pasillo izquierdo de la planta 2. Recorre con la mirada los números de las puertas, esta vez con más atención que antes. Pasa junto a la 206 y se detiene ante la siguiente. No hay duda: la placa metálica, atornillada y con las esquinas oxidadas, muestra el número 207. Es su puerta. Aquí sí está donde debería.
-
-Lleva la mano al pomo. Un pinchazo de incomodidad le sube por el estómago hasta la garganta, como si algo en su cuerpo intentara advertirle. Lo ignora, gira el metal frío y entra.
-
-La habitación es la misma de la que salió: la cama individual, el escritorio, la ventana alta con barrotes, el baño al fondo. Todo parece quieto, inalterado… salvo por un detalle. La chica gótica ya no está. Ningún rastro de su perfume, de sus botas, del libro abierto. Solo el silencio denso.
-
-Samantha se acerca a la cama. Sobre la sábana, perfectamente centrada, hay una nota doblada en dos. La abre. La caligrafía es rápida, angulosa, como escrita de pie y con prisa:
-
-&lt;div class=&quot;pagina-libro normas-juego&quot;&gt;
-Si quieres salir de aquí, mejor que te des prisa o este lugar… te atrapará por completo…
-&lt;/div&gt;
-
-Samantha relee la frase un par de veces, como si pudiera extraer de la tinta alguna certeza que no llega. ¿La habrá escrito aquella chica? El llavero del gato le cruza fugazmente la mente.
-
-Dobla la nota, la guarda en el bolsillo casi sin pensar y sale de la habitación, cerrando la puerta con un clic que resuena más fuerte de lo esperado en el pasillo vacío.</tw-passagedata><tw-passagedata pid="35" name="&quot;207&quot; Planta 2" tags="escena-sin-titulo" position="2000,500" size="100,100">Samantha se detiene frente a la puerta, con la mano a medio camino hacia el pomo. Una sensación extraña —como una advertencia susurrada en lo más profundo de su mente— le dice que no debería entrar. Su pulgar roza el metal frío… y, sin pensarlo demasiado, lo gira.
-La cerradura cede con un clic suave, y la puerta se abre lentamente con un chirrido seco.
-Por un instante, Samantha cree estar de vuelta en su propia habitación: misma disposición, mismo tamaño, la cama junto a la pared, el escritorio frente a ella y la puerta lateral que lleva al baño.
-Pero pronto nota las diferencias.
-El suelo, aunque cubierto por las mismas baldosas gastadas, está cubierto de una fina capa de polvo, y el aire huele a encierro, como si nadie hubiera respirado allí en años. Las paredes, que en su habitación eran de un gris apagado, aquí tienen un amarillo cobrizo sucio, con manchas oscuras que trepan hacia el techo como raíces podridas.
-Y entonces ve las pintadas.
-No hay un solo muro libre: garabatos apresurados, frases repetidas una y otra vez en diferentes trazos, algunas desvaídas, otras frescas, casi húmedas.
-
-&lt;div class=&quot;pared&quot;&gt;
-  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:4%;  left:6%;   transform:rotate(-4deg); font-size:1.4em;&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:9%;  left:28%;  transform:rotate(3deg);  opacity:.35;&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:12%; left:55%;  transform:rotate(-2deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:16%; left:78%;  transform:rotate(5deg);&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:22%; left:10%;  transform:rotate(-6deg); font-size:1.3em;&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:24%; left:36%;  transform:rotate(-1deg);&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:26%; left:63%;  transform:rotate(7deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:29%; left:83%;  transform:rotate(-8deg); opacity:.6;&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:35%; left:3%;   transform:rotate(2deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:37%; left:24%;  transform:rotate(-5deg); font-size:1.35em;&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:39%; left:48%;  transform:rotate(4deg);&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:42%; left:70%;  transform:rotate(-3deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:44%; left:88%;  transform:rotate(8deg); opacity:.25;&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:50%; left:8%;   transform:rotate(1deg);&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:52%; left:30%;  transform:rotate(-7deg); font-size:1.45em;&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:54%; left:56%;  transform:rotate(6deg);&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:57%; left:79%;  transform:rotate(-2deg);&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:63%; left:5%;   transform:rotate(-9deg); opacity:.7;&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:65%; left:23%;  transform:rotate(3deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:67%; left:44%;  transform:rotate(-4deg); font-size:1.25em;&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:69%; left:68%;  transform:rotate(2deg);&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:71%; left:90%;  transform:rotate(-6deg); opacity:.55;&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:77%; left:11%;  transform:rotate(4deg);&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:79%; left:33%;  transform:rotate(-8deg);&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase fresca&quot;   style=&quot;top:81%; left:58%;  transform:rotate(5deg); font-size:1.35em;&quot;&gt;No debería estar aquí&lt;/div&gt;
-  &lt;div class=&quot;frase&quot;          style=&quot;top:83%; left:80%;  transform:rotate(-3deg);&quot;&gt;Es un error&lt;/div&gt;
-  &lt;!-- superposiciones “raspadas” --&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:24%; left:36%; transform:rotate(-1deg); letter-spacing:.08em; opacity:.2;&quot;&gt;Es un error&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:52%; left:30%; transform:rotate(-7deg); letter-spacing:.06em; opacity:.18;&quot;&gt;Yo no hice nada&lt;/div&gt;
-  &lt;div class=&quot;frase gastada&quot;  style=&quot;top:37%; left:24%; transform:rotate(-5deg); letter-spacing:.1em;  opacity:.22;&quot;&gt;No debería estar aquí&lt;/div&gt;
-&lt;/div&gt;
-
-Algunas frases se amontonan unas sobre otras, formando capas de desesperación, mientras que otras parecen escritas con una calma perturbadora, como si fueran el único pensamiento ordenado de quien las dejó.
-La habitación está en silencio, pero Samantha siente que, si se queda demasiado tiempo, esas palabras empezarán a susurrarle directamente al oído.
-
+[[Leer Libro|Libro]]
 [[Inspeccionar Baño|Baño]]
 [[Inspeccionar Cama|Cama]]
-[[Salir de la habitación|Salir]]
-[[Inspeccionar Escritorio|Escritorio]]</tw-passagedata><tw-passagedata pid="36" name="Baño" tags="escena-sin-titulo" position="2000,700" size="100,100">Samantha gira el pomo de la puerta lateral, y esta se abre con un chirrido húmedo, como si las bisagras estuvieran impregnadas de óxido y humedad.
-En cuanto el hueco es lo suficientemente amplio, un hedor espeso y rancio le golpea con fuerza. El aire es pesado, casi tangible, y le provoca un reflejo inmediato: se cubre nariz y boca con ambas manos, intentando contener las arcadas que suben desde el estómago.
-Da un paso dentro, y lo primero que nota es que todo parece detenido en el tiempo, pero no en el buen sentido. El suelo está manchado por charcos secos de un tono marrón rojizo, como si el agua se hubiera mezclado con algo más denso… algo que no quiere identificar. Las baldosas están agrietadas, y en las juntas se acumula un moho oscuro que sube por las paredes.
-Sobre el lavabo cuelga lo que queda de un espejo: apenas tres fragmentos irregulares encajados en el marco, cada uno deformando el reflejo como un rompecabezas roto. Entre los pedazos caídos, pegados aún con una fina película de polvo y suciedad, se distingue una frase escrita con lo que parece ser sangre, ahora seca:
-
-&lt;img src=&quot;resources/images/espejo-roto.png&quot; class=&quot;espejo-img&quot;&gt;
-
-Las letras son irregulares, pero lo suficientemente cuidadas como para que no sean fruto del azar. La tinta oscura, casi negra por el paso del tiempo, parece absorber la poca luz que entra en el lugar.
-Samantha traga saliva, con la sensación de que no importa quién lo escribió: esas palabras se sienten dirigidas a ella.
-
-[[Inspeccionar Cama|Cama]]
-[[Salir de la habitación|Salir]]
-[[Inspeccionar Escritorio|Escritorio]]</tw-passagedata><tw-passagedata pid="37" name="Cama" tags="" position="2200,600" size="100,100"></tw-passagedata><tw-passagedata pid="38" name="Escritorio" tags="escena-sin-titulo" position="1800,600" size="100,100">Samantha se aproxima al escritorio, idéntico en forma y tamaño al de su propia habitación, pero con una presencia mucho más inquietante. La pintura metálica está desconchada en varias esquinas, y una fina capa de polvo cubre toda la superficie, excepto algunos huecos donde parece que unos dedos temblorosos han borrado líneas o palabras, dejando huellas desordenadas.
-Sobre el tablero, las mismas frases que cubren las paredes se repiten una y otra vez, grabadas con fuerza sobre la pintura con algún objeto afilado: “Yo no hice nada”, “Es un error”, “No debería estar aquí”. Algunas letras parecen torcidas, como si quien las hubiera escrito estuviese demasiado nervioso o débil para mantener la mano firme.
-En el centro del escritorio, reposando sobre una mancha oscura y seca que podría ser café… o algo peor, hay un pequeño libro de cuero, con las esquinas gastadas y sin título ni marca alguna en la cubierta. Su mera presencia destaca, como si no perteneciera a esta habitación olvidada.
-
-[[Inspeccionar Libro|Libro]]
-[[Inspeccionar Baño|Baño]]
-[[Inspeccionar Cama|Cama]]
-[[Salir de la habitación|Salir]]</tw-passagedata><tw-passagedata pid="39" name="Salir" tags="" position="2200,800" size="100,100"></tw-passagedata><tw-passagedata pid="40" name="Libro" tags="" position="1800,800" size="100,100"></tw-passagedata></tw-storydata>
+[[Salir de la habitación|Salir]]</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
