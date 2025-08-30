@@ -1,0 +1,49 @@
+:: StoryTitle
+Capitulo 3 -  La Huida
+
+
+:: StoryData
+{
+  "ifid": "C27A6800-7914-48A5-87B4-4EC461E9E2C4",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Recapitulación",
+  "zoom": 1
+}
+
+
+:: Inicio {"position":"450,450","size":"100,100"}
+(if:$codigo is "FINAL_A") [
+prueba
+]
+(else:)[
+Cheshire se queda mirando en silencio, clavando sus ojos en ti.  
+Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desconcierto.  
+
+Cheshire: —¿Eh? ¿Estás intentando hacerte la graciosa conmigo?  
+
+Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.  
+Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.  
+
+Cheshire: —O tal vez… es que tienes demasiado miedo para continuar.
+
+[[Recapitulación]]
+
+]
+
+
+:: Recapitulación {"position":"450,250","size":"100,100"}
+La oscuridad es densa, casi tangible.  
+En el centro de la habitación, apenas iluminada por un resplandor invisible, una figura se distingue: Cheshire, sentada de espaldas al lector. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
+
+De repente, la chica se detiene. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
+
+Cheshire: —Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
+
+Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.  
+
+Cheshire: —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
+(set:$codigo to "")
+(input: bind $codigo)
+[[Inicio]]
+
