@@ -230,7 +230,7 @@ Sin decir más, se dirige a la puerta. Coloca la mano en el pomo, pero antes de 
 Un escalofrío recorre a Samantha al cerrar la puerta, sin saber si aquellas palabras eran una advertencia… o una promesa.
 
 
-:: Aceptar propuesta de Cheshire para crear una distracción {"position":"3625,1700","size":"100,100"}
+:: Aceptar propuesta de Cheshire para crear una distracción {"position":"2650,1200","size":"100,100"}
 Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.
 
 Finalmente, Samantha aparta la mano del pomo y asiente en silencio.
@@ -263,7 +263,7 @@ Cheshire: —¡Ahora! ¿A qué esperas?
 [[Correr hacía la Puerta Principal]]
 
 
-:: Bajar a la Planta 1 {"position":"2875,1800","size":"100,100"}
+:: Bajar a la Planta 1 {"position":"1900,1300","size":"100,100"}
 Samantha comienza a descender las escaleras, el sonido metálico de sus pisadas resonando en el hueco como un metrónomo inquietante. Al llegar al entresuelo, algo llama su atención: una ventana con barrotes más anchos que las demás. El cristal está ligeramente empañado, pero lo suficiente para que pueda distinguir lo que hay al otro lado.
 Abajo, un patio de cemento gris se abre entre muros altos. En él, varias personas caminan en círculos o permanecen sentadas en bancos de hierro. La mayoría viste largas batas blancas que les cubren hasta los tobillos. Un par de ellos llevan trajes de enfermería azul claro, observando a los demás con atención. No hay risas, ni conversaciones. Solo un silencio extraño, roto por algún murmullo ocasional y el arrastre de pies contra el suelo.
 Samantha siente un nudo en el estómago. Algo en aquel lugar parece… fuera de lugar.
@@ -320,7 +320,7 @@ Samantha cierra el libro de golpe. El ruido seco resuena en la habitación, ampl
 Su mano todavía tiembla ligeramente al recordar el peso frío del cuchillo que ahora guarda bajo la camiseta, presionado contra su piel como si ardiera.
 
 
-:: Correr hacía la Planta 1 {"position":"2850,2325","size":"100,100"}
+:: Correr hacía la Planta 1 {"position":"1875,1825","size":"100,100"}
 Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
 
 Al llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.
@@ -338,7 +338,7 @@ Apenas caminaron unos metros antes de detenerse frente a una puerta con una plac
 [[Sala de Consultas]]
 
 
-:: Correr hacía la Puerta Principal {"position":"3625,2025","size":"100,100"}
+:: Correr hacía la Puerta Principal {"position":"2650,1525","size":"100,100"}
 Samantha no lo piensa dos veces: aprovecha el caos del vestíbulo y echa a correr. Sus pasos resuenan contra el suelo de baldosas mientras esquiva enfermeros agachados, papeles volando y cajas volcadas. Por un instante cree que lo logrará… hasta que una mano firme la detiene en seco.
 
 La enfermera Marta la ha interceptado. Sus dedos, fuertes como grilletes, se cierran en torno a su muñeca. Samantha se estremece de dolor.
@@ -385,26 +385,20 @@ Cheshire: —Tsk… siempre tan dócil…
 
 :: Enfrentamiento Cuchillo [Planta-3] {"position":"500,1700","size":"100,100"}
 Todo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.
-
-
-:: Enfrentamiento Cuchillo 2 [Planta-3] {"position":"500,2000","size":"100,100"}
 La mujer no respondió; seguía murmurando palabras incoherentes, pero algo en ella había cambiado. Al ver el cuchillo, su cuerpo se encorvó más, y su mirada adquirió un matiz distinto, una mezcla de miedo y hostilidad.
 
 (text-colour:yellow)[Samantha:] — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha bajó el cuchillo un par de centímetros, intentando que su tono no sonara amenazante.
 
 Ese pequeño gesto fue suficiente para que la mujer reaccionara. De repente, lanzó un grito tan agudo y desgarrador que le hizo vibrar los tímpanos y se abalanzó sobre ella con la violencia de un depredador acorralado.
-
 El impacto derribó a ambas. Samantha sintió las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto tomó el control: giró la muñeca y movió el cuchillo en un arco horizontal. Sintió la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.
-
 El grito que escapó de la mujer esta vez fue de dolor. Se echó hacia atrás, tambaleante, y terminó acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre caía desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.
-
 Samantha, con la respiración agitada y un leve pinchazo en su propio brazo que decidió ignorar, se incorporó y salió corriendo de la habitación, sin mirar atrás.
 
 (text-colour:yellow)[Samantha:] — ¡Estás completamente loca! —exclamó, aunque no estaba segura de si lo decía para ella o para sí misma.
 
 
 :: Enfrentamiento Habitación [Planta-3] {"position":"500,1800","size":"100,100"}
- (text-colour:yellow)[Samantha:] — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.
+(text-colour:yellow)[Samantha:] — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.
 
 Su mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.
 
@@ -416,15 +410,14 @@ La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitado
 
 
 :: Enfrentamiento Pasillo [Planta-3] {"position":"500,1900","size":"100,100"}
-  (text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me presigues?
+(text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me presigues?
 
 
-:: Enfrentamiento Sin Cuchillo [Planta-3] {"position":"500,2100","size":"100,100"}
+:: Enfrentamiento Sin Cuchillo [Planta-3] {"position":"500,2000","size":"100,100"}
 Samantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:
+
 (text-colour:yellow)[Samantha:] —No sé quién eres…
 
-
-:: Enfrentamiento Sin Cuchillo 2 [Planta-3] {"position":"500,2200","size":"100,100"}
 La mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.
 De pronto, se lanzó hacia adelante con una velocidad sorprendente.
 
@@ -440,78 +433,26 @@ Reuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcanc
 
 
 :: Enfrentar [escena-sin-titulo] {"position":"1300,1100","size":"100,100"}
-[[Correr a la planta 1|Planta 1]]
-
-
-:: Enfrentar a la extraña mujer {"position":"1350,1375","size":"100,100"}
-(if:$cuchillo is true) [
-La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.
-
-Todo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.
-
-(if:$encuentro_pasillo is true) [
-  —Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me presigues?
+{
+(display:"Enfrentamiento Mujer")
+(if:$encuentro_samantha_pasillo) [(display:"Enfrentamiento Pasillo")]
+(else:)[(display:"Enfrentamiento Habitación")]
+(if:$cuchillo) [
+(display:"Enfrentamiento Cuchillo")
+(set:$cuchillo_utilizado to true)
 ]
-(else:) [
-  —Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.
+(else:)[
+(display:"Enfrentamiento Sin Cuchillo")
+(set:$herida to true)]
+}
 
-Su mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.
-
-—¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?
+(link: "Correr a la planta 1")[
+(set: $huyendo_planta_3 to true)
+(goto: "Planta 1")
 ]
 
-La mujer no respondió; seguía murmurando palabras incoherentes, pero algo en ella había cambiado. Al ver el cuchillo, su cuerpo se encorvó más, y su mirada adquirió un matiz distinto, una mezcla de miedo y hostilidad.
 
-—Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha bajó el cuchillo un par de centímetros, intentando que su tono no sonara amenazante.
-
-Ese pequeño gesto fue suficiente para que la mujer reaccionara. De repente, lanzó un grito tan agudo y desgarrador que le hizo vibrar los tímpanos y se abalanzó sobre ella con la violencia de un depredador acorralado.
-
-El impacto derribó a ambas. Samantha sintió las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto tomó el control: giró la muñeca y movió el cuchillo en un arco horizontal. Sintió la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.
-
-El grito que escapó de la mujer esta vez fue de dolor. Se echó hacia atrás, tambaleante, y terminó acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre caía desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.
-
-Samantha, con la respiración agitada y un leve pinchazo en su propio brazo que decidió ignorar, se incorporó y salió corriendo de la habitación, sin mirar atrás.
-
-—¡Estás completamente loca! —exclamó, aunque no estaba segura de si lo decía para ella o para sí misma.
-
-(set:$cuchillo_usado to true)
-
-]
-(else:) [
-La extraña mujer se incorporó lentamente, pero sin apartar esos ojos desorbitados de Samantha. Su respiración era agitada, irregular, y cada exhalación salía con un sonido entrecortado que se mezclaba con palabras apenas comprensibles. Los brazos huesudos se extendieron hacia ella, como si quisiera atraparla y no soltarla jamás.
-
-Samantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:
-—No sé quién eres…
-
-(if:$encuentro_pasillo is true) [
-  —Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me presigues?
-]
-(else:) [
-Lanzó una mirada rápida al cuerpo inerte de la enfermera, tendido detrás de la mujer. El charco oscuro que se extendía bajo su cabeza no dejaba lugar a dudas.
-—Oye… no pasa nada. Si has hecho daño a alguien… podemos buscar ayuda, ¿vale? Seguro que… —trató de tragar saliva— …seguro que podemos decir que fue algún malentendido…
-]
-
-La mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.
-
-De pronto, se lanzó hacia adelante con una velocidad sorprendente.
-—¡Ladrona!
-
-El choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.
-
-—¡Ah! —Samantha gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.
-
-Reuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.
-
-—¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.
-
-(set:$herida to true)
-
-]
-
-[[Correr hacía la Planta 1]]
-
-
-:: Entrar en la Sala de Consulta {"position":"3225,1750","size":"100,100"}
+:: Entrar en la Sala de Consulta {"position":"2250,1250","size":"100,100"}
 Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice “Sala de Consultas” con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
 Mira de reojo hacia el mostrador de recepción. Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella. No parece estar haciendo nada… excepto mirarla fijamente. Esa mirada severa e inmóvil provoca que Samantha se tense aún más.
 Se acerca un poco más a la puerta, pero antes de tocar el pomo, una voz conocida y juguetona rompe el silencio:
@@ -537,7 +478,7 @@ Cheshire: —Yo podría distraerla… si quieres.
 [[Aceptar propuesta de Cheshire para crear una distracción]]
 
 
-:: Entregar el cuchillo {"position":"3250,2600","size":"100,100"}
+:: Entregar el cuchillo {"position":"2275,2100","size":"100,100"}
 Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
 Dr. Hartmann (suavemente): —Gracias, Samantha… es lo mejor.
 Él guarda el cuchillo en un cajón de la mesa con un gesto medido, como si quisiera apartar cualquier peligro de la vista. Samantha asiente en silencio, luego agarra el pomo de la puerta y se marcha.
@@ -563,7 +504,7 @@ Al abrirlo, el olor a papel envejecido y tinta reseca le golpea de inmediato. La
 Da un paso, intentando calmar su respiración, y su mirada se gira hacia la puerta de al lado instintivamente, recordando el ruido que había escuchado antes.
 
 
-:: Ignorar a Cheshire y entrar en la Sala de Consultas {"position":"3225,1950","size":"100,100"}
+:: Ignorar a Cheshire y entrar en la Sala de Consultas {"position":"2250,1450","size":"100,100"}
 Samantha se mantiene frente a la puerta de la Sala de Consultas, con la mano apoyada sobre el pomo frío. A su lado, apoyada con desparpajo contra la pared, Cheshire la observa como quien disfruta de un secreto que los demás no comprenden. Sus labios pintados de negro se curvan en una sonrisa traviesa, y mueve la cabeza con un ligero balanceo, como un gato jugando con su presa.
 
 Cheshire: —¿Y bien?—susurra, señalando con un leve gesto de la barbilla hacia la enfermera Marta, que vigila desde recepción—. Es un buen, ¿no? Yo montó barullo, tú aprovechas el lío y sales corriendo. Fácil.
@@ -607,7 +548,7 @@ En la parte inferior, un pequeño mapa en relieve confirma su ubicación: Planta
 [[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]
 
 
-:: Ir a la Puerta Principal {"position":"3075,2025","size":"100,100"}
+:: Ir a la Puerta Principal {"position":"2100,1525","size":"100,100"}
 Samantha avanza con paso rápido por el pasillo de la primera planta. El rótulo “Sala de Consultas” queda atrás a su derecha, pero ella mantiene la vista al frente. El eco de sus pasos resuena en el suelo encerado.
 
 Al pasar frente al mostrador de recepción, sus ojos se cruzan un instante con los de la enfermera Marta. El ceño fruncido de la mujer y el gesto de desaprobación le bastan para sentir un escalofrío en la espalda. Marta parece a punto de decir algo, pero antes de darle tiempo, Samantha acelera el paso.
@@ -658,7 +599,7 @@ Samantha baja la vista hacia aquella mano tendida. Sus dedos tiemblan sobre el p
 (if:$pagina_libro is $total_paginas)[(set:$libro_207_planta_2 to true)]
 
 
-:: Negarse {"position":"3550,2575","size":"100,100"}
+:: Negarse {"position":"2575,2075","size":"100,100"}
 Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el ataque y la mirada lunática de aquella mujer. Traga saliva, revive el miedo, y entonces lo ve claro: necesita defenderse, tal y como le había dicho Cheshire.
 Samantha (tensa): —No…
 El doctor la observa con el ceño fruncido, como si una sombra de decepción le cruzara el rostro. Samantha se guarda el cuchillo de nuevo, agarra el pomo de la puerta y se marcha sin volver a mirarlo.
@@ -668,7 +609,7 @@ Pero ella no se detiene. Su mano aprieta con fuerza el arma escondida, como si f
 FIN DEL CAPITULO 2!
 
 
-:: Negarse y entrar en la Sala de Consultas {"position":"3500,1875","size":"100,100"}
+:: Negarse y entrar en la Sala de Consultas {"position":"2525,1375","size":"100,100"}
 El caos reina en el vestíbulo: cajas desparramadas, carpetas deslizándose por el suelo y voces airadas de los enfermeros tratando de poner orden. La enfermera Marta corre desde recepción, dando órdenes a gritos, mientras varias personas se agachan para recoger los documentos desperdigados.
 
 Samantha se queda inmóvil unos segundos, con el corazón en un puño. Es su oportunidad… pero lo único que siente es un nudo de vergüenza apretándole el pecho. No puede evitar mirar hacia la esquina, donde Cheshire sigue agazapada, con una sonrisa traviesa y expectante.
@@ -901,7 +842,10 @@ Samantha apenas tiene tiempo de alzar los brazos para agarrarla por las muñecas
 La mujer se agita encima de ella, repitiendo una y otra vez esas palabras incoherentes, mientras intenta arañarle la piel del rostro. El olor a sudor y polvo viejo es tan intenso que Samantha siente náuseas.
 Con un esfuerzo desesperado, levanta las piernas y, apoyando los pies contra el suelo, logra girar su cuerpo y empujarla a un lado. La atacante se estrella contra la pared con un golpe sordo, pero apenas tarda un par de segundos en levantarse otra vez, con la mirada fija y la respiración entrecortada, como si nada pudiera detenerla.
 
-[[Correr a la planta 1|Planta 1]]
+(link: "Correr a la planta 1")[
+(set: $huyendo_planta_3 to true)
+(goto: "Planta 1")
+]
 [[Enfrentar a la mujer|Enfrentar]]
 
 
@@ -909,7 +853,7 @@ Con un esfuerzo desesperado, levanta las piernas y, apoyando los pies contra el 
 Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la habitación contigua— la arranca de golpe de su ensimismamiento. El sonido se extingue tan rápido como apareció, dejando tras de sí un silencio que parece más denso que antes.
 
 
-:: Sala de Consultas {"position":"3350,2325","size":"100,100"}
+:: Sala de Consultas {"position":"2375,1825","size":"100,100"}
 (if:$herida is true)[
 Samantha se encuentra en la Sala de Consultas, un espacio sobrio y ordenado: un diván tapizado en cuero, una mesa baja de madera clara, y un sillón frente a él, ocupado por papeles y carpetas. El resto de la sala está dominado por estanterías repletas de libros médicos y archivos. Una amplia ventana, que ocupa casi toda una pared, baña la estancia con una luz fría.
 
@@ -1262,7 +1206,11 @@ Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la 
 (set:$rutas_diponiles_pasillo to it + (a: '[[Inspeccionar ruido|Ruido]]'))]
 (else:)[
 (display:"Pasillo Ataque")
-(set:$rutas_diponiles_pasillo to it + (a: '[[Correr a la planta 1|Planta 1]]'))
+(set:$encuentro_samantha_pasillo to true)
+(set:$rutas_diponiles_pasillo to it + (a: (link: "Correr a la planta 1")[
+(set: $huyendo_planta_3 to true)
+(goto: "Planta 1")
+]))
 (set:$rutas_diponiles_pasillo to it + (a: '[[Enfrentar a la mujer|Enfrentar]]'))]
 }
 
@@ -1273,7 +1221,7 @@ Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la 
 Inconscientemente, se toca el vientre, el lugar donde podría haber guardado el cuchillo si lo hubiese aceptado. Sus dedos se cierran en un puño vacío, y una sensación amarga de desamparo le atraviesa el pecho.
 
 
-:: Subir Escaleras {"position":"3000,2175","size":"100,100"}
+:: Subir Escaleras {"position":"2025,1675","size":"100,100"}
 Samantha se detiene frente a la puerta con el letrero metálico: Sala de Consultas. La pintura descascarada alrededor del marco y el pomo frío bajo su mano le provocan un escalofrío.
 
 Recuerda las palabras de la enfermera que la trajo hasta aquí: “El doctor te está esperando”. Sin embargo, no hay en su memoria ningún acuerdo, ninguna cita… solo un vacío incómodo que, al intentar llenarlo, le provoca un punzante dolor en la sien.
@@ -1302,12 +1250,14 @@ El portazo resuena como un golpe de martillo, dejando a Samantha sola, atrapada 
 (set:$cuchillo to false)
 (set:$ataque_planta_3 to false)
 (set:$herida to false)
+(set:$cuchillo_utilizado to false)
 (set:$libro_207_planta_2 to false)
 (set:$pagina_libro to 1)
 (set:$total_paginas to 5)
 (set:$enfermera to false)
 (set:$encuentro_samantha_pasillo to false)
 (set:$habitacion_207_planta_3 to false)
+(set:$huyendo_planta_3 to false)
 }
 
 
