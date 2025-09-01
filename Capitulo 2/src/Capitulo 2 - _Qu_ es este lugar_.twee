@@ -14,7 +14,8 @@ Capitulo 2 - ¿Qué es este lugar?
     "escena-sin-titulo": "orange",
     "Planta-2": "yellow",
     "Especiales": "red",
-    "Planta-3": "green"
+    "Planta-3": "green",
+    "Planta-1": "blue"
   },
   "zoom": 0.6
 }
@@ -29,38 +30,7 @@ El suelo, aunque cubierto por las mismas baldosas gastadas, está cubierto de un
 Y entonces ve las pintadas.
 No hay un solo muro libre: garabatos apresurados, frases repetidas una y otra vez en diferentes trazos, algunas desvaídas, otras frescas, casi húmedas.
 
-<div class="pared">
-  <div class="frase fresca"   style="top:4%;  left:6%;   transform:rotate(-4deg); font-size:1.4em;">Yo no hice nada</div>
-  <div class="frase gastada"  style="top:9%;  left:28%;  transform:rotate(3deg);  opacity:.35;">Es un error</div>
-  <div class="frase"          style="top:12%; left:55%;  transform:rotate(-2deg);">Yo no hice nada</div>
-  <div class="frase gastada"  style="top:16%; left:78%;  transform:rotate(5deg);">No debería estar aquí</div>
-  <div class="frase"          style="top:22%; left:10%;  transform:rotate(-6deg); font-size:1.3em;">No debería estar aquí</div>
-  <div class="frase fresca"   style="top:24%; left:36%;  transform:rotate(-1deg);">Es un error</div>
-  <div class="frase gastada"  style="top:26%; left:63%;  transform:rotate(7deg);">Yo no hice nada</div>
-  <div class="frase"          style="top:29%; left:83%;  transform:rotate(-8deg); opacity:.6;">Es un error</div>
-  <div class="frase"          style="top:35%; left:3%;   transform:rotate(2deg);">Yo no hice nada</div>
-  <div class="frase fresca"   style="top:37%; left:24%;  transform:rotate(-5deg); font-size:1.35em;">No debería estar aquí</div>
-  <div class="frase gastada"  style="top:39%; left:48%;  transform:rotate(4deg);">Es un error</div>
-  <div class="frase"          style="top:42%; left:70%;  transform:rotate(-3deg);">Yo no hice nada</div>
-  <div class="frase gastada"  style="top:44%; left:88%;  transform:rotate(8deg); opacity:.25;">No debería estar aquí</div>
-  <div class="frase"          style="top:50%; left:8%;   transform:rotate(1deg);">Es un error</div>
-  <div class="frase fresca"   style="top:52%; left:30%;  transform:rotate(-7deg); font-size:1.45em;">Yo no hice nada</div>
-  <div class="frase"          style="top:54%; left:56%;  transform:rotate(6deg);">No debería estar aquí</div>
-  <div class="frase gastada"  style="top:57%; left:79%;  transform:rotate(-2deg);">Es un error</div>
-  <div class="frase"          style="top:63%; left:5%;   transform:rotate(-9deg); opacity:.7;">No debería estar aquí</div>
-  <div class="frase gastada"  style="top:65%; left:23%;  transform:rotate(3deg);">Yo no hice nada</div>
-  <div class="frase"          style="top:67%; left:44%;  transform:rotate(-4deg); font-size:1.25em;">Es un error</div>
-  <div class="frase fresca"   style="top:69%; left:68%;  transform:rotate(2deg);">No debería estar aquí</div>
-  <div class="frase"          style="top:71%; left:90%;  transform:rotate(-6deg); opacity:.55;">Yo no hice nada</div>
-  <div class="frase gastada"  style="top:77%; left:11%;  transform:rotate(4deg);">Es un error</div>
-  <div class="frase"          style="top:79%; left:33%;  transform:rotate(-8deg);">Yo no hice nada</div>
-  <div class="frase fresca"   style="top:81%; left:58%;  transform:rotate(5deg); font-size:1.35em;">No debería estar aquí</div>
-  <div class="frase"          style="top:83%; left:80%;  transform:rotate(-3deg);">Es un error</div>
-  <!-- superposiciones “raspadas” -->
-  <div class="frase gastada"  style="top:24%; left:36%; transform:rotate(-1deg); letter-spacing:.08em; opacity:.2;">Es un error</div>
-  <div class="frase gastada"  style="top:52%; left:30%; transform:rotate(-7deg); letter-spacing:.06em; opacity:.18;">Yo no hice nada</div>
-  <div class="frase gastada"  style="top:37%; left:24%; transform:rotate(-5deg); letter-spacing:.1em;  opacity:.22;">No debería estar aquí</div>
-</div>
+<img src="resources/images/habitacion-207.png" class="espejo-img">
 
 Algunas frases se amontonan unas sobre otras, formando capas de desesperación, mientras que otras parecen escritas con una calma perturbadora, como si fueran el único pensamiento ordenado de quien las dejó.
 La habitación está en silencio, pero Samantha siente que, si se queda demasiado tiempo, esas palabras empezarán a susurrarle directamente al oído.
@@ -263,21 +233,23 @@ Cheshire: —¡Ahora! ¿A qué esperas?
 [[Correr hacía la Puerta Principal]]
 
 
-:: Bajar a la Planta 1 {"position":"1900,1300","size":"100,100"}
+:: Bajar Planta 1 [Planta-1] {"position":"700,200","size":"100,100"}
 Samantha comienza a descender las escaleras, el sonido metálico de sus pisadas resonando en el hueco como un metrónomo inquietante. Al llegar al entresuelo, algo llama su atención: una ventana con barrotes más anchos que las demás. El cristal está ligeramente empañado, pero lo suficiente para que pueda distinguir lo que hay al otro lado.
 Abajo, un patio de cemento gris se abre entre muros altos. En él, varias personas caminan en círculos o permanecen sentadas en bancos de hierro. La mayoría viste largas batas blancas que les cubren hasta los tobillos. Un par de ellos llevan trajes de enfermería azul claro, observando a los demás con atención. No hay risas, ni conversaciones. Solo un silencio extraño, roto por algún murmullo ocasional y el arrastre de pies contra el suelo.
 Samantha siente un nudo en el estómago. Algo en aquel lugar parece… fuera de lugar.
 Continúa bajando y finalmente llega al rellano de la Planta 1. Apenas ha dado dos pasos en el pasillo cuando una voz cortante la sobresalta, una mujer de mediana edad, con el cabello recogido en un moño apretado y un uniforme blanco impecable. Su placa la identifica como Enfermera Marta.
-Enfermera Marta: —¿Se puede saber dónde estabas? 
+
+(text-colour:red)[Enfermera Marta:]  —¿Se puede saber dónde estabas? 
+
 Samantha parpadea, desconcertada, intentando responder, pero antes de que pueda articular palabra, la enfermera le agarra la muñeca con firmeza.
-Enfermera Marta: —El doctor te está esperando en la sala de consultas. ¡Vamos!
+
+(text-colour:red)[Enfermera Marta:] —El doctor te está esperando en la sala de consultas. ¡Vamos!
+
 La arrastra por el pasillo sin darle oportunidad de replicar. El olor a desinfectante y medicamentos se intensifica con cada paso. Tras girar una esquina, la enfermera se detiene ante una puerta con un cartel metálico: “Sala de consulta”.
 La enfermera la suelta bruscamente y, antes de marcharse, le espeta con frialdad:
-Enfermera Marta: —¡No hagas esperar al doctor!
 
-[[Entrar en la Sala de Consulta]]
-[[Subir Escaleras]]
-[[Ir a la Puerta Principal]]
+(text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!
+
 
 
 :: Baño [escena-sin-titulo] {"position":"2100,900","size":"100,100"}
@@ -320,22 +292,22 @@ Samantha cierra el libro de golpe. El ruido seco resuena en la habitación, ampl
 Su mano todavía tiembla ligeramente al recordar el peso frío del cuchillo que ahora guarda bajo la camiseta, presionado contra su piel como si ardiera.
 
 
-:: Correr hacía la Planta 1 {"position":"1875,1825","size":"100,100"}
+:: Consulta {"position":"2300,300","size":"100,100"}
+
+
+
+:: Correr Planta 1 [Planta-1] {"position":"700,100","size":"100,100"}
 Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
-
 Al llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.
-
 Samantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distinto en su pecho que indicaba su nombre: Marta.
 
-—Tú… siempre tú… —dijo Marta, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!
+(text-colour:red)[Enfermera Marta:] —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!
 
-Antes de que Samantha pudiera articular palabra, Marta le agarró la muñeca con fuerza. El apretón le arrancó una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tiró de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.
+Antes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.
+Apenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.
 
-Apenas caminaron unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abrió de un tirón, y con un empujón seco la hizo entrar.
+(text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
 
-—Deja de hacerle perder el tiempo al doctor —soltó, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
-
-[[Sala de Consultas]]
 
 
 :: Correr hacía la Puerta Principal {"position":"2650,1525","size":"100,100"}
@@ -485,6 +457,10 @@ Dr. Hartmann (suavemente): —Gracias, Samantha… es lo mejor.
 Detrás de ella, el doctor la observa, sus dedos reposando un instante sobre el cajón cerrado.
 
 FIN DEL CAPITULO 2!
+
+
+:: Escaleras {"position":"2300,100","size":"100,100"}
+
 
 
 :: Escritorio [escena-sin-titulo] {"position":"1700,1300","size":"100,100"}
@@ -710,8 +686,22 @@ Samantha sale de la habitación y cierra la puerta con cuidado, intentando que e
 (else:)[(display:"Sin Cuchillo"))]}
 
 
-:: Planta 1 {"position":"2100,300","size":"100,100"}
+:: Planta 1 [escena-sin-titulo] {"position":"2100,300","size":"100,100"}
+{(set:$rutas_diponiles_planta_1 to (a:))
 
+(if:$huyendo_planta_3)[
+(display:"Correr Planta 1")
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Sala de Consultas|Consulta]]'))
+]
+(else:)[
+(display:"Bajar Planta 1")
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Entrar en la Sala de Consultas|Consulta]]'))
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Subir Escaleras|Escaleras]]'))
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Ir a la Puerta Principal|Puerta Principal]]'))
+]
+}
+
+(for:each _o, ...$rutas_diponiles_planta_1) [(print:_o) <br>]
 
 
 :: Planta 3 [escena-sin-titulo] {"position":"1100,400","size":"100,100"}
@@ -735,6 +725,10 @@ Al mirar hacia el pasillo izquierdo, no hay nada. Ningún movimiento. Ningún ru
 [[Bajar a la Planta 1|Planta 1]]
 [[Ir al pasillo de las habitaciones 301-305|Pasillo Derecho, Planta 3]]
 [[Ir al pasillo de las habitaciones 306-310|Pasillo Izquierdo, Planta 3]]
+
+
+:: Puerta Principal {"position":"2300,500","size":"100,100"}
+
 
 
 :: Página 1 [Planta-2] {"position":"300,400","size":"100,100"}
