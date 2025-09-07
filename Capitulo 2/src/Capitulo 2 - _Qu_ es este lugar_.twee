@@ -80,6 +80,7 @@ La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo 
 
 
 :: 207 Cheshire [Planta-2] {"position":"300,100","size":"100,100"}
+{(set:$charla_cheshire_207 to true)}
 Samantha retrocede por el pasillo, siguiendo el mismo recorrido que había hecho hace unos minutos. El silencio es tan denso que cada paso suyo sobre el suelo parece más ruidoso de lo que debería. Finalmente, se detiene frente a la puerta de la 207, la misma en la que despertó.
 Empuja el pomo y entra. La habitación está exactamente igual que antes: la cama deshecha, el escritorio con su cuaderno cerrado… y sobre la cama, la joven gótica. Cheshire sigue allí, tumbada boca arriba, las piernas cruzadas, sosteniendo el libro de Alicia en el País de las Maravillas sobre su rostro.
 Cuando Samantha cierra la puerta, la chica aparta el libro lo justo para verla y arquea una ceja con evidente curiosidad.
@@ -197,7 +198,7 @@ Un escalofrío recorre a Samantha al cerrar la puerta, sin saber si aquellas pal
 
 
 :: Andar Puerta Principal [Planta-1] {"position":"700,700","size":"100,100"}
-Samantha avanza con paso rápido por el pasillo de la primera planta. El rótulo “Sala de Consultas” queda atrás a su derecha, pero ella mantiene la vista al frente. El eco de sus pasos resuena en el suelo encerado.
+Samantha avanza con paso rápido por el pasillo de la primera planta. El rótulo //“Sala de Consultas”// queda atrás a su derecha, pero ella mantiene la vista al frente. El eco de sus pasos resuena en el suelo encerado.
 Al pasar frente al mostrador de recepción, sus ojos se cruzan un instante con los de la enfermera Marta. El ceño fruncido de la mujer y el gesto de desaprobación le bastan para sentir un escalofrío en la espalda. Marta parece a punto de decir algo, pero antes de darle tiempo, Samantha acelera el paso.
 El corazón le late con fuerza cuando llega frente a la puerta principal. Una pesada doble hoja metálica con un pomo frío y pulido. Samantha estira la mano, aferrándose al pomo con fuerza. Por un instante cree que puede hacerlo, que puede salir de ahí sin mirar atrás.
 Pero justo antes de girarlo, una voz grave y tranquila se alza a su espalda:
@@ -251,7 +252,7 @@ Samantha parpadea, desconcertada, intentando responder, pero antes de que pueda 
 
 (text-colour:red)[Enfermera Marta:] —El doctor te está esperando en la sala de consultas. ¡Vamos!
 
-La arrastra por el pasillo sin darle oportunidad de replicar. El olor a desinfectante y medicamentos se intensifica con cada paso. Tras girar una esquina, la enfermera se detiene ante una puerta con un cartel metálico: “Sala de consulta”.
+La arrastra por el pasillo sin darle oportunidad de replicar. El olor a desinfectante y medicamentos se intensifica con cada paso. Tras girar una esquina, la enfermera se detiene ante una puerta con un cartel metálico: //“Sala de consulta”//.
 La enfermera la suelta bruscamente y, antes de marcharse, le espeta con frialdad:
 
 (text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!
@@ -706,7 +707,7 @@ Samantha permanece paralizada, con la respiración entrecortada, incapaz de reac
 [[Arrepentirse y entrar en la sala de consultas|Arrepentirse]]
 (link:"Correr hacía la puerta principal")[
 (set:$correr_puerta_principal to true)
-(goto:"Puerta Principal"
+(goto:"Puerta Principal")
 ]
 
 
@@ -795,7 +796,7 @@ Detrás de ella, el doctor la observa, sus dedos reposando un instante sobre el 
 
 :: Escaleras [escena-sin-titulo] {"position":"2300,100","size":"100,100"}
 Samantha se detiene frente a la puerta con el letrero metálico: Sala de Consultas. La pintura descascarada alrededor del marco y el pomo frío bajo su mano le provocan un escalofrío.
-Recuerda las palabras de la enfermera que la trajo hasta aquí: “El doctor te está esperando”. Sin embargo, no hay en su memoria ningún acuerdo, ninguna cita… solo un vacío incómodo que, al intentar llenarlo, le provoca un punzante dolor en la sien.
+Recuerda las palabras de la enfermera que la trajo hasta aquí: //“El doctor te está esperando”//. Sin embargo, no hay en su memoria ningún acuerdo, ninguna cita… solo un vacío incómodo que, al intentar llenarlo, le provoca un punzante dolor en la sien.
 Su instinto le grita que no entre. Se aparta del umbral y lanza una mirada rápida por el pasillo, buscando cualquier otra salida. A pocos metros, las escaleras por las que había bajado parecen ofrecerle una vía de escape. Da media vuelta y se dirige hacia ellas, subiendo un pie al primer peldaño.
 
 (text-colour:red)[Enfermera Marta:] —¿Y dónde crees que vas?
@@ -851,9 +852,10 @@ Con un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombro
 Se palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.
 
 (text-colour:navy)[Dr. Hartmann:] —Vas a necesitar esto si quieres continuar.
+
 El papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:
 
-<div class="pagina-libro">$codigo_final</div>
+<div class="pagina-libro normas-juego"><h3>$codigo_final</h3></div>
 
 El doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.
 
@@ -1060,7 +1062,7 @@ Al mirar hacia el pasillo izquierdo, no hay nada. Ningún movimiento. Ningún ru
 
 
 :: Puerta Consulta [escena-sin-titulo] {"position":"2300,700","size":"100,100"}
-Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice “Sala de Consultas” con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
+Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice //“Sala de Consultas”// con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
 Mira de reojo hacia el mostrador de recepción. Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella. No parece estar haciendo nada… excepto mirarla fijamente. Esa mirada severa e inmóvil provoca que Samantha se tense aún más.
 Se acerca un poco más a la puerta, pero antes de tocar el pomo, una voz conocida y juguetona rompe el silencio:
 
@@ -1273,6 +1275,7 @@ Inconscientemente, se toca el vientre, el lugar donde podría haber guardado el 
 (set:$intento_huir_puerta_principal to false)
 (set:$ignora_cheshire to false)
 (set:$enfado_cheshire to false)
+(set:$charla_cheshire_207 to false)
 }
 
 
