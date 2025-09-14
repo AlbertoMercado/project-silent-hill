@@ -8,11 +8,19 @@ Capitulo 3 -  La Huida
   "format": "Harlowe",
   "format-version": "3.3.9",
   "start": "Recapitulación",
+  "tag-colors": {
+    "startup": "red",
+    "Inicio": "orange"
+  },
   "zoom": 1
 }
 
 
-:: Inicio {"position":"450,450","size":"100,100"}
+:: Comprobación Código Capítulo 2 [Inicio] {"position":"400,200","size":"100,100"}
+
+
+
+:: Inicio {"position":"600,300","size":"100,100"}
 (if:$codigo is "FINAL_A") [
 prueba
 ]
@@ -32,7 +40,7 @@ Cheshire: —O tal vez… es que tienes demasiado miedo para continuar.
 ]
 
 
-:: Recapitulación {"position":"450,250","size":"100,100"}
+:: Recapitulación [Inicio] {"position":"600,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
 En el centro de la habitación, apenas iluminada por un resplandor invisible, una figura se distingue: Cheshire, sentada de espaldas al lector. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
 
@@ -43,7 +51,12 @@ Cheshire: —Así que has decidido volver, ¿eh? Muy bien… pero debes saber qu
 Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.  
 
 Cheshire: —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
-(set:$codigo to "")
-(input: bind $codigo)
-[[Inicio]]
 
+(input: bind $codigo_capitulo_anterior)
+[[Inicio|Comprobación Código Capítulo 2]]
+
+
+:: Variables Globales [startup] {"position":"100,100","size":"100,100"}
+{(set:$codigo_final to "")
+(set:$codigo_capitulo_anterior to "")
+(set:$lista_finales_capitulo_anterior to (a: "SPEED", "IGNORE", "ANGRY", "HELP", "BLOOD", "REJECT", "FEAR", "MY-WAY", "MAD", "OUR-WAY", "NOTHING", "HIDDEN", "CHANGE", "CRAZY", "NO-ESCAPE", "GRATEFUL", "KNIFE", "HOPE"))}
