@@ -10,47 +10,97 @@ Capitulo 3 -  La Huida
   "start": "Recapitulación",
   "tag-colors": {
     "startup": "red",
-    "Inicio": "orange"
+    "Inicio": "orange",
+    "Configuracion-Inicial": "red",
+    "escena-sin-titulo": "orange",
+    "comprobaciones": "yellow",
+    "escena-principal": "orange"
   },
   "zoom": 1
 }
 
 
-:: Comprobación Código Capítulo 2 [Inicio] {"position":"400,200","size":"100,100"}
+:: Comprobación Código Capítulo 2 [escena-sin-titulo] {"position":"600,200","size":"100,100"}
+{(set:$rutas_inicio to (a:))
+(cond:
+(uppercase:$codigo_capitulo_anterior) is in $lista_finales_capitulo_anterior, [(display:"Código Válido")
+(set:$rutas_inicio to it + (a:"[[Comenzar capítulo 3|Inicio]]"))],
+(uppercase:$codigo_capitulo_anterior) is "UNKNOWN", [(display:"Código Desconocido")],
+true, [(display:"Código Erróneo")
+(set:$rutas_inicio to it + (a:"[[Introducir código de nuevo|Nuevo código]]"))])}
+
+(for:each _o, ...$rutas_inicio) [(print:_o) <br>]
 
 
+:: Código Desconocido [comprobaciones] {"position":"300,200","size":"100,100"}
+Cheshire sostiene el papel frente a su rostro. Sus ojos recorren las líneas una y otra vez, en silencio. Por primera vez, no sonríe. Sus labios se tensan y una ceja se arquea con evidente desconcierto.
 
-:: Inicio {"position":"600,300","size":"100,100"}
-(if:$codigo is "FINAL_A") [
-prueba
-]
-(else:)[
-Cheshire se queda mirando en silencio, clavando sus ojos en ti.  
+(text-colour:purple)[Cheshire: ]—Es extraño. No consigo entenderlo... —levanta la mirada— Tal vez deberías dar un repaso a lo que has hecho hasta ahora… —su voz suena más baja, más seria, carente de la habitual musicalidad traviesa—. Después… vuelve a verme.
+
+Un silencio espeso llena la habitación.
+La oscuridad comienza a extenderse a su alrededor, subiendo por sus piernas, envolviéndola como un velo líquido. Cheshire no se resiste: deja que la sombra la consuma poco a poco, como si se fundiera con ella.
+Y justo antes de desaparecer por completo… sus labios se curvan.
+Una sonrisa.
+Lenta. Inquietante.
+Lo último que queda en la penumbra es esa sonrisa suspendida en el aire… hasta desvanecerse también.
+
+
+:: Código Erróneo [comprobaciones] {"position":"300,300","size":"100,100"}
+Cheshire se queda mirando en silencio.  
 Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desconcierto.  
 
-Cheshire: —¿Eh? ¿Estás intentando hacerte la graciosa conmigo?  
+(text-colour:purple)[Cheshire: ]—¿Eh? ¿Estás intentando hacerte la graciosa conmigo? 
 
 Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.  
 Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.  
 
-Cheshire: —O tal vez… es que tienes demasiado miedo para continuar.
-
-[[Recapitulación]]
-
-]
+(text-colour:purple)[Cheshire: ]—O tal vez… es que tienes demasiado miedo para continuar.
 
 
-:: Recapitulación [Inicio] {"position":"600,100","size":"100,100"}
+:: Código Válido [comprobaciones] {"position":"300,100","size":"100,100"}
+Cheshire sostiene el papel entre sus dedos, ladeando la cabeza como si degustara cada letra, cada número, como si el código fuera más un acertijo que una simple clave.
+Sus labios se curvan lentamente en una sonrisa que ilumina su rostro pálido.
+
+(text-colour:purple)[Cheshire: ]—Ya veo… —su voz mezcla sorpresa y satisfacción—. Así que este ha sido tu camino por ahora…
+
+Levanta la vista, y sus ojos centellean de expectación.
+
+(text-colour:purple)[Cheshire: ]—Es… interesante—su sonrisa creciendo como un filo afilado—. Me muero de ganas de ver qué ocurrirá ahora.
+
+Una risita breve, traviesa, se escapa de su garganta.
+Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbiera lentamente. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
+El silencio ocupa el lugar que deja tras de sí.
+
+
+:: Inicio [escena-principal] {"position":"800,300","size":"100,100"}
+<span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
+
+
+:: Nuevo código [escena-sin-titulo] {"position":"600,400","size":"100,100"}
+La oscuridad vibra como si respirara. En medio de ella, Cheshire, tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso.
+Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
+
+(text-colour:purple)[Cheshire: ]—Vamos, vamos… ¿qué esperas? Enséñame un código nuevo. Quiero ver hasta dónde has llegado…
+
+Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus colmillos apenas visibles brillan en la penumbra.
+
+(text-colour:purple)[Cheshire: ]—No me hagas esperar. Odio esperar…
+
+(input: bind $codigo_capitulo_anterior)
+[[Inicio|Comprobación Código Capítulo 2]]
+
+
+:: Recapitulación [escena-sin-titulo] {"position":"800,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
-En el centro de la habitación, apenas iluminada por un resplandor invisible, una figura se distingue: Cheshire, sentada de espaldas al lector. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
+En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
 
 De repente, la chica se detiene. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
 
-Cheshire: —Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
+(text-colour:purple)[Cheshire: ]—Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
 
 Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.  
 
-Cheshire: —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
+(text-colour:purple)[Cheshire: ] —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
 
 (input: bind $codigo_capitulo_anterior)
 [[Inicio|Comprobación Código Capítulo 2]]
@@ -59,4 +109,239 @@ Cheshire: —Antes de dejarte continuar, necesito que me digas el código de seg
 :: Variables Globales [startup] {"position":"100,100","size":"100,100"}
 {(set:$codigo_final to "")
 (set:$codigo_capitulo_anterior to "")
-(set:$lista_finales_capitulo_anterior to (a: "SPEED", "IGNORE", "ANGRY", "HELP", "BLOOD", "REJECT", "FEAR", "MY-WAY", "MAD", "OUR-WAY", "NOTHING", "HIDDEN", "CHANGE", "CRAZY", "NO-ESCAPE", "GRATEFUL", "KNIFE", "HOPE"))}
+(set:$lista_finales_capitulo_anterior to (a: "SPEED", "IGNORE", "ANGRY", "HELP", "BLOOD", "REJECT", "FEAR", "MY-WAY", "MAD", "OUR-WAY", "NOTHING", "HIDDEN", "CHANGE", "CRAZY", "NO-ESCAPE", "GRATEFUL", "KNIFE", "HOPE"))
+(set:$codigo_valido to false)
+(set:$codigo_desconocido to false)
+(set:$codigo_error to false)}
+
+
+:: StoryStylesheet [stylesheet]
+/* Quita límites globales que pone Harlowe */
+tw-story{
+  max-width:none !important;
+  width:100vw !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+tw-story tw-passage{
+  max-width:none !important;
+  width:100% !important;
+}
+
+/* Solo cuando el pasaje tiene la etiqueta 'escena' */
+tw-story tw-passage[tags~="escena-principal"],
+tw-story tw-passage[tags~="escena-sin-titulo"] {
+  width: 92vw !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+
+  /* Solo laterales → no tocamos top ni bottom */
+  padding-left: 4vw !important;
+  padding-right: 4vw !important;
+
+  text-align: justify !important;
+  text-justify: inter-word !important;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Ajuste para 'escena-sin-titulo': añade espacio arriba */
+tw-story tw-passage[tags~="escena-sin-titulo"] {
+  padding-top: 6vh !important;
+}
+
+tw-story tw-passage[tags~="escena-sin-titulo"] .titulo,
+tw-story tw-passage[tags~="escena-principal"] .titulo {
+  display:block;
+  font-size:clamp(2rem,4vw,3.2rem);
+  font-weight:700;
+  text-transform:uppercase;
+  text-align:center;
+  letter-spacing:.06em;
+  line-height:1.15;
+  margin:6vh 0 4vh;
+}
+
+.normas-juego {
+  text-align: center;
+  margin: 2em auto;
+  max-width: 45em;
+  font-style: italic;
+}
+
+.normas-juego h3 {
+  margin-bottom: 1em;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.normas-juego ol {
+  display: inline-block;   /* centra la lista entera */
+  text-align: left;        /* los items alineados a la izquierda */
+}
+
+/* CONTENEDOR DE “PÁGINA DE LIBRO” */
+.pagina-libro{
+  --papel:#f3e8c9;
+  --tinta:#2a1f14;
+  --borde:#d1bfa3;
+
+  position: relative;
+  margin: 2.5rem auto;
+  padding: 2.25rem 2rem;
+  max-width: 48rem;
+  color: var(--tinta);
+  background: var(--papel);
+
+  /* Texturas suaves a base de gradientes (sin imágenes) */
+  background-image:
+    radial-gradient(1200px 800px at 20% 10%, rgba(0,0,0,.06), transparent 60%),
+    radial-gradient(800px 600px at 80% 90%, rgba(0,0,0,.05), transparent 55%),
+    linear-gradient(transparent 96%, rgba(0,0,0,.08) 100%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,.02) 0 2px, rgba(0,0,0,.03) 2px 4px);
+  background-blend-mode: multiply;
+
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  box-shadow:
+    0 10px 24px rgba(0,0,0,.25),
+    0 2px 0 rgba(255,255,255,.7) inset,
+    0 0 0 100vmax rgba(0,0,0,0) ; /* aislado */
+  filter: sepia(.12) saturate(.95) contrast(.98);
+  transform: rotate(-0.25deg);   /* leve “orgánico” de papel */
+}
+
+/* Borde “gastado” con un pseudo-elemento */
+.pagina-libro::before{
+  content:"";
+  position:absolute; inset:0;
+  border-radius:6px;
+  box-shadow:
+    0 0 0 1px rgba(0,0,0,.05) inset,
+    0 0 24px rgba(0,0,0,.15) inset;
+  pointer-events:none;
+}
+
+/* Tipografía clásica y composición */
+.pagina-libro, .pagina-libro *{
+  font-family: "Georgia","Garamond","Times New Roman",serif;
+  line-height: 1.6;
+}
+
+/* Título de la sección */
+.pagina-libro h3{
+  margin: 0 0 1rem 0;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: .06em;
+  font-variant: small-caps;
+  font-size: 1.35rem;
+}
+
+/* Lista numerada centrada, pero con ítems alineados a la izquierda */
+.pagina-libro ol{
+  display: inline-block;
+  text-align: left;
+  margin: 0 auto;
+  padding-left: 1.25rem;     /* hueco para los números */
+  counter-reset: item;
+}
+
+/* Ítems con numeración elegante */
+.pagina-libro ol li{
+  margin: .4rem 0;
+}
+
+/* Sutil “mancha” de uso en esquinas (decorativo) */
+.pagina-libro::after{
+  content:"";
+  position:absolute;
+  width: 140px; height: 140px;
+  bottom: -10px; right: -10px;
+  background: radial-gradient(circle at 30% 30%, rgba(0,0,0,.12), rgba(0,0,0,0) 60%);
+  filter: blur(1px);
+  pointer-events:none;
+}
+
+/* Modo oscuro: conserva el efecto pergamino pero con contraste adecuado */
+@media (prefers-color-scheme: dark){
+  .pagina-libro{
+    --papel:#e7dcb9;
+    --tinta:#22170f;
+    filter: sepia(.16) contrast(1.05);
+    box-shadow: 0 10px 24px rgba(0,0,0,.5);
+  }
+}
+
+.pagina-libro p:first-of-type::first-letter{
+  float:left; font-size:2.6rem; line-height:1; padding: .1rem .4rem 0 0;
+  color: #4b3526;
+}
+
+.pagina-libro{ text-shadow: 0 .03em 0 rgba(255,255,255,.35); }
+
+/* contenedor que simula una pared */
+.pared {
+  position: relative;
+  width: 100%;
+  height: 14em;              /* alto de la "pared" */
+  margin: 2em 0;
+  background: #111;          /* fondo oscuro de pared */
+  overflow: hidden;
+  border: 2px solid #333;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+/* estilo general de frases */
+.frase {
+  position: absolute;
+  font-family: "Courier New", monospace;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #ccc;
+  opacity: 0.7;
+  white-space: nowrap;
+  transform: rotate(-2deg);
+}
+
+/* algunas frases gastadas */
+.frase.gastada {
+  opacity: 0.3;
+  font-style: italic;
+}
+
+/* algunas frescas y perturbadoras */
+.frase.fresca {
+  color: #BFBFBF;
+  text-shadow: 0 0 6px rgba(255,0,0,0.6);
+  opacity: 1;
+}
+
+/* posiciones aleatorias (puedes añadir más .frase con estilos inline en el pasaje) */
+.pared .frase:nth-child(1) { top: 10%; left: 15%; }
+.pared .frase:nth-child(2) { top: 35%; left: 40%; transform: rotate(3deg); }
+.pared .frase:nth-child(3) { top: 55%; left: 20%; }
+.pared .frase:nth-child(4) { top: 70%; left: 5%; transform: rotate(-5deg); }
+.pared .frase:nth-child(5) { top: 20%; left: 60%; }
+.pared .frase:nth-child(6) { top: 80%; left: 35%; transform: rotate(2deg); }
+
+/* leve temblor para algunas frescas */
+.frase.fresca { animation: pulse 2.8s ease-in-out infinite alternate; }
+@keyframes pulse {
+  from { text-shadow: 0 0 6px rgba(178,34,34,.55); transform: translateY(0) rotate(var(--rot,0deg)); }
+  to   { text-shadow: 0 0 14px rgba(178,34,34,.35); transform: translateY(-1px) rotate(var(--rot,0deg)); }
+}
+
+.espejo-img {
+  display: block;
+  margin: 2em auto;
+  max-width: 90%;
+  border: 6px solid #3a2e2e;
+  box-shadow: 0 0 18px rgba(0,0,0,.7);
+}
+
+.nav-libro{
+  display:flex; justify-content:space-between; align-items:center;
+  max-width:40rem; margin:0 auto; gap:1rem;
+}
+.nav-libro a{ font-weight:600; }
