@@ -263,10 +263,12 @@ La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo 
 
 (link:&quot;Aceptar cuchillo&quot;)[
 (set:$cuchillo to true)
+(set:$aceptar_cuchillo to true)
 (goto:&quot;Salir 207, Planta 3&quot;)
 ]
 (link:&quot;Rechazar cuchillo&quot;)[
 (set:$cuchillo to false)
+(set:$rechazar_cuchillo to true)
 (goto:&quot;Salir 207, Planta 3&quot;)
 ]
 
@@ -414,6 +416,7 @@ Su mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera 
 (text-colour:yellow)[Samantha:] — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?
 
 </tw-passagedata><tw-passagedata pid="17" name="Enfrentamiento Mujer" tags="Planta-3" position="500,1600" size="100,100">La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.
+
 </tw-passagedata><tw-passagedata pid="18" name="Enfrentamiento Pasillo" tags="Planta-3" position="500,1900" size="100,100">(text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me presigues?</tw-passagedata><tw-passagedata pid="19" name="Enfrentamiento Sin Cuchillo" tags="Planta-3" position="500,2000" size="100,100">Samantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:
 
 (text-colour:yellow)[Samantha:] —No sé quién eres…
@@ -649,7 +652,8 @@ Cuando Samantha está a punto de cruzar el umbral, escucha a su espalda la voz d
 
 (text-colour:purple)[Cheshire: ] — Como tú quieras…
 
-Samantha cierra la puerta tras de sí, pero las palabras quedan suspendidas en el aire, acompañándola mientras se aleja por el pasillo, preguntándose si ha cometido un error.</tw-passagedata><tw-passagedata pid="39" name="Ruido" tags="escena-sin-titulo" position="1000,600" size="100,100">Samantha se detiene frente a la habitación contigua a la misteriosa “207”. Del interior llega un sonido seco, como un golpe contra la pared, seguido del tintineo apagado de algo metálico rodando por el suelo.
+Samantha cierra la puerta tras de sí, pero las palabras quedan suspendidas en el aire, acompañándola mientras se aleja por el pasillo, preguntándose si ha cometido un error.</tw-passagedata><tw-passagedata pid="39" name="Ruido" tags="escena-sin-titulo" position="1000,600" size="100,100">{(set: $ataque_planta_3 to true)}
+Samantha se detiene frente a la habitación contigua a la misteriosa “207”. Del interior llega un sonido seco, como un golpe contra la pared, seguido del tintineo apagado de algo metálico rodando por el suelo.
 Conteniendo la respiración, apoya la palma contra la puerta. Para su sorpresa, esta se abre con apenas un leve empuje, emitiendo un chirrido que se pierde en el silencio del pasillo.
 Da un paso dentro y sus ojos tardan un segundo en adaptarse a la penumbra. El aire está cargado, con un olor metálico que le provoca un nudo en el estómago.
 En el centro de la habitación, una figura está agachada y encorvada, inmóvil, con la espalda arqueada como si se protegiera de algo invisible. Lleva una bata blanca manchada y arrugada, demasiado grande para su cuerpo. Un cabello rubio, apagado y descuidado, cae en marañas sobre su rostro, ocultando casi por completo sus facciones. La piel que asoma entre los mechones es pálida, enfermiza, casi translúcida, y sus brazos parecen tan delgados que cualquier movimiento podría quebrarlos.
@@ -672,7 +676,8 @@ Con un esfuerzo desesperado, levanta las piernas y, apoyando los pies contra el 
 (set: $huyendo_planta_3 to true)
 (goto: &quot;Planta 1&quot;)
 ]
-[[Enfrentar a la mujer|Enfrentar]]</tw-passagedata><tw-passagedata pid="40" name="Ruido Enfermera" tags="Planta-3" position="500,100" size="100,100">Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la habitación contigua— la arranca de golpe de su ensimismamiento. El sonido se extingue tan rápido como apareció, dejando tras de sí un silencio que parece más denso que antes.</tw-passagedata><tw-passagedata pid="41" name="Salir" tags="escena-sin-titulo" position="2100,700" size="100,100">Samantha agarra el pomo y lo gira con cuidado. La puerta se abre sin resistencia, dejando escapar un leve chirrido que parece demasiado alto para el silencio del pasillo.
+[[Enfrentar a la mujer|Enfrentar]]
+{(unless:$habitacion_207_planta_3) [ [[Refugiarse en la habitación &quot;207&quot;, Planta 3|&quot;207&quot; Planta 3]] ]}</tw-passagedata><tw-passagedata pid="40" name="Ruido Enfermera" tags="Planta-3" position="500,100" size="100,100">Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la habitación contigua— la arranca de golpe de su ensimismamiento. El sonido se extingue tan rápido como apareció, dejando tras de sí un silencio que parece más denso que antes.</tw-passagedata><tw-passagedata pid="41" name="Salir" tags="escena-sin-titulo" position="2100,700" size="100,100">Samantha agarra el pomo y lo gira con cuidado. La puerta se abre sin resistencia, dejando escapar un leve chirrido que parece demasiado alto para el silencio del pasillo.
 Antes de cruzar el umbral, echa una última mirada a la habitación. Las pintadas siguen ahí, sus frases repetidas y caóticas manchando cada pared como un eco de una mente atrapada. La sensación de incomodidad es evidente, pero no llega a convertirse en verdadero miedo… aún.
 Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la espalda. Algo en este lugar no encaja, pero no sabe si quiere averiguarlo.
 
@@ -691,10 +696,8 @@ Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la 
 (else:)[
 (display:&quot;Pasillo Ataque&quot;)
 (set:$encuentro_samantha_pasillo to true)
-(set:$rutas_diponiles_pasillo to it + (a: (link: &quot;Correr a la planta 1&quot;)[
 (set: $huyendo_planta_3 to true)
-(goto: &quot;Planta 1&quot;)
-]))
+(set:$rutas_diponiles_pasillo to it + (a: &#39;[[Correr a la planta 1|Planta 1]]&#39;))
 (set:$rutas_diponiles_pasillo to it + (a: &#39;[[Enfrentar a la mujer|Enfrentar]]&#39;))]
 }
 
@@ -717,6 +720,10 @@ Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la 
 (set:$ignora_cheshire to false)
 (set:$enfado_cheshire to false)
 (set:$charla_cheshire_207 to false)
+
+(set:$aceptar_cuchillo to false)
+(set:$rechazar_cuchillo to false)
+(set:$cheshire_planta_1 to false)
 }</tw-passagedata><tw-passagedata pid="45" name="Correr Planta 1" tags="Planta-1" position="700,100" size="100,100">Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
 Al llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.
 Samantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.
@@ -791,7 +798,8 @@ El portazo resuena como un golpe de martillo, dejando a Samantha sola, atrapada 
 (set:$intento_huir_puerta_principal to true)
 }
 
-[[Sala de consultas|Consulta]]</tw-passagedata><tw-passagedata pid="50" name="Puerta Consulta" tags="escena-sin-titulo" position="2300,700" size="100,100">Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice //“Sala de Consultas”// con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
+[[Sala de consultas|Consulta]]</tw-passagedata><tw-passagedata pid="50" name="Puerta Consulta" tags="escena-sin-titulo" position="2300,700" size="100,100">{(set:$cheshire_planta_1 to true)}
+Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice //“Sala de Consultas”// con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
 Mira de reojo hacia el mostrador de recepción. Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella. No parece estar haciendo nada… excepto mirarla fijamente. Esa mirada severa e inmóvil provoca que Samantha se tense aún más.
 Se acerca un poco más a la puerta, pero antes de tocar el pomo, una voz conocida y juguetona rompe el silencio:
 
@@ -1205,18 +1213,25 @@ Lo repite varias veces, como un mantra, bajando cada vez más la voz. Hartmann l
 Samantha se levanta en silencio, el ceño fruncido y la mirada cargada de desconfianza. Camina hasta la puerta y la abre.
 Antes de salir, lanza una última mirada al doctor: él permanece sentado, observándola marchar, con un gesto ambiguo, mezcla de preocupación genuina y agotamiento.</tw-passagedata><tw-passagedata pid="62" name="Final" tags="escena-sin-titulo" position="2700,300" size="100,100">{
 (set:$codigo_final to (cond:
-$herida, &quot;BLOOD&quot;,
-$cuchillo and $cuchillo_utilizado, &quot;KNIFE&quot;,
-$cuchillo and (not $cuchillo_utilizado), &quot;HIDDEN&quot;,
-$cuchillo_utilizado and (not $cuchillo), &quot;HOPE&quot;,
-$cuchillo and $correr_puerta_principal, &quot;FRIENDS&quot;,
-(not $cuchillo) and $correr_puerta_principal, &quot;RESPECT&quot;,
-$cuchillo and $intento_huir_puerta_principal, &quot;ESCAPE&quot;,
-(not $cuchillo) and $intento_huir_puerta_principal, &quot;EXIT&quot;,
-$cuchillo and $ignora_cheshire, &quot;IGNORE&quot;,
-(not $cuchillo) and $ignora_cheshire, &quot;REJECT&quot;,
-$cuchillo and $enfado_cheshire, &quot;MAD&quot;,
-(not $cuchillo) and $enfado_cheshire, &quot;ANGRY&quot;,
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and (not $cheshire_planta_1), &quot;SPEED&quot;,
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $ignora_cheshire, &quot;IGNORE&quot;,
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $enfado_cheshire, &quot;ANGRY&quot;,
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $correr_puerta_principal, &quot;HELP&quot;,
+(not $habitacion_207_planta_3) and (not $herida) and $ataque_planta_3, &quot;SCARE&quot;,
+(not $habitacion_207_planta_3) and $herida, &quot;BLOOD&quot;,
+$rechazar_cuchillo and $herida, &quot;REJECT&quot;,
+$rechazar_cuchillo and $ataque_planta_3 and (not $herida), &quot;FEAR&quot;,
+$rechazar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, &quot;MY-WAY&quot;,
+$rechazar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, &quot;MAD&quot;,
+$rechazar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, &quot;OUR-WAY&quot;,
+$rechazar_cuchillo and (not $ataque_planta_3) and (not $herida), &quot;NOTHING&quot;,
+$aceptar_cuchillo and $ataque_planta_3 and (not $cuchillo_utilizado), &quot;HIDDEN&quot;,
+$aceptar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, &quot;CHANGE&quot;,
+$aceptar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, &quot;CRAZY&quot;,
+$aceptar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, &quot;NO-ESCAPE&quot;,
+$aceptar_cuchillo and (not $ataque_planta_3) and (not $cuchillo_utilizado), &quot;GRATEFUL&quot;,
+$aceptar_cuchillo and $cuchillo_utilizado and $cuchillo, &quot;KNIFE&quot;,
+$aceptar_cuchillo and $cuchillo_utilizado and (not $cuchillo), &quot;HOPE&quot;,
 true, &quot;UNKNOWN&quot;))
 }
 Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.
@@ -1236,7 +1251,8 @@ El papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito 
 
 El doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.
 
-&lt;span class=&quot;titulo&quot;&gt;FIN CAPÍTULO 2&lt;/span&gt;</tw-passagedata><tw-passagedata pid="63" name="Entregar" tags="escena-sin-titulo" position="2600,100" size="100,100">Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
+&lt;span class=&quot;titulo&quot;&gt;FIN CAPÍTULO 2&lt;/span&gt;</tw-passagedata><tw-passagedata pid="63" name="Entregar" tags="escena-sin-titulo" position="2600,100" size="100,100">{(set:$cuchillo to false)}
+Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
 
 (text-colour:navy)[Dr. Hartmann]  (suavemente): —Gracias, Samantha… es lo mejor.
 
