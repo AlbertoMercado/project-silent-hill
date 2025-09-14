@@ -52,10 +52,12 @@ La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo 
 
 (link:"Aceptar cuchillo")[
 (set:$cuchillo to true)
+(set:$aceptar_cuchillo to true)
 (goto:"Salir 207, Planta 3")
 ]
 (link:"Rechazar cuchillo")[
 (set:$cuchillo to false)
+(set:$rechazar_cuchillo to true)
 (goto:"Salir 207, Planta 3")
 ]
 
@@ -740,6 +742,7 @@ La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitado
 
 
 
+
 :: Enfrentamiento Pasillo [Planta-3] {"position":"500,1900","size":"100,100"}
 (text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me presigues?
 
@@ -784,6 +787,7 @@ Reuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcanc
 
 
 :: Entregar [escena-sin-titulo] {"position":"2600,100","size":"100,100"}
+{(set:$cuchillo to false)}
 Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
 
 (text-colour:navy)[Dr. Hartmann]  (suavemente): —Gracias, Samantha… es lo mejor.
@@ -828,18 +832,25 @@ Al abrirlo, el olor a papel envejecido y tinta reseca le golpea de inmediato. La
 :: Final [escena-sin-titulo] {"position":"2700,300","size":"100,100"}
 {
 (set:$codigo_final to (cond:
-$herida, "BLOOD",
-$cuchillo and $cuchillo_utilizado, "KNIFE",
-$cuchillo and (not $cuchillo_utilizado), "HIDDEN",
-$cuchillo_utilizado and (not $cuchillo), "HOPE",
-$cuchillo and $correr_puerta_principal, "FRIENDS",
-(not $cuchillo) and $correr_puerta_principal, "RESPECT",
-$cuchillo and $intento_huir_puerta_principal, "ESCAPE",
-(not $cuchillo) and $intento_huir_puerta_principal, "EXIT",
-$cuchillo and $ignora_cheshire, "IGNORE",
-(not $cuchillo) and $ignora_cheshire, "REJECT",
-$cuchillo and $enfado_cheshire, "MAD",
-(not $cuchillo) and $enfado_cheshire, "ANGRY",
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and (not $cheshire_planta_1), "SPEED",
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $ignora_cheshire, "IGNORE",
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $enfado_cheshire, "ANGRY",
+(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $correr_puerta_principal, "HELP",
+(not $habitacion_207_planta_3) and (not $herida) and $ataque_planta_3, "SCARE",
+(not $habitacion_207_planta_3) and $herida, "BLOOD",
+$rechazar_cuchillo and $herida, "REJECT",
+$rechazar_cuchillo and $ataque_planta_3 and (not $herida), "FEAR",
+$rechazar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "MY-WAY",
+$rechazar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "MAD",
+$rechazar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "OUR-WAY",
+$rechazar_cuchillo and (not $ataque_planta_3) and (not $herida), "NOTHING",
+$aceptar_cuchillo and $ataque_planta_3 and (not $cuchillo_utilizado), "HIDDEN",
+$aceptar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "CHANGE",
+$aceptar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "CRAZY",
+$aceptar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "NO-ESCAPE",
+$aceptar_cuchillo and (not $ataque_planta_3) and (not $cuchillo_utilizado), "GRATEFUL",
+$aceptar_cuchillo and $cuchillo_utilizado and $cuchillo, "KNIFE",
+$aceptar_cuchillo and $cuchillo_utilizado and (not $cuchillo), "HOPE",
 true, "UNKNOWN"))
 }
 Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.
@@ -1062,6 +1073,7 @@ Al mirar hacia el pasillo izquierdo, no hay nada. Ningún movimiento. Ningún ru
 
 
 :: Puerta Consulta [escena-sin-titulo] {"position":"2300,700","size":"100,100"}
+{(set:$cheshire_planta_1 to true)}
 Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice //“Sala de Consultas”// con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
 Mira de reojo hacia el mostrador de recepción. Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella. No parece estar haciendo nada… excepto mirarla fijamente. Esa mirada severa e inmóvil provoca que Samantha se tense aún más.
 Se acerca un poco más a la puerta, pero antes de tocar el pomo, una voz conocida y juguetona rompe el silencio:
@@ -1188,6 +1200,7 @@ Samantha cierra la puerta tras de sí, pero las palabras quedan suspendidas en e
 
 
 :: Ruido [escena-sin-titulo] {"position":"1000,600","size":"100,100"}
+{(set: $ataque_planta_3 to true)}
 Samantha se detiene frente a la habitación contigua a la misteriosa “207”. Del interior llega un sonido seco, como un golpe contra la pared, seguido del tintineo apagado de algo metálico rodando por el suelo.
 Conteniendo la respiración, apoya la palma contra la puerta. Para su sorpresa, esta se abre con apenas un leve empuje, emitiendo un chirrido que se pierde en el silencio del pasillo.
 Da un paso dentro y sus ojos tardan un segundo en adaptarse a la penumbra. El aire está cargado, con un olor metálico que le provoca un nudo en el estómago.
@@ -1212,6 +1225,7 @@ Con un esfuerzo desesperado, levanta las piernas y, apoyando los pies contra el 
 (goto: "Planta 1")
 ]
 [[Enfrentar a la mujer|Enfrentar]]
+{(unless:$habitacion_207_planta_3) [ [[Refugiarse en la habitación "207", Planta 3|"207" Planta 3]] ]}
 
 
 :: Ruido Enfermera [Planta-3] {"position":"500,100","size":"100,100"}
@@ -1242,10 +1256,8 @@ Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la 
 (else:)[
 (display:"Pasillo Ataque")
 (set:$encuentro_samantha_pasillo to true)
-(set:$rutas_diponiles_pasillo to it + (a: (link: "Correr a la planta 1")[
 (set: $huyendo_planta_3 to true)
-(goto: "Planta 1")
-]))
+(set:$rutas_diponiles_pasillo to it + (a: '[[Correr a la planta 1|Planta 1]]'))
 (set:$rutas_diponiles_pasillo to it + (a: '[[Enfrentar a la mujer|Enfrentar]]'))]
 }
 
@@ -1276,6 +1288,10 @@ Inconscientemente, se toca el vientre, el lugar donde podría haber guardado el 
 (set:$ignora_cheshire to false)
 (set:$enfado_cheshire to false)
 (set:$charla_cheshire_207 to false)
+
+(set:$aceptar_cuchillo to false)
+(set:$rechazar_cuchillo to false)
+(set:$cheshire_planta_1 to false)
 }
 
 
