@@ -14,7 +14,9 @@ Capitulo 3 -  La Huida
     "Configuracion-Inicial": "red",
     "escena-sin-titulo": "orange",
     "comprobaciones": "yellow",
-    "escena-principal": "orange"
+    "escena-principal": "orange",
+    "configuracion": "red",
+    "header": "red"
   },
   "zoom": 1
 }
@@ -24,12 +26,56 @@ Capitulo 3 -  La Huida
 {(set:$rutas_inicio to (a:))
 (cond:
 (uppercase:$codigo_capitulo_anterior) is in $lista_finales_capitulo_anterior, [(display:"Código Válido")
-(set:$rutas_inicio to it + (a:"[[Comenzar capítulo 3|Inicio]]"))],
+(set:$rutas_inicio to it + (a:"[[Comenzar capítulo 3|Inicio]]"))
+(display:"Configuración Variables Finales")
+(set:$mostrar_hud to true)],
 (uppercase:$codigo_capitulo_anterior) is "UNKNOWN", [(display:"Código Desconocido")],
 true, [(display:"Código Erróneo")
 (set:$rutas_inicio to it + (a:"[[Introducir código de nuevo|Nuevo código]]"))])}
 
 (for:each _o, ...$rutas_inicio) [(print:_o) <br>]
+
+
+:: Configuración Variables Finales [configuracion] {"position":"100,300","size":"100,100"}
+{(cond:
+(uppercase:$codigo_capitulo_anterior) is "IGNORE", [(set:$cheshire_molesta to true)],
+(uppercase:$codigo_capitulo_anterior) is "ANGRY", [(set:$cheshire_enfadada to true)],
+(uppercase:$codigo_capitulo_anterior) is "HELP", [(set:$cheshire_ayuda to true)],
+(uppercase:$codigo_capitulo_anterior) is "SCARE",[(set:$encuentro_samantha_paciente to true)],
+(uppercase:$codigo_capitulo_anterior) is "BLOOD",[(set:$encuentro_samantha_paciente to true)
+(set:$herida_cara to true)
+(set:$cordura to "Nerviosa")],
+(uppercase:$codigo_capitulo_anterior) is "REJECT",[(set:$encuentro_samantha_paciente to true)
+(set:$herida_cara to true)
+(set:$cordura to "Nerviosa")
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "FEAR", [(set:$encuentro_samantha_paciente to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "MY-WAY", [(set:$cheshire_molesta to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "MAD", [(set:$cheshire_enfadada to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "OUR-WAY", [(set:$cheshire_ayuda to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "NOTHING", [(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "HIDDEN", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$encuentro_samantha_paciente to true)],
+(uppercase:$codigo_capitulo_anterior) is "CHANGE", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$cheshire_molesta to true)],
+(uppercase:$codigo_capitulo_anterior) is "CRAZY", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$cheshire_enfadada to true)],
+(uppercase:$codigo_capitulo_anterior) is "NO-ESCAPE", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$cheshire_ayuda to true)],
+(uppercase:$codigo_capitulo_anterior) is "GRATEFUL", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))],
+(uppercase:$codigo_capitulo_anterior) is "KNIFE", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))],
+(uppercase:$codigo_capitulo_anterior) is "HOPE", [(set:$aceptar_cuchillo to true)],
+true, "")}
 
 
 :: Código Desconocido [comprobaciones] {"position":"300,200","size":"100,100"}
@@ -72,6 +118,17 @@ Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco
 El silencio ocupa el lugar que deja tras de sí.
 
 
+:: HUD [header] {"position":"100,500","size":"100,100"}
+(if:$mostrar_hud) [
+<div id="hud">
+  <div class="hud-row">
+    <span>Cordura: {(cond:$cordura is "Normal", [(text-colour:green)[''(print:"Normal")'']],$cordura is "Nerviosa", [(text-colour:yellow)[''(print:"Nerviosa")'']],$cordura is "Ansiosa", [(text-colour:orange)[''(print:"Ansiosa")'']],$cordura is "Peligro", [(text-colour:red)[''(print:"Peligro")'']],true, "")}</span>
+    <span>Inventario: (for:each _o, ...$inventario) [(print:_o) <br>]</span>
+  </div>
+</div>
+]
+
+
 :: Inicio [escena-principal] {"position":"800,300","size":"100,100"}
 <span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
 
@@ -112,7 +169,19 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 (set:$lista_finales_capitulo_anterior to (a: "SPEED", "IGNORE", "ANGRY", "HELP", "BLOOD", "REJECT", "FEAR", "MY-WAY", "MAD", "OUR-WAY", "NOTHING", "HIDDEN", "CHANGE", "CRAZY", "NO-ESCAPE", "GRATEFUL", "KNIFE", "HOPE"))
 (set:$codigo_valido to false)
 (set:$codigo_desconocido to false)
-(set:$codigo_error to false)}
+(set:$codigo_error to false)
+
+(set:$encuentro_samantha_paciente to false)
+(set:$cheshire_molesta to false)
+(set:$cheshire_enfadada to false)
+(set:$cheshire_ayuda to false)
+(set:$herida_cara to false)
+(set:$rechazar_cuchillo to false)
+(set:$aceptar_cuchillo to false)
+
+(set:$mostrar_hud to false)
+(set:$cordura to "Normal")
+(set:$inventario to (a:))}
 
 
 :: StoryStylesheet [stylesheet]
@@ -126,6 +195,7 @@ tw-story{
 tw-story tw-passage{
   max-width:none !important;
   width:100% !important;
+  scroll-padding-top: 56px;
 }
 
 /* Solo cuando el pasaje tiene la etiqueta 'escena' */
@@ -147,7 +217,7 @@ tw-story tw-passage[tags~="escena-sin-titulo"] {
 
 /* Ajuste para 'escena-sin-titulo': añade espacio arriba */
 tw-story tw-passage[tags~="escena-sin-titulo"] {
-  padding-top: 6vh !important;
+  padding-top: 14.5vh !important;
 }
 
 tw-story tw-passage[tags~="escena-sin-titulo"] .titulo,
@@ -160,6 +230,7 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
   letter-spacing:.06em;
   line-height:1.15;
   margin:6vh 0 4vh;
+  padding-top: 1.5vh !important;
 }
 
 .normas-juego {
@@ -345,3 +416,28 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
   max-width:40rem; margin:0 auto; gap:1rem;
 }
 .nav-libro a{ font-weight:600; }
+
+/* Barra fija arriba que sigue el scroll */
+#hud{
+  position: fixed;          /* clave para “seguir” el scroll */
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  backdrop-filter: blur(6px);
+  background: rgba(15,15,15,.65);
+  color: #f0f0f0;
+  padding: .6rem 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,.35);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: .95rem;
+}
+
+/* Distribución del contenido */
+#hud .hud-row{
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  align-items: center; justify-content: center;
+}
+
+/* Modo claro/oscuro adaptable (opcional) */
+@media (prefers-color-scheme: light){
+  #hud{ background: rgba(245,245,245,.7); color:#111; }
+}
