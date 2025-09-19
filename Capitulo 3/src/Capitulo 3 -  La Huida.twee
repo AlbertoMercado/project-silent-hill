@@ -16,13 +16,37 @@ Capitulo 3 -  La Huida
     "comprobaciones": "yellow",
     "escena-principal": "orange",
     "configuracion": "red",
-    "header": "red"
+    "header": "red",
+    "no-hud": "orange",
+    "hud": "orange",
+    "Hall": "green"
   },
   "zoom": 1
 }
 
 
-:: Comprobación Código Capítulo 2 [escena-sin-titulo] {"position":"600,200","size":"100,100"}
+:: Aseos {"position":"1300,500","size":"100,100"}
+
+
+
+:: Biblioteca {"position":"1100,600","size":"100,100"}
+
+
+
+:: Cafeteria {"position":"1200,300","size":"100,100"}
+
+
+
+:: Cheshire Hall [Hall] {"position":"500,100","size":"100,100"}
+Samantha echa un vistazo a su alrededor preguntandose por donde ir, entonces.. algo llama su atención.
+Entre las sombras, detrás de la escalera, percibe una figura menuda que la observa en silencio. Samantha entrecierra los ojos, su corazón acelerado.
+Un destello de azul, una sonrisa ladeada, unas medias de rayas moradas y negras.
+Cheshire.
+La chica gótica la saluda con la mano, divertida, como si el caos del vestíbulo anterior nunca hubiera ocurrido. Luego, llevándose un dedo a los labios en gesto de complicidad, le hace señas para que se acerque.
+
+
+
+:: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1200,100","size":"100,100"}
 {(set:$rutas_inicio to (a:))
 (cond:
 (uppercase:$codigo_capitulo_anterior) is in $lista_finales_capitulo_anterior, [(display:"Código Válido")
@@ -118,22 +142,65 @@ Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco
 El silencio ocupa el lugar que deja tras de sí.
 
 
+:: Escaleras {"position":"800,300","size":"100,100"}
+
+
+
 :: HUD [header] {"position":"100,500","size":"100,100"}
 (if:$mostrar_hud) [
 <div id="hud">
   <div class="hud-row">
-    <span>Cordura: {(cond:$cordura is "Normal", [(text-colour:green)[''(print:"Normal")'']],$cordura is "Nerviosa", [(text-colour:yellow)[''(print:"Nerviosa")'']],$cordura is "Ansiosa", [(text-colour:orange)[''(print:"Ansiosa")'']],$cordura is "Peligro", [(text-colour:red)[''(print:"Peligro")'']],true, "")}</span>
+    <span>Cordura: {(cond:$cordura is "Normal", [(text-colour:green)[''(print:"Normal")'']],$cordura is "Nerviosa", [(text-colour:yellow)[''(print:"Nerviosa")'']],$cordura is "Ansiosa", [(text-colour:orange)[''(print:"Ansiosa")'']],$cordura is "Panico", [(text-colour:red)[''(print:"Panico")'']],true, "")}</span>
     <span>Inventario: (for:each _o, ...$inventario) [(print:_o) <br>]</span>
   </div>
 </div>
 ]
 
 
-:: Inicio [escena-principal] {"position":"800,300","size":"100,100"}
+:: Inicio [escena-principal hud] {"position":"1000,300","size":"100,100"}
+{(set:$rutas_hall to (a:"
+[[Puerta Principal|Puerta Principal]]","[[Ir a los Aseos|Aseos]]","[[Ir a la Cafeteria|Cafeteria]]","[[Ir a la Biblioteca|Biblioteca]]"))}
 <span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
 
+El eco de sus pasos resuena en el vasto hall principal del hospital. Samantha camina despacio, con la cabeza gacha, los hombros pesados como si cada movimiento le costara un mundo. El suelo de baldosas refleja la luz grisácea que entra por los altos ventanales, aunque nada en aquel lugar transmite calor ni vida.
+En el centro del vestíbulo, se detiene frente a una estatua de mármol. Representa a un hombre erguido, con gesto solemne, sosteniendo un libro contra el pecho. 
+Samantha lo observa fijamente, frunciendo el ceño.
+La escultura, con sus rasgos finos y el porte distinguido, le resulta inquietantemente familiar.
 
-:: Nuevo código [escena-sin-titulo] {"position":"600,400","size":"100,100"}
+(text-colour:yellow)[Samantha ](murmurando): —¿Hartmann…? No… no puede ser… ¿o sí?
+
+Insegura, sacude la cabeza. El cansancio la vence: se sienta en el suelo, apoyando la espalda contra el pedestal frío de la estatua. Abraza sus rodillas y trata de poner en orden sus pensamientos.
+Si de verdad está en un hospital psiquiátrico… ¿cómo había llegado hasta allí? ¿Desde cuándo llevaba en ese lugar?
+Y lo más importante… ¿por qué alguien como ella iba a estar en un sitio así?
+La última pregunta retumba en su mente como un golpe, y un dolor punzante la atraviesa de inmediato. Samantha se lleva ambas manos a la cabeza, apretando los ojos con fuerza para soportar la migraña. Su respiración se acelera, hasta que una voz áspera la arranca de su ensimismamiento.
+
+(text-colour:red)[Marta: ]  —¿Qué haces ahí tirada?
+
+Samantha abre los ojos y alza la mirada con cautela. Frente a ella, la figura rígida de la enfermera Marta la contempla con gesto de desaprobación, los labios apretados en una línea severa. Su uniforme blanco está perfectamente planchado, pero sus ojos transmiten una impaciencia gélida.
+Samantha, incómoda, se incorpora lentamente ayudándose de la estatua como apoyo. No se atreve a responder.
+
+(text-colour:red)[Marta: ] —¿Ya terminaste la sesión con el doctor? —dice, echando un vistazo fugaz a la Sala de Consultas de la que Samantha había salido hacía apenas unos minutos.
+
+Samantha asiente tímidamente, sin pronunciar palabra
+
+(text-colour:red)[Marta: ]— Entonces vuelve a tu habitación y deja de estorbar de una vez.
+
+Su tono es cortante, casi cruel. Sin darle más importancia, Marta se gira y camina con paso firme hacia uno de los pasillos, desapareciendo tras una esquina.
+Samantha se queda en silencio, observando cómo se aleja. Cuando baja la vista de nuevo al vestíbulo, repara en los carteles de las grandes puertas dobles:
+//“Cafetería”//, al fondo a la izquierda. //“Biblioteca”//, al otro lado del hall.
+Cerca, una pequeña puerta marcada con el símbolo de los Aseos.
+Además, distingue la Recepción, donde la enfermera Marta suele vigilar, la puerta principal cerrada al exterior y, en el centro, la amplia escalera que conecta con los pisos superiores.
+Por primera vez desde que despertó, Samantha percibe el hospital en toda su extensión. Y con ello, el peso de una certeza la oprime:
+
+(text-colour:yellow)[Samantha ] (susurrando): —Ahora solo tengo que encontrar una manera de salir de aquí… Me niego a creer que deba estar aquí.
+
+Se inclina hacia adelante, preparada para levantarse y ponerse en marcha.
+{(if:$cheshire_ayuda)[(display:"Cheshire Hall") (set:$rutas_hall to it + (a:"[[Acercarse a Cheshire|Escaleras]]"))(set:$cheshire_escaleras to true)]
+(else:) [(set:$rutas_hall to it + (a:"[[Subir las escaleras|Escaleras]]"))]}
+(for:each _o, ...$rutas_hall) [(print:_o) <br>]
+
+
+:: Nuevo código [escena-sin-titulo no-hud] {"position":"1400,100","size":"100,100"}
 La oscuridad vibra como si respirara. En medio de ella, Cheshire, tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso.
 Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
 
@@ -147,7 +214,42 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus c
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Recapitulación [escena-sin-titulo] {"position":"800,100","size":"100,100"}
+:: Patio {"position":"700,700","size":"100,100"}
+
+
+
+:: Puerta Principal [escena-sin-titulo hud] {"position":"900,500","size":"100,100"}
+{(set:$cheshire_escaleras to false)
+(set:$recepcion_disponible to true)
+(set:$rutas_puerta to (a:"[[Asomarse a la Recepción|Recepcion]]"))
+(set:$rutas_puerta to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(set:$rutas_puerta to it + (a:"[[Subir Escaleras|Escaleras]]"))
+(if:$aseos_disponibles) [(set:$rutas_puerta to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_puerta to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$consulta_hartman_disponible) [(set:$rutas_puerta to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$patio_disponible) [(set:$rutas_puerta to it + (a:"[[Salir al patio|Patio]]"))]}
+El vestíbulo parecía contener la respiración con ella. Samantha se acercó despacio a la puerta principal, cada paso resonaba con un eco metálico en el suelo pulido. Su pecho se agitaba con la expectativa.
+Se detuvo frente al portón doble de madera y cristal, tan imponente como las rejas de una prisión. Alzó la mano hacia el pomo. Dudó. Miró a su alrededor: las enfermeras en recepción hojeaban papeles, un enfermero cruzaba el pasillo cargando una caja. Nadie parecía prestarle atención.
+Tragó saliva.
+Sus dedos temblorosos se cerraron sobre el pomo frío. Giró con fuerza.
+
+—Clac.
+
+El sonido de un cerrojo fue suficiente para helarle la sangre. Tiró con rabia, golpeó la puerta con la palma. Nada.
+Frustrada, se dejó caer contra la madera, apoyando la espalda y la cabeza. Cerró los ojos. El murmullo lejano de voces, el zumbido de las luces, todo se desdibujaba.
+Entonces algo distinto llamó su atención.
+Un destello.
+Samantha abrió los ojos y giró la cabeza. Desde detrás del mostrador de recepción, entre el desorden de carpetas y archivadores, un brillo diminuto la reclamaba. No era un reflejo casual: parpadeaba, insistente, como si la llamara.
+Su respiración se aceleró.
+
+(text-colour:yellow)[Samantha ]: —¿Qué es eso…?
+
+El plan de salir por la puerta principal había fallado… pero tal vez aquel destello escondiera la clave.
+
+(for:each _o, ...$rutas_puerta) [(print:_o) <br>]
+
+
+:: Recapitulación [escena-sin-titulo no-hud] {"position":"1000,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
 En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
 
@@ -161,6 +263,14 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 
 (input: bind $codigo_capitulo_anterior)
 [[Inicio|Comprobación Código Capítulo 2]]
+
+
+:: Recepcion {"position":"900,700","size":"100,100"}
+
+
+
+:: Sala de Consulta {"position":"700,500","size":"100,100"}
+
 
 
 :: Variables Globales [startup] {"position":"100,100","size":"100,100"}
@@ -181,7 +291,15 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 
 (set:$mostrar_hud to false)
 (set:$cordura to "Normal")
-(set:$inventario to (a:))}
+(set:$inventario to (a:))
+
+(set:$cheshire_escaleras to false)
+(set:$aseos_disponibles to true)
+(set:$cafeteria_disponible to true)
+(set:$biblioteca_primera_visita to true)
+(set:$recepcion_disponible to false)
+(set:$consulta_hartman_disponible to false)
+(set:$patio_disponible to false)}
 
 
 :: StoryStylesheet [stylesheet]
@@ -216,8 +334,12 @@ tw-story tw-passage[tags~="escena-sin-titulo"] {
 }
 
 /* Ajuste para 'escena-sin-titulo': añade espacio arriba */
-tw-story tw-passage[tags~="escena-sin-titulo"] {
-  padding-top: 14.5vh !important;
+tw-story tw-passage[tags~="escena-sin-titulo"][tags~="no-hud"] {
+  padding-top: 6vh !important;
+}
+
+tw-story tw-passage[tags~="escena-sin-titulo"][tags~="hud"] {
+  padding-top: 2vh !important;
 }
 
 tw-story tw-passage[tags~="escena-sin-titulo"] .titulo,
