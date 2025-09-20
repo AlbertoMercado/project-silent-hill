@@ -25,16 +25,40 @@ Capitulo 3 -  La Huida
 }
 
 
-:: Aseos {"position":"1300,500","size":"100,100"}
+:: Aseos {"position":"1400,600","size":"100,100"}
 
 
 
-:: Biblioteca {"position":"1100,600","size":"100,100"}
+:: Biblioteca {"position":"1000,800","size":"100,100"}
 
 
 
-:: Cafeteria {"position":"1200,300","size":"100,100"}
+:: Cafeteria {"position":"1400,400","size":"100,100"}
 
+
+
+:: Cheshire Escaleras [Hall] {"position":"500,500","size":"100,100"}
+Samantha se acercó a las escaleras con paso inseguro. Entre los barrotes de la escalera, una silueta la observaba. Cheshire.
+La chica gótica asomó medio rostro desde su escondite, sus ojos brillando con picardía mientras le hacía señas con la mano.
+
+(text-colour:purple)[Cheshire ]: —Espero que ese peñazo de doctor no te haya dado mucho la lata. Es una pena que el plan no saliera bien…
+
+Samantha suspiró, bajando la mirada por un instante.
+
+(text-colour:yellow)[Samantha ]: —No fue culpa tuya. Esa enfermera… ¿por qué me tendrá tanta manía?
+
+Cheshire rodó los ojos y salió un poco más de su escondite.
+
+(text-colour:purple)[Cheshire ]: —Olvídate de esa amargada. Tengo otra idea. Si aún quieres salir de aquí, claro.
+
+Los ojos de Samantha se entrecerraron con duda, pero al final asintió.
+Eso fue todo lo que Cheshire necesitó. Su sonrisa traviesa se ensanchó mientras señalaba con un gesto amplio hacia un rincón oculto detrás de las escaleras.
+
+(text-colour:purple)[Cheshire ]: —Esa puerta da al patio. Y desde allí… conozco un modo de salir al exterior. Te espero fuera.
+
+Con un movimiento ligero, casi saltarín, Cheshire bajó los últimos peldaños. Sus botas resonaron apenas sobre la piedra antes de perderse tras la pequeña puerta. La hoja se cerró sola con un chirrido leve.
+Samantha la observó, inmóvil, con el estómago encogido.
+Finalmente, se armó de valor, inspiró hondo y se preparó para continuar.
 
 
 :: Cheshire Hall [Hall] {"position":"500,100","size":"100,100"}
@@ -46,7 +70,7 @@ La chica gótica la saluda con la mano, divertida, como si el caos del vestíbul
 
 
 
-:: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1200,100","size":"100,100"}
+:: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1300,100","size":"100,100"}
 {(set:$rutas_inicio to (a:))
 (cond:
 (uppercase:$codigo_capitulo_anterior) is in $lista_finales_capitulo_anterior, [(display:"Código Válido")
@@ -68,10 +92,10 @@ true, [(display:"Código Erróneo")
 (uppercase:$codigo_capitulo_anterior) is "SCARE",[(set:$encuentro_samantha_paciente to true)],
 (uppercase:$codigo_capitulo_anterior) is "BLOOD",[(set:$encuentro_samantha_paciente to true)
 (set:$herida_cara to true)
-(set:$cordura to "Nerviosa")],
+(set:$cordura to 3)],
 (uppercase:$codigo_capitulo_anterior) is "REJECT",[(set:$encuentro_samantha_paciente to true)
 (set:$herida_cara to true)
-(set:$cordura to "Nerviosa")
+(set:$cordura to 3)
 (set:$rechazar_cuchillo to true)],
 (uppercase:$codigo_capitulo_anterior) is "FEAR", [(set:$encuentro_samantha_paciente to true)
 (set:$rechazar_cuchillo to true)],
@@ -142,22 +166,33 @@ Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco
 El silencio ocupa el lugar que deja tras de sí.
 
 
-:: Escaleras {"position":"800,300","size":"100,100"}
+:: Escaleras [hud escena-sin-titulo] {"position":"900,400","size":"100,100"}
+{(set:$patio_disponible to true)
+(set:$rutas_escaleras to (a:"[[Salir al patio|Patio]]"))
+(set:$rutas_escaleras to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(if:$aseos_disponibles) [(set:$rutas_escaleras to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_escaleras to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$consulta_hartman_disponible) [(set:$rutas_escaleras to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$recepcion_disponible) [(set:$rutas_escaleras to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
+(else:)[(set:$rutas_escaleras to it + (a:"[[Puerta Principal|Puerta Principal]]"))]
+(unless:$cheshire_escaleras) [(if:$encuentro_samantha_paciente)[(display:"Susto Escaleras")](else:)[(display:"Susto Escaleras Version 2")](set:$cordura to $cordura - 1)]
+(else:)[(display:"Cheshire Escaleras")]}
 
+(for:each _o, ...$rutas_escaleras) [(print:_o) <br>]
 
 
 :: HUD [header] {"position":"100,500","size":"100,100"}
-(if:$mostrar_hud) [
+{(if:$mostrar_hud) [
 <div id="hud">
   <div class="hud-row">
-    <span>Cordura: {(cond:$cordura is "Normal", [(text-colour:green)[''(print:"Normal")'']],$cordura is "Nerviosa", [(text-colour:yellow)[''(print:"Nerviosa")'']],$cordura is "Ansiosa", [(text-colour:orange)[''(print:"Ansiosa")'']],$cordura is "Panico", [(text-colour:red)[''(print:"Panico")'']],true, "")}</span>
+    <span>Cordura: {(cond:$cordura is 4, [(text-colour:green)[''(print:"Normal")'']],$cordura is 3, [(text-colour:yellow)[''(print:"Nerviosa")'']],$cordura is 2, [(text-colour:orange)[''(print:"Ansiosa")'']],$cordura is 1, [(text-colour:red)[''(print:"Panico")'']],true, "")}</span>
     <span>Inventario: (for:each _o, ...$inventario) [(print:_o) <br>]</span>
   </div>
 </div>
-]
+]}
 
 
-:: Inicio [escena-principal hud] {"position":"1000,300","size":"100,100"}
+:: Inicio [escena-principal hud] {"position":"1100,300","size":"100,100"}
 {(set:$rutas_hall to (a:"
 [[Puerta Principal|Puerta Principal]]","[[Ir a los Aseos|Aseos]]","[[Ir a la Cafeteria|Cafeteria]]","[[Ir a la Biblioteca|Biblioteca]]"))}
 <span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
@@ -200,7 +235,7 @@ Se inclina hacia adelante, preparada para levantarse y ponerse en marcha.
 (for:each _o, ...$rutas_hall) [(print:_o) <br>]
 
 
-:: Nuevo código [escena-sin-titulo no-hud] {"position":"1400,100","size":"100,100"}
+:: Nuevo código [escena-sin-titulo no-hud] {"position":"1500,100","size":"100,100"}
 La oscuridad vibra como si respirara. En medio de ella, Cheshire, tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso.
 Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
 
@@ -214,20 +249,20 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus c
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Patio {"position":"700,700","size":"100,100"}
+:: Patio {"position":"800,800","size":"100,100"}
 
 
 
-:: Puerta Principal [escena-sin-titulo hud] {"position":"900,500","size":"100,100"}
+:: Puerta Principal [escena-sin-titulo hud] {"position":"1200,600","size":"100,100"}
 {(set:$cheshire_escaleras to false)
 (set:$recepcion_disponible to true)
 (set:$rutas_puerta to (a:"[[Asomarse a la Recepción|Recepcion]]"))
 (set:$rutas_puerta to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
-(set:$rutas_puerta to it + (a:"[[Subir Escaleras|Escaleras]]"))
 (if:$aseos_disponibles) [(set:$rutas_puerta to it + (a:"[[Ir a los Aseos|Aseos]]"))]
 (if:$cafeteria_disponible) [(set:$rutas_puerta to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
 (if:$consulta_hartman_disponible) [(set:$rutas_puerta to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
-(if:$patio_disponible) [(set:$rutas_puerta to it + (a:"[[Salir al patio|Patio]]"))]}
+(if:$patio_disponible) [(set:$rutas_puerta to it + (a:"[[Salir al patio|Patio]]"))]
+(else:)[(set:$rutas_puerta to it + (a:"[[Subir Escaleras|Escaleras]]"))]}
 El vestíbulo parecía contener la respiración con ella. Samantha se acercó despacio a la puerta principal, cada paso resonaba con un eco metálico en el suelo pulido. Su pecho se agitaba con la expectativa.
 Se detuvo frente al portón doble de madera y cristal, tan imponente como las rejas de una prisión. Alzó la mano hacia el pomo. Dudó. Miró a su alrededor: las enfermeras en recepción hojeaban papeles, un enfermero cruzaba el pasillo cargando una caja. Nadie parecía prestarle atención.
 Tragó saliva.
@@ -249,28 +284,110 @@ El plan de salir por la puerta principal había fallado… pero tal vez aquel de
 (for:each _o, ...$rutas_puerta) [(print:_o) <br>]
 
 
-:: Recapitulación [escena-sin-titulo no-hud] {"position":"1000,100","size":"100,100"}
+:: Recapitulación [escena-sin-titulo no-hud] {"position":"1100,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
 En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
 
 De repente, la chica se detiene. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
 
-(text-colour:purple)[Cheshire: ]—Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
+(text-colour:purple)[Cheshire ]:—Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
 
 Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.  
 
-(text-colour:purple)[Cheshire: ] —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
+(text-colour:purple)[Cheshire ]: —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
 
 (input: bind $codigo_capitulo_anterior)
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Recepcion {"position":"900,700","size":"100,100"}
+:: Recepcion {"position":"1200,800","size":"100,100"}
 
 
 
-:: Sala de Consulta {"position":"700,500","size":"100,100"}
+:: Sala de Consulta {"position":"700,600","size":"100,100"}
 
+
+
+:: Susto Escaleras [Hall] {"position":"500,300","size":"100,100"}
+Samantha se acercó lentamente a las escaleras. Su pie se posó sobre el primer peldaño, pero una punzada recorrió su espalda. El recuerdo del tercer piso, de aquella mujer de movimientos antinaturales, aún la perseguía.
+Le temblaron las piernas.
+Alzó la vista hacia la oscuridad que cubría los pisos superiores. Allí, en la penumbra, algo pareció moverse. Una silueta.
+Su respiración se agitó.
+
+(text-colour:yellow)[Samantha ]: —No… no puede ser… 
+
+Entrecerró los ojos, intentando distinguir si de verdad había alguien… o si su mente le jugaba otra mala pasada. Entonces, un destello azul. La figura se inclinó y, de pronto, saltó hacia ella.
+
+(text-colour:purple)[Cheshire ]: —¡Boo!
+
+El grito de Cheshire retumbó justo antes de que su cuerpo aterrizara con agilidad frente a Samantha.
+La sorpresa fue tan brutal que las piernas de Samantha cedieron. Tropezó hacia atrás y su cabeza chocó con la pared en un golpe seco.
+Samantha gimió, llevándose una mano a la nuca mientras la rabia hervía en sus ojos.
+Alzó la mirada. Cheshire estaba al pie de las escaleras, con las manos tapándose la boca como una niña que había llevado una broma demasiado lejos.
+
+(text-colour:yellow)[Samantha ]: —¿Qué demonios crees que estás haciendo?
+
+Cheshire corrió hacia ella, juntando las manos frente al rostro en un gesto teatral de disculpa.
+
+(text-colour:purple)[Cheshire ]: —¡Lo siento, lo siento! No pensé que te asustarías tanto…
+
+Samantha la fulminó con la mirada.
+
+(text-colour:yellow)[Samantha ]: —Creía que eras otra persona…
+
+La gótica arqueó una ceja, ladeando la cabeza con genuina curiosidad.
+
+(text-colour:purple)[Cheshire ]: —¿Y quién iba a ser?
+(text-colour:yellow)[Samantha ]: —Olvídalo…
+
+Una sonrisa traviesa volvió a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+
+(text-colour:purple)[Cheshire ]: —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad? Pues conozco un modo.
+
+Con un ademán cómplice, señaló una pequeña puerta oculta tras las escaleras.
+
+(text-colour:purple)[Cheshire ]: —Esa puerta lleva hasta el patio. Y créeme… hay un modo de escapar por allí. Te espero fuera.
+
+Soltó una risita aguda y salió correteando hacia la puerta, perdiéndose tras ella.
+Samantha suspiró, aún aturdida. Se incorporó con esfuerzo, restregando la parte de la cabeza que se había golpeado. Miró su mano: no había sangre.
+Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa tanto como una salida.
+
+
+:: Susto Escaleras Version 2 [Hall] {"position":"500,400","size":"100,100"}
+Samantha se acercó lentamente a las escaleras. Su pie se posó sobre el primer peldaño, pero una punzada recorrió su espalda. No sabía explicarlo, pero se notaba observada por alguién en la oscuridad.
+Le temblaron las piernas.
+Alzó la vista hacia esa inquieta oscuridad que cubría los pisos superiores. Allí, en la penumbra, algo pareció moverse. Una silueta.
+Su respiración se agitó.
+
+(text-colour:yellow)[Samantha ]: —¿Qué es eso...?
+
+Entrecerró los ojos, intentando distinguir si de verdad había alguien… o si su mente le jugaba otra mala pasada. Entonces, un destello azul. La figura se inclinó y, de pronto, saltó hacia ella.
+
+(text-colour:purple)[Cheshire ]: —¡Boo!
+
+El grito de Cheshire retumbó justo antes de que su cuerpo aterrizara con agilidad frente a Samantha.
+La sorpresa fue tan brutal que las piernas de Samantha cedieron. Tropezó hacia atrás y su cabeza chocó con la pared en un golpe seco.
+Samantha gimió, llevándose una mano a la nuca mientras la rabia hervía en sus ojos.
+Alzó la mirada. Cheshire estaba al pie de las escaleras, con las manos tapándose la boca como una niña que había llevado una broma demasiado lejos.
+
+(text-colour:yellow)[Samantha ]: —¿Qué demonios crees que estás haciendo?
+
+Cheshire corrió hacia ella, juntando las manos frente al rostro en un gesto teatral de disculpa.
+
+(text-colour:purple)[Cheshire ]: —¡Lo siento, lo siento! No pensé que te asustarías tanto…
+
+Samantha la fulminó con la mirada.
+Una sonrisa traviesa volvió a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+
+(text-colour:purple)[Cheshire ]: —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad? Pues conozco un modo.
+
+Con un ademán cómplice, señaló una pequeña puerta oculta tras las escaleras.
+
+(text-colour:purple)[Cheshire ]: —Esa puerta lleva hasta el patio. Y créeme… hay un modo de escapar por allí. Te espero fuera.
+
+Soltó una risita aguda y salió correteando hacia la puerta, perdiéndose tras ella.
+Samantha suspiró, aún aturdida. Se incorporó con esfuerzo, restregando la parte de la cabeza que se había golpeado. Miró su mano: no había sangre.
+Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa tanto como una salida.
 
 
 :: Variables Globales [startup] {"position":"100,100","size":"100,100"}
@@ -290,7 +407,7 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 (set:$aceptar_cuchillo to false)
 
 (set:$mostrar_hud to false)
-(set:$cordura to "Normal")
+(set:$cordura to 4)
 (set:$inventario to (a:))
 
 (set:$cheshire_escaleras to false)
@@ -339,7 +456,7 @@ tw-story tw-passage[tags~="escena-sin-titulo"][tags~="no-hud"] {
 }
 
 tw-story tw-passage[tags~="escena-sin-titulo"][tags~="hud"] {
-  padding-top: 2vh !important;
+  padding-top: 6vh !important;
 }
 
 tw-story tw-passage[tags~="escena-sin-titulo"] .titulo,
