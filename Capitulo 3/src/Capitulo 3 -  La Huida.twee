@@ -25,15 +25,72 @@ Capitulo 3 -  La Huida
 }
 
 
-:: Aseos {"position":"1400,600","size":"100,100"}
+:: Aseos [escena-sin-titulo hud] {"position":"1500,600","size":"100,100"}
+{(set:$aseos_disponibles to false)
+(set:$cheshire_escaleras to false)
+(set:$objeto to "Cuchillo")
+(set:$cuchillo_inventario to false)
+(if:$objeto is in $inventario) [(set:$cuchillo_inventario to true)]
+(if:$cordura < $cordura_maxima)[(set:$cordura to $cordura + 1)]
+(cond:$herida_cara, [(display:"Aseos - Herida")], $cuchillo_utilizado and (not $cuchillo_inventario), [(display:"Aseos - Sin Cuchillo")],$cuchillo_utilizado and $objeto is in $inventario, [(display:"Aseos - Cuchillo")], true, [(display:"Aseos - Sin Incidentes")])}
+
+[[Salir|Salir]]
+
+
+:: Aseos - Cuchillo [Hall] {"position":"500,800","size":"100,100"}
+La luz de la bombilla parpadeó como un pulso débil cuando Samantha empujó la puerta del baño. Un olor metálico, mezclado con lejía rancia, la abrazó. El espejo sobre el lavabo estaba empañado en los bordes; el fluorescente emitía un zumbido contínuo que clavaba una nota aguda en la cabeza.
+Sin pensar mucho, abrió el grifo y dejó correr un hilo de agua hasta que sonó claro. Cogió un poco en las manos y se arrojó el frío a la cara; el líquido la separó, por un momento, del mareo que la habitaba. Respiró. Contó las respiraciones. Intentó devolver la calma al latido apresurado.
+Entonces recordó la hoja enterrada entre la cintura del pantalón: el cuchillo que Cheshire le había dado. Lo sacó con un gesto mecánico. La sangre reseca en el filo se veía más oscura bajo la luz mortecina. Un nudo descendió por su garganta. Lo sostuvo un instante, sin mirar, sintiendo la textura fría del metal contra la base de los dedos.
+Cogió unas servilletas del dispensador y empezó a frotar la hoja con manos temblorosas, como si el acto de limpiarla pudiera borrar algo más que la sangre. El ruido del papel raspando el metal le resultó excesivo en la habitación silenciosa. Cada pasada era una pregunta sin respuesta.
+Mientras apartaba el cuchillo para dejar las servilletas a un lado, su mirada se quedó fija en el antebrazo derecho. Allí, rozando la piel, una línea roja le llamaba la atención. No era profunda, pero sí fresca; la piel alrededor, ligeramente inflamada, ofrecía el contraste de un color más vivo que el resto. Samantha se quedó inmóvil, el corazón dándole un vuelco.
+
+(text-colour:yellow)[Samantha ]: —¿Cuándo… me he hecho esto?
+
+Buscó en la memoria, rebuscando por los minutos que acababan de ocurrir: el ataque, la carrera, la respiración cortada al abrir la puerta. Pero los bordes de esos recuerdos venían difuminados, como si alguien hubiera pasado un paño húmedo por encima. No encontraba el momento. La incertidumbre le clavó otra puntada de inquietud en la sien.
+Volvió a mojarse la cara con un gesto automático, esperando casi por inercia que el agua borrara la mancha o aclarara el porqué. El agua resbaló y no encontró explicación. La marca permanecía —testigo silencioso de algo que su mente no le ofrecía.
+Guardó el cuchillo con cuidado en la mismo lugar donde lo había llevado, entre sus pantalones, con movimientos rápidos que pretendían ser tranquilos, y lo cubrió con la camiseta como si, ocultándolo, pudiera ocultar también la sensación de vértigo que la invadía. Se obligó a erguirse.
+Dejó las servilletas arrugadas en el borde del lavabo, respiró hondo y dio un paso hacia la puerta.
+
+
+:: Aseos - Herida [Hall] {"position":"500,700","size":"100,100"}
+Samantha empujó la puerta con el símbolo femenino grabado en la chapa metálica. El chirrido de las bisagras resonó demasiado fuerte en el pasillo vacío.
+El interior la recibió con un aire frío y húmedo. El olor era una mezcla desagradable de desinfectante barato y tuberías oxidadas. Las luces parpadeaban, dejando sombras en los rincones.
+Se acercó al lavamanos. El espejo, rajado en una esquina, le devolvió su propia imagen bajo una luz mortecina. Allí estaba la herida en su rostro: un arañazo profundo, recuerdo del encuentro con aquella mujer en la tercera planta.
+Samantha levantó la mano y rozó la cicatriz con la yema de los dedos.
+
+(text-colour:yellow)[Samantha ]: —¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
+
+Giró el grifo. El agua salió primero marrón, después clara. La recogió en las manos temblorosas y se lavó la cara, dejando que el líquido frío le devolviera un poco de calma.
+El eco de las gotas repicando en la loza fue lo único que sonó en toda la estancia.
+
+
+:: Aseos - Sin Cuchillo [Hall] {"position":"500,900","size":"100,100"}
+La puerta del baño chirrió al cerrarse. El espacio olía a lejía y a humedad vieja; la bombilla encima del espejo titubeaba con un zumbido que parecía marcar el tiempo en pequeños latidos. Samantha se quedó un instante en el umbral, paralizada por la costumbre de no quedarse demasiado tiempo en un lugar demasiado iluminado.
+Avanzó hacia el lavabo con pasos cortos. Abrió el grifo y dejó correr el agua hasta que llenó sus manos; el frío le golpeó la cara y arrastró, por un segundo, la niebla que había en su cabeza. Cerró los ojos. Sintió cómo la temperatura le despejaba la voluntad de un mareo. Inspiró. Contó hasta tres. Exhaló.
+Cuando se apartó el cabello del rostro con la palma mojada, descubrió la marca en el antebrazo derecho. Era una línea fina, rojiza, apenas inflamada en los bordes, como el dibujo de algo que había ocurrido hace poco. Samantha se quedó inmóvil; el sonido del agua pareció quedarse en pausa. Buscó en la memoria el instante en que se hubiera podido producir, recorrió la última cadena de recuerdos —el pasillo, la carrera, la puerta— y sólo encontró vértices borrosos, destellos sin continuidad.
+
+(text-colour:yellow)[Samantha ]:—¿Cuándo…? ¿Cuándo me he hecho esto?
+
+Se pasó la mano por la piel, con cuidado, sin presionar. No había dolor punzante, sólo una ligera molestia que le recordaba que algo había pasado y que, por alguna razón, su cabeza no lo guardaba entero. El espejo le devolvió una imagen pálida: ojeras, el cabello alborotado, una expresión de desconcierto que no terminaba de encajar con lo que esperaba ver.
+Por un momento se quedó mirando su reflejo, intentando que la cara que veía le devolviera una pista. Nada. Sólo la sensación de vacío y la marca insistente en la piel. Se echó otra vez agua en la cara, más por inercia que por necesidad, y dejó que el frío le anclara el presente un segundo más.
+Y salió, con la marca en el brazo clavada en la mente, sin respuestas y con la determinación de no quedarse a comprobarlas allí mismo.
+
+
+:: Aseos - Sin Incidentes [Hall] {"position":"500,1000","size":"100,100"}
+El silencio del baño la envolvió en cuanto cruzó la puerta. Un silencio extraño, roto solo por el goteo intermitente de un grifo mal cerrado y el zumbido eléctrico de la bombilla que pendía del techo.
+Samantha se apoyó en el lavabo con ambas manos. El mármol frío bajo su piel la ancló en el presente. Respiró hondo, dejando que la tensión de los últimos minutos se escapara poco a poco de sus hombros.
+La conversación con el doctor Hartmann seguía dando vueltas en su cabeza, como un eco insistente. Sus palabras parecían tener sentido, pero al mismo tiempo había algo en ellas que le provocaba rechazo, como si se tratara de una verdad disfrazada.
+Se inclinó hacia el espejo. Sus propios ojos la observaban con cansancio. Ojeras, la piel algo apagada, el rastro aún visible del miedo y la confusión. Por un momento pensó en lo fácil que sería rendirse allí mismo, dejarse llevar por la inercia de ese lugar…
+Pero no.
+Apretó los labios, abrió el grifo y dejó correr el agua. Recogió un poco entre las manos y se la llevó a la cara. El contacto frío le devolvió la claridad, barriendo los pensamientos espesos y obligándola a centrarse en lo que importaba: salir.
+El reflejo del espejo, aunque cansado, ya no parecía tan frágil. Con un último vistazo al lavabo, giró sobre sus pasos y salió del baño, decidida a continuar el camino.
+
+
+:: Biblioteca {"position":"1000,1100","size":"100,100"}
 
 
 
-:: Biblioteca {"position":"1000,800","size":"100,100"}
-
-
-
-:: Cafeteria {"position":"1400,400","size":"100,100"}
+:: Cafeteria {"position":"1100,300","size":"100,100"}
 
 
 
@@ -70,7 +127,7 @@ La chica gótica la saluda con la mano, divertida, como si el caos del vestíbul
 
 
 
-:: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1300,100","size":"100,100"}
+:: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1000,100","size":"100,100"}
 {(set:$rutas_inicio to (a:))
 (cond:
 (uppercase:$codigo_capitulo_anterior) is in $lista_finales_capitulo_anterior, [(display:"Código Válido")
@@ -121,8 +178,9 @@ true, [(display:"Código Erróneo")
 (uppercase:$codigo_capitulo_anterior) is "GRATEFUL", [(set:$aceptar_cuchillo to true)
 (set:$inventario to it + (a:"Cuchillo"))],
 (uppercase:$codigo_capitulo_anterior) is "KNIFE", [(set:$aceptar_cuchillo to true)
+(set:$cuchillo_utilizado to true)
 (set:$inventario to it + (a:"Cuchillo"))],
-(uppercase:$codigo_capitulo_anterior) is "HOPE", [(set:$aceptar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "HOPE", [(set:$aceptar_cuchillo to true) (set:$cuchillo_utilizado to true)],
 true, "")}
 
 
@@ -166,8 +224,9 @@ Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco
 El silencio ocupa el lugar que deja tras de sí.
 
 
-:: Escaleras [hud escena-sin-titulo] {"position":"900,400","size":"100,100"}
+:: Escaleras [hud escena-sin-titulo] {"position":"1400,800","size":"100,100"}
 {(set:$patio_disponible to true)
+(set:$rutas_escaleras to (a: )
 (set:$rutas_escaleras to (a:"[[Salir al patio|Patio]]"))
 (set:$rutas_escaleras to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
 (if:$aseos_disponibles) [(set:$rutas_escaleras to it + (a:"[[Ir a los Aseos|Aseos]]"))]
@@ -192,7 +251,7 @@ El silencio ocupa el lugar que deja tras de sí.
 ]}
 
 
-:: Inicio [escena-principal hud] {"position":"1100,300","size":"100,100"}
+:: Inicio [escena-principal hud] {"position":"700,300","size":"100,100"}
 {(set:$rutas_hall to (a:"
 [[Puerta Principal|Puerta Principal]]","[[Ir a los Aseos|Aseos]]","[[Ir a la Cafeteria|Cafeteria]]","[[Ir a la Biblioteca|Biblioteca]]"))}
 <span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
@@ -235,7 +294,7 @@ Se inclina hacia adelante, preparada para levantarse y ponerse en marcha.
 (for:each _o, ...$rutas_hall) [(print:_o) <br>]
 
 
-:: Nuevo código [escena-sin-titulo no-hud] {"position":"1500,100","size":"100,100"}
+:: Nuevo código [escena-sin-titulo no-hud] {"position":"1200,100","size":"100,100"}
 La oscuridad vibra como si respirara. En medio de ella, Cheshire, tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso.
 Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
 
@@ -249,13 +308,14 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus c
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Patio {"position":"800,800","size":"100,100"}
+:: Patio {"position":"800,1100","size":"100,100"}
 
 
 
-:: Puerta Principal [escena-sin-titulo hud] {"position":"1200,600","size":"100,100"}
+:: Puerta Principal [escena-sin-titulo hud] {"position":"700,500","size":"100,100"}
 {(set:$cheshire_escaleras to false)
 (set:$recepcion_disponible to true)
+(set:$rutas_puerta to (a: ))
 (set:$rutas_puerta to (a:"[[Asomarse a la Recepción|Recepcion]]"))
 (set:$rutas_puerta to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
 (if:$aseos_disponibles) [(set:$rutas_puerta to it + (a:"[[Ir a los Aseos|Aseos]]"))]
@@ -284,7 +344,7 @@ El plan de salir por la puerta principal había fallado… pero tal vez aquel de
 (for:each _o, ...$rutas_puerta) [(print:_o) <br>]
 
 
-:: Recapitulación [escena-sin-titulo no-hud] {"position":"1100,100","size":"100,100"}
+:: Recapitulación [escena-sin-titulo no-hud] {"position":"800,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
 En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
 
@@ -300,12 +360,41 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Recepcion {"position":"1200,800","size":"100,100"}
+:: Recepcion {"position":"1200,1100","size":"100,100"}
 
 
 
-:: Sala de Consulta {"position":"700,600","size":"100,100"}
+:: Sala de Consulta {"position":"700,900","size":"100,100"}
 
+
+
+:: Salir [escena-sin-titulo hud] {"position":"1400,400","size":"100,100"}
+{(set:$rutas_salir to (a:))
+(set:$rutas_salir to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))
+(if:$aseos_disponibles) [(set:$rutas_salir to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_salir to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$recepcion_disponible) [(set:$rutas_salir to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
+(else:)[(set:$rutas_salir to it + (a:"[[Puerta Principal|Puerta Principal]]"))]
+(if:$patio_disponible) [(set:$rutas_salir to it + (a:"[[Salir al patio|Patio]]"))]
+(else:)[(set:$rutas_salir to it + (a:"[[Subir Escaleras|Escaleras]]"))]}
+La puerta chirrió al abrirse, dejando escapar un eco metálico que se perdió en la vastedad del hall principal.
+Samantha dio un paso al interior. El suelo de mármol frío reflejaba las luces mortecinas de las lámparas que colgaban del techo, algunas parpadeando con un zumbido eléctrico que aumentaba la sensación de abandono.
+El aire era más pesado allí, cargado de polvo y humedad. A lo lejos, la escalera central ascendía como la columna vertebral de un gigante dormido, cubierta de sombras que parecían respirar con la penumbra.
+Sus pasos resonaron demasiado fuertes. Cada movimiento reverberaba contra las paredes como si el lugar entero estuviera escuchando.
+Se detuvo. Miró en todas direcciones. Puertas cerradas, pasillos que se perdían en la oscuridad, una recepción en penumbra al fondo. Nadie. Nada. Y aun así, no podía sacudirse la sensación de que alguien —o algo— la observaba desde lo alto.
+Samantha tragó saliva, llevándose instintivamente la mano al pecho para calmar la presión que crecía en su interior.
+
+(text-colour:yellow)[Samantha ]:  —Solo… sigue adelante.
+
+La vastedad del hall la envolvía, imponiendo un recordatorio constante: estaba atrapada en un lugar demasiado grande para estar sola.
+(unless:$consulta_hartman_disponible)[Samantha se detuvo a mitad del pasillo cuando escuchó el crujido de una bisagra.
+El doctor Hartmann salió de la sala de consultas, cerrándose la bata mientras avanzaba con paso firme. No la vio, o fingió no hacerlo. Sus zapatos resonaron sobre el suelo encerado hasta perderse en la penumbra de otro pasillo.
+Samantha giró la cabeza. La puerta de la consulta había quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta.
+{(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))
+(set:$consulta_hartman_disponible to true)}]
+
+(for:each _o, ...$rutas_salir) [(print:_o) <br>]
 
 
 :: Susto Escaleras [Hall] {"position":"500,300","size":"100,100"}
@@ -405,9 +494,11 @@ Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa 
 (set:$herida_cara to false)
 (set:$rechazar_cuchillo to false)
 (set:$aceptar_cuchillo to false)
+(set:$cuchillo_utilizado to false)
 
 (set:$mostrar_hud to false)
 (set:$cordura to 4)
+(set:$cordura_maxima to 4)
 (set:$inventario to (a:))
 
 (set:$cheshire_escaleras to false)
