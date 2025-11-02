@@ -25,6 +25,10 @@ Capitulo 3 -  La Huida
 }
 
 
+:: Archivador {"position":"800,1300","size":"100,100"}
+
+
+
 :: Aseos [escena-sin-titulo hud] {"position":"1500,600","size":"100,100"}
 {(set:$aseos_disponibles to false)
 (set:$cheshire_escaleras to false)
@@ -126,7 +130,6 @@ Cheshire.
 La chica gótica la saluda con la mano, divertida, como si el caos del vestíbulo anterior nunca hubiera ocurrido. Luego, llevándose un dedo a los labios en gesto de complicidad, le hace señas para que se acerque.
 
 
-
 :: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1000,100","size":"100,100"}
 {(set:$rutas_inicio to (a:))
 (cond:
@@ -226,7 +229,7 @@ El silencio ocupa el lugar que deja tras de sí.
 
 :: Escaleras [hud escena-sin-titulo] {"position":"1400,800","size":"100,100"}
 {(set:$patio_disponible to true)
-(set:$rutas_escaleras to (a: )
+(set:$rutas_escaleras to (a: ))
 (set:$rutas_escaleras to (a:"[[Salir al patio|Patio]]"))
 (set:$rutas_escaleras to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
 (if:$aseos_disponibles) [(set:$rutas_escaleras to it + (a:"[[Ir a los Aseos|Aseos]]"))]
@@ -238,6 +241,10 @@ El silencio ocupa el lugar que deja tras de sí.
 (else:)[(display:"Cheshire Escaleras")]}
 
 (for:each _o, ...$rutas_escaleras) [(print:_o) <br>]
+
+
+:: Escritorio {"position":"600,1200","size":"100,100"}
+
 
 
 :: HUD [header] {"position":"100,500","size":"100,100"}
@@ -364,14 +371,27 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 
 
 
-:: Sala de Consulta {"position":"700,900","size":"100,100"}
+:: Sala de Consulta [escena-sin-titulo hud] {"position":"700,900","size":"100,100"}
+Samantha empujó la puerta con cautela. El chirrido de la bisagra le sonó más fuerte de lo que esperaba, como si todo el hospital la escuchara entrar.
+El interior de la sala de consultas estaba exactamente igual que minutos antes:
+El sillón donde el doctor Hartmann se había sentado, aún con la hendidura marcada en el respaldo.
+El diván donde ella había permanecido inmóvil, ahora vacío, como si todavía guardara el calor de su cuerpo.
+El escritorio dominaba la estancia, abarrotado de papeles apilados sin demasiado orden. Carpetas abiertas, notas rápidas en hojas arrugadas, y un bolígrafo que parecía abandonado a toda prisa.
+Junto a la mesa, un archivador metálico permanecía entreabierto. Uno de sus cajones estaba abierto lo suficiente para dejar ver un borde de carpetas de color crema con etiquetas apenas legibles desde la distancia.
+Samantha se acercó despacio. El aire aquí parecía más pesado, cargado de una calma que rozaba lo inquietante.
+Con la punta de los dedos, recorrió el respaldo del diván. Luego, su mirada regresó al cajón entreabierto.
+La curiosidad la quemaba.
+Tragó saliva.
 
+[[Inspeccionar escritorio|Escritorio]]
+[[Inspeccionar archivador|Archivador]]
+[[Salir|Salir]]
 
 
 :: Salir [escena-sin-titulo hud] {"position":"1400,400","size":"100,100"}
 {(set:$rutas_salir to (a:))
 (set:$rutas_salir to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
-(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))
+(if:$consulta_hartman_disponible)[(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
 (if:$aseos_disponibles) [(set:$rutas_salir to it + (a:"[[Ir a los Aseos|Aseos]]"))]
 (if:$cafeteria_disponible) [(set:$rutas_salir to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
 (if:$recepcion_disponible) [(set:$rutas_salir to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
