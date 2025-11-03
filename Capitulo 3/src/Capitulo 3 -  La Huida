@@ -220,10 +220,10 @@ Sus labios se curvan lentamente en una sonrisa que ilumina su rostro pálido.
 
 Levanta la vista, y sus ojos centellean de expectación.
 
-(text-colour:purple)[Cheshire: ]—Es… interesante—su sonrisa creciendo como un filo afilado—. Me muero de ganas de ver qué ocurrirá ahora.
+(text-colour:purple)[Cheshire: ]—Es… interesante—su sonrisa crece como un filo afilado—. Me muero de ganas de ver qué ocurrirá ahora.
 
 Una risita breve, traviesa, se escapa de su garganta.
-Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbiera lentamente. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
+Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbe lentamente. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
 El silencio ocupa el lugar que deja tras de sí.
 
 
@@ -243,8 +243,44 @@ El silencio ocupa el lugar que deja tras de sí.
 (for:each _o, ...$rutas_escaleras) [(print:_o) <br>]
 
 
-:: Escritorio {"position":"600,1200","size":"100,100"}
+:: Escritorio [escena-sin-titulo hud] {"position":"600,1200","size":"100,100"}
+Samantha se acerca al escritorio.
+El olor a papel viejo y tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe ubicar de dónde procede.
+Los documentos estan esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados.
+Entre el desorden, destacan tres expedientes.
+El primero habla de una joven de buena presencia, descrita con palabras pulidas:
+<div class="pagina-libro normas-juego">
+porte elegante, conducta envidiable, modelo de perfección ante los demás.
+</div>
+Pero conforme avanza la lectura, las frases se tuercen:
+<div class="pagina-libro normas-juego">
+oculto secreto que genera vergüenza persistente.
 
+doble vida que amenaza con destruir su autoimagen.
+</div>
+Samantha traga saliva.
+Una punzada incómoda le recorre el pecho.
+El segundo expediente esta encabezado por un nombre tachado con bolígrafo.
+Habla de un muchacho deportista, obsesionado con su rendimiento físico.
+<div class="pagina-libro normas-juego">
+Entrenamientos compulsivos, obsesión con la imagen corporal, dependencia creciente de sustancias dopantes. Conducta asociada a cuadros de drogadicción.
+</div>
+Las últimas líneas parecen escritas con mayor prisa:
+<div class="pagina-libro normas-juego">
+pérdida de control, agresividad en aumento, riesgo para sí mismo y para otros.
+</div>
+El tercero es el más desordenado. Dibujos en los márgenes, trazos torpes de tinta negra que parecen reproducir siluetas de cuerpos caídos, paisajes derruidos.
+El informe lo describía como un adolescente introvertido, con severas dificultades para socializar y tendencias a la depresión extrema.
+<div class="pagina-libro normas-juego">
+Manifiesta pensamientos recurrentes de vacío existencial. Expresión de la autodestrucción mediante ilustraciones y escritos sombríos. Riesgo elevado de conducta autolesiva.
+</div>
+Samantha deja escapar un leve suspiro.
+No sabe por qué… pero cada expediente parece resonar con algo en su memoria, como si esos rostros invisibles fueran más cercanos de lo que debería admitir.
+De pronto, un leve ruido en el pasillo la hace levantar la cabeza.
+El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
+
+[[Inspeccionar archivador|Archivador]]
+[[Salir|Salir]]
 
 
 :: HUD [header] {"position":"100,500","size":"100,100"}
@@ -354,7 +390,6 @@ El plan de salir por la puerta principal había fallado… pero tal vez aquel de
 :: Recapitulación [escena-sin-titulo no-hud] {"position":"800,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
 En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
-
 De repente, la chica se detiene. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
 
 (text-colour:purple)[Cheshire ]:—Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
