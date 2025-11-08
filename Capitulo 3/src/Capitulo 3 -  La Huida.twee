@@ -19,17 +19,42 @@ Capitulo 3 -  La Huida
     "header": "red",
     "no-hud": "orange",
     "hud": "orange",
-    "Hall": "green"
+    "Hall": "green",
+    "Escaleras": "blue",
+    "Aseos": "purple",
+    "Expediente": "red"
   },
   "zoom": 1
 }
 
 
-:: Archivador {"position":"800,1300","size":"100,100"}
+:: Archivador [escena-sin-titulo hud] {"position":"700,700","size":"100,100"}
+Samantha se coloca frente al archivador.
+El cajón abierto parecía una boca entreabierta, rebosante de carpetas apiladas con nombres que apenas reconoce.
+Recorre con sus dedos los lomos ásperos, uno tras otro. El roce del cartón y el sonido seco del papel es lo único que rompe el silencio de la sala.
+Entonces se detiene.
+Sus ojos se abren de golpe.
+El aire se vuelve más denso.
+Allí estaba.
+Un nombre escrito con letra inclinada, firme, inconfundible:
+//Samantha.//
+El temblor comienza en sus dedos y se extiende por sus muñecas.
+Toca la carpeta con la yema de los dedos, como si quemara. La retira al instante.
+Vuelve a posar la mano.
+Su respiración se acelera.
+El expediente esta justo ahí. Esperando.
+Apenas un movimiento, y podría abrirlo.
+Pero algo en su interior se resiste.
+Como si una voz susurrara en la oscuridad de su mente: //“No lo leas… no querrás saber…”//
+Samantha traga saliva.
+Mira hacia la puerta, aún entreabierta.
+El doctor Hartmann podía regresar en cualquier momento.
+
+[[Leer expediente|Expediente]]
+[[Salir|Salir]]
 
 
-
-:: Aseos [escena-sin-titulo hud] {"position":"1500,600","size":"100,100"}
+:: Aseos [escena-sin-titulo hud] {"position":"700,500","size":"100,100"}
 {(set:$aseos_disponibles to false)
 (set:$cheshire_escaleras to false)
 (set:$objeto to "Cuchillo")
@@ -41,7 +66,7 @@ Capitulo 3 -  La Huida
 [[Salir|Salir]]
 
 
-:: Aseos - Cuchillo [Hall] {"position":"500,800","size":"100,100"}
+:: Aseos - Cuchillo [Aseos] {"position":"500,400","size":"100,100"}
 La luz de la bombilla parpadeó como un pulso débil cuando Samantha empujó la puerta del baño. Un olor metálico, mezclado con lejía rancia, la abrazó. El espejo sobre el lavabo estaba empañado en los bordes; el fluorescente emitía un zumbido contínuo que clavaba una nota aguda en la cabeza.
 Sin pensar mucho, abrió el grifo y dejó correr un hilo de agua hasta que sonó claro. Cogió un poco en las manos y se arrojó el frío a la cara; el líquido la separó, por un momento, del mareo que la habitaba. Respiró. Contó las respiraciones. Intentó devolver la calma al latido apresurado.
 Entonces recordó la hoja enterrada entre la cintura del pantalón: el cuchillo que Cheshire le había dado. Lo sacó con un gesto mecánico. La sangre reseca en el filo se veía más oscura bajo la luz mortecina. Un nudo descendió por su garganta. Lo sostuvo un instante, sin mirar, sintiendo la textura fría del metal contra la base de los dedos.
@@ -56,7 +81,7 @@ Guardó el cuchillo con cuidado en la mismo lugar donde lo había llevado, entre
 Dejó las servilletas arrugadas en el borde del lavabo, respiró hondo y dio un paso hacia la puerta.
 
 
-:: Aseos - Herida [Hall] {"position":"500,700","size":"100,100"}
+:: Aseos - Herida [Aseos] {"position":"500,300","size":"100,100"}
 Samantha empujó la puerta con el símbolo femenino grabado en la chapa metálica. El chirrido de las bisagras resonó demasiado fuerte en el pasillo vacío.
 El interior la recibió con un aire frío y húmedo. El olor era una mezcla desagradable de desinfectante barato y tuberías oxidadas. Las luces parpadeaban, dejando sombras en los rincones.
 Se acercó al lavamanos. El espejo, rajado en una esquina, le devolvió su propia imagen bajo una luz mortecina. Allí estaba la herida en su rostro: un arañazo profundo, recuerdo del encuentro con aquella mujer en la tercera planta.
@@ -68,7 +93,7 @@ Giró el grifo. El agua salió primero marrón, después clara. La recogió en l
 El eco de las gotas repicando en la loza fue lo único que sonó en toda la estancia.
 
 
-:: Aseos - Sin Cuchillo [Hall] {"position":"500,900","size":"100,100"}
+:: Aseos - Sin Cuchillo [Aseos] {"position":"500,500","size":"100,100"}
 La puerta del baño chirrió al cerrarse. El espacio olía a lejía y a humedad vieja; la bombilla encima del espejo titubeaba con un zumbido que parecía marcar el tiempo en pequeños latidos. Samantha se quedó un instante en el umbral, paralizada por la costumbre de no quedarse demasiado tiempo en un lugar demasiado iluminado.
 Avanzó hacia el lavabo con pasos cortos. Abrió el grifo y dejó correr el agua hasta que llenó sus manos; el frío le golpeó la cara y arrastró, por un segundo, la niebla que había en su cabeza. Cerró los ojos. Sintió cómo la temperatura le despejaba la voluntad de un mareo. Inspiró. Contó hasta tres. Exhaló.
 Cuando se apartó el cabello del rostro con la palma mojada, descubrió la marca en el antebrazo derecho. Era una línea fina, rojiza, apenas inflamada en los bordes, como el dibujo de algo que había ocurrido hace poco. Samantha se quedó inmóvil; el sonido del agua pareció quedarse en pausa. Buscó en la memoria el instante en que se hubiera podido producir, recorrió la última cadena de recuerdos —el pasillo, la carrera, la puerta— y sólo encontró vértices borrosos, destellos sin continuidad.
@@ -80,7 +105,7 @@ Por un momento se quedó mirando su reflejo, intentando que la cara que veía le
 Y salió, con la marca en el brazo clavada en la mente, sin respuestas y con la determinación de no quedarse a comprobarlas allí mismo.
 
 
-:: Aseos - Sin Incidentes [Hall] {"position":"500,1000","size":"100,100"}
+:: Aseos - Sin Incidentes [Aseos] {"position":"500,600","size":"100,100"}
 El silencio del baño la envolvió en cuanto cruzó la puerta. Un silencio extraño, roto solo por el goteo intermitente de un grifo mal cerrado y el zumbido eléctrico de la bombilla que pendía del techo.
 Samantha se apoyó en el lavabo con ambas manos. El mármol frío bajo su piel la ancló en el presente. Respiró hondo, dejando que la tensión de los últimos minutos se escapara poco a poco de sus hombros.
 La conversación con el doctor Hartmann seguía dando vueltas en su cabeza, como un eco insistente. Sus palabras parecían tener sentido, pero al mismo tiempo había algo en ellas que le provocaba rechazo, como si se tratara de una verdad disfrazada.
@@ -90,15 +115,19 @@ Apretó los labios, abrió el grifo y dejó correr el agua. Recogió un poco ent
 El reflejo del espejo, aunque cansado, ya no parecía tan frágil. Con un último vistazo al lavabo, giró sobre sus pasos y salió del baño, decidida a continuar el camino.
 
 
-:: Biblioteca {"position":"1000,1100","size":"100,100"}
+:: Biblioteca {"position":"1900,500","size":"100,100"}
 
 
 
-:: Cafeteria {"position":"1100,300","size":"100,100"}
+:: Cafeteria {"position":"1300,500","size":"100,100"}
 
 
 
-:: Cheshire Escaleras [Hall] {"position":"500,500","size":"100,100"}
+:: Cerrar {"position":"1100,700","size":"100,100"}
+
+
+
+:: Cheshire Escaleras [Escaleras] {"position":"300,700","size":"100,100"}
 Samantha se acercó a las escaleras con paso inseguro. Entre los barrotes de la escalera, una silueta la observaba. Cheshire.
 La chica gótica asomó medio rostro desde su escondite, sus ojos brillando con picardía mientras le hacía señas con la mano.
 
@@ -227,7 +256,7 @@ Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco
 El silencio ocupa el lugar que deja tras de sí.
 
 
-:: Escaleras [hud escena-sin-titulo] {"position":"1400,800","size":"100,100"}
+:: Escaleras [hud escena-sin-titulo] {"position":"1100,500","size":"100,100"}
 {(set:$patio_disponible to true)
 (set:$rutas_escaleras to (a: ))
 (set:$rutas_escaleras to (a:"[[Salir al patio|Patio]]"))
@@ -243,7 +272,7 @@ El silencio ocupa el lugar que deja tras de sí.
 (for:each _o, ...$rutas_escaleras) [(print:_o) <br>]
 
 
-:: Escritorio [escena-sin-titulo hud] {"position":"600,1200","size":"100,100"}
+:: Escritorio [escena-sin-titulo hud] {"position":"900,700","size":"100,100"}
 Samantha se acerca al escritorio.
 El olor a papel viejo y tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe ubicar de dónde procede.
 Los documentos estan esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados.
@@ -281,6 +310,27 @@ El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
 
 [[Inspeccionar archivador|Archivador]]
 [[Salir|Salir]]
+
+
+:: Expediente [escena-sin-titulo] {"position":"700,900","size":"100,100"}
+{(display:"Página " + (str:$pagina_expediente))}
+
+<div class="nav-libro">
+  (if: $pagina_expediente > 1)[
+    (link: "← Anterior")[
+      (set: $pagina_expediente to $pagina_expediente - 1)
+      (goto: "Expediente")
+    ]
+  ]
+  (if: $pagina_expediente < $total_paginas)[
+    (link: "Siguiente →")[
+      (set: $pagina_expediente to $pagina_expediente + 1)
+      (goto: "Expediente")
+    ]
+  ]
+</div>
+[[Cerrar expediente|Cerrar]]
+{(if:$pagina_expediente is $total_paginas)[(set:$expediente_leido to true)]}
 
 
 :: HUD [header] {"position":"100,500","size":"100,100"}
@@ -351,11 +401,11 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus c
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Patio {"position":"800,1100","size":"100,100"}
+:: Patio {"position":"1500,500","size":"100,100"}
 
 
 
-:: Puerta Principal [escena-sin-titulo hud] {"position":"700,500","size":"100,100"}
+:: Puerta Principal [escena-sin-titulo hud] {"position":"900,300","size":"100,100"}
 {(set:$cheshire_escaleras to false)
 (set:$recepcion_disponible to true)
 (set:$rutas_puerta to (a: ))
@@ -387,6 +437,81 @@ El plan de salir por la puerta principal había fallado… pero tal vez aquel de
 (for:each _o, ...$rutas_puerta) [(print:_o) <br>]
 
 
+:: Página 1 [Expediente] {"position":"500,800","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 1</h3></div>
+La primera vez que vi a Samantha apenas tenía ocho años. Sus padres habían sido derivados a mi por su pediatra, preocupados por lo que describían como una //“incapacidad para mostrar emociones”// y su creciente aislamiento. Manifestaban miedo de no poder comprenderla ni saber cómo ayudar a su propia hija.
+La encontré sentada en el diván de la sala de consultas, observando por la ventana con una quietud poco común para su edad. Al oír la puerta abrirse, giró el rostro hacia mí, aunque su expresión permaneció inmutable.
+Me presenté de la forma más cálida posible:
+
+—Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
+
+No respondió. Me observaba en silencio, sin el menor rastro de incomodidad o de timidez. Ni confusión, ni miedo. Resultaba imposible determinar qué estaba pensando por su cabeza.
+Formulé varias preguntas sencillas sobre sus gustos o actividades cotidianas, sin obtener reacción. Estuve a punto de dar por terminada la sesión cuando, de improviso, abrió la boca.
+
+—Me gustan los puzzles —dijo.
+
+Su voz no mostraba emoción alguna. No había entusiasmo, ni timidez, ni simple cortesía. Solo un dato objetivo, entregado con la neutralidad de una respuesta mecánica.
+Añadió, tras un breve silencio:
+
+—Mamá siempre me regala puzzles.
+
+En ese momento supe que la niña expresaba lo que podía, no lo que sentía. Su lenguaje emocional estaba ahí, pero fragmentado… como las piezas de un puzzle que aún debía armar.
+</div>
+
+
+:: Página 2 [Expediente] {"position":"500,900","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 2</h3></div>
+En una de las sesiones decidí introducir varios puzzles en la consulta. Le expliqué a Samantha que no teníamos por qué hablar de nada en particular, que podía relajarse simplemente resolviéndolos si así lo prefería.
+La niña me miró unos instantes en silencio, se levantó del diván y se acercó a la mesa. Examinó las cajas con calma hasta escoger una. Luego volcó las piezas con cuidado, como si cada fragmento fuera algo delicado que no debía romperse, y comenzó a ensamblarlas una a una, sin inmutarse por mi presencia.
+Aproveché aquel momento para salir de la sala y conversar brevemente con sus padres. Les pregunté si habían observado algún comportamiento inusual en ella. Algo nerviosos, me confesaron que no: siempre había sido una niña //“buena”//, obediente, sin problemas. Hasta que una profesora del colegio pidió una tutoría. Les comentó que, en celebraciones o dinámicas grupales, Samantha parecía completamente ajena a la emoción compartida. No participaba en risas, juegos o festejos, simplemente observaba. Desde entonces habían comenzado a fijarse más… y descubrieron que era cierto: su hija nunca parecía transmitir emoción alguna.
+Al regresar a la consulta, encontré a Samantha a punto de terminar el puzzle. Me senté en el suelo junto a ella.
+
+—Ya casi lo has terminado. Es impresionante, Sam —le dije—. Dime, ¿qué sientes cuando acabas un puzzle? ¿Te hace feliz, quizá?
+
+Ella giró el rostro hacia mí. Su expresión permaneció imperturbable. Parecía buscar una respuesta, pero sin mostrar gesto alguno que diera pista de lo que ocurría en su interior.
+Intenté afinar la pregunta:
+
+—¿Y qué haces cuando lo terminas? ¿Aplaudes? ¿Saltas? ¿Se lo enseñas a tus padres?
+
+En ese momento colocó la última pieza. Observó la imagen completa unos segundos, asegurándose de que todo encajaba. Luego se centro en el resto de cajas de puzzle, las observo un momento y eligió otra.
+
+—Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
+
+Ese fue, para mí, un indicio claro: Samantha comprendía la acción, la meta, el resultado… pero no parecía conectar con la experiencia emocional que se le atribuye a completar un logro.
+</div>
+
+
+:: Página 3 [Expediente] {"position":"500,1000","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 3</h3></div>
+El teléfono retumbó en la madrugada. Con los ojos aún cerrados, respondí medio dormido. Al otro lado, la voz de la madre de Samantha estaba completamente alterada. Apenas podía articular palabra; cada frase era un tropiezo desesperado. Su angustia era tan evidente que decidí citarlos para la mañana siguiente, a primera hora.
+Cuando llegué al hospital, ya estaban allí. Mi secretaria, Marta, les atendía en la recepción. No había rastro de la niña. Marta me indicó que la había hecho pasar directamente a la sala de consultas. Le agradecí el gesto: necesitaba hablar primero con los padres.
+Lo que me relataron aún hoy me resulta difícil de procesar.
+
+Todo habia comenzado en el viaje de vuelta a casa, la tarde anterior. Samantha iba en el asiento trasero jugando con un pequeño cubo de puzzles que yo mismo le había prestado. De repente, les preguntó con voz serena si había hecho //“algo malo”//. Sus padres, desconcertados, le respondieron que no, que por qué decía eso. Y la niña contestó algo que los dejó helados: aseguró haber visto a su madre triste //“por todo lo que ocurría”//.
+
+Aquello me hizo reflexionar: Samantha no era ajena a las emociones. Era capaz de percibirlas en los demás. Lo que no podía —o no quería— era manifestarlas en sí misma.
+Pero lo que me contaron a continuación resultó aún más inquietante.
+
+Esa misma noche, mientras la madre preparaba la cena, se cortó con un cuchillo al pelar unas zanahorias. Fue al baño a desinfectarse con rapidez y, al regresar a la cocina, encontró a Samantha con el cuchillo en las manos. La niña lo hundía en su propio brazo.
+La herida era superficial, apenas un hilo rojo en la piel. La madre corrió a arrebatarle el cuchillo, temblando de miedo. Y entonces ocurrió lo más perturbador: Samantha no lloraba, no se quejaba. Sonreía.
+Le dijo con una calma desconcertante:
+
+—Estoy bien, mamá. Ahora soy como los demás.
+
+Escuchar ese relato me heló la sangre.
+Al entrar después a la sala de consultas, la encontré como siempre: sentada en el diván, mirando por la ventana. Al escuchar la puerta, se giró hacia mí. Durante un instante creí que vería el rostro inexpresivo de siempre. Pero no.
+En su cara había una amplia sonrisa.
+
+—Hola, doctor —me saludó antes de que pudiera decir palabra.
+
+No sé cómo describirlo.
+Algo dentro de Samantha había cambiado. Y lo cierto es que no sé si para bien.
+</div>
+
+
 :: Recapitulación [escena-sin-titulo no-hud] {"position":"800,100","size":"100,100"}
 La oscuridad es densa, casi tangible.  
 En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
@@ -402,11 +527,11 @@ Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se a
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
-:: Recepcion {"position":"1200,1100","size":"100,100"}
+:: Recepcion {"position":"1700,500","size":"100,100"}
 
 
 
-:: Sala de Consulta [escena-sin-titulo hud] {"position":"700,900","size":"100,100"}
+:: Sala de Consulta [escena-sin-titulo hud] {"position":"900,500","size":"100,100"}
 Samantha empujó la puerta con cautela. El chirrido de la bisagra le sonó más fuerte de lo que esperaba, como si todo el hospital la escuchara entrar.
 El interior de la sala de consultas estaba exactamente igual que minutos antes:
 El sillón donde el doctor Hartmann se había sentado, aún con la hendidura marcada en el respaldo.
@@ -423,7 +548,7 @@ Tragó saliva.
 [[Salir|Salir]]
 
 
-:: Salir [escena-sin-titulo hud] {"position":"1400,400","size":"100,100"}
+:: Salir [escena-sin-titulo hud] {"position":"1100,300","size":"100,100"}
 {(set:$rutas_salir to (a:))
 (set:$rutas_salir to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
 (if:$consulta_hartman_disponible)[(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
@@ -452,7 +577,7 @@ Samantha giró la cabeza. La puerta de la consulta había quedado entornada, ape
 (for:each _o, ...$rutas_salir) [(print:_o) <br>]
 
 
-:: Susto Escaleras [Hall] {"position":"500,300","size":"100,100"}
+:: Susto Escaleras [Escaleras] {"position":"300,500","size":"100,100"}
 Samantha se acercó lentamente a las escaleras. Su pie se posó sobre el primer peldaño, pero una punzada recorrió su espalda. El recuerdo del tercer piso, de aquella mujer de movimientos antinaturales, aún la perseguía.
 Le temblaron las piernas.
 Alzó la vista hacia la oscuridad que cubría los pisos superiores. Allí, en la penumbra, algo pareció moverse. Una silueta.
@@ -497,7 +622,7 @@ Samantha suspiró, aún aturdida. Se incorporó con esfuerzo, restregando la par
 Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa tanto como una salida.
 
 
-:: Susto Escaleras Version 2 [Hall] {"position":"500,400","size":"100,100"}
+:: Susto Escaleras Version 2 [Escaleras] {"position":"300,600","size":"100,100"}
 Samantha se acercó lentamente a las escaleras. Su pie se posó sobre el primer peldaño, pero una punzada recorrió su espalda. No sabía explicarlo, pero se notaba observada por alguién en la oscuridad.
 Le temblaron las piernas.
 Alzó la vista hacia esa inquieta oscuridad que cubría los pisos superiores. Allí, en la penumbra, algo pareció moverse. Una silueta.
@@ -562,7 +687,11 @@ Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa 
 (set:$biblioteca_primera_visita to true)
 (set:$recepcion_disponible to false)
 (set:$consulta_hartman_disponible to false)
-(set:$patio_disponible to false)}
+(set:$patio_disponible to false)
+
+(set:$pagina_expediente to 1)
+(set:$total_paginas to 3)
+(set:$expediente_leido to false)}
 
 
 :: StoryStylesheet [stylesheet]
