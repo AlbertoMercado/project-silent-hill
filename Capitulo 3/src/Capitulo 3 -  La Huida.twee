@@ -22,7 +22,8 @@ Capitulo 3 -  La Huida
     "Hall": "green",
     "Escaleras": "blue",
     "Aseos": "purple",
-    "Expediente": "red"
+    "Expediente": "red",
+    "Cerrar-Expediente": "orange"
   },
   "zoom": 1
 }
@@ -123,8 +124,14 @@ El reflejo del espejo, aunque cansado, ya no parecía tan frágil. Con un últim
 
 
 
-:: Cerrar {"position":"1100,700","size":"100,100"}
+:: Cerrar [escena-sin-titulo hud] {"position":"900,900","size":"100,100"}
+{(set:$rutas_consultas to (a:))
+(if:$pagina_expediente is $total_paginas)[(set:$pagina_expediente to 1)]
+(if:$expediente_leido)[(set:$rutas_consultas to it + (a:"[[Esquivar a Marta|Marta]]")) (set:$objeto to "Cuchillo") (if:$objeto is in $inventario) [(set:$rutas_consultas to it + (a:"[[Defenderse con el cuchillo|Cuchillo]]"))]
+(display:"Expediente Completo")]
+(else:)[(set:$rutas_consultas to (a:"[[Salir|Salir]]")) (set:$rutas_consultas to it + (a:"[[Leer expediente|Expediente]]"))(display:"Expediente Incompleto")]}
 
+(for:each _o, ...$rutas_consultas) [(print:_o) <br>]
 
 
 :: Cheshire Escaleras [Escaleras] {"position":"300,700","size":"100,100"}
@@ -157,6 +164,12 @@ Entre las sombras, detrás de la escalera, percibe una figura menuda que la obse
 Un destello de azul, una sonrisa ladeada, unas medias de rayas moradas y negras.
 Cheshire.
 La chica gótica la saluda con la mano, divertida, como si el caos del vestíbulo anterior nunca hubiera ocurrido. Luego, llevándose un dedo a los labios en gesto de complicidad, le hace señas para que se acerque.
+
+
+:: Cicatriz [Cerrar-Expediente] {"position":"100,900","size":"100,100"}
+La piel esta marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
+Entonces ve una marca más fresca.
+En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún esta sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.
 
 
 :: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1000,100","size":"100,100"}
@@ -214,6 +227,10 @@ true, [(display:"Código Erróneo")
 (set:$inventario to it + (a:"Cuchillo"))],
 (uppercase:$codigo_capitulo_anterior) is "HOPE", [(set:$aceptar_cuchillo to true) (set:$cuchillo_utilizado to true)],
 true, "")}
+
+
+:: Cuchillo {"position":"1300,900","size":"100,100"}
+
 
 
 :: Código Desconocido [comprobaciones] {"position":"300,200","size":"100,100"}
@@ -333,6 +350,44 @@ El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
 {(if:$pagina_expediente is $total_paginas)[(set:$expediente_leido to true)]}
 
 
+:: Expediente Completo [Cerrar-Expediente] {"position":"100,800","size":"100,100"}
+Las hojas caen de sus manos y se esparcen como un abanico roto por el suelo. El eco del papel contra las baldosas le parece atronador.
+Samantha respira de manera entrecortado, cada inhalación más rápida que la anterior. La habitación gira a su alrededor como si las palabras que había leído se hubieran tatuado en las paredes.
+¿De verdad había pasado todo aquello?
+¿Esos recuerdos eran suyos?
+¿Por qué no lograba situarlos en su propia vida?
+Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente. 
+{(if:$cuchillo_utilizado)[(display:"Cicatriz")]
+(else:)[(display:"Sin Cicatriz")]}
+Un golpe seco la arranca de golpe de su trance.
+La puerta se abre.
+Samantha levanta la cabeza.
+Allí esta Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
+
+(text-colour:red)[Marta ]: —¡Tú! —su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
+
+Avanza un paso, su silueta proyecta una sombra sobre el suelo.
+
+(text-colour:red)[Marta ]: —Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
+
+Da otro paso, más rápido esta vez.
+
+(text-colour:red)[Marta ]: —Ven conmigo. Ahora mismo.
+
+El corazón de Samantha estalla en su pecho. La enfermera avanza con decisión, cada taconeo más cercano, más violento.
+
+
+:: Expediente Incompleto [Cerrar-Expediente] {"position":"100,700","size":"100,100"}
+La respiración de Samantha se vuelve agitada, como si hubiera corrido. Sus dedos tiemblan todavía sobre la carpeta cuando, de pronto, la cierra de golpe y la devuelve al cajón abierto del archivador.
+No entiende nada de lo que acaba de leer. Cada palabra del expediente le resulta ajena, como si hablara de otra persona que no era ella.
+Intenta forzar un recuerdo, cualquier cosa que le confirme que aquellas páginas hablan de ella.
+Una punzada la atraviesa la sien, tan aguda que tiene que llevarse la mano a la cabeza. El dolor le nubla la vista, como si su mente misma rechazara el contacto con la verdad escrita.
+Un ruido en el pasillo la saca de su ensimismamiento. Pasos. Voces lejanas.
+El pánico la devuelve al presente.
+Cierra con torpeza el cajón, respira hondo y mira hacia la puerta entreabierta de la consulta. En cualquier momento alguien podía entrar.
+Tenía que moverse. Rápido.
+
+
 :: HUD [header] {"position":"100,500","size":"100,100"}
 {(if:$mostrar_hud) [
 <div id="hud">
@@ -385,6 +440,10 @@ Se inclina hacia adelante, preparada para levantarse y ponerse en marcha.
 {(if:$cheshire_ayuda)[(display:"Cheshire Hall") (set:$rutas_hall to it + (a:"[[Acercarse a Cheshire|Escaleras]]"))(set:$cheshire_escaleras to true)]
 (else:) [(set:$rutas_hall to it + (a:"[[Subir las escaleras|Escaleras]]"))]}
 (for:each _o, ...$rutas_hall) [(print:_o) <br>]
+
+
+:: Marta {"position":"1100,900","size":"100,100"}
+
 
 
 :: Nuevo código [escena-sin-titulo no-hud] {"position":"1200,100","size":"100,100"}
@@ -575,6 +634,17 @@ Samantha giró la cabeza. La puerta de la consulta había quedado entornada, ape
 (set:$consulta_hartman_disponible to true)}]
 
 (for:each _o, ...$rutas_salir) [(print:_o) <br>]
+
+
+:: Sin Cicatriz [Cerrar-Expediente] {"position":"100,1000","size":"100,100"}
+Pero su piel está limpia.
+Los antebrazos, pálidos bajo la luz fría de la sala, no muestran ninguna marca. Ni cortes antiguos, ni cicatrices, ni señales frescas. Solo la textura natural de la piel, suave y sin historias que contar.
+Se queda observándolos largo rato, como si la ausencia de heridas fuera en sí misma una anomalía.
+El expediente hablaba de cortes, de autolesiones… pero allí no había nada.
+Solo vacío.
+La contradicción le hiela el pecho.
+¿Estaba el doctor mintiendo?
+¿O eran sus propios recuerdos los que estaban fallando?
 
 
 :: Susto Escaleras [Escaleras] {"position":"300,500","size":"100,100"}
