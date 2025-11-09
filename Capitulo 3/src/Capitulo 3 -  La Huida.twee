@@ -23,7 +23,8 @@ Capitulo 3 -  La Huida
     "Escaleras": "blue",
     "Aseos": "purple",
     "Expediente": "red",
-    "Cerrar-Expediente": "orange"
+    "Cerrar-Expediente": "orange",
+    "Marta": "yellow"
   },
   "zoom": 1
 }
@@ -88,7 +89,7 @@ El interior la recibió con un aire frío y húmedo. El olor era una mezcla desa
 Se acercó al lavamanos. El espejo, rajado en una esquina, le devolvió su propia imagen bajo una luz mortecina. Allí estaba la herida en su rostro: un arañazo profundo, recuerdo del encuentro con aquella mujer en la tercera planta.
 Samantha levantó la mano y rozó la cicatriz con la yema de los dedos.
 
-(text-colour:yellow)[Samantha ]: —¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
+(text-colour:yellow)[Samantha]: —¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
 
 Giró el grifo. El agua salió primero marrón, después clara. La recogió en las manos temblorosas y se lavó la cara, dejando que el líquido frío le devolviera un poco de calma.
 El eco de las gotas repicando en la loza fue lo único que sonó en toda la estancia.
@@ -116,6 +117,24 @@ Apretó los labios, abrió el grifo y dejó correr el agua. Recogió un poco ent
 El reflejo del espejo, aunque cansado, ya no parecía tan frágil. Con un último vistazo al lavabo, giró sobre sus pasos y salió del baño, decidida a continuar el camino.
 
 
+:: Atrapada [Marta] {"position":"300,1000","size":"100,100"}
+El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta una mano dura se cierra sobre su brazo.
+
+(text-colour:red)[Marta]: —¿Dónde crees que vas? —la voz áspera de Marta resuena detrás de ella.
+
+Samantha intenta zafarse, pero el apretón es como una garra.
+
+(text-colour:red)[Marta]: —Vas a dejar de dar problemas de una vez…
+
+Sin darle oportunidad de responder, Marta la arrastra con brusquedad. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
+Llegaron a una habitación. La misma en la que había despertado. Su //“celda disfrazada”//.
+Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hizo trastabillar, y cierra tras ella con un portazo.
+Samantha se lleva la mano a la muñeca. El lugar donde la había sujetado ardía, enrojecido, palpitante por la presión. Afuera, el sonido metálico de una llave girando retumba como una sentencia.
+Clac.
+Silencio.
+Está atrapada de nuevo.
+
+
 :: Biblioteca {"position":"1900,500","size":"100,100"}
 
 
@@ -125,13 +144,11 @@ El reflejo del espejo, aunque cansado, ya no parecía tan frágil. Con un últim
 
 
 :: Cerrar [escena-sin-titulo hud] {"position":"900,900","size":"100,100"}
-{(set:$rutas_consultas to (a:))
-(if:$pagina_expediente is $total_paginas)[(set:$pagina_expediente to 1)]
-(if:$expediente_leido)[(set:$rutas_consultas to it + (a:"[[Esquivar a Marta|Marta]]")) (set:$objeto to "Cuchillo") (if:$objeto is in $inventario) [(set:$rutas_consultas to it + (a:"[[Defenderse con el cuchillo|Cuchillo]]"))]
-(display:"Expediente Completo")]
-(else:)[(set:$rutas_consultas to (a:"[[Salir|Salir]]")) (set:$rutas_consultas to it + (a:"[[Leer expediente|Expediente]]"))(display:"Expediente Incompleto")]}
+{(if:$pagina_expediente is $total_paginas)[(set:$pagina_expediente to 1)]
+(if:$expediente_leido)[(display:"Expediente Completo") (set:$consulta_hartman_disponible to false) <br> (link:"Esquivar a Marta")[(set:$esquivar_marta to true)(goto:"Marta")]  <br> (set:$objeto to "Cuchillo") (if:$objeto is in $inventario) [(link:"Defenderse con cuchillo")[(set:$cuchillo_vs_marta to true)(goto:"Marta")]]]
+(else:)[(display:"Expediente Incompleto") <br> (link:"Leer expediente")[(goto:"Expediente")] <br> (link:"Salir")[(goto:"Salir")]]}
 
-(for:each _o, ...$rutas_consultas) [(print:_o) <br>]
+
 
 
 :: Cheshire Escaleras [Escaleras] {"position":"300,700","size":"100,100"}
@@ -229,10 +246,6 @@ true, [(display:"Código Erróneo")
 true, "")}
 
 
-:: Cuchillo {"position":"1300,900","size":"100,100"}
-
-
-
 :: Código Desconocido [comprobaciones] {"position":"300,200","size":"100,100"}
 Cheshire sostiene el papel frente a su rostro. Sus ojos recorren las líneas una y otra vez, en silencio. Por primera vez, no sonríe. Sus labios se tensan y una ceja se arquea con evidente desconcierto.
 
@@ -271,6 +284,32 @@ Levanta la vista, y sus ojos centellean de expectación.
 Una risita breve, traviesa, se escapa de su garganta.
 Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbe lentamente. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
 El silencio ocupa el lugar que deja tras de sí.
+
+
+:: Defensa [Marta] {"position":"300,1100","size":"100,100"}
+Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de fastidio.
+Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
+Saca el cuchillo.
+El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+
+(text-colour:red)[Marta]: —¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+
+Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+
+(text-colour:red)[Marta]: —No sabes lo que estás haciendo… —muruma, avanzando un paso más.
+
+De pronto, la enfermera se abalanza sobre ella.
+El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el brazo.
+El grito de la enfermera resuena por la habitación.
+Samantha, con los ojos muy abiertos, no espera a ver más. Sale corriendo, el eco de sus pasos se mezcla con la respiración agitada y el sonido distante de la maldición de Marta.
+Cuando llega al hall principal, se detiene, apoyándose contra la pared. Se lleva la mano al brazo derecho, y entonces siente un dolor punzante que no había estado ahí antes.
+Mira.
+Una línea roja, idéntica a la herida que le había hecho a Marta, se abre en su propia piel.
+Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+
+(text-colour:yellow)[Samantha]: —¿Qué… qué me está pasando…?
+
+El filo sigue manchado. Y ahora, también, lo está ella.
 
 
 :: Escaleras [hud escena-sin-titulo] {"position":"1100,500","size":"100,100"}
@@ -329,7 +368,7 @@ El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
 [[Salir|Salir]]
 
 
-:: Expediente [escena-sin-titulo] {"position":"700,900","size":"100,100"}
+:: Expediente [escena-sin-titulo no-hud] {"position":"700,900","size":"100,100"}
 {(display:"Página " + (str:$pagina_expediente))}
 
 <div class="nav-libro">
@@ -399,6 +438,28 @@ Tenía que moverse. Rápido.
 ]}
 
 
+:: Habitacion 207 {"position":"1300,900","size":"100,100"}
+
+
+
+:: Huida [Marta] {"position":"300,900","size":"100,100"}
+Marta avanza con paso decidido, sus son ojos fríos como bisturís.
+
+(text-colour:red)[Marta]: —¡Tú! —exclama—. Siempre metiéndote donde no debes…
+
+Samantha retrocede un par de pasos, pero antes de poder reaccionar, la mujer se abalanza sobre ella. Su mano busca de nuevo su muñeca, esa garra implacable que tantas veces la ha reducido a la impotencia.
+Pero esta vez, Samantha no lo permite.
+Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
+El sonido de los tacones de Marta se escucha por la habitación, persiguiéndola como un depredador.
+
+(text-colour:red)[Marta]: —¡Ven aquí ahora mismo!
+
+Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
+Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar.
+Samantha se apoya contra la pared, jadeante. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.
+Se había librado de momento.
+
+
 :: Inicio [escena-principal hud] {"position":"700,300","size":"100,100"}
 {(set:$rutas_hall to (a:"
 [[Puerta Principal|Puerta Principal]]","[[Ir a los Aseos|Aseos]]","[[Ir a la Cafeteria|Cafeteria]]","[[Ir a la Biblioteca|Biblioteca]]"))}
@@ -442,8 +503,20 @@ Se inclina hacia adelante, preparada para levantarse y ponerse en marcha.
 (for:each _o, ...$rutas_hall) [(print:_o) <br>]
 
 
-:: Marta {"position":"1100,900","size":"100,100"}
+:: Marta [escena-sin-titulo hud] {"position":"1100,900","size":"100,100"}
+{(set:$rutas_marta to (a: ))
+(set:$cordura to $cordura - 1)
+(set:$rutas_marta to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(if:$consulta_hartman_disponible)[(set:$rutas_marta to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$aseos_disponibles) [(set:$rutas_marta to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_marta to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$recepcion_disponible) [(set:$rutas_marta to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
+(else:)[(set:$rutas_marta to it + (a:"[[Puerta Principal|Puerta Principal]]"))]
+(if:$patio_disponible) [(set:$rutas_marta to it + (a:"[[Salir al patio|Patio]]"))]
+(else:)[(set:$rutas_marta to it + (a:"[[Subir Escaleras|Escaleras]]"))]
+(if:$esquivar_marta)[(if:$atrapada)[(display:"Huida")](else:)[(display:"Atrapada")(set:$rutas_marta to (a:"[[Habitacion 207|Habitacion 207]]" ))]](else-if:$cuchillo_vs_marta)[(if:$marta_herida)[(display:"Perder cuchillo")(set:$inventario to (find: _item where _item is not "Cuchillo", ...$inventario))](else:)[(display:"Defensa")]]}
 
+(for:each _o, ...$rutas_marta) [(print:_o) <br>]
 
 
 :: Nuevo código [escena-sin-titulo no-hud] {"position":"1200,100","size":"100,100"}
@@ -462,6 +535,45 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus c
 
 :: Patio {"position":"1500,500","size":"100,100"}
 
+
+
+:: Perder cuchillo [Marta] {"position":"300,1200","size":"100,100"}
+La respiración de Samantha se acelera.
+El silencio de la habitación se rompe cuando saca el cuchillo y lo sostiene con ambas manos, temblorosa pero decidida.
+La hoja refleja el parpadeo intermitente de la luz del techo.
+Marta se detiene en seco.
+Su mirada pasa del rostro de Samantha al cuchillo, y un gesto de molestia, casi de cansancio, cruza su rostro.
+Con la mano derecha se toca el antebrazo izquierdo, cubierto por vendas frescas, justo donde Samantha la hirió antes.
+
+(text-colour:red)[Marta]: - Otra vez con eso...
+
+Samantha retrocede un paso, sin bajar el arma.
+
+(text-colour:yellow)[Samantha]: - No dejaré que me cojas...
+
+Durante un segundo, ambas se observan, inmóviles.
+Entonces Marta se lanza hacia adelante.
+Samantha reacciona por instinto, girando el cuerpo y tratando de cortar en horizontal, pero la enfermera le agarra la muñeca antes de que logre completar el movimiento.
+El impacto es seco.
+Marta le retuerce el brazo con fuerza.
+Samantha suelta un pequeño quejido de dolor.
+
+(text-colour:yellow)[Samantha]: - Me haces daño...
+
+Marta la mira con una calma inquietante, como si disfrutara del control.
+
+(text-colour:red)[Marta]: - ¿No te han enseñado que no se juega con cuchillos?
+
+El dolor recorre el brazo de Samantha como una corriente eléctrica.
+Trata de liberarse, pero el agarre de Marta es firme, implacable.
+Su respiración se vuelve entrecortada; el cuchillo tiembla entre sus dedos.
+Finalmente, no puede resistir más: lo deja caer.
+El sonido metálico del arma al chocar con el suelo resuena por toda la habitación.
+En ese instante, Marta relaja un poco la presión, lo justo para que Samantha logre zafarse.
+Sin pensarlo, retrocede y sale corriendo.
+El eco de sus pasos se mezcla con el jadeo desesperado que le quema los pulmones.
+No mira atrás.
+Corre por el pasillo hasta alcanzar el hall principal, donde el eco de la persecución se disuelve entre el murmullo lejano del hospital.
 
 
 :: Puerta Principal [escena-sin-titulo hud] {"position":"900,300","size":"100,100"}
@@ -761,7 +873,12 @@ Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa 
 
 (set:$pagina_expediente to 1)
 (set:$total_paginas to 3)
-(set:$expediente_leido to false)}
+(set:$expediente_leido to false)
+
+(set:$esquivar_marta to false)
+(set:$cuchillo_vs_marta to false)
+(set:$atrapada to false)
+(set:$marta_herida to false)}
 
 
 :: StoryStylesheet [stylesheet]
