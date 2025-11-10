@@ -135,11 +135,19 @@ Silencio.
 Está atrapada de nuevo.
 
 
+:: Baño {"position":"1500,1100","size":"100,100"}
+
+
+
 :: Biblioteca {"position":"1900,500","size":"100,100"}
 
 
 
 :: Cafeteria {"position":"1300,500","size":"100,100"}
+
+
+
+:: Cama {"position":"1300,1100","size":"100,100"}
 
 
 
@@ -368,6 +376,10 @@ El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
 [[Salir|Salir]]
 
 
+:: Escritorio 207 {"position":"1100,1100","size":"100,100"}
+
+
+
 :: Expediente [escena-sin-titulo no-hud] {"position":"700,900","size":"100,100"}
 {(display:"Página " + (str:$pagina_expediente))}
 
@@ -438,8 +450,26 @@ Tenía que moverse. Rápido.
 ]}
 
 
-:: Habitacion 207 {"position":"1300,900","size":"100,100"}
+:: Habitacion 207 [escena-sin-titulo hud] {"position":"1300,900","size":"100,100"}
+El sonido del cerrojo resuena como una sentencia.
+Samantha permanece quieta unos segundos, escuchando los pasos de Marta alejarse por el pasillo. Solo entonces se atreve a girarse hacia el interior de la habitación.
+Todo está exactamente igual que la primera vez.
+La mesa vieja, con una esquina astillada, seguía junto a la ventana opaca por la que apenas entraba la luz. El cajón torcido aún parece pedir ayuda para cerrarse, y sobre la madera, el polvo ha vuelto a dibujar las mismas líneas que sus dedos borraron horas atrás.
+El somier oxidado sigue chirriando al menor movimiento del aire, como si respirara con ella. La puerta del baño, entreabierta, deja ver el reflejo velado del espejo interior, un rectángulo gris donde el rostro de Samantha parecía negarse a existir.
+El tiempo no había pasado, o tal vez lo había hecho solo para ella.
+Una parte de su mente quiere creer que todo lo anterior —la consulta, la huida, la persecución— ha sido un sueño. Pero el dolor en el brazo, la garganta seca y el temblor en las manos le recuerda que es real.
+O tan real como podía ser en aquel lugar.
+Samantha se acerca a la ventana.
+El cristal, cubierto de una fina película blanquecina, devuelve su sombra desdibujada. Se apoya con la frente en el vidrio frío y siente cómo el aire estancado le oprime el pecho.
+Todo huele igual que antes: a desinfectante barato, a ropa húmeda, a resignación.
+Volver a esta habitación es como volver a un pensamiento del que había intentado escapar.
+El silencio es tan espeso que parecía observarla.
+Durante un instante cree oír algo —un leve maullido, un eco familiar—, pero se desvanece antes de que pueda distinguirlo.
+Samantha respira hondo.
 
+[[Tumbarse en la cama|Cama]]
+[[Inspeccionar escritorio|Escritorio 207]]
+[[Ir al baño|Baño]]
 
 
 :: Huida [Marta] {"position":"300,900","size":"100,100"}
