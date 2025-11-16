@@ -135,8 +135,30 @@ Silencio.
 Está atrapada de nuevo.
 
 
-:: Baño {"position":"1500,1100","size":"100,100"}
+:: Baño [escena-sin-titulo hud] {"position":"1500,1100","size":"100,100"}
+{(if:$cordura < $cordura_maxima)[(set:$cordura to $cordura + 1)]}
+Samantha se acerca al pequeño baño y empuja la puerta con la palma.
+El chirrido de las bisagras resuena en el silencio, y una ráfaga de aire húmedo la envuelve.
+El espacio es tan estrecho que casi puede tocar las paredes con ambos brazos.
+El lavabo, manchado por el óxido y el tiempo, la espera bajo el parpadeo errático de una bombilla amarillenta.
+Samantha se apoya sobre el borde frío del lavabo y baja la cabeza unos segundos.
+El agua atrapada en la tubería emite un gorgoteo sordo, como si algo respirara ahí dentro.
+Cuando levanta la vista, su reflejo en el espejo la observa con un gesto agotado, los ojos sin brillo, el rostro resignado a quedarse allí para siempre.
+Aprieta el puño y golpea el lavabo con un leve impacto que hace vibrar el espejo.
+El sonido se apaga rápido, absorbido por las paredes.
+Entonces abre el grifo: el agua sale tibia, sucia al principio, y se echa un poco en la cara.
+El contacto la despierta.
+Se incorpora, respira hondo y vuelve a mirarse en el reflejo. Esta vez, hay algo distinto en su mirada: determinación.
+De repente, un ruido a su espalda la hace tensarse.
+Un leve crujido, como si algo rozara el suelo en la habitación.
+Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
+Nada. Solo oscuridad y la cama vacía al fondo.
+Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
 
+(text-colour:purple)[Cheshire]: - ¿Estás ahí?
+
+[[Ignorar a Cheshire|Ignorar]]
+[[Acercarse a la puerta|Puerta 207]]
 
 
 :: Biblioteca {"position":"1900,500","size":"100,100"}
@@ -147,8 +169,21 @@ Está atrapada de nuevo.
 
 
 
-:: Cama {"position":"1300,1100","size":"100,100"}
+:: Cama [escena-sin-titulo hud] {"position":"1300,1100","size":"100,100"}
+Samantha se acerca a la cama como si las piernas le pesaran. Cada paso arrastra la resignación de saber que está encerrada, sin salida posible.
+El colchón hundido la recibe con un crujido leve cuando se sienta en el borde. Por un instante, solo escucha su respiración y el golpeteo suave del corazón en las sienes.
+Al cabo de unos segundos, se deja caer hacia atrás, quedando boca arriba, mirando el techo gris.
+Coloca una mano sobre la frente y cierra los ojos. El aire estancado de la habitación parece aplastarla, y el silencio le recuerda el peso de todo lo que ha intentado negar.
+Las sombras del techo se deforman con la luz mortecina del fluorescente, dibujando formas que parecen moverse lentamente, casi con vida propia.
+Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, escuchando el leve zumbido eléctrico que llena el vacío.
+Entonces, un pequeño ruido en la puerta la sobresalta.
+El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
+Una voz familiar, suave y burlona, atraviesa el silencio:
 
+(text-colour:purple)[Cheshire]: - ¿Estás ahí?
+
+[[Ignorar a Cheshire|Ignorar]]
+[[Acercarse a la puerta|Puerta 207]]
 
 
 :: Cerrar [escena-sin-titulo hud] {"position":"900,900","size":"100,100"}
@@ -376,8 +411,27 @@ El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
 [[Salir|Salir]]
 
 
-:: Escritorio 207 {"position":"1100,1100","size":"100,100"}
+:: Escritorio 207 [escena-sin-titulo hud] {"position":"1100,1100","size":"100,100"}
+Samantha se acerca al escritorio con pasos lentos, arrastrando el cansancio.
+Agarra la silla y la aparta con un leve chirrido de patas contra el suelo. El sonido rompe el silencio denso de la habitación.
+Crea el hueco justo para sentarse y lo hace despacio, como si cada movimiento pesara más que el anterior.
+Apoya los codos sobre la mesa y se lleva las manos a la cabeza.
+El polvo que cubre la superficie se adhiere a su piel, y bajo la yema de los dedos siente la rugosidad de la madera, las pequeñas grietas que recorren el mueble como venas secas.
 
+(text-colour:yellow)[Samantha]: - Debe haber alguna forma... —murmura, frotándose las sienes con los dedos.
+
+Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes.
+El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
+De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
+Samantha levanta la vista y mira por encima del hombro.
+Nada. La puerta sigue igual, inmóvil, muda.
+Entonces lo escucha:
+Una voz suave, familiar, cargada de ironía y ternura a la vez.
+
+(text-colour:purple)[Cheshire]: - ¿Estás ahí?
+
+[[Ignorar a Cheshire|Ignorar]]
+[[Acercarse a la puerta|Puerta 207]]
 
 
 :: Expediente [escena-sin-titulo no-hud] {"position":"700,900","size":"100,100"}
@@ -490,6 +544,36 @@ Samantha se apoya contra la pared, jadeante. El corazón golpea en su pecho con 
 Se había librado de momento.
 
 
+:: Ignorar [escena-sin-titulo hud] {"position":"1300,1300","size":"100,100"}
+Samantha se gira hacia la puerta, de donde proviene aquella voz tan inconfundible.
+Durante un instante siente el impulso de acercarse, pero algo dentro de ella —cansancio, miedo o simple resignación— la detiene.
+Permanece inmóvil, observando la madera desconchada del marco, como si esperara que la puerta respondiera por sí sola.
+
+(text-colour:purple)[Cheshire]: - ¿Hola?
+
+La voz resuena otra vez, suave, casi juguetona, seguida de tres golpes secos.
+Samantha no contesta.
+El eco de los nudillos rebota en las paredes y se disuelve en el silencio.
+Por unos segundos, solo se oye el zumbido eléctrico del fluorescente, ese sonido que se clava en la cabeza cuando todo lo demás calla.
+Cheshire insiste, esta vez más cerca, como si hablara desde el otro lado del pensamiento.
+
+(text-colour:purple)[Cheshire]: - Sé que me oyes...
+
+Los golpes continúan, rítmicos, casi hipnóticos.
+Samantha cierra los ojos.
+Cada impacto resuena en su pecho como si golpeara por dentro.
+Respira hondo y suspira, tratando de convencerse de que ignorarla es lo correcto, de que si no responde, todo se detendrá.
+Finalmente, los ruidos cesan.
+Silencio.
+Samantha abre los ojos lentamente, esperando no ver nada distinto.
+Por un momento, lo consigue: todo sigue igual.
+Hasta que un pequeño chasquido metálico rompe la quietud.
+El cerrojo se mueve con un clic casi imperceptible.
+La puerta, antes cerrada, se abre lentamente, dejando pasar una rendija de sombra hacia el interior de la habitación.
+
+[[Salir|Pasillo 207]]
+
+
 :: Inicio [escena-principal hud] {"position":"700,300","size":"100,100"}
 {(set:$rutas_hall to (a:"
 [[Puerta Principal|Puerta Principal]]","[[Ir a los Aseos|Aseos]]","[[Ir a la Cafeteria|Cafeteria]]","[[Ir a la Biblioteca|Biblioteca]]"))}
@@ -563,6 +647,10 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus c
 [[Inicio|Comprobación Código Capítulo 2]]
 
 
+:: Pasillo 207 {"position":"1300,1500","size":"100,100"}
+
+
+
 :: Patio {"position":"1500,500","size":"100,100"}
 
 
@@ -604,6 +692,10 @@ Sin pensarlo, retrocede y sale corriendo.
 El eco de sus pasos se mezcla con el jadeo desesperado que le quema los pulmones.
 No mira atrás.
 Corre por el pasillo hasta alcanzar el hall principal, donde el eco de la persecución se disuelve entre el murmullo lejano del hospital.
+
+
+:: Puerta 207 {"position":"1500,1300","size":"100,100"}
+
 
 
 :: Puerta Principal [escena-sin-titulo hud] {"position":"900,300","size":"100,100"}
