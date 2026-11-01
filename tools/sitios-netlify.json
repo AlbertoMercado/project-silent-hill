@@ -1,0 +1,5 @@
+{
+  "_ayuda": "Un sitio de Netlify por capítulo. El ID NO es secreto (Site configuration > Site ID). Para un capítulo nuevo: crea el sitio en Netlify y añade aquí una línea.",
+  "1": { "nombre": "capitulo-1-despertar", "id": "PEGAR_SITE_ID_CAP1" },
+  "2": { "nombre": "capitulo-2-que-es-este-lugar", "id": "PEGAR_SITE_ID_CAP2" }
+}

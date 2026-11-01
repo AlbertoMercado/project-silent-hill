@@ -1,7 +1,7 @@
 name: deploy
 # Vista previa: se despliega sola en cada push a una rama (URL aparte, no toca producción).
 # Producción: SOLO a mano (Actions -> deploy -> Run workflow -> producción = true).
-# Requiere los secretos del repo: NETLIFY_AUTH_TOKEN, NETLIFY_SITE_CAP1, NETLIFY_SITE_CAP2.
+# Requiere UN secreto del repo: NETLIFY_AUTH_TOKEN. Los sitios están en tools/sitios-netlify.json.
 on:
   push:
     branches: ['restructure/**']
@@ -28,18 +28,16 @@ jobs:
           echo "$PWD/tools" >> "$GITHUB_PATH"
       - name: Compilar y desplegar cada capítulo
         if: env.SIN_TOKEN != '1'
-        env:
-          SITE_1: ${{ secrets.NETLIFY_SITE_CAP1 }}
-          SITE_2: ${{ secrets.NETLIFY_SITE_CAP2 }}
         run: |
           flag=""
           if [ "${{ inputs.produccion }}" = "true" ]; then flag="--prod"; fi
-          for n in 1 2; do
+          for n in $(python3 -c "import json;print(*[k for k in json.load(open('tools/sitios-netlify.json')) if k.isdigit()])"); do
             python3 tools/lint_twee.py "Capitulo $n/fuente" shared/logic
             tools/build.sh $n
             out="publicar/$n"; mkdir -p "$out"
             cp "Capitulo $n/build/index.html" "$out/"
             if [ -d "Capitulo $n/build/resources" ]; then cp -r "Capitulo $n/build/resources" "$out/"; fi
-            site_var="SITE_$n"
-            npx --yes netlify-cli@17 deploy --dir="$out" --site="${!site_var}" $flag --message "git ${GITHUB_SHA::7}"
+            site=$(python3 -c "import json;print(json.load(open('tools/sitios-netlify.json'))['$n']['id'])")
+            case "$site" in PEGAR*) echo "::error::Falta el Site ID del capítulo $n en tools/sitios-netlify.json"; exit 1;; esac
+            npx --yes netlify-cli@17 deploy --dir="$out" --site="$site" $flag --message "git ${GITHUB_SHA::7}"
           done

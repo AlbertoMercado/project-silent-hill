@@ -19,6 +19,9 @@ jobs:
             python3 tools/lint_twee.py "Capitulo $n/fuente" shared/logic
             tools/build.sh $n
           done
+      - name: Comprobar que src/ (copia para la web) está al día
+        run: |
+          git diff --exit-code -- "Capitulo 1/src" "Capitulo 2/src" || { echo "::error::src/ está desfasado: ejecuta tools/build.sh y haz commit"; exit 1; }
       - uses: actions/upload-artifact@v4
         with:
           name: builds
