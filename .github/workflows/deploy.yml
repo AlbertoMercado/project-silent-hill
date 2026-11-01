@@ -1,7 +1,8 @@
 name: deploy
 # Vista previa: se despliega sola en cada push a una rama (URL aparte, no toca producción).
 # Producción: SOLO a mano (Actions -> deploy -> Run workflow -> producción = true).
-# Requiere UN secreto del repo: NETLIFY_AUTH_TOKEN. Los sitios están en tools/sitios-netlify.json.
+# Un único sitio de Netlify: /capitulo-1/, /capitulo-2/... (capítulo nuevo = se despliega solo).
+# Requiere: secreto NETLIFY_AUTH_TOKEN y variable (no secreta) NETLIFY_SITE_ID.
 on:
   push:
     branches: ['restructure/**']
@@ -26,18 +27,25 @@ jobs:
           curl -sSL -o tweego.zip https://github.com/tmedwards/tweego/releases/download/v2.1.1/tweego-2.1.1-linux-x64.zip
           unzip -q tweego.zip tweego -d tools && chmod +x tools/tweego
           echo "$PWD/tools" >> "$GITHUB_PATH"
-      - name: Compilar y desplegar cada capítulo
+      - name: Compilar todos los capítulos y desplegar UN solo sitio
         if: env.SIN_TOKEN != '1'
+        env:
+          NETLIFY_SITE_ID: ${{ vars.NETLIFY_SITE_ID }}
         run: |
+          if [ -z "$NETLIFY_SITE_ID" ]; then echo "::error::Falta la variable NETLIFY_SITE_ID (Settings > Secrets and variables > Actions > Variables)"; exit 1; fi
           flag=""
           if [ "${{ inputs.produccion }}" = "true" ]; then flag="--prod"; fi
-          for n in $(python3 -c "import json;print(*[k for k in json.load(open('tools/sitios-netlify.json')) if k.isdigit()])"); do
+          rm -rf publicar; mkdir publicar
+          indice="<!doctype html><meta charset=utf-8><title>Samantha</title><h1>Samantha</h1><ul>"
+          for d in Capitulo\ */; do
+            n=$(echo "$d" | sed 's/[^0-9]//g')
+            [ -f "Capitulo $n/fuente/_historia.twee" ] || continue
             python3 tools/lint_twee.py "Capitulo $n/fuente" shared/logic
             tools/build.sh $n
-            out="publicar/$n"; mkdir -p "$out"
+            out="publicar/capitulo-$n"; mkdir -p "$out"
             cp "Capitulo $n/build/index.html" "$out/"
             if [ -d "Capitulo $n/build/resources" ]; then cp -r "Capitulo $n/build/resources" "$out/"; fi
-            site=$(python3 -c "import json;print(json.load(open('tools/sitios-netlify.json'))['$n']['id'])")
-            case "$site" in PEGAR*) echo "::error::Falta el Site ID del capítulo $n en tools/sitios-netlify.json"; exit 1;; esac
-            npx --yes netlify-cli@17 deploy --dir="$out" --site="$site" $flag --message "git ${GITHUB_SHA::7}"
+            indice="$indice<li><a href=capitulo-$n/>Capítulo $n</a></li>"
           done
+          echo "$indice</ul>" > publicar/index.html
+          npx --yes netlify-cli@17 deploy --dir=publicar --site="$NETLIFY_SITE_ID" $flag --message "git ${GITHUB_SHA::7}"
