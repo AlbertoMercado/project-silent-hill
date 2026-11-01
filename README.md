@@ -16,11 +16,12 @@ Historia interactiva de terror psicológico (Twee3 + Harlowe 3.3.9) compilada co
 | `Capitulo N/build` | HTML publicado y versiones anteriores |
 | `shared/` | CSS y lógica comunes a los capítulos migrados |
 | `bible/` | canon: personajes, lugares, estilo, fichas de pasaje |
-| `tools/` | build, lint, generador de contexto para IA, formato Harlowe |
+| `prompts/` | un prompt por tarea de IA (A canon, B fichas, C redacción, D código, E cierre) |
+| `tools/` | build, lint, `prompt.py` (genera el prompt listo para pegar), formato Harlowe |
 | `docs/` | metodología y guía de trabajo con la IA |
 | `Concept Art/`, `web/` | sin cambios |
 
 El capítulo 3 todavía no está migrado: conserva su `.twee` único y su CSS propio; el script lo compila igual.
 
 ## Documentación
-`docs/METODOLOGIA.md` · `docs/GUIA-IA.md` · `AGENTS.md` (reglas para cualquier IA que toque el repo)
+`docs/FLUJO-DE-TRABAJO.md` (cómo se trabaja con la IA, tarea por tarea) · `docs/METODOLOGIA.md` · `docs/GUIA-IA.md` · `AGENTS.md` (reglas para cualquier IA que toque el repo)

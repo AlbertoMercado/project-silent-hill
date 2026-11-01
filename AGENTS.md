@@ -24,6 +24,9 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 8. Nombres de pasaje sin comillas ni símbolos raros. Variables en `snake_case` español, sin typos.
 9. Cada pasaje de escena lleva al inicio un comentario `<!-- lee: ... | escribe: ... -->`.
 
+## Flujo con la IA
+Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor decide. Nunca edites `bible/` sin una propuesta aceptada; quien revisa no es quien creó.
+
 ## Antes de dar nada por terminado
 - `python3 tools/lint_twee.py "Capitulo N/src" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
 - `tools/build.sh N` compila.

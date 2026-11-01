@@ -19,3 +19,7 @@ tools/tweego.exe
 
 # Configuración personal de Obsidian
 bible/.obsidian/
+
+# Python
+__pycache__/
+*.pyc

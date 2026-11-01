@@ -1,5 +1,7 @@
 # Guía de trabajo con la IA
 
+> **El flujo completo, con tareas y puertas de revisión, está en `docs/FLUJO-DE-TRABAJO.md`.** Esta guía explica los principios y la preparación del entorno; las plantillas de petición de la sección 4 son la versión corta de `prompts/` (usa `tools/prompt.py` para generarlas con el contexto ya puesto).
+
 Objetivo: que la IA te ayude a redactar y a programar **sin inventar** y **sin perder contexto**, dándole siempre lo mismo: un paquete pequeño y ordenado sacado de la Biblia.
 
 ## 1. Principios
