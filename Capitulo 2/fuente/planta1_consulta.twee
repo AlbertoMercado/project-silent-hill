@@ -1,33 +1,33 @@
 :: Consulta [escena-sin-titulo] {"position":"2500,300","size":"100,100"}
 {
-(set:$rutas_diponiles_consulta to (a:))
+(set:$rutas_disponibles_consulta to (a:))
 
 (unless:$intento_huir_puerta_principal)[
 (if:$herida) [
 (display:"Consulta - Samantha Herida")
 
-(set:$rutas_diponiles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
+(set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
 ]
 (else-if:$cuchillo_utilizado)[
 (display:"Consulta - Cuchillo Utilizado")
 
-(set:$rutas_diponiles_consulta to it + (a: '[[Entregar cuchillo|Entregar]]'))
-(set:$rutas_diponiles_consulta to it + (a: '[[Negarse|Negarse]]'))
+(set:$rutas_disponibles_consulta to it + (a: '[[Entregar cuchillo|Entregar]]'))
+(set:$rutas_disponibles_consulta to it + (a: '[[Negarse|Negarse]]'))
 ]
 (else:)[
 (display:"Consulta - Sesión Sin Incidentes")
 
-(set:$rutas_diponiles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
+(set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
 ]
 ]
 (else:)[
 (display:"Consulta - Intento Huir")
 
-(set:$rutas_diponiles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
+(set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
 ]
 }
 
-(for:each _o, ...$rutas_diponiles_consulta) [(print:_o) <br>]
+(for:each _o, ...$rutas_disponibles_consulta) [(print:_o) <br>]
 
 
 :: Consulta - Cuchillo Utilizado [Planta-1] {"position":"700,1200","size":"100,100"}

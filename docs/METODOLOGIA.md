@@ -3,10 +3,10 @@
 ## Tres capas
 1. **Canon** (`bible/`): qué existe y qué ocurre. Markdown versionado, editable con Obsidian.
 2. **Contrato de estado** (`bible/decisiones.md`, luego `shared/logic`): qué recuerda el juego y cómo viaja entre capítulos. Enums y datamaps, no booleanos sueltos.
-3. **Presentación** (`Capitulo N/src`, `shared/`): texto y código Harlowe.
+3. **Presentación** (`Capitulo N/fuente`, `shared/`): texto y código Harlowe.
 
 ## Flujo por pasaje
-ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/src` → lint + build → commit.
+ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/fuente` → lint + build → commit.
 
 ## Estado de la migración
 | Fase | Estado |

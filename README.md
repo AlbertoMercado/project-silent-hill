@@ -12,7 +12,7 @@ Historia interactiva de terror psicológico (Twee3 + Harlowe 3.3.9) compilada co
 ## Carpetas
 | Ruta | Contenido |
 |---|---|
-| `Capitulo N/src` | pasajes, **un fichero por localización o escena** (`_historia.twee` tiene título e ifid) |
+| `Capitulo N/fuente` | pasajes, **un fichero por localización o escena** (`_historia.twee` tiene título e ifid) |
 | `Capitulo N/build` | HTML publicado y versiones anteriores |
 | `shared/` | CSS y lógica comunes a los capítulos migrados |
 | `bible/` | canon: personajes, lugares, estilo, fichas de pasaje |

@@ -16,7 +16,7 @@ jobs:
       - name: Lint y build de cada capítulo
         run: |
           for n in 1 2; do
-            python3 tools/lint_twee.py "Capitulo $n/src" shared/logic
+            python3 tools/lint_twee.py "Capitulo $n/fuente" shared/logic
             tools/build.sh $n
           done
       - uses: actions/upload-artifact@v4

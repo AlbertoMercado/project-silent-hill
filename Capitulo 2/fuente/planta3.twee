@@ -314,23 +314,23 @@ Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la hab
 
 :: Salir 207, Planta 3 [escena-sin-titulo] {"position":"1100,1100","size":"100,100"}
 {
-(set:$rutas_diponiles_pasillo to (a:))
+(set:$rutas_disponibles_pasillo to (a:))
 
 (if:$cuchillo)[(display:"Aceptar Cuchillo")]
 (else:)[(display:"Rechazar Cuchillo")]
 (unless:$ataque_planta_3)[
 (display:"Pasillo Ruido")
-(set:$rutas_diponiles_pasillo to it + (a: '[[Bajar Planta 1|Planta 1]]'))
-(set:$rutas_diponiles_pasillo to it + (a: '[[Inspeccionar ruido|Ruido]]'))]
+(set:$rutas_disponibles_pasillo to it + (a: '[[Bajar Planta 1|Planta 1]]'))
+(set:$rutas_disponibles_pasillo to it + (a: '[[Inspeccionar ruido|Ruido]]'))]
 (else:)[
 (display:"Pasillo Ataque")
 (set:$encuentro_samantha_pasillo to true)
 (set: $huyendo_planta_3 to true)
-(set:$rutas_diponiles_pasillo to it + (a: '[[Correr a la planta 1|Planta 1]]'))
-(set:$rutas_diponiles_pasillo to it + (a: '[[Enfrentar a la mujer|Enfrentar]]'))]
+(set:$rutas_disponibles_pasillo to it + (a: '[[Correr a la planta 1|Planta 1]]'))
+(set:$rutas_disponibles_pasillo to it + (a: '[[Enfrentar a la mujer|Enfrentar]]'))]
 }
 
-(for:each _o, ...$rutas_diponiles_pasillo) [(print:_o) <br>]
+(for:each _o, ...$rutas_disponibles_pasillo) [(print:_o) <br>]
 
 
 :: Sin Cuchillo [Planta-3] {"position":"500,1400","size":"100,100"}

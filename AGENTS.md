@@ -4,7 +4,7 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 
 ## Estructura
 - `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`)
-- `Capitulo N/src/` pasajes del capítulo, **un fichero por localización o escena** · `Capitulo N/build/` HTML publicados
+- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo N/src/` copia generada de un solo .twee para el lector `web/` (no editar a mano) · `Capitulo N/build/` HTML publicados
 - `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo, fichas de pasaje)
 - `tools/` build, lint, generador de contexto · `web/` y `Concept Art/` no se tocan
 
@@ -28,6 +28,6 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor decide. Nunca edites `bible/` sin una propuesta aceptada; quien revisa no es quien creó.
 
 ## Antes de dar nada por terminado
-- `python3 tools/lint_twee.py "Capitulo N/src" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
+- `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
 - `tools/build.sh N` compila.
 - Cambios de canon → actualizar `bible/` en el mismo commit.

@@ -197,21 +197,21 @@ Antes de que la puerta se cierre tras ella, alcanza a ver por el rabillo del ojo
 
 
 :: Planta 1 [escena-sin-titulo] {"position":"2100,300","size":"100,100"}
-{(set:$rutas_diponiles_planta_1 to (a:))
+{(set:$rutas_disponibles_planta_1 to (a:))
 
 (if:$huyendo_planta_3)[
 (display:"Correr Planta 1")
-(set:$rutas_diponiles_planta_1 to it + (a: '[[Sala de Consultas|Consulta]]'))
+(set:$rutas_disponibles_planta_1 to it + (a: '[[Sala de Consultas|Consulta]]'))
 ]
 (else:)[
 (display:"Bajar Planta 1")
-(set:$rutas_diponiles_planta_1 to it + (a: '[[Entrar en la Sala de Consultas|Puerta Consulta]]'))
-(set:$rutas_diponiles_planta_1 to it + (a: '[[Subir Escaleras|Escaleras]]'))
-(set:$rutas_diponiles_planta_1 to it + (a: '[[Ir a la Puerta Principal|Puerta Principal]]'))
+(set:$rutas_disponibles_planta_1 to it + (a: '[[Entrar en la Sala de Consultas|Puerta Consulta]]'))
+(set:$rutas_disponibles_planta_1 to it + (a: '[[Subir Escaleras|Escaleras]]'))
+(set:$rutas_disponibles_planta_1 to it + (a: '[[Ir a la Puerta Principal|Puerta Principal]]'))
 ]
 }
 
-(for:each _o, ...$rutas_diponiles_planta_1) [(print:_o) <br>]
+(for:each _o, ...$rutas_disponibles_planta_1) [(print:_o) <br>]
 
 
 :: Puerta Consulta [escena-sin-titulo] {"position":"2300,700","size":"100,100"}
