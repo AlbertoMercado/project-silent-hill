@@ -1,0 +1,416 @@
+{
+  "style": "Pre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.",
+  "characters": {
+    "samantha": {
+      "name": "Samantha",
+      "description": "a young woman with dull, messy blonde hair, strands falling over her face, short-sleeved white t-shirt and fairly tight jeans",
+      "sources": [
+        {
+          "chapter": "01",
+          "passage": "Inicio",
+          "text": "Su cabello rubio, revuelto y con mechones que le cubren parte del rostro, parece haber perdido el brillo. Lleva una camiseta blanca de manga corta y unos vaqueros algo ceñidos."
+        }
+      ]
+    },
+    "cheshire": {
+      "name": "Cheshire",
+      "description": "a gothic teenage girl: black hair with faded dyed tips, intense blue eyes with dark eye makeup, black lipstick, black sleeveless top with a big grin printed on it, fingerless gloves up to the elbows, black nails, worn denim shorts, purple and black horizontally striped stockings tucked into tall tight leather boots; an old worn plush Cheshire-cat keychain with a wide grin dangles from a small chain on her shorts",
+      "sources": [
+        {
+          "chapter": "01",
+          "passage": "Habitacion",
+          "text": "El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte."
+        },
+        {
+          "chapter": "01",
+          "passage": "Habitacion",
+          "text": "Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación."
+        },
+        {
+          "chapter": "01",
+          "passage": "Habitacion",
+          "text": "Viste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras."
+        },
+        {
+          "chapter": "01",
+          "passage": "Habitacion",
+          "text": "Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos."
+        },
+        {
+          "chapter": "01",
+          "passage": "Habitacion",
+          "text": "colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo."
+        }
+      ]
+    },
+    "hartmann": {
+      "name": "Dr. Samuel Hartmann",
+      "description": "a man in his early forties, calm and well-groomed, spotless white coat, rectangular glasses, an intellectual and faintly paternal air",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Consulta - Sesión Sin Incidentes",
+          "text": "Un hombre de mediana edad, entre los cuarenta y los cuarenta y cinco años, de porte sereno y aspecto cuidado."
+        },
+        {
+          "chapter": "02",
+          "passage": "Consulta - Sesión Sin Incidentes",
+          "text": "Su bata blanca resplandece bajo la luz, impecable, y las gafas rectangulares sobre su nariz le otorgan un aire intelectual."
+        }
+      ]
+    },
+    "marta": {
+      "name": "Nurse Marta",
+      "description": "a rigid, stern nurse in a perfectly pressed white uniform, lips pressed into a severe line, icy impatient eyes",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Puerta Consulta",
+          "text": "Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella."
+        }
+      ]
+    },
+    "nurse": {
+      "name": "The nurse on the third floor",
+      "description": "a nurse in a perfectly pressed white uniform and shiny shoes",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Pasillo Derecho, Planta 3",
+          "text": "uniforme blanco perfectamente planchado, zapatos relucientes que resuenan contra el suelo encerado."
+        }
+      ]
+    },
+    "woman": {
+      "name": "The crouching woman",
+      "description": "a hunched, crouching woman in an oversized, stained and wrinkled white hospital gown, tangled dull blonde hair hiding her face",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Ruido",
+          "text": "Lleva una bata blanca manchada y arrugada, demasiado grande para su cuerpo."
+        }
+      ]
+    }
+  },
+  "locations": {
+    "room207": {
+      "name": "Room 207 (Samantha's cell)",
+      "description": "a small bare psychiatric hospital cell: pale grey walls with diffuse stains and fine cracks, cold worn floor tiles with chipped corners; a single metal-frame bed with thin wrinkled white sheets and a flattened yellowed pillow; a heavy grey metal door with a rectangular peephole slot near the top, rust spots at the corners; high on the wall a small window with three thick vertical iron bars and weak whitish daylight; a rusty grey metal desk against the wall with a straight-backed metal chair, an empty plastic cup and a closed notebook with bent corners on it; a narrow plain side door to a bathroom; a bare bulb hanging from the ceiling, switched off",
+      "sources": [
+        {
+          "chapter": "01",
+          "passage": "Inicio",
+          "text": "Solo un escritorio metálico pegado a la pared, con una silla de respaldo recto, ambos mostrando el óxido en las juntas."
+        },
+        {
+          "chapter": "01",
+          "passage": "Inicio",
+          "text": "Encima del escritorio, un vaso de plástico vacío y un cuaderno cerrado con las esquinas dobladas."
+        },
+        {
+          "chapter": "01",
+          "passage": "Inicio",
+          "text": "En el centro de la habitación, una cama individual con sábanas blancas, finas y arrugadas."
+        },
+        {
+          "chapter": "01",
+          "passage": "Inicio",
+          "text": "Una bombilla colgante, apagada, se mece levemente, aunque el aire está quieto."
+        },
+        {
+          "chapter": "01",
+          "passage": "Ventana",
+          "text": "tres barrotes gruesos cruzan verticalmente, cubriendo todo el hueco."
+        },
+        {
+          "chapter": "01",
+          "passage": "Puerta",
+          "text": "En la parte superior hay una mirilla rectangular, protegida por una tapa corredera, demasiado alta para mirar desde su posición sin ayuda."
+        }
+      ]
+    },
+    "bathroom207": {
+      "name": "Bathroom of room 207",
+      "description": "a tiny bathroom: a small worn white porcelain sink with permanent stains, above it a rectangular frameless mirror glued to the wall with chipped corners; a simple toilet with the lid down on the left; a minimal shower on the right with a tap, an old hose and a crooked rusty shower head; light floor tiles with black grime in the grout; a single yellowish ceiling bulb",
+      "sources": [
+        {
+          "chapter": "01",
+          "passage": "Baño",
+          "text": "Sobre el lavabo cuelga un espejo rectangular, sin marco, pegado a la pared con esquinas astilladas."
+        },
+        {
+          "chapter": "01",
+          "passage": "Baño",
+          "text": "A la izquierda, un inodoro sencillo, con la tapa bajada y un leve chirrido en las bisagras al menor contacto."
+        }
+      ]
+    },
+    "void": {
+      "name": "The dark room (chapter ends)",
+      "description": "a pitch-black empty void with a faint cone of light from above",
+      "sources": [
+        {
+          "chapter": "01",
+          "passage": "Fin",
+          "text": "Una habitación oscura."
+        }
+      ]
+    },
+    "yellowRoom": {
+      "name": "The other room 207, second floor",
+      "description": "an abandoned copy of room 207 with the same layout: dust over everything, walls a dirty coppery yellow with dark stains climbing to the ceiling like rotten roots, frantic phrases scratched into the walls and the desk",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "\"207\" Planta 2",
+          "text": "Las paredes, que en su habitación eran de un gris apagado, aquí tienen un amarillo cobrizo sucio, con manchas oscuras que trepan hacia el techo como raíces podridas."
+        },
+        {
+          "chapter": "02",
+          "passage": "Escritorio",
+          "text": "las mismas frases que cubren las paredes se repiten una y otra vez, grabadas con fuerza sobre la pintura con algún objeto afilado: //“Yo no hice nada”//, //“Es un error”//, //“No debería estar aquí”//."
+        }
+      ]
+    },
+    "dirtyBathroom": {
+      "name": "Bathroom of the other room 207",
+      "description": "the same tiny bathroom, far filthier: dried reddish-brown puddles on the floor, grime and mould, rancid air",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Baño",
+          "text": "El suelo está manchado por charcos secos de un tono marrón rojizo, como si el agua se hubiera mezclado con algo más denso… algo que no quiere identificar."
+        }
+      ]
+    },
+    "corridorP2": {
+      "name": "Second-floor corridor",
+      "description": "a narrow hospital corridor lit by flickering fluorescent tubes that hum, walls once white now a dull grey with peeling paint, chequered worn floor tiles with old dark stains",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Inicio",
+          "text": "Se encuentra ahora en un pasillo estrecho, iluminado por tubos fluorescentes que parpadean de forma irregular, acompañados de un zumbido eléctrico que parece resonar dentro de su cráneo."
+        }
+      ]
+    },
+    "corridorRightP2": {
+      "name": "Rooms 201-205 corridor",
+      "description": "a corridor of identical closed grey metal patient doors with riveted number plates, dirty white walls with grey streaks, faint old-disinfectant feel; one door near the end is different, older and darker",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Pasillo Derecho",
+          "text": "Las paredes, de un blanco sucio con vetas grisáceas, parecen cerrarse sobre ella, como si el pasillo se estirara y encogiera al mismo tiempo."
+        }
+      ]
+    },
+    "stairs": {
+      "name": "Stairwell",
+      "description": "white-painted metal stairs worn at the edges; on the mid-landing a long narrow window with thick rusty bars casting finger-like shadows",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Planta 3",
+          "text": "Al llegar al entresuelo, una ventana alargada interrumpe la monotonía de la pared."
+        }
+      ]
+    },
+    "corridorP3": {
+      "name": "Third-floor corridor",
+      "description": "a dimmer third-floor corridor, bulbs at the end of their life, clean but duller walls, waxed tile floor; one patient door halfway down stands ajar with a thin line of light across the floor",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Pasillo Izquierdo, Planta 3",
+          "text": "Aquí, la iluminación es más tenue, como si las bombillas estuvieran al límite de su vida útil."
+        }
+      ]
+    },
+    "roomP3": {
+      "name": "Room 207, third floor",
+      "description": "a room furnished exactly like room 207 (metal desk against the wall, single bed with white sheets, barred window too high, side door to a bathroom) but unvisited, with heavier air smelling of dust and metal",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "207 Comun",
+          "text": "El mobiliario es prácticamente idéntico al de la estancia en la que despertó: el escritorio metálico pegado a la pared, la cama individual con sábanas blancas, la ventana con barrotes demasiado alta para asomarse, y una puerta lateral que probablemente conduzca a un baño."
+        }
+      ]
+    },
+    "noiseRoom": {
+      "name": "The room next to the third-floor 207",
+      "description": "a dim patient room with stale metallic air and a small metal object rolled against the wall",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Ruido",
+          "text": "En el centro de la habitación, una figura está agachada y encorvada, inmóvil, con la espalda arqueada como si se protegiera de algo invisible."
+        }
+      ]
+    },
+    "groundFloor": {
+      "name": "Ground floor hall",
+      "description": "the ground-floor hall with a waxed floor: a reception counter, a door with a metal plate (the consulting room), the bottom of the white metal staircase, and a heavy double metal main entrance door with cold polished handles",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Andar Puerta Principal",
+          "text": "Una pesada doble hoja metálica con un pomo frío y pulido."
+        }
+      ]
+    },
+    "consultingRoom": {
+      "name": "Consulting room",
+      "description": "a sober, tidy consulting room: a leather-upholstered couch, a low light-wood table, an armchair covered in papers and folders, shelves full of medical books and files, a huge window covering almost a whole wall with cold light",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Consulta - Sesión Sin Incidentes",
+          "text": "Samantha se encuentra en la Sala de Consultas, un espacio sobrio y ordenado: un diván tapizado en cuero, una mesa baja de madera clara, y un sillón frente a él, ocupado por papeles y carpetas."
+        }
+      ]
+    },
+    "whiteRoom": {
+      "name": "The white room",
+      "description": "a vast completely white room with no shadows, blinding clinical light",
+      "sources": [
+        {
+          "chapter": "02",
+          "passage": "Final",
+          "text": "Una amplia habitación blanca."
+        }
+      ]
+    }
+  },
+  "images": {
+    "habitacion": {
+      "status": "generated",
+      "file": "scenes/habitacion.jpg",
+      "location": "room207",
+      "scene": "composition from left to right, every object clearly visible and separate: the side door on the left wall, the bed in the centre foreground with nobody on it, the metal door in the middle of the back wall, the barred window high on the back wall to the right, the desk and chair against the right wall",
+      "prompt": "Chapter 1 kit prompt 1 (habitacion), pasted in the Gemini app."
+    },
+    "habitacion-cheshire": {
+      "status": "generated",
+      "file": "scenes/habitacion-cheshire.jpg",
+      "editOf": "habitacion",
+      "characters": [
+        "cheshire"
+      ],
+      "scene": "the metal door stands slightly ajar with a thin line of dim corridor light; Cheshire lies on her back on the bed, arms stretched up holding an open book above her face",
+      "prompt": "Chapter 1 kit prompt 2 (habitacion-cheshire), edit of habitacion, pasted in the Gemini app. Missed the plush keychain."
+    },
+    "bano": {
+      "status": "generated",
+      "file": "scenes/bano.jpg",
+      "location": "bathroom207",
+      "scene": "seen from the doorway: toilet on the left, sink and mirror in the centre, shower on the right; no people",
+      "prompt": "Chapter 1 kit prompt 3 (bano), pasted in the Gemini app."
+    },
+    "fin": {
+      "status": "generated",
+      "file": "scenes/fin.jpg",
+      "location": "void",
+      "characters": [
+        "cheshire"
+      ],
+      "scene": "Cheshire caught mid-hop as if playing hopscotch on invisible squares, one hand raised in an exaggerated cheerful wave, wide crooked grin; full body, small in the frame",
+      "prompt": "Chapter 1 kit prompt 4 (fin), pasted in the Gemini app. Missed the plush keychain."
+    },
+    "habitacion-cheshire-v2": {
+      "status": "planned",
+      "editOf": "habitacion-cheshire",
+      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin"
+    },
+    "pasillo-p2": {
+      "status": "planned",
+      "location": "corridorP2",
+      "scene": "on the left a stairwell with white-painted metal stairs going both up and down; on the right wall, close to the camera, a grey metal patient door with a small rusty number plate; a crooked metal sign hangs mid-corridor; the corridor continues far to the right into shadow; no people"
+    },
+    "pasillo-derecho-p2": {
+      "status": "planned",
+      "location": "corridorRightP2",
+      "scene": "looking down the corridor; near the end one door is clearly different from the rest; no people"
+    },
+    "habitacion-amarilla": {
+      "status": "planned",
+      "editOf": "habitacion",
+      "location": "yellowRoom",
+      "scene": "turn the room into an abandoned copy: dust over everything, dirty coppery-yellow walls with dark stains climbing to the ceiling, frantic illegible phrases scratched into the walls and the desk top; the notebook on the desk replaced by an old book; no people"
+    },
+    "bano-sucio": {
+      "status": "planned",
+      "editOf": "bano",
+      "location": "dirtyBathroom",
+      "scene": "same bathroom, far worse: dried reddish-brown puddles, grime and mould, the mirror cracked into a starburst with words smeared on it in dripping red; no people"
+    },
+    "habitacion-nota": {
+      "status": "planned",
+      "editOf": "habitacion",
+      "scene": "keep everything identical; only add a small folded paper note resting on the pillow of the empty bed"
+    },
+    "escalera": {
+      "status": "planned",
+      "location": "stairs",
+      "scene": "seen from the mid-landing, cold daylight through the barred window, echoing emptiness; no people"
+    },
+    "pasillo-p3": {
+      "status": "planned",
+      "location": "corridorP3",
+      "scene": "two branches, left and right; halfway down the left one the ajar door with its line of light; no people"
+    },
+    "pasillo-p3-enfermera": {
+      "status": "planned",
+      "editOf": "pasillo-p3",
+      "characters": [
+        "nurse"
+      ],
+      "scene": "same corridor; add at the far end the nurse turning round after closing a door, startled"
+    },
+    "habitacion-p3": {
+      "status": "planned",
+      "editOf": "habitacion",
+      "location": "roomP3",
+      "scene": "same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people"
+    },
+    "habitacion-ruido": {
+      "status": "planned",
+      "location": "noiseRoom",
+      "characters": [
+        "woman"
+      ],
+      "scene": "the woman crouches motionless in the centre of the floor, back arched, face hidden by her hair; very dark, only a little light from the doorway behind the camera"
+    },
+    "planta1": {
+      "status": "planned",
+      "location": "groundFloor",
+      "characters": [
+        "marta"
+      ],
+      "scene": "Marta sits very upright at the reception counter on the left behind a closed folder, staring; the consulting-room door in the back wall; the stairs on the right; the double main door at the far end"
+    },
+    "consulta": {
+      "status": "planned",
+      "location": "consultingRoom",
+      "characters": [
+        "hartmann"
+      ],
+      "scene": "the doctor stands by the huge window, turning with a calm smile"
+    },
+    "sala-blanca": {
+      "status": "planned",
+      "location": "whiteRoom",
+      "characters": [
+        "hartmann"
+      ],
+      "scene": "in the centre the doctor sits in an armchair, one leg crossed over the other, a folder on his lap, a pen in hand; eerie calm"
+    },
+    "fin-v2": {
+      "status": "planned",
+      "editOf": "fin",
+      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin"
+    }
+  }
+}

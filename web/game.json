@@ -1,0 +1,30 @@
+{
+  "title": {
+    "image": "scenes/fin.jpg",
+    "warning": "Contiene terror psicológico, violencia, sangre y temas de salud mental. Mejor con auriculares y a oscuras."
+  },
+  "audio": {
+    "default": "drone",
+    "rooms": {
+      "207": "hum",
+      "bano": "drip"
+    },
+    "stings": [
+      {
+        "chapter": "02",
+        "passage": "Ruido"
+      },
+      {
+        "chapter": "02",
+        "passage": "Pasillo Ataque"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "chapter": "02",
+      "passage": "Libro",
+      "title": "Diario"
+    }
+  ]
+}
