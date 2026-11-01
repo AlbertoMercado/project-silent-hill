@@ -1,0 +1,58 @@
+{
+  "note": "Game config written for the chapter 3 test copy (03-la-huida.twee), set aside when the series moved to the author's repo, whose chapter 3 is a fresh stub. Bring entries back when the finished chapter uses these passages and variables.",
+  "stings": [
+    {
+      "chapter": "03",
+      "passage": "Susto Escaleras"
+    },
+    {
+      "chapter": "03",
+      "passage": "Susto Escaleras Version 2"
+    }
+  ],
+  "documents": [
+    {
+      "chapter": "03",
+      "passage": "Expediente",
+      "title": "Expediente"
+    }
+  ],
+  "condition": {
+    "variable": "cordura",
+    "states": [
+      {
+        "value": 4,
+        "label": "Normal",
+        "level": "fine"
+      },
+      {
+        "value": 3,
+        "label": "Nerviosa",
+        "level": "caution"
+      },
+      {
+        "value": 2,
+        "label": "Ansiosa",
+        "level": "danger"
+      },
+      {
+        "value": 1,
+        "label": "Panico",
+        "level": "critical"
+      }
+    ],
+    "hideAuthorHud": "#hud"
+  },
+  "inventory": {
+    "variable": "inventario",
+    "items": {
+      "Cuchillo": {
+        "quote": {
+          "chapter": "02",
+          "passage": "207 Comun",
+          "text": "Cheshire sostiene en su mano un pequeño cuchillo, cuya hoja refleja tenuemente la luz que entra por la ventana."
+        }
+      }
+    }
+  }
+}
