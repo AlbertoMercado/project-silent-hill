@@ -1,0 +1,22 @@
+# Metodología
+
+## Tres capas
+1. **Canon** (`bible/`): qué existe y qué ocurre. Markdown versionado, editable con Obsidian.
+2. **Contrato de estado** (`bible/decisiones.md`, luego `shared/logic`): qué recuerda el juego y cómo viaja entre capítulos. Enums y datamaps, no booleanos sueltos.
+3. **Presentación** (`Capitulo N/src`, `shared/`): texto y código Harlowe.
+
+## Flujo por pasaje
+ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/src` → lint + build → commit.
+
+## Estado de la migración
+| Fase | Estado |
+|---|---|
+| 0 Estructura Tweego, CSS común, caps 1 y 2 partidos por escena | ✅ hecho y verificado: compilar con Harlowe 3.3.9 reproduce los pasajes publicados (cap 1: 13, cap 2: 63) |
+| 1 Estado agrupado (enums/datamap) en caps 1-2 | pendiente |
+| 2 Códigos entre capítulos por serialización del estado | pendiente |
+| 3 Biblia completa (primera pasada hecha, sin confirmar) | en curso |
+| 4 CI (workflow incluido, formato Harlowe 3.3.9 en el repo) | preparado, sin ejecutar todavía en GitHub |
+| 5 Retomar cap3 sobre la nueva base | pendiente |
+
+## Convenciones de nombres (a aplicar en la fase 1, sin renombrar antes)
+Pasajes `capN/lugar/evento` · fragmentos con prefijo `_frag/` · variables `snake_case` en español.

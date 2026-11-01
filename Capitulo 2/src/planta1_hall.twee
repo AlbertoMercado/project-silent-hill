@@ -1,0 +1,256 @@
+:: Andar Puerta Principal [Planta-1] {"position":"700,700","size":"100,100"}
+Samantha avanza con paso rápido por el pasillo de la primera planta. El rótulo //“Sala de Consultas”// queda atrás a su derecha, pero ella mantiene la vista al frente. El eco de sus pasos resuena en el suelo encerado.
+Al pasar frente al mostrador de recepción, sus ojos se cruzan un instante con los de la enfermera Marta. El ceño fruncido de la mujer y el gesto de desaprobación le bastan para sentir un escalofrío en la espalda. Marta parece a punto de decir algo, pero antes de darle tiempo, Samantha acelera el paso.
+El corazón le late con fuerza cuando llega frente a la puerta principal. Una pesada doble hoja metálica con un pomo frío y pulido. Samantha estira la mano, aferrándose al pomo con fuerza. Por un instante cree que puede hacerlo, que puede salir de ahí sin mirar atrás.
+Pero justo antes de girarlo, una voz grave y tranquila se alza a su espalda:
+
+(text-colour:navy)[Voz: ]—¿Samantha?
+
+Samantha se queda inmóvil. Poco a poco gira la cabeza, y entonces lo ve.
+El doctor Samuel Hartmann, un hombre de mediana edad, quizás entre cuarenta y cuarenta y cinco años, de porte sereno y aspecto cuidado. Lleva una bata blanca impecable sobre una camisa de tonos suaves, y unas gafas rectangulares que le otorgan un aire intelectual. Su mirada, enmarcada por arrugas ligeras, no transmite dureza, sino algo parecido a una calma paternal.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Vas a algún lado? Teníamos una cita…
+
+Extiende una mano hacia ella, no con exigencia, sino con una paciencia que contrasta con el tono áspero de Marta.
+
+(text-colour:navy)[Dr. Hartmann:]—Acompáñame, por favor.
+
+Samantha baja la vista hacia aquella mano tendida. Sus dedos tiemblan sobre el pomo metálico de la puerta principal. Un suspiro se escapa de sus labios, cargado de cansancio y resignación. Finalmente, aparta la mano del pomo, agacha la cabeza y da un paso hacia el doctor.
+Él mantiene la sonrisa leve, casi tranquilizadora, mientras gira sobre sí mismo para guiarla de regreso por el pasillo. El eco de los pasos de ambos resuena en el silencio, alejándolos lentamente de la salida.
+
+
+:: Arrepentirse [escena-sin-titulo] {"position":"2700,600","size":"100,100"}
+El caos reina en el vestíbulo: cajas desparramadas, carpetas deslizándose por el suelo y voces airadas de los enfermeros tratando de poner orden. La enfermera Marta corre desde recepción, dando órdenes a gritos, mientras varias personas se agachan para recoger los documentos desperdigados.
+Samantha se queda inmóvil unos segundos, con el corazón en un puño. Es su oportunidad… pero lo único que siente es un nudo de vergüenza apretándole el pecho. No puede evitar mirar hacia la esquina, donde Cheshire sigue agazapada, con una sonrisa traviesa y expectante.
+Samantha sacude la cabeza, respirando con dificultad.
+
+(text-colour:yellow)[Samantha:] —No… no debiste hacer eso.
+
+La sonrisa de Cheshire se desvanece, sustituida por una expresión de incredulidad y enfado.
+
+(text-colour:purple)[Cheshire: ]  —¿Qué? ¿Después de todo esto… vas a entrar ahí como si nada?
+
+Samantha baja la mirada, incapaz de sostener esos ojos brillantes que parecen acusarla de traición. Sin decir más, gira sobre sus talones, vuelve a la puerta de la Sala de Consultas y empuja el pomo.
+Cheshire se incorpora lentamente, los brazos cruzados sobre el pecho, observando incrédula cómo la puerta se abre y Samantha desaparece al otro lado. Sus labios se mueven en un murmullo cargado de decepción.
+
+(text-colour:purple)[Cheshire: ]  —Cobarde…
+
+La puerta se cierra de golpe, aislando a Samantha del bullicio y de la mirada cargada de reproche de su extraña compañera.
+
+[[Sala de consultas|Consulta]]
+{(set:$enfado_cheshire to true)}
+
+
+:: Bajar Planta 1 [Planta-1] {"position":"700,200","size":"100,100"}
+Samantha comienza a descender las escaleras, el sonido metálico de sus pisadas resonando en el hueco como un metrónomo inquietante. Al llegar al entresuelo, algo llama su atención: una ventana con barrotes más anchos que las demás. El cristal está ligeramente empañado, pero lo suficiente para que pueda distinguir lo que hay al otro lado.
+Abajo, un patio de cemento gris se abre entre muros altos. En él, varias personas caminan en círculos o permanecen sentadas en bancos de hierro. La mayoría viste largas batas blancas que les cubren hasta los tobillos. Un par de ellos llevan trajes de enfermería azul claro, observando a los demás con atención. No hay risas, ni conversaciones. Solo un silencio extraño, roto por algún murmullo ocasional y el arrastre de pies contra el suelo.
+Samantha siente un nudo en el estómago. Algo en aquel lugar parece… fuera de lugar.
+Continúa bajando y finalmente llega al rellano de la Planta 1. Apenas ha dado dos pasos en el pasillo cuando una voz cortante la sobresalta, una mujer de mediana edad, con el cabello recogido en un moño apretado y un uniforme blanco impecable. Su placa la identifica como Enfermera Marta.
+
+(text-colour:red)[Enfermera Marta:]  —¿Se puede saber dónde estabas? 
+
+Samantha parpadea, desconcertada, intentando responder, pero antes de que pueda articular palabra, la enfermera le agarra la muñeca con firmeza.
+
+(text-colour:red)[Enfermera Marta:] —El doctor te está esperando en la sala de consultas. ¡Vamos!
+
+La arrastra por el pasillo sin darle oportunidad de replicar. El olor a desinfectante y medicamentos se intensifica con cada paso. Tras girar una esquina, la enfermera se detiene ante una puerta con un cartel metálico: //“Sala de consulta”//.
+La enfermera la suelta bruscamente y, antes de marcharse, le espeta con frialdad:
+
+(text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!
+
+
+:: Cheshire Charla Previa [Planta-1] {"position":"700,400","size":"100,100"}
+(text-colour:purple)[Cheshire: ] — Creo que la salida esta hacia el otro lado.
+
+Samantha levanta la vista. Cheshire está recostada contra la pared, un pie apoyado en ella, agitando los dedos de una mano en un saludo burlón, mientras con la otra mano señala a la puerta a la espalda de Samantha hacia la puerta principal. La sonrisa ladeada y sus ojos brillantes contrastan con el ambiente aséptico del lugar.
+
+
+:: Cheshire Sin Charla [Planta-1] {"position":"700,500","size":"100,100"}
+(text-colour:purple)[Cheshire: ] —¿Estás segura de que quieres entrar ahí?
+
+Samantha levanta la vista. Cheshire está recostada contra la pared, un pie apoyado en ella, agitando los dedos en un saludo burlón. La sonrisa ladeada y sus ojos brillantes contrastan con el ambiente aséptico del lugar.
+
+
+:: Correr Planta 1 [Planta-1] {"position":"700,100","size":"100,100"}
+Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
+Al llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.
+Samantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.
+
+(text-colour:red)[Enfermera Marta:] —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!
+
+Antes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.
+Apenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía //“Sala de Consulta”//. Marta la abre de un tirón, y con un empujón seco la hice entrar.
+
+(text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
+
+
+:: Correr Puerta Principal [Planta-1] {"position":"700,800","size":"100,100"}
+Samantha no lo piensa dos veces: aprovecha el caos del vestíbulo y echa a correr. Sus pasos resuenan contra el suelo de baldosas mientras esquiva enfermeros agachados, papeles volando y cajas volcadas. Por un instante cree que lo logrará… hasta que una mano firme la detiene en seco.
+La enfermera Marta la ha interceptado. Sus dedos, fuertes como grilletes, se cierran en torno a su muñeca. Samantha se estremece de dolor.
+
+(text-colour:red)[Enfermera Marta:]  —Sabía que habías sido tú… ¿quién, si no, causaría este desastre?
+
+Samantha forcejea, los ojos muy abiertos, tratando de zafarse.
+
+(text-colour:yellow)[Samantha:]  —¡Suéltame!
+
+Marta aprieta con más dureza, arqueando los labios en una mueca de impaciencia.
+
+(text-colour:red)[Enfermera Marta:] —Oh no, muchachita… vas a aprender de una vez por todas…
+
+De pronto, una voz grave y calmada corta la tensión.
+
+(text-colour:navy)[Voz: ] —¿Qué está ocurriendo aquí?
+
+Las dos giran la cabeza. Allí, a pocos metros, está el doctor Samuel Hartmann. Un hombre de mediana edad, entre cuarenta y cuarenta y cinco años, de porte sereno y gesto mesurado. La bata blanca que lleva sobre la camisa impecable lo hace parecer aún más imponente, aunque su mirada tras las gafas rectangulares es cálida, casi paternal.
+Marta suelta de inmediato la muñeca de Samantha, cambiando de golpe su tono autoritario por otro mucho más suave.
+
+(text-colour:red)[Enfermera Marta:]  —Doctor Hartmann… esto… verá…
+
+Él la observa en silencio, con una expresión que no es dura, pero sí cargada de un reproche silencioso. Marta baja ligeramente la cabeza, incómoda.
+
+(text-colour:red)[Enfermera Marta:]  —Es esta chica… siempre se lo he dicho… pierde el tiempo con ella…
+
+El doctor niega despacio, con un suspiro.
+
+(text-colour:navy)[Dr. Hartmann:] —Marta, ya sabe que aprecio sus consejos, pero esto no es de su incumbencia. Vaya a ayudar a los demás enfermeros. Yo me encargaré de la paciente.
+
+La palabra retumba en la mente de Samantha como un martillazo. Paciente. Aprieta los labios, frotándose la muñeca enrojecida mientras mira al doctor con una mezcla de desconfianza y desconcierto.
+Él, en cambio, le ofrece una sonrisa leve y tranquilizadora, extendiéndole la mano en dirección a la Sala de Consultas.
+
+(text-colour:navy)[Dr. Hartmann:] —Sam… ¿me acompañas, por favor?
+
+Samantha duda unos segundos, el pecho agitado, pero al final suspira y asiente con la cabeza, resignada. Camina hacia la puerta de la consulta, evitando su mirada. El doctor la sigue de cerca, con su porte tranquilo y protector.
+Desde una esquina oculta, Cheshire observa toda la escena. Chasquea la lengua con fastidio y susurra apenas audible:
+
+(text-colour:purple)[Cheshire: ]  —Tsk… siempre tan dócil…
+
+
+:: Distraccion Cheshire [escena-sin-titulo] {"position":"2700,800","size":"100,100"}
+Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.
+Finalmente, Samantha aparta la mano del pomo y asiente en silencio.
+Cheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.
+
+(text-colour:purple)[Cheshire: ] —Bien… que comience la diversión, jiji.
+
+Con un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:
+
+(text-colour:yellow)[Samantha:]  —¿Qué piensas hacer?
+
+Cheshire gira la cabeza, mostrándole una sonrisa traviesa.
+
+(text-colour:purple)[Cheshire: ] —Espera y verás.
+
+Samantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.
+Entonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.
+Un instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.
+Los enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.
+Durante unos segundos, el caos se apodera del lugar.
+Samantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.
+
+(text-colour:purple)[Cheshire: ]—¡Ahora! ¿A qué esperas?
+
+[[Arrepentirse y entrar en la sala de consultas|Arrepentirse]]
+(link:"Correr hacía la puerta principal")[
+(set:$correr_puerta_principal to true)
+(goto:"Puerta Principal")
+]
+
+
+:: Escaleras [escena-sin-titulo] {"position":"2300,100","size":"100,100"}
+Samantha se detiene frente a la puerta con el letrero metálico: Sala de Consultas. La pintura descascarada alrededor del marco y el pomo frío bajo su mano le provocan un escalofrío.
+Recuerda las palabras de la enfermera que la trajo hasta aquí: //“El doctor te está esperando”//. Sin embargo, no hay en su memoria ningún acuerdo, ninguna cita… solo un vacío incómodo que, al intentar llenarlo, le provoca un punzante dolor en la sien.
+Su instinto le grita que no entre. Se aparta del umbral y lanza una mirada rápida por el pasillo, buscando cualquier otra salida. A pocos metros, las escaleras por las que había bajado parecen ofrecerle una vía de escape. Da media vuelta y se dirige hacia ellas, subiendo un pie al primer peldaño.
+
+(text-colour:red)[Enfermera Marta:] —¿Y dónde crees que vas?
+
+La voz aguda y cortante le golpea por la espalda como un látigo. Samantha se gira lentamente. Allí está la enfermera Marta, de pie al final del pasillo, su silueta recortada contra la luz de un fluorescente parpadeante.
+Antes de que pueda reaccionar, Marta avanza con pasos rápidos y firmes, y le agarra la muñeca con una fuerza que le arranca una mueca de dolor.
+
+(text-colour:red)[Enfermera Marta:] —Te he dicho que el doctor te está esperando… —su tono es de pura censura—. Eres verdaderamente incorregible… No sé por qué el doctor pierde su tiempo contigo.
+
+Samantha intenta zafarse, pero el agarre de Marta es implacable. Sin más palabras, la arrastra de nuevo hasta la puerta de la consulta. Esta vez no se limita a dejarla frente a ella: abre la puerta de un tirón y, con un empujón seco, la introduce en la sala.
+El portazo resuena como un golpe de martillo, dejando a Samantha sola, atrapada al otro lado.
+
+[[Sala de Consultas|Consulta]]
+
+
+:: Ignorar Cheshire [escena-sin-titulo] {"position":"2500,800","size":"100,100"}
+Samantha se mantiene frente a la puerta de la Sala de Consultas, con la mano apoyada sobre el pomo frío. A su lado, apoyada con desparpajo contra la pared, Cheshire la observa como quien disfruta de un secreto que los demás no comprenden. Sus labios pintados de negro se curvan en una sonrisa traviesa, y mueve la cabeza con un ligero balanceo, como un gato jugando con su presa.
+
+(text-colour:purple)[Cheshire: ]  —¿Y bien?—susurra, señalando con un leve gesto de la barbilla hacia la enfermera Marta, que vigila desde recepción—. Es un buen plan, ¿no? Yo montó barullo, tú aprovechas el lío y sales corriendo. Fácil.
+
+Samantha la mira de reojo. La idea le provoca un nudo en el estómago. Se imagina a Marta gritando, a otras enfermeras corriendo, la atención de todos clavada en ella… un espectáculo absurdo en medio de ese lugar que ya le resulta demasiado extraño.
+Niega con la cabeza y aprieta los labios.
+
+(text-colour:yellow)[Samantha:] —Sería una tontería… Montar jaleo en mitad del vestíbulo solo empeoraría las cosas.
+
+La sonrisa de Cheshire se borra poco a poco. Sus ojos, antes juguetones, se enturbian con algo parecido a la decepción. La adolescente gótica chasquea la lengua y ladea la cabeza, como si no pudiera comprender cómo alguien puede desperdiciar una oportunidad tan clara.
+
+(text-colour:purple)[Cheshire: ] —Tú sabrás… —responde con voz apagada, aunque su mirada la atraviesa cargada de reproche.
+
+Samantha inspira hondo, sintiendo el peso de esa desaprobación sobre los hombros, y gira el pomo. La puerta cede con un leve chirrido. Da un paso al interior de la consulta sin volver a mirar atrás.
+Antes de que la puerta se cierre tras ella, alcanza a ver por el rabillo del ojo la expresión de Cheshire: una mezcla de enfado y desilusión, como si acabara de perder un juego que solo ella entendía.
+
+[[Sala de Consultas|Consulta]]
+{(set:$ignora_cheshire to true)}
+
+
+:: Planta 1 [escena-sin-titulo] {"position":"2100,300","size":"100,100"}
+{(set:$rutas_diponiles_planta_1 to (a:))
+
+(if:$huyendo_planta_3)[
+(display:"Correr Planta 1")
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Sala de Consultas|Consulta]]'))
+]
+(else:)[
+(display:"Bajar Planta 1")
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Entrar en la Sala de Consultas|Puerta Consulta]]'))
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Subir Escaleras|Escaleras]]'))
+(set:$rutas_diponiles_planta_1 to it + (a: '[[Ir a la Puerta Principal|Puerta Principal]]'))
+]
+}
+
+(for:each _o, ...$rutas_diponiles_planta_1) [(print:_o) <br>]
+
+
+:: Puerta Consulta [escena-sin-titulo] {"position":"2300,700","size":"100,100"}
+{(set:$cheshire_planta_1 to true)}
+Samantha traga saliva y da un paso hacia la puerta. La placa metálica en ella dice //“Sala de Consultas”// con letras negras desgastadas. El pomo de metal parece más frío de lo que debería, y por un momento duda.
+Mira de reojo hacia el mostrador de recepción. Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella. No parece estar haciendo nada… excepto mirarla fijamente. Esa mirada severa e inmóvil provoca que Samantha se tense aún más.
+Se acerca un poco más a la puerta, pero antes de tocar el pomo, una voz conocida y juguetona rompe el silencio:
+
+{
+(if:$charla_cheshire_207)[(display:"Cheshire Charla Previa")]
+(else:)[(display:"Cheshire Sin Charla")]
+}
+
+(text-colour:yellow)[Samantha:] —Una enfermera me trajo hasta aquí —responde, algo a la defensiva—. Dijo que el doctor me estaba esperando.
+
+Cheshire ladea la cabeza, su sonrisa se ensancha apenas.
+
+(text-colour:purple)[Cheshire: ] —Solo los pacientes tienen cita con el doctor… ¿Acaso eres una paciente?
+(text-colour:yellow)[Samantha:]  —No… yo… — baja la voz, como si pronunciarlas en alto fuera peligroso—. No debería estar aquí…
+(text-colour:purple)[Cheshire: ] —Entonces no deberías entrar —responde, como si fuera la cosa más obvia del mundo.
+
+Samantha aparta la vista, pero el peso de la mirada de la enfermera Marta sigue presionando en su nuca.
+
+(text-colour:yellow)[Samantha:]  —Pero esa enfermera no deja de mirarme…
+
+Cheshire sigue la dirección de su cabeza, clavando la vista en la recepción. Al ver a la enfermera, su sonrisa se curva de una forma casi maliciosa.
+
+(text-colour:purple)[Cheshire: ] —Yo podría distraerla… si quieres.
+
+[[Ignorar a Cheshire y entrar en la Sala de Consultas|Ignorar Cheshire]]
+[[Aceptar propuesta de Cheshire|Distraccion Cheshire]]
+
+
+:: Puerta Principal [escena-sin-titulo] {"position":"2400,500","size":"100,100"}
+{
+(unless:$correr_puerta_principal) [(display:"Andar Puerta Principal")]
+(else:) [(display:"Correr Puerta Principal")]
+
+(set:$intento_huir_puerta_principal to true)
+}
+
+[[Sala de consultas|Consulta]]

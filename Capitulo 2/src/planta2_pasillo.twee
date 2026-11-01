@@ -1,0 +1,69 @@
+:: 207 [escena-sin-titulo] {"position":"1400,600","size":"100,100"}
+{
+(set:$rutas_disponibles to (a:
+'[[Bajar Planta 1|Planta 1]]',
+'[[Subir Planta 3|Planta 3]]'))
+
+(unless:$libro_207_planta_2) [
+(set:$cheshire_207 to true)
+(set:$rutas_disponibles to it + (a: '[[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]'))
+(display:"207 Cheshire")]
+
+(else:) [(display:"207 Nota Cheshire")]
+}
+
+(for:each _o, ...$rutas_disponibles) [(print:_o) <br>]
+
+
+:: 207 Cheshire [Planta-2] {"position":"300,100","size":"100,100"}
+{(set:$charla_cheshire_207 to true)}
+Samantha retrocede por el pasillo, siguiendo el mismo recorrido que había hecho hace unos minutos. El silencio es tan denso que cada paso suyo sobre el suelo parece más ruidoso de lo que debería. Finalmente, se detiene frente a la puerta de la 207, la misma en la que despertó.
+Empuja el pomo y entra. La habitación está exactamente igual que antes: la cama deshecha, el escritorio con su cuaderno cerrado… y sobre la cama, la joven gótica. Cheshire sigue allí, tumbada boca arriba, las piernas cruzadas, sosteniendo el libro de Alicia en el País de las Maravillas sobre su rostro.
+Cuando Samantha cierra la puerta, la chica aparta el libro lo justo para verla y arquea una ceja con evidente curiosidad.
+
+(text-colour:purple)[Cheshire: ] —¿Tantas ganas tienes de quedarte en esta habitación?
+(text-colour:yellow)[Samantha:]  —No sé dónde estoy… ni dónde debería ir…
+
+Cheshire ladea la cabeza y, por un instante, parece que sopesa su respuesta.
+
+(text-colour:purple)[Cheshire: ] —¿Y cuál es el plan entonces?
+(text-colour:yellow)[Samantha:]  —¿Podrías echarme una mano?
+
+La sonrisa de Cheshire es breve, casi imperceptible.
+
+(text-colour:purple)[Cheshire: ] —Bueno… El camino a seguir depende de lo que esperes conseguir…
+(text-colour:yellow)[Samantha:]  —Quiero salir de aquí…
+
+Cheshire se encoge de hombros, como si la respuesta fuera obvia.
+
+(text-colour:purple)[Cheshire: ] —¿Entonces no crees que deberías ir a la primera planta? ¿O pretendes saltar por la azotea?
+ 
+Samantha suspira, agotada. No espera más aclaraciones; gira sobre sus talones y vuelve a salir de la habitación, cerrando la puerta tras ella.
+
+
+:: 207 Nota Cheshire [Planta-2] {"position":"300,200","size":"100,100"}
+Samantha regresa por el pasillo izquierdo de la planta 2. Recorre con la mirada los números de las puertas, esta vez con más atención que antes. Pasa junto a la 206 y se detiene ante la siguiente. No hay duda: la placa metálica, atornillada y con las esquinas oxidadas, muestra el número 207. Es su puerta. Aquí sí está donde debería.
+Lleva la mano al pomo. Un pinchazo de incomodidad le sube por el estómago hasta la garganta, como si algo en su cuerpo intentara advertirle. Lo ignora, gira el metal frío y entra.
+La habitación es la misma de la que salió: la cama individual, el escritorio, la ventana alta con barrotes, el baño al fondo. Todo parece quieto, inalterado… salvo por un detalle. La chica gótica ya no está. Ningún rastro de su perfume, de sus botas, del libro abierto. Solo el silencio denso.
+Samantha se acerca a la cama. Sobre la sábana, perfectamente centrada, hay una nota doblada en dos. La abre. La caligrafía es rápida, angulosa, como escrita de pie y con prisa:
+
+<div class="pagina-libro normas-juego">
+Si quieres salir de aquí, mejor que te des prisa o este lugar… te atrapará por completo…
+</div>
+
+Samantha relee la frase un par de veces, como si pudiera extraer de la tinta alguna certeza que no llega. ¿La habrá escrito aquella chica? El llavero del gato le cruza fugazmente la mente.
+Dobla la nota, la guarda en el bolsillo casi sin pensar y sale de la habitación, cerrando la puerta con un clic que resuena más fuerte de lo esperado en el pasillo vacío.
+
+
+:: Pasillo Derecho [escena-sin-titulo] {"position":"2000,500","size":"100,100"}
+Samantha avanza con paso cauteloso, notando cómo la sensación de déjà vu se intensifica con cada metro recorrido. Las paredes, de un blanco sucio con vetas grisáceas, parecen cerrarse sobre ella, como si el pasillo se estirara y encogiera al mismo tiempo. El aire aquí es un poco más frío y huele vagamente a desinfectante añejo.
+Pasa junto a la habitación 205, su puerta cerrada y anodina. Luego la habitación 204, igual de impasible. La habitación 203 se muestra idéntica: una plancha de metal pintada, con un número remachado sobre ella. Todo parece predecible… hasta que se detiene frente a la siguiente.
+Aquí debería estar la habitación 202.
+Pero el número que se ve grabado en la placa es 207.
+Samantha frunce el ceño, desconcertada. No es solo el número lo que la inquieta: la puerta es distinta a todas las demás. Está hecha de un metal más oscuro, con la pintura desconchada en los bordes, dejando ver un óxido rojizo que recuerda demasiado al color de la sangre seca. En la mirilla, más grande de lo normal, el cristal está ligeramente empañado, como si al otro lado hubiera alguien respirando, aunque el pasillo está en absoluto silencio.
+La manilla está gastada, como si se hubiera usado cientos de veces, y una ligera marca oscura se extiende desde el pomo hacia abajo, como si unas manos sucias la hubieran tocado repetidamente. La mera visión provoca una sensación extraña: inquietud… y una atracción difícil de explicar, como si algo al otro lado la estuviera llamando.
+
+[[Bajar a la Planta 1|Planta 1]]
+[[Subir a la Planta 3|Planta 3]]
+[[Volver a la Habitación 207|207]]
+[[Entrar en la Habitación "207"|"207" Planta 2]]

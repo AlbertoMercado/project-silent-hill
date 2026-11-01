@@ -1,0 +1,30 @@
+# Project Silent Hill — Reglas para cualquier IA (y para humanos)
+
+Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idioma de la obra: español.
+
+## Estructura
+- `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`)
+- `Capitulo N/src/` pasajes del capítulo, **un fichero por localización o escena** · `Capitulo N/build/` HTML publicados
+- `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo, fichas de pasaje)
+- `tools/` build, lint, generador de contexto · `web/` y `Concept Art/` no se tocan
+
+## Reglas de narrativa (ver `bible/estilo.md`)
+1. El canon manda: `bible/` > memoria de la IA. Si algo no está en el canon ni en la ficha, **no se inventa**; se marca como DUDA.
+2. Al enriquecer un texto: no cambiar hechos, orden de eventos, descripciones de personajes ni el estado que lee/escribe la ficha.
+3. Toda adición sensorial nueva se declara en una lista "AÑADIDOS" para poder revisarla.
+
+## Reglas de Harlowe (obligatorias)
+1. Versión exacta: **Harlowe 3.3.9**. Si no estás seguro de que un macro existe en esa versión, dilo en lugar de inventarlo.
+2. Un pasaje = una responsabilidad. Escenas navegables, fragmentos (`(display:)`, prefijo `_frag/`) y datos van separados.
+3. Cada `(set:)`, `(if:)` y `(else:)` en su propia línea. Máximo 2 niveles de anidación; si hace falta más, se divide en pasajes.
+4. Los cambios de estado solo dentro de `(link:)` o con una guarda de "primera vez". Nunca incondicionales en pasajes revisitables.
+5. Estado agrupado: enums y datamaps (`$estado`), no booleanos sueltos. Valores acotados con `(min:)`/`(max:)`.
+6. Nada de arrays de strings con enlaces: los menús se pintan con un bucle sobre una tabla.
+7. Nunca copiar un pasaje: variantes con `(if:)` o fragmentos.
+8. Nombres de pasaje sin comillas ni símbolos raros. Variables en `snake_case` español, sin typos.
+9. Cada pasaje de escena lleva al inicio un comentario `<!-- lee: ... | escribe: ... -->`.
+
+## Antes de dar nada por terminado
+- `python3 tools/lint_twee.py "Capitulo N/src" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
+- `tools/build.sh N` compila.
+- Cambios de canon → actualizar `bible/` en el mismo commit.

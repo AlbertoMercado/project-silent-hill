@@ -12,3 +12,7 @@ Thumbs.db
 *.log
 *.tmp
 .cache/
+# Tweego / builds de trabajo
+*/build/lint.txt
+tools/tweego
+tools/tweego.exe

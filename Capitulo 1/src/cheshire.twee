@@ -1,0 +1,122 @@
+:: Cheshire [escena-sin-titulo] {"position":"300,1000","size":"100,100"}
+Samantha da un paso hacia la cama, sintiendo que el silencio de la habitación se espesa. La joven, recostada boca arriba, sigue con la vista fija en el libro, como si nada más existiera.
+Samantha, con un tono prudente pero cargado de curiosidad, rompe la quietud:
+
+(text-colour:yellow)[Samantha:] — ¿Hola?
+
+La chica aparta por un momento la mirada de las páginas. Sus ojos, de azul intenso y rodeados de un maquillaje oscuro que enfatiza su profundidad, se clavan en Samantha como si la estuviera evaluando. Con calma, cierra el libro sin hacer ruido y se incorpora, quedando sentada en el borde de la cama. Apoya un codo en su rodilla, descansando la cabeza sobre la palma de la mano, y la mira de arriba a abajo con un gesto ambiguo, difícil de leer.
+
+(text-colour:purple)[Chica:] —No pareces tener tan mal aspecto.
+
+Samantha parpadea, confundida.
+
+(text-colour:yellow)[Samantha:]  —¿Por qué debería…? —empieza a decir, pero detiene la frase a mitad y reformula—. Perdona, ¿quién eres?
+
+La joven frunce el ceño, y por un instante su expresión parece la de alguien que acaba de oír una pregunta en un idioma desconocido. No responde enseguida; en cambio, se mira a sí misma, luego al libro entre sus manos, y una sonrisa ladeada se dibuja en sus labios negros.
+
+(text-colour:purple)[Chica:] —Puedes llamarme Cheshire.
+
+Samantha entrecierra los ojos, intrigada.
+
+(text-colour:yellow)[Samantha:] —¿Cheshire? ¿Como el gato del libro?
+(text-colour:purple)[Cheshire: ] —Ajá. Creo que es un nombre apropiado… dadas las circunstancias.
+(text-colour:yellow)[Samantha:]  —¿Y por qué no me dices tu nombre de verdad?
+
+Cheshire se encoge de hombros, sin decir nada. El gesto es tan ligero y despreocupado que, en ese instante, Samantha siente que tratar con adolescentes siempre será igual de exasperante.
+
+(text-colour:yellow)[Samantha:]  —¿Sabes qué es este lugar? Me he despertado hace poco y no consigo recordar…
+(text-colour:purple)[Cheshire: ] —Puede… —su voz es ambigua, como si disfrutara de dejar las frases abiertas—. ¿Dónde crees que estás?
+(text-colour:yellow)[Samantha:] —¿Me estás devolviendo la pregunta? —suspira con resignación—. No sabría decir… Pero lo que es seguro es que no parece un hotel de cinco estrellas.
+
+Cheshire sonríe apenas, con un brillo divertido en la mirada.
+
+(text-colour:purple)[Cheshire: ] —Solo hay una forma de averiguarlo, ¿no?
+
+Sin esperar respuesta, levanta una mano y señala con el dedo índice la puerta de la habitación. Luego, como si la conversación hubiera terminado, vuelve a tumbarse sobre la cama, abre el libro y hunde su atención de nuevo en las páginas.
+
+[[Salir de la Habitación|Salir]]
+
+(set:$cheshire to true)
+
+
+:: Fin [escena-sin-titulo] {"position":"100,800","size":"100,100"}
+Una habitación oscura.
+Durante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.
+Una silueta comienza a perfilarse: Cheshire.
+La chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.
+De un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.
+
+(text-colour:purple)[Cheshire: ] —¡Hola!
+
+Levanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.
+
+(text-colour:purple)[Cheshire: ] —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.
+
+Su risa vibra en la oscuridad, ligera y burlona.
+
+(text-colour:purple)[Cheshire: ] —A partir de ahora se volverá mucho más interesante… o eso espero.
+
+Se gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.
+De pronto corre hacia delante, acercándose con rapidez, demasiado cerca.
+
+(text-colour:purple)[Cheshire: ] —Solo para que quede claro…
+
+Su voz se vuelve más baja, más afilada.
+
+(text-colour:purple)[Cheshire: ] —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.
+
+Su sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.
+La oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:
+
+(text-colour:purple)[Cheshire: ] —Ya nos veremos...
+
+<span class="titulo">FIN CAPÍTULO 1</span>
+
+
+:: Salir [escena-sin-titulo] {"position":"300,800","size":"100,100"}
+(unless:$cheshire)[Samantha se dirige con paso firme hacia la puerta. Alarga la mano, sus dedos rozando el frío metal del pomo, cuando una voz cortante rompe el silencio:
+
+(text-colour:purple)[Chica:] —Vaya… eres bastante desagradable, ¿no crees?
+
+Samantha se gira de inmediato. La joven, que hasta ahora permanecía tumbada, está ahora incorporada. Sentada en la cama, apoya el codo en una rodilla y la cabeza en la mano, con una expresión que mezcla enfado y reproche.
+
+(text-colour:yellow)[Samantha:] —¿Perdona?
+(text-colour:purple)[Chica:] —Es de muy mala educación ignorar a las personas… ¿nunca te lo han enseñado?
+(text-colour:yellow)[Samantha:] —También es de mala educación colarse en las habitaciones de los demás… ¿lo sabías?
+
+La chica suelta una breve risa, cargada de ironía.
+
+(text-colour:purple)[Chica:] —Pensé que tal vez querrías salir… ¿Me equivoqué?
+(text-colour:yellow)[Samantha:] —¿Sabes dónde estamos?
+(text-colour:purple)[Chica:] —Puede… ¿pero por qué debería decírtelo? Has sido muy borde hasta ahora…
+
+Samantha suspira, notando cómo la paciencia empieza a escapársele. Tratar con adolescentes siempre le resultó complicado, y esta no parece la excepción.
+
+(text-colour:yellow)[Samantha:] —Está bien… ¿Qué tal si empezamos de nuevo? Me llamo Samantha, ¿cómo te llamas tú?
+
+La joven frunce el ceño, y por un instante parece que la pregunta le resulta tan extraña como si se la hubieran formulado en otro idioma. No responde enseguida; en cambio, se mira a sí misma, luego baja la vista al libro que aún sostiene, y una sonrisa ladeada se dibuja en sus labios negros.
+
+(text-colour:purple)[Chica:] —Puedes llamarme Cheshire.
+
+Samantha entrecierra los ojos, intrigada.
+
+(text-colour:yellow)[Samantha:] —¿Cheshire? ¿Como el gato del libro?
+(text-colour:purple)[Cheshire: ] —Ajá. Creo que es un nombre apropiado… dadas las circunstancias.
+(text-colour:yellow)[Samantha:] —¿Y por qué no me dices tu nombre de verdad?
+
+Cheshire se encoge de hombros, sin molestarse en contestar. El gesto es tan ligero y despreocupado que Samantha siente que seguir el hilo de esta conversación será agotador.
+
+(text-colour:yellow)[Samantha:] —Vale… Cheshire… ¿sabrías decirme dónde estamos?
+(text-colour:purple)[Cheshire: ] —¿Dónde crees que estás?
+(text-colour:yellow)[Samantha:] —¿Me estás devolviendo la pregunta? —suspira con resignación—. No sabría decir… Pero lo que es seguro es que no parece un hotel de cinco estrellas.
+
+La sonrisa de Cheshire se amplía apenas, un destello travieso brillando en su mirada.
+
+(text-colour:purple)[Cheshire: ] —Solo hay una forma de averiguarlo, ¿no?
+
+Sin esperar respuesta, levanta un dedo y señala la puerta. Luego, como si nada hubiera pasado, vuelve a tumbarse, abre el libro por donde lo había dejado y hunde su atención de nuevo en las páginas, como si Samantha ya no existiera.]
+Samantha se vuelve hacia la puerta, esta vez sin vacilar. Rodea el pomo con los dedos, notando el tacto frío y metálico contra la piel. Antes de girarlo, echa un último vistazo por encima del hombro.
+Cheshire sigue allí, recostada en la cama, las piernas cruzadas, el libro abierto entre sus manos. Sus ojos, aparentemente fijos en las páginas, no transmiten interés alguno por lo que Samantha esté a punto de hacer. Es como si el mundo entero, y ella incluida, no existieran más allá de ese instante congelado.
+Samantha suspira, un aire pesado que mezcla desconcierto y cansancio. Con un giro firme del pomo, abre la puerta y cruza el umbral. El sonido sordo de la hoja cerrándose a su espalda resuena en el pasillo vacío, marcando el final de algo… y el comienzo de lo que sea que le espere fuera.
+
+[[Fin del capítulo|Fin]]

@@ -1,0 +1,169 @@
+:: "207" Planta 2 [escena-sin-titulo] {"position":"1700,700","size":"100,100"}
+Samantha se detiene frente a la puerta, con la mano a medio camino hacia el pomo. Una sensación extraña —como una advertencia susurrada en lo más profundo de su mente— le dice que no debería entrar. Su pulgar roza el metal frío… y, sin pensarlo demasiado, lo gira.
+La cerradura cede con un clic suave, y la puerta se abre lentamente con un chirrido seco.
+Por un instante, Samantha cree estar de vuelta en su propia habitación: misma disposición, mismo tamaño, la cama junto a la pared, el escritorio frente a ella y la puerta lateral que lleva al baño.
+Pero pronto nota las diferencias.
+El suelo, aunque cubierto por las mismas baldosas gastadas, está cubierto de una fina capa de polvo, y el aire huele a encierro, como si nadie hubiera respirado allí en años. Las paredes, que en su habitación eran de un gris apagado, aquí tienen un amarillo cobrizo sucio, con manchas oscuras que trepan hacia el techo como raíces podridas.
+Y entonces ve las pintadas.
+No hay un solo muro libre: garabatos apresurados, frases repetidas una y otra vez en diferentes trazos, algunas desvaídas, otras frescas, casi húmedas.
+
+<img src="resources/images/habitacion-207.png" class="espejo-img">
+
+Algunas frases se amontonan unas sobre otras, formando capas de desesperación, mientras que otras parecen escritas con una calma perturbadora, como si fueran el único pensamiento ordenado de quien las dejó.
+La habitación está en silencio, pero Samantha siente que, si se queda demasiado tiempo, esas palabras empezarán a susurrarle directamente al oído.
+
+[[Inspeccionar Baño|Baño]]
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]
+[[Inspeccionar Escritorio|Escritorio]]
+
+
+:: Baño [escena-sin-titulo] {"position":"2100,900","size":"100,100"}
+Samantha gira el pomo de la puerta lateral, y esta se abre con un chirrido húmedo, como si las bisagras estuvieran impregnadas de óxido y humedad.
+En cuanto el hueco es lo suficientemente amplio, un hedor espeso y rancio le golpea con fuerza. El aire es pesado, casi tangible, y le provoca un reflejo inmediato: se cubre nariz y boca con ambas manos, intentando contener las arcadas que suben desde el estómago.
+Da un paso dentro, y lo primero que nota es que todo parece detenido en el tiempo, pero no en el buen sentido. El suelo está manchado por charcos secos de un tono marrón rojizo, como si el agua se hubiera mezclado con algo más denso… algo que no quiere identificar. Las baldosas están agrietadas, y en las juntas se acumula un moho oscuro que sube por las paredes.
+Sobre el lavabo cuelga lo que queda de un espejo: apenas tres fragmentos irregulares encajados en el marco, cada uno deformando el reflejo como un rompecabezas roto. Entre los pedazos caídos, pegados aún con una fina película de polvo y suciedad, se distingue una frase escrita con lo que parece ser sangre, ahora seca:
+
+<img src="resources/images/espejo-roto.png" class="espejo-img">
+
+Las letras son irregulares, pero lo suficientemente cuidadas como para que no sean fruto del azar. La tinta oscura, casi negra por el paso del tiempo, parece absorber la poca luz que entra en el lugar.
+Samantha traga saliva, con la sensación de que no importa quién lo escribió: esas palabras se sienten dirigidas a ella.
+
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]
+[[Inspeccionar Escritorio|Escritorio]]
+
+
+:: Cama [escena-sin-titulo] {"position":"1600,900","size":"100,100"}
+Samantha se acerca lentamente, como si el mero hecho de aproximarse le provocara cierta incomodidad. Observa la cama: las sábanas, de un tono indefinido entre gris y amarillo, están arrugadas y salpicadas de pequeñas manchas antiguas. El colchón, visible por una esquina desgarrada de la tela, asoma una espuma ennegrecida por el tiempo.
+Al posar la mano sobre él, Samantha nota que el centro está profundamente hundido, como si alguien hubiera pasado días —quizá semanas— dando vueltas sobre sí mismo sin levantarse. El olor que desprende no es fuerte, pero tiene un deje rancio que le revuelve el estómago.
+Se aparta un paso, sin saber si es más inquietante el estado de la cama… o la idea de la persona que pudo haber dormido allí.
+
+[[Inspeccionar Baño|Baño]]
+[[Salir de la habitación|Salir]]
+[[Inspeccionar Escritorio|Escritorio]]
+
+
+:: Cerrar [escena-sin-titulo] {"position":"2000,1100","size":"100,100"}
+{(if:$pagina_libro is $total_paginas)[(set:$pagina_libro to 1)]}
+Samantha cierra el libro de golpe. El ruido seco resuena en la habitación, amplificando el latido acelerado en su pecho. Una presión incómoda se instala en su estómago; siente que el aire se vuelve más denso. La necesidad de salir de allí se vuelve casi insoportable.
+
+[[Leer Libro|Libro]]
+[[Inspeccionar Baño|Baño]]
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]
+
+
+:: Escritorio [escena-sin-titulo] {"position":"1700,1300","size":"100,100"}
+Samantha se aproxima al escritorio, idéntico en forma y tamaño al de su propia habitación, pero con una presencia mucho más inquietante. La pintura metálica está desconchada en varias esquinas, y una fina capa de polvo cubre toda la superficie, excepto algunos huecos donde parece que unos dedos temblorosos han borrado líneas o palabras, dejando huellas desordenadas.
+Sobre el tablero, las mismas frases que cubren las paredes se repiten una y otra vez, grabadas con fuerza sobre la pintura con algún objeto afilado: //“Yo no hice nada”//, //“Es un error”//, //“No debería estar aquí”//. Algunas letras parecen torcidas, como si quien las hubiera escrito estuviese demasiado nervioso o débil para mantener la mano firme.
+En el centro del escritorio, reposando sobre una mancha oscura y seca que podría ser café… o algo peor, hay un pequeño libro de cuero, con las esquinas gastadas y sin título ni marca alguna en la cubierta. Su mera presencia destaca, como si no perteneciera a esta habitación olvidada.
+Samantha se sienta lentamente en la silla del escritorio. El metal cruje bajo su peso. Con ambas manos toma el pequeño libro de cuero, sintiendo bajo los dedos las grietas de una encuadernación que ha visto mejores días. Es muy parecido al que había encontrado en su propia habitación, pero este parece… más usado, más íntimo.
+Al abrirlo, el olor a papel envejecido y tinta reseca le golpea de inmediato. Las primeras páginas están escritas con una letra apretada, nerviosa, como si la mano que la trazó temblara constantemente.
+
+[[Leer Libro|Libro]]
+[[Inspeccionar Baño|Baño]]
+[[Inspeccionar Cama|Cama]]
+[[Salir de la habitación|Salir]]
+
+
+:: Libro [escena-sin-titulo] {"position":"1600,1100","size":"100,100"}
+{(display:"Página " + (str:$pagina_libro))}
+
+<div class="nav-libro">
+  (if: $pagina_libro > 1)[
+    (link: "← Anterior")[
+      (set: $pagina_libro to $pagina_libro - 1)
+      (goto: "Libro")
+    ]
+  ]
+  (if: $pagina_libro < $total_paginas)[
+    (link: "Siguiente →")[
+      (set: $pagina_libro to $pagina_libro + 1)
+      (goto: "Libro")
+    ]
+  ]
+</div>
+[[Cerrar Libro|Cerrar]]
+{(if:$pagina_libro is $total_paginas)[(set:$libro_207_planta_2 to true)]}
+
+
+:: Página 1 [Planta-2] {"position":"300,400","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 1</h3></div>
+No sé cuántos días llevo aquí.
+Las luces no cambian, las horas no existen, y lo único que me repiten es siempre lo mismo:
+//“Ya sabes el motivo.”//
+Pero no lo sé.
+Si lo supiera, ¿qué sentido tendría seguir encerrada en esta rutina sofocante?
+No me dan respuestas. Solo me obligan a escribir… a escribir sobre algo que no entiendo.
+Me dicen que debo aceptarlo. ¿Aceptar qué?
+La palabra pesa más cada vez que la escucho, como un eco que se incrusta en mi cabeza.
+</div>
+
+
+:: Página 2 [Planta-2] {"position":"300,500","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 2</h3></div>
+//“Acéptalo.”//
+Cada mañana, cada sesión, cada mirada suya cargada de paciencia falsa… es siempre lo mismo.
+Pero ¿qué se supone que tengo que aceptar?
+¿Mi encierro? ¿Mi soledad? ¿Un crimen que no recuerdo haber cometido?
+Pregunto, insisto, ruego por una explicación, pero nunca responden.
+Solo bajan la mirada hacia su cuaderno, escriben unas palabras que no me dejan leer, y siguen adelante como si yo no existiera.
+Me siento como un experimento. Como si alguien esperara que, tarde o temprano, termine por creerles.
+</div>
+
+
+:: Página 3 [Planta-2] {"position":"300,600","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 3</h3></div>
+Este lugar está mal.
+Lo noto en cada esquina, en cada grieta de las paredes que parecen vigilarme.
+Incluso en la comida.
+Hay algo en ella… algo que me hace sentir extraña, como si estuviera perdiendo partes de mí cada vez que la trago.
+Cuanto más como, menos me reconozco. Mi reflejo se deforma, mis gestos se desdibujan, mis pensamientos se vuelven ajenos.
+Siento que algo se arrastra dentro de mí, como si quisieran cambiarme desde adentro.
+</div>
+
+
+:: Página 4 [Planta-2] {"position":"300,700","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 4</h3></div>
+He dejado de comer.
+El hambre retuerce mis entrañas, pero al menos sigo siendo yo… o eso quiero creer.
+El espejo.
+La imagen que devolvía ya no era la mía. Esa piel pálida, esos ojos hundidos, esos huesos que asomaban bajo la carne… no podía ser yo.
+Tuve que romperlo.
+El sonido del cristal quebrándose aún resuena en mi cabeza, pero fue la única forma de callarlo.
+Si no existe reflejo, no hay mentira.
+No van a engañarme.
+Esa no soy yo.
+</div>
+
+
+:: Página 5 [Planta-2] {"position":"300,800","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 5</h3></div>
+No soy yo.
+No soy yo.
+No soy yo.
+Las paredes parecen susurrarlo, como si intentaran convencerme de lo contrario, pero no lo conseguirán.
+Yo no hice nada.
+Nada.
+Nada.
+Nada.
+Las palabras se deshacen en mi boca, pero me aferro a ellas como a lo único real que me queda.
+Si repito lo suficiente… tal vez logre convencerme. Tal vez logre sobrevivir.
+</div>
+
+
+:: Salir [escena-sin-titulo] {"position":"2100,700","size":"100,100"}
+Samantha agarra el pomo y lo gira con cuidado. La puerta se abre sin resistencia, dejando escapar un leve chirrido que parece demasiado alto para el silencio del pasillo.
+Antes de cruzar el umbral, echa una última mirada a la habitación. Las pintadas siguen ahí, sus frases repetidas y caóticas manchando cada pared como un eco de una mente atrapada. La sensación de incomodidad es evidente, pero no llega a convertirse en verdadero miedo… aún.
+Sale cerrando la puerta tras de sí, sintiendo un escalofrío que le recorre la espalda. Algo en este lugar no encaja, pero no sabe si quiere averiguarlo.
+
+[[Bajar a la Planta 1|Planta 1]]
+[[Subir a la Planta 3|Planta 3]]
+[[Volver a la Habitación 207|207]]
+[[Entrar en la Habitación "207"|"207" Planta 2]]
