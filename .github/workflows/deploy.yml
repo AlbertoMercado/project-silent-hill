@@ -36,7 +36,6 @@ jobs:
           flag=""
           if [ "${{ inputs.produccion }}" = "true" ]; then flag="--prod"; fi
           rm -rf publicar; mkdir publicar
-          indice="<!doctype html><meta charset=utf-8><title>Samantha</title><h1>Samantha</h1><ul>"
           for d in Capitulo\ */; do
             n=$(echo "$d" | sed 's/[^0-9]//g')
             [ -f "Capitulo $n/fuente/_historia.twee" ] || continue
@@ -45,7 +44,6 @@ jobs:
             out="publicar/capitulo-$n"; mkdir -p "$out"
             cp "Capitulo $n/build/index.html" "$out/"
             if [ -d "Capitulo $n/build/resources" ]; then cp -r "Capitulo $n/build/resources" "$out/"; fi
-            indice="$indice<li><a href=capitulo-$n/>Capítulo $n</a></li>"
           done
-          echo "$indice</ul>" > publicar/index.html
+          python3 tools/portada.py publicar
           npx --yes netlify-cli@17 deploy --dir=publicar --site="$NETLIFY_SITE_ID" $flag --message "git ${GITHUB_SHA::7}"
