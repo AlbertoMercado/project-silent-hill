@@ -56,8 +56,7 @@ Samantha parpadea, desconcertada, intentando responder, pero antes de que pueda 
 La arrastra por el pasillo sin darle oportunidad de replicar. El olor a desinfectante y medicamentos se intensifica con cada paso. Tras girar una esquina, la enfermera se detiene ante una puerta con un cartel metálico: //“Sala de consulta”//.
 La enfermera la suelta bruscamente y, antes de marcharse, le espeta con frialdad:
 
-(text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!
-
+(text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!<br>
 
 :: Cheshire Charla Previa [Planta-1] {"position":"700,400","size":"100,100"}
 (text-colour:purple)[Cheshire: ] — Creo que la salida esta hacia el otro lado.
@@ -81,8 +80,7 @@ Samantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella 
 Antes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.
 Apenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía //“Sala de Consulta”//. Marta la abre de un tirón, y con un empujón seco la hice entrar.
 
-(text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
-
+(text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.<br>
 
 :: Correr Puerta Principal [Planta-1] {"position":"700,800","size":"100,100"}
 Samantha no lo piensa dos veces: aprovecha el caos del vestíbulo y echa a correr. Sus pasos resuenan contra el suelo de baldosas mientras esquiva enfermeros agachados, papeles volando y cajas volcadas. Por un instante cree que lo logrará… hasta que una mano firme la detiene en seco.
