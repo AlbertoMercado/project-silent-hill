@@ -41,6 +41,8 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 
 `python3 tools/comprobar_grafo.py N` compara `diseno/capN/diseno.md` (tablas «Pasajes» y «Transiciones» y el grafo Mermaid) con los enlaces reales de `Capitulo N/fuente/`; plantilla en `diseno/_plantilla-diseno.md`. Con `--generar` saca un borrador del diseño de un capítulo ya escrito. Prueba: `python3 tools/test_comprobar_grafo.py`.
 
+`python3 tools/revisar_texto.py <ficha.md | carpeta fuente | texto>` es la revisión mecánica previa a la aprobación del autor: semáforo OK / AVISO / BLOQUEA por pasaje (markup roto, puntuación, diálogo, nombres de canon, palabras comodín, longitud ±20 % y enlaces/macros frente a «Narración»). Solo BLOQUEA (markup roto o enlaces/macros distintos de la base) devuelve error; los avisos los decide el autor. **Aún no comprueba** ortografía (opcional, necesita `pyspellchecker`) ni tiempo verbal (depende de P-03). Prueba: `python3 tools/test_revisar_texto.py`.
+
 ## Estados de ficha
 `esqueleto → preparada → enriquecida → aprobada → implementada → verificada`
 
