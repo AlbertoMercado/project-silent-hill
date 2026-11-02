@@ -17,9 +17,9 @@ Rama: `arquitectura/roles-y-flujo` (creada desde `integration`). Este plan lo ej
 - Correcciones de pasajes ya publicados: las hace Implementación, siempre mediante un pendiente.
 - Estados de ficha: esqueleto → preparada → enriquecida → aprobada (autor) → implementada → verificada.
 
-## Decisiones que hay que cerrar antes de la fase 2
-- **A. Registro de pendientes.** `bible/pendientes.md` (P-01…P-06) son dudas de canon y otros ficheros del canon los citan (p. ej. SAM-08). Propuesta: **no moverlo**; crear aparte `pendientes.md` en la raíz para tareas entre roles (T-001, T-002…), que puede enlazar a los P-xx.
-- **B. Nombre de la carpeta de producción.** `capitulos/` se confundiría con `Capitulo N/` (código). Propuesta: `diseno/capN/` con `diseno.md` y `fichas/`.
+## Decisiones cerradas el 2026-11-02
+- **A. Registro de pendientes.** `bible/pendientes.md` (P-01…P-06, dudas de canon) **no se mueve**. Se crea aparte `pendientes.md` en la raíz para tareas entre roles (T-001, T-002…), que puede enlazar a los P-xx. La primera tarea registrada es **T-001: revisar el canon** (rol: Diseño narrativo).
+- **B. Carpeta de producción.** `diseno/capN/` con `diseno.md` y `fichas/` (no `capitulos/`, para no confundirla con `Capitulo N/`).
 
 ## Fases
 | Fase | Qué se hace | Criterio de aceptación |
