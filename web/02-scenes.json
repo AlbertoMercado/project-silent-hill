@@ -1,0 +1,641 @@
+{
+  "scenes": {
+    "habitacion-cheshire": {
+      "image": "scenes/habitacion-cheshire.jpg",
+      "room": "207",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Bajar Planta 1",
+          "targets": [
+            "Planta 1"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Subir Planta 3",
+          "targets": [
+            "Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ir al Pasillo de las habitaciones 201-205",
+          "targets": [
+            "Pasillo Derecho"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "pasillo-p2": {
+      "image": "scenes/pasillo-p2.jpg",
+      "room": "corridorP2",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Bajar a la Planta 1",
+          "targets": [
+            "Planta 1"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Subir a la Planta 3",
+          "targets": [
+            "Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Volver a la Habitación 207",
+          "targets": [
+            "207"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ir al Pasillo de las habitaciones 201-205",
+          "targets": [
+            "Pasillo Derecho"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "pasillo-derecho-p2": {
+      "image": "scenes/pasillo-derecho-p2.jpg",
+      "room": "corridorRightP2",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Bajar a la Planta 1",
+          "targets": [
+            "Planta 1"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Subir a la Planta 3",
+          "targets": [
+            "Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Volver a la Habitación 207",
+          "targets": [
+            "207"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Entrar en la Habitación \"207\"",
+          "targets": [
+            "\"207\" Planta 2"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "habitacion-amarilla": {
+      "image": "scenes/habitacion-amarilla.jpg",
+      "room": "yellowRoom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Inspeccionar Baño",
+          "targets": [
+            "Baño"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Inspeccionar Cama",
+          "targets": [
+            "Cama"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Salir de la habitación",
+          "targets": [
+            "Salir"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Inspeccionar Escritorio",
+          "targets": [
+            "Escritorio"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Leer Libro",
+          "targets": [
+            "Libro"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bano-sucio": {
+      "image": "scenes/bano-sucio.jpg",
+      "room": "dirtyBathroom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Inspeccionar Cama",
+          "targets": [
+            "Cama"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Salir de la habitación",
+          "targets": [
+            "Salir"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Inspeccionar Escritorio",
+          "targets": [
+            "Escritorio"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "escalera": {
+      "image": "scenes/escalera.jpg",
+      "room": "stairs",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Bajar a la Planta 1",
+          "targets": [
+            "Planta 1"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ir al pasillo de las habitaciones 301-305",
+          "targets": [
+            "Pasillo Derecho, Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ir al pasillo de las habitaciones 306-310",
+          "targets": [
+            "Pasillo Izquierdo, Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "pasillo-p3": {
+      "image": "scenes/pasillo-p3.jpg",
+      "room": "corridorP3",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Bajar Planta 1",
+          "targets": [
+            "Planta 1"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Entrar en la habitación \"207\", planta 3",
+          "targets": [
+            "\"207\" Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Inspeccionar ruido",
+          "targets": [
+            "Ruido"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Enfrentar a la mujer",
+          "targets": [
+            "Enfrentar"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "pasillo-p3-enfermera": {
+      "image": "scenes/pasillo-p3-enfermera.jpg",
+      "room": "corridorP3",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Bajar a la Planta 1",
+          "targets": [
+            "Planta 1"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ir al pasillo de las habitaciones 306-310",
+          "targets": [
+            "Pasillo Izquierdo, Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "habitacion-p3": {
+      "image": "scenes/habitacion-p3.jpg",
+      "room": "roomP3",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": []
+    },
+    "habitacion-ruido": {
+      "image": "scenes/habitacion-ruido.jpg",
+      "room": "noiseRoom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Enfrentar a la mujer",
+          "targets": [
+            "Enfrentar"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Refugiarse en la habitación \"207\", Planta 3",
+          "targets": [
+            "\"207\" Planta 3"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "planta1": {
+      "image": "scenes/planta1.jpg",
+      "room": "groundFloor",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Entrar en la Sala de Consultas",
+          "targets": [
+            "Puerta Consulta"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Subir Escaleras",
+          "targets": [
+            "Escaleras"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ir a la Puerta Principal",
+          "targets": [
+            "Puerta Principal"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Sala de Consultas",
+          "targets": [
+            "Consulta"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Ignorar a Cheshire y entrar en la Sala de Consultas",
+          "targets": [
+            "Ignorar Cheshire"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Aceptar propuesta de Cheshire",
+          "targets": [
+            "Distraccion Cheshire"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Arrepentirse y entrar en la sala de consultas",
+          "targets": [
+            "Arrepentirse"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "consulta": {
+      "image": "scenes/consulta.jpg",
+      "room": "consultingRoom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Fin capítulo 2",
+          "targets": [
+            "Final"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Entregar cuchillo",
+          "targets": [
+            "Entregar"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Negarse",
+          "targets": [
+            "Negarse"
+          ],
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "sala-blanca": {
+      "image": "scenes/sala-blanca.jpg",
+      "room": "whiteRoom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": []
+    }
+  },
+  "passages": {
+    "207": "habitacion-cheshire",
+    "Inicio": "pasillo-p2",
+    "Pasillo Derecho": "pasillo-derecho-p2",
+    "Salir": "pasillo-derecho-p2",
+    "\"207\" Planta 2": "habitacion-amarilla",
+    "Cama": "habitacion-amarilla",
+    "Escritorio": "habitacion-amarilla",
+    "Cerrar": "habitacion-amarilla",
+    "Baño": "bano-sucio",
+    "Planta 3": "escalera",
+    "Pasillo Izquierdo, Planta 3": "pasillo-p3",
+    "Salir 207, Planta 3": "pasillo-p3",
+    "Pasillo Derecho, Planta 3": "pasillo-p3-enfermera",
+    "\"207\" Planta 3": "habitacion-p3",
+    "Ruido": "habitacion-ruido",
+    "Enfrentar": "habitacion-ruido",
+    "Planta 1": "planta1",
+    "Escaleras": "planta1",
+    "Puerta Principal": "planta1",
+    "Puerta Consulta": "planta1",
+    "Ignorar Cheshire": "planta1",
+    "Distraccion Cheshire": "planta1",
+    "Arrepentirse": "planta1",
+    "Consulta": "consulta",
+    "Negarse": "consulta",
+    "Entregar": "consulta",
+    "Final": "sala-blanca"
+  }
+}

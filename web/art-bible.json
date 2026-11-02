@@ -300,7 +300,12 @@
         "cheshire"
       ],
       "scene": "the metal door stands slightly ajar with a thin line of dim corridor light; Cheshire lies on her back on the bed, arms stretched up holding an open book above her face",
-      "prompt": "Chapter 1 kit prompt 2 (habitacion-cheshire), edit of habitacion, pasted in the Gemini app. Missed the plush keychain."
+      "prompt": "Chapter 1 kit prompt 2 (habitacion-cheshire), edit of habitacion, pasted in the Gemini app. Missed the plush keychain.",
+      "passages": {
+        "02": [
+          "207"
+        ]
+      }
     },
     "bano": {
       "status": "generated",
@@ -327,24 +332,48 @@
     "pasillo-p2": {
       "status": "planned",
       "location": "corridorP2",
-      "scene": "on the left a stairwell with white-painted metal stairs going both up and down; on the right wall, close to the camera, a grey metal patient door with a small rusty number plate; a crooked metal sign hangs mid-corridor; the corridor continues far to the right into shadow; no people"
+      "scene": "on the left a stairwell with white-painted metal stairs going both up and down; on the right wall, close to the camera, a grey metal patient door with a small rusty number plate; a crooked metal sign hangs mid-corridor; the corridor continues far to the right into shadow; no people",
+      "passages": {
+        "02": [
+          "Inicio"
+        ]
+      }
     },
     "pasillo-derecho-p2": {
       "status": "planned",
       "location": "corridorRightP2",
-      "scene": "looking down the corridor; near the end one door is clearly different from the rest; no people"
+      "scene": "looking down the corridor; near the end one door is clearly different from the rest; no people",
+      "passages": {
+        "02": [
+          "Pasillo Derecho",
+          "Salir"
+        ]
+      }
     },
     "habitacion-amarilla": {
       "status": "planned",
       "editOf": "habitacion",
       "location": "yellowRoom",
-      "scene": "turn the room into an abandoned copy: dust over everything, dirty coppery-yellow walls with dark stains climbing to the ceiling, frantic illegible phrases scratched into the walls and the desk top; the notebook on the desk replaced by an old book; no people"
+      "scene": "turn the room into an abandoned copy: dust over everything, dirty coppery-yellow walls with dark stains climbing to the ceiling, frantic illegible phrases scratched into the walls and the desk top; the notebook on the desk replaced by an old book; no people",
+      "passages": {
+        "02": [
+          "\"207\" Planta 2",
+          "Cama",
+          "Escritorio",
+          "Cerrar"
+        ]
+      }
     },
     "bano-sucio": {
       "status": "planned",
       "editOf": "bano",
       "location": "dirtyBathroom",
-      "scene": "same bathroom, far worse: dried reddish-brown puddles, grime and mould, the mirror cracked into a starburst with words smeared on it in dripping red; no people"
+      "scene": "same bathroom, far worse: dried reddish-brown puddles, grime and mould, the mirror cracked into a starburst with words smeared on it in dripping red; no people",
+      "passages": {
+        "02": [
+          "Baño"
+        ]
+      }
     },
     "habitacion-nota": {
       "status": "planned",
@@ -354,12 +383,23 @@
     "escalera": {
       "status": "planned",
       "location": "stairs",
-      "scene": "seen from the mid-landing, cold daylight through the barred window, echoing emptiness; no people"
+      "scene": "seen from the mid-landing, cold daylight through the barred window, echoing emptiness; no people",
+      "passages": {
+        "02": [
+          "Planta 3"
+        ]
+      }
     },
     "pasillo-p3": {
       "status": "planned",
       "location": "corridorP3",
-      "scene": "two branches, left and right; halfway down the left one the ajar door with its line of light; no people"
+      "scene": "two branches, left and right; halfway down the left one the ajar door with its line of light; no people",
+      "passages": {
+        "02": [
+          "Pasillo Izquierdo, Planta 3",
+          "Salir 207, Planta 3"
+        ]
+      }
     },
     "pasillo-p3-enfermera": {
       "status": "planned",
@@ -367,13 +407,23 @@
       "characters": [
         "nurse"
       ],
-      "scene": "same corridor; add at the far end the nurse turning round after closing a door, startled"
+      "scene": "same corridor; add at the far end the nurse turning round after closing a door, startled",
+      "passages": {
+        "02": [
+          "Pasillo Derecho, Planta 3"
+        ]
+      }
     },
     "habitacion-p3": {
       "status": "planned",
       "editOf": "habitacion",
       "location": "roomP3",
-      "scene": "same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people"
+      "scene": "same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people",
+      "passages": {
+        "02": [
+          "\"207\" Planta 3"
+        ]
+      }
     },
     "habitacion-ruido": {
       "status": "planned",
@@ -381,7 +431,13 @@
       "characters": [
         "woman"
       ],
-      "scene": "the woman crouches motionless in the centre of the floor, back arched, face hidden by her hair; very dark, only a little light from the doorway behind the camera"
+      "scene": "the woman crouches motionless in the centre of the floor, back arched, face hidden by her hair; very dark, only a little light from the doorway behind the camera",
+      "passages": {
+        "02": [
+          "Ruido",
+          "Enfrentar"
+        ]
+      }
     },
     "planta1": {
       "status": "planned",
@@ -389,7 +445,18 @@
       "characters": [
         "marta"
       ],
-      "scene": "Marta sits very upright at the reception counter on the left behind a closed folder, staring; the consulting-room door in the back wall; the stairs on the right; the double main door at the far end"
+      "scene": "Marta sits very upright at the reception counter on the left behind a closed folder, staring; the consulting-room door in the back wall; the stairs on the right; the double main door at the far end",
+      "passages": {
+        "02": [
+          "Planta 1",
+          "Escaleras",
+          "Puerta Principal",
+          "Puerta Consulta",
+          "Ignorar Cheshire",
+          "Distraccion Cheshire",
+          "Arrepentirse"
+        ]
+      }
     },
     "consulta": {
       "status": "planned",
@@ -397,7 +464,14 @@
       "characters": [
         "hartmann"
       ],
-      "scene": "the doctor stands by the huge window, turning with a calm smile"
+      "scene": "the doctor stands by the huge window, turning with a calm smile",
+      "passages": {
+        "02": [
+          "Consulta",
+          "Negarse",
+          "Entregar"
+        ]
+      }
     },
     "sala-blanca": {
       "status": "planned",
@@ -405,7 +479,12 @@
       "characters": [
         "hartmann"
       ],
-      "scene": "in the centre the doctor sits in an armchair, one leg crossed over the other, a folder on his lap, a pen in hand; eerie calm"
+      "scene": "in the centre the doctor sits in an armchair, one leg crossed over the other, a folder on his lap, a pen in hand; eerie calm",
+      "passages": {
+        "02": [
+          "Final"
+        ]
+      }
     },
     "fin-v2": {
       "status": "planned",

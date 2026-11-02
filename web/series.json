@@ -4,12 +4,18 @@
   "chapters": [
     {
       "id": "01",
-      "source": "Capitulo 1/src/Capitulo 1 - El Despertar.twee",
+      "source": [
+        "shared/style",
+        "Capitulo 1/fuente"
+      ],
       "scenes": "01-scenes.json"
     },
     {
       "id": "02",
-      "source": "Capitulo 2/src/Capitulo 2 - _Qu_ es este lugar_.twee",
+      "source": [
+        "shared/style",
+        "Capitulo 2/fuente"
+      ],
       "resources": "Capitulo 2/build/resources"
     },
     {
