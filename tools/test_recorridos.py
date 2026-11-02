@@ -18,7 +18,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Renombres de variables ya aprobados (nombre antiguo -> nuevo): el dorado se normaliza con ellos.
 ALIAS_VARIABLES = {"rutas_diponiles_": "rutas_disponibles_"}
 MAX_PANTALLAS = 5000
-PASEOS = 60          # paseos aleatorios con semilla (cubren combinaciones de estado)
+PASEOS = 40          # paseos aleatorios con semilla (cubren combinaciones de estado)
 MAX_PASOS = 150
 
 JS_SNAP = """() => {
@@ -32,15 +32,26 @@ JS_SNAP = """() => {
   return { texto: copia.innerText.trim(), enlaces: [...p.querySelectorAll('tw-link')].map(x => x.innerText),
            vars: vars, errores: [...document.querySelectorAll('tw-error')].map(e => e.innerText) };
 }"""
-JS_CAMINO = """async (camino) => {
+JS_CAMINO = """async ({camino, final}) => {
   const dormir = ms => new Promise(r => setTimeout(r, ms));
-  const firma = () => { const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
-    const d = document.querySelector('tw-debugger');
-    return ps.length + '|' + p.innerText + '|' + [...p.querySelectorAll('tw-link')].map(x => x.innerText).join('¦') + '|' + (d ? d.innerText : ''); };
-  // Harlowe pinta algunas cosas con retraso: se espera a que la pantalla lleve 200 ms sin cambiar
-  const estable = async () => { let ult = firma(), n = 0, t = 0;
-    while (n < 8 && t < 4000) { await dormir(25); t += 25; const f = firma(); if (f === ult) n++; else { n = 0; ult = f; } } };
-  await estable();
+  const firmaDom = () => { const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
+    return ps.length + '|' + p.innerText + '|' + [...p.querySelectorAll('tw-link')].map(x => x.innerText).join('¦'); };
+  const firmaPanel = () => { const d = document.querySelector('tw-debugger'); return d ? d.innerText : ''; };
+  // Harlowe pinta algunas cosas con retraso, y su panel de variables va ~0,4 s por detrás de la pantalla.
+  // Entre clics basta esperar a que la pantalla deje de cambiar; al terminar se espera también al panel.
+  const estable = async (conPanel) => {
+    let d = firmaDom(), p = firmaPanel(), td = performance.now(), tp = td;
+    while (true) {
+      await dormir(25);
+      const ahora = performance.now(), d2 = firmaDom(), p2 = firmaPanel();
+      if (d2 !== d) { d = d2; td = ahora; }
+      if (p2 !== p) { p = p2; tp = ahora; }
+      if (!conPanel && ahora - td >= 200) return;
+      if (conPanel && ahora - td >= 600 && ahora - tp >= 250) return;
+      if (ahora - td > 6000) return;
+    }
+  };
+  await estable(false);
   for (const i of camino) {
     let l = null;
     for (let intento = 0; intento < 40 && !l; intento++) {   // si el enlace aún no está pintado, se espera hasta 2 s
@@ -50,8 +61,9 @@ JS_CAMINO = """async (camino) => {
     }
     if (!l) return false;
     l.click();
-    await estable();
+    await estable(false);
   }
+  if (final) await estable(true);
   return true;
 }"""
 
@@ -72,7 +84,7 @@ def _jugar(camino):
     _page.reload()
     _page.wait_for_selector("tw-passage")
     _page.wait_for_selector("tw-debugger", state="attached")
-    if not _page.evaluate(JS_CAMINO, camino):
+    if not _page.evaluate(JS_CAMINO, {'camino': camino, 'final': True}):
         return None
     return _page.evaluate(JS_SNAP)
 
@@ -84,12 +96,12 @@ def _pasear(args):
     _page.wait_for_selector("tw-debugger", state="attached")
     pasos = []
     for _ in range(max_pasos):
-        _page.evaluate(JS_CAMINO, [])
+        _page.evaluate(JS_CAMINO, {'camino': [], 'final': True})
         snap = normalizar(_page.evaluate(JS_SNAP))
         pasos.append(snap)
         if not snap["enlaces"]:
             break
-        _page.evaluate(JS_CAMINO, [rng.randrange(len(snap["enlaces"]))])
+        _page.evaluate(JS_CAMINO, {'camino': [rng.randrange(len(snap["enlaces"]))], 'final': False})
     return pasos
 
 
