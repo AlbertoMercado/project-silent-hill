@@ -7,7 +7,6 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 |---|---|---|
 | Estático | Enlaces rotos, variables sin asignar, pasajes vacíos | `tools/lint_twee.py` |
 | Compilación | Tweego compila con Harlowe 3.3.9 | `tools/build.sh N` |
-| Copia web | `Capitulo N/src/` coincide con `fuente/` | CI (`build.yml`) |
 | **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
 
 ## Cómo funcionan los recorridos

@@ -7,7 +7,7 @@ Historia interactiva de terror psicológico (Twee3 + Harlowe 3.3.9) compilada co
 2. `tools/build.sh 2` (Linux/Mac/Git Bash) o `.\tools\build.ps1 2` (PowerShell) → `Capitulo 2/build/index.html`.
    El formato Harlowe 3.3.9 ya viene en `tools/storyformats/` (ver su README).
    Con `--watch` recompila al guardar (solo `build.sh`).
-3. `build.sh` también regenera `Capitulo N/src/` (un único `.twee` por capítulo que lee el lector `web/`). No se edita a mano: se edita `fuente/` y se vuelve a compilar; la CI falla si `src/` queda desfasado.
+3. El lector `web/` lee directamente `fuente/` y `shared/`, igual que `build.sh`: no hace falta ninguna copia.
 4. Las imágenes del capítulo van en `Capitulo N/build/resources/`.
 5. Ojo: compilar **sobrescribe** `Capitulo N/build/index.html` (el HTML publicado en git). Si solo quieres probar, usa `tweego -o /tmp/prueba.html ...` o descarta el cambio con `git checkout -- "Capitulo N/build/index.html"`.
 
@@ -23,8 +23,8 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | Ruta | Contenido |
 |---|---|
 | `Capitulo N/fuente` | pasajes, **un fichero por localización o escena** (`_historia.twee` tiene título e ifid). Es la fuente de verdad |
-| `Capitulo N/src` | copia generada de un solo `.twee` para el lector `web/` (no editar) |
-| `Capitulo N/build` | HTML publicado y versiones anteriores |
+| `Capitulo 3/src` | el capítulo 3, aún sin migrar a `fuente/`: un único `.twee` |
+| `Capitulo N/build` | HTML publicado (las versiones anteriores están en el historial de git) |
 | `shared/` | CSS y lógica comunes a los capítulos migrados |
 | `bible/` | canon: personajes, lugares, estilo, fichas de pasaje |
 | `prompts/` | un prompt por tarea de IA (A canon, B fichas, C redacción, D código, E cierre) |

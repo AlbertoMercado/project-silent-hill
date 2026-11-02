@@ -12,7 +12,7 @@ ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1
 | Fase | Estado |
 |---|---|
 | 0 Estructura Tweego, CSS común, caps 1 y 2 partidos por escena | ✅ hecho y verificado: compilar con Harlowe 3.3.9 reproduce los pasajes publicados (cap 1: 13, cap 2: 63) y el test de recorridos da el mismo juego salvo dos correcciones de texto intencionadas |
-| 0b `src/` generado para el lector `web/` | ✅ `tools/build.sh` lo regenera; la CI comprueba que no esté desfasado |
+| 0b Lector `web/` sobre `fuente/` | ✅ la web lee `fuente/` y `shared/` directamente; ya no hay copia en `src/` |
 | 0c Tests de recorridos (navegador, dorado y semillas) en la CI | ✅ ver `docs/TESTS.md`; solo se prueban los capítulos modificados |
 | 0d Despliegue a Netlify (sitio único, vista previa automática, producción manual) | ✅ ver `docs/DESPLIEGUE.md` |
 | 1 Estado agrupado (enums/datamap) en caps 1-2 | en curso: renombrado `rutas_diponiles_*` → `rutas_disponibles_*`; pendiente el cuchillo como enum y los menús con arrays de enlaces |
