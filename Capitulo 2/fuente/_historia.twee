@@ -1,0 +1,21 @@
+:: StoryTitle
+Capitulo 2 - ¿Qué es este lugar?
+
+
+:: StoryData
+{
+  "ifid": "C2EA9ED7-C017-4010-9040-04C108704594",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Inicio",
+  "tag-colors": {
+    "startup": "red",
+    "escena-principal": "orange",
+    "escena-sin-titulo": "orange",
+    "Planta-2": "yellow",
+    "Especiales": "red",
+    "Planta-3": "green",
+    "Planta-1": "blue"
+  },
+  "zoom": 0.6
+}

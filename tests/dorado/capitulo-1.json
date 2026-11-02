@@ -1,0 +1,560 @@
+{
+"aristas": {
+"04b9237411fc": [
+"294b16e00c1c",
+"1d08cf5d4383",
+"7ad1a127e7eb"
+],
+"054918b557c0": [
+"82e5268d7ca6"
+],
+"1ac5c0d259ec": [
+"054918b557c0",
+"ed7759f51f8f"
+],
+"1d08cf5d4383": [
+"7cd84c712f11",
+"04b9237411fc",
+"294b16e00c1c",
+"7ad1a127e7eb"
+],
+"294b16e00c1c": [
+"04b9237411fc",
+"1d08cf5d4383",
+"7ad1a127e7eb"
+],
+"7ad1a127e7eb": [
+"e59dd8220914",
+"04b9237411fc",
+"294b16e00c1c",
+"1d08cf5d4383"
+],
+"7cd84c712f11": [
+"04b9237411fc",
+"294b16e00c1c",
+"7ad1a127e7eb"
+],
+"8874e19443fd": [
+"04b9237411fc",
+"294b16e00c1c",
+"1d08cf5d4383",
+"7ad1a127e7eb"
+],
+"bfaeb7e839d9": [
+"1ac5c0d259ec"
+],
+"e59dd8220914": [
+"1ac5c0d259ec",
+"bfaeb7e839d9"
+],
+"ed7759f51f8f": [
+"fe31a138b1df"
+],
+"fe31a138b1df": [
+"82e5268d7ca6"
+]
+},
+"inicio": "8874e19443fd",
+"pantallas": {
+"04b9237411fc": {
+"camino": [
+0
+],
+"enlaces": [
+"Inspeccionar Ventana",
+"Inspeccionar Escritorio",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha se vuelve hacia el centro de la habitación. La cama está allí, esperándola, con el aspecto impersonal y áspero de un mueble que no pertenece a nadie. Se acerca despacio, sintiendo cómo el silencio se hace más espeso con cada paso.\nApoya una mano sobre el colchón. La tela de las sábanas es áspera, con un tacto seco que raspa levemente la piel. Aunque hace unos minutos había estado recostada sobre ella, la sensación de incomodidad ahora es más evidente. El colchón, delgado y hundido en algunas zonas, cede en exceso bajo la presión de su mano, revelando una estructura interna desigual.\nSamantha pasa la palma por toda la superficie, notando cómo en algunas partes se forman pequeños bultos y en otras, huecos. La sábana, de un blanco apagado, presenta pliegues profundos y arrugas marcadas, como si hubiera sido usada por muchas personas antes que ella y lavada infinidad de veces hasta perder suavidad.\nSe agacha un poco para ver mejor el estado de la almohada. El relleno está desplazado hacia un lado, y una mancha amarillenta recorre una esquina, producto del sudor acumulado. El olor que desprende la cama es neutro, casi clínico, pero con un trasfondo tenue de humedad vieja que provoca una leve incomodidad en la nariz.\nPese a que hace poco durmió aquí, Samantha no recuerda haber tenido un descanso profundo. Hay una sensación de vacío, como si la cama solo sirviera para contener su cuerpo, pero no su mente.\nAl apartarse, nota que el colchón deja escapar un leve quejido metálico, un recordatorio de que no hay verdadero confort en ese lugar, solo la mínima funcionalidad.\nInspeccionar Ventana\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"054918b557c0": {
+"camino": [
+3,
+0,
+0,
+0
+],
+"enlaces": [
+"Fin del capítulo"
+],
+"errores": [],
+"texto": "Samantha se dirige con paso firme hacia la puerta. Alarga la mano, sus dedos rozando el frío metal del pomo, cuando una voz cortante rompe el silencio:\nChica: —Vaya… eres bastante desagradable, ¿no crees?\nSamantha se gira de inmediato. La joven, que hasta ahora permanecía tumbada, está ahora incorporada. Sentada en la cama, apoya el codo en una rodilla y la cabeza en la mano, con una expresión que mezcla enfado y reproche.\nSamantha: —¿Perdona?\nChica: —Es de muy mala educación ignorar a las personas… ¿nunca te lo han enseñado?\nSamantha: —También es de mala educación colarse en las habitaciones de los demás… ¿lo sabías?\nLa chica suelta una breve risa, cargada de ironía.\nChica: —Pensé que tal vez querrías salir… ¿Me equivoqué?\nSamantha: —¿Sabes dónde estamos?\nChica: —Puede… ¿pero por qué debería decírtelo? Has sido muy borde hasta ahora…\nSamantha suspira, notando cómo la paciencia empieza a escapársele. Tratar con adolescentes siempre le resultó complicado, y esta no parece la excepción.\nSamantha: —Está bien… ¿Qué tal si empezamos de nuevo? Me llamo Samantha, ¿cómo te llamas tú?\nLa joven frunce el ceño, y por un instante parece que la pregunta le resulta tan extraña como si se la hubieran formulado en otro idioma. No responde enseguida; en cambio, se mira a sí misma, luego baja la vista al libro que aún sostiene, y una sonrisa ladeada se dibuja en sus labios negros.\nChica: —Puedes llamarme Cheshire.\nSamantha entrecierra los ojos, intrigada.\nSamantha: —¿Cheshire? ¿Como el gato del libro?\nCheshire: —Ajá. Creo que es un nombre apropiado… dadas las circunstancias.\nSamantha: —¿Y por qué no me dices tu nombre de verdad?\nCheshire se encoge de hombros, sin molestarse en contestar. El gesto es tan ligero y despreocupado que Samantha siente que seguir el hilo de esta conversación será agotador.\nSamantha: —Vale… Cheshire… ¿sabrías decirme dónde estamos?\nCheshire: —¿Dónde crees que estás?\nSamantha: —¿Me estás devolviendo la pregunta? —suspira con resignación—. No sabría decir… Pero lo que es seguro es que no parece un hotel de cinco estrellas.\nLa sonrisa de Cheshire se amplía apenas, un destello travieso brillando en su mirada.\nCheshire: —Solo hay una forma de averiguarlo, ¿no?\nSin esperar respuesta, levanta un dedo y señala la puerta. Luego, como si nada hubiera pasado, vuelve a tumbarse, abre el libro por donde lo había dejado y hunde su atención de nuevo en las páginas, como si Samantha ya no existiera.\nSamantha se vuelve hacia la puerta, esta vez sin vacilar. Rodea el pomo con los dedos, notando el tacto frío y metálico contra la piel. Antes de girarlo, echa un último vistazo por encima del hombro.\nCheshire sigue allí, recostada en la cama, las piernas cruzadas, el libro abierto entre sus manos. Sus ojos, aparentemente fijos en las páginas, no transmiten interés alguno por lo que Samantha esté a punto de hacer. Es como si el mundo entero, y ella incluida, no existieran más allá de ese instante congelado.\nSamantha suspira, un aire pesado que mezcla desconcierto y cansancio. Con un giro firme del pomo, abre la puerta y cruza el umbral. El sonido sordo de la hoja cerrándose a su espalda resuena en el pasillo vacío, marcando el final de algo… y el comienzo de lo que sea que le espere fuera.\nFin del capítulo",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"1ac5c0d259ec": {
+"camino": [
+3,
+0,
+0
+],
+"enlaces": [
+"Salir de la Habitación",
+"Interaccionar con la chica"
+],
+"errores": [],
+"texto": "Samantha abre con cuidado la puerta del baño. El sonido de las bisagras es leve pero suficiente para que un escalofrío le recorría la espalda.\nLa penumbra de la habitación principal parece más densa que antes, y el aire… distinto, como si algo hubiera cambiado en su ausencia. La puerta que antes estaba cerrada ahora está ligeramente entreabierta, dejando pasar una fina línea de luz apagada desde el pasillo.\nSu primera reacción es de alerta: frunce el ceño y da un paso cauteloso hacia la entrada. Se asoma con un vistazo rápido y dubitativo, pero lo que ve la deja inmóvil durante unos segundos.\nEn la cama —esa cama que hace apenas unos minutos estaba vacía— hay una joven adolescente tumbada boca arriba, con los brazos estirados hacia arriba sosteniendo un libro abierto. Reconoce la portada: Alicia en el País de las Maravillas.\nSu apariencia es… inquietante. El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte. Sus ojos, de un azul intenso, están enmarcados por un maquillaje oscuro que resalta las ojeras y alarga la línea del delineado. Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación.\nViste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras. En sus brazos lleva guantes sin dedos que se ajustan hasta el codo, dejando a la vista uñas pintadas de negro que parecen garras afiladas por el contraste. Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos.\nUn detalle capta la atención de Samantha: colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo. El peluche parece viejo, con la tela algo gastada en los bordes, pero conserva esa sonrisa ancha y perturbadora.\nLa chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.\nSalir de la Habitación\nInteraccionar con la chica",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"1d08cf5d4383": {
+"camino": [
+2
+],
+"enlaces": [
+"Inspeccionar Libro",
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la planta de sus pies. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.\nCuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.\nEl borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.\nEn el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.\nEs tan discreto que, a primera vista, podría pasar por una libreta olvidada. Canto de cuero marrón oscuro, desgastado en las esquinas; la superficie es lisa, salvo por marcas finas de roce, como si lo hubieran sacado y guardado en un bolsillo cientos de veces. No tiene título, ni autor, ni grabado alguno. Las cubiertas parecen demasiado rígidas para ser solo cartón, y al tacto —cuando Samantha extiende la mano— siente una tibieza extraña, como si el cuero guardara calor.\nInspeccionar Libro\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"294b16e00c1c": {
+"camino": [
+1
+],
+"enlaces": [
+"Inspeccionar Cama",
+"Inspeccionar Escritorio",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha se acerca hasta la ventana. Sus pasos apenas suenan sobre el suelo frío, pero cada eco parece amplificar el vacío de la habitación. La pequeña ventana se encuentra demasiado alta para una visión cómoda, lo que la obliga a inclinarse sobre la punta de los pies y apoyar una mano en la pared rugosa para mantener el equilibrio.\nLa luz que entra es blanquecina y débil, más propia de un día nublado que de un sol radiante. Un marco de metal encierra el cristal, y, justo delante de este, tres barrotes gruesos cruzan verticalmente, cubriendo todo el hueco. Samantha alarga la mano y toca uno: el metal está frío como hielo, al punto de obligarla a apartar los dedos por un segundo.\nVuelve a intentarlo, esta vez con más decisión. Rodea un barrote con los dedos y tira hacia un lado, probando su resistencia. Nada. Cambia el agarre y empuja con el hombro, tratando de percibir aunque sea un leve movimiento… pero la única respuesta es un sordo golpe metálico que vibra contra la estructura. Los barrotes están firmemente fijados, como si formaran parte del mismo esqueleto del edificio.\nSamantha apoya la frente contra el cristal, intentando ver algo al otro lado, pero lo único que distingue es un destello difuso y una bruma que distorsiona cualquier forma. Sus propios reflejos se mezclan con la penumbra del cuarto, devolviéndole una imagen distorsionada de sí misma.\nSamantha: —¿Qué clase de lugar es este? —murmura, apenas audible.\nUna pausa.\nSamantha: —Acaso… ¿Estoy en una cárcel?\nSu respiración se acelera sin que ella lo note. El aire que entra por una diminuta rendija huele a humedad y algo más… una mezcla de desinfectante antiguo y metal oxidado. La sensación es opresiva, como si la ventana no estuviera ahí para dar luz, sino para recordarle que no hay salida.\nInspeccionar Cama\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"7ad1a127e7eb": {
+"camino": [
+3
+],
+"enlaces": [
+"Inspeccionar Baño",
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Escritorio"
+],
+"errores": [],
+"texto": "Samantha fija la vista en la puerta. Es de metal macizo, pintada de un gris mate que deja entrever pequeños puntos de óxido en las esquinas y en la zona inferior. El marco, del mismo material, está firmemente anclado a la pared; no hay huecos ni fisuras por donde asomarse. En la parte superior hay una mirilla rectangular, protegida por una tapa corredera, demasiado alta para mirar desde su posición sin ayuda.\nSe acerca despacio, notando cómo el sonido de sus pasos se amortigua contra el suelo frío. El pomo es una manilla corta, también metálica, con la pintura desgastada justo donde la mano entra en contacto, dejando a la vista un tono cobrizo. Al tocarlo, un frío intenso le recorre los dedos, como si el metal hubiera estado mucho tiempo sin ser manipulado.\nSamantha aprieta la manilla hacia abajo y tira… nada. La puerta no se mueve ni un milímetro. Frunce el ceño, fuerza un poco más. Un golpe seco resuena en la habitación cuando empuja con el hombro, pero sigue sin ceder. Lo intenta de nuevo, esta vez girando y tirando hacia ella. El pomo hace un leve clic mecánico, pero el cerrojo interno mantiene todo bloqueado.\nSu respiración se acelera. Vuelve a empujar, una, dos, tres veces, con más fuerza, pero el resultado es el mismo: inmóvil, hermética, inquebrantable. La sensación de encierro empieza a pesarle en el pecho.\nSe apoya unos segundos en la puerta, tratando de calmarse, y es entonces cuando repara en algo: a su derecha, empotrada en la pared, hay otra puerta más estrecha y más baja, con un marco sencillo y sin mirilla. Podría ser… ¿un baño?\nInspeccionar Baño\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Escritorio",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"7cd84c712f11": {
+"camino": [
+2,
+0
+],
+"enlaces": [
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha arrastra la silla con un chirrido metálico áspero que rompe el silencio. La sensación del asiento frío le recorre la espalda al sentarse. El libro descansa frente a ella, tan discreto que, visto desde esa posición, podría confundirse con cualquier cuaderno olvidado… salvo por ese olor a cuero y polvo que parece intensificarse.\nCon las dos manos lo toma y lo examina primero por delante: cubierta lisa, sin inscripciones, sin marcas identificables. Lo gira para revisar la contraportada, idéntica a la frontal, salvo por un arañazo diagonal en el cuero, como si algo afilado lo hubiera rozado al pasar. Inclina el libro, dejando que la tenue luz que entra por la ventana resbale sobre él; nada aparece, ningún relieve oculto.\nAl abrirlo, un crujido suave resuena, el cuero cede con lentitud, y Samantha se sorprende: las hojas están completamente en blanco… todas, menos una. A unas cuantas páginas del inicio, una hoja aislada contiene un texto escrito con trazo firme y tinta negra, centrado y sin adornos.\n\n\n\nNORMAS DEL JUEGO\n\n\n\nLee con atención cada descripción antes de elegir; algunas pistas se ocultan entre los detalles.\n\n\nNo retrocedas páginas para cambiar tu decisión una vez tomada.\n\n\nTu destino depende de tus elecciones: algunas llevarán a la verdad, otras… no.\n\n\nRecuerda: no todo lo que veas será real, y no todo lo que sea real lo verás.\n\n\n\n\nSamantha parpadea varias veces, frunciendo el ceño. Recorre la página con la yema del dedo, notando que la tinta está ligeramente en relieve, como si hubiera sido escrita a mano hace poco. Da la vuelta a la hoja esperando encontrar algo más… pero solo hay vacío.\nLevanta la vista hacia la puerta cerrada de metal. El eco de sus propios movimientos en la habitación parece más fuerte ahora. Algo en esas normas le provoca una sensación de ser observada, como si el libro supiera que lo está leyendo.\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"82e5268d7ca6": {
+"camino": [
+3,
+0,
+0,
+0,
+0
+],
+"enlaces": [],
+"errores": [],
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"8874e19443fd": {
+"camino": [],
+"enlaces": [
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Escritorio",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "CAPÍTULO 1 - EL DESPERTAR\n\nLa penumbra domina el lugar, apenas rota por la luz blanquecina que se filtra a través de una pequeña ventana con barrotes, situada demasiado alta para ver el exterior. Las paredes, de un gris pálido, muestran manchas difusas y grietas finas, como cicatrices antiguas en la piel de un edificio que ha visto demasiadas historias. Una bombilla colgante, apagada, se mece levemente, aunque el aire está quieto.\nEl suelo es de baldosas frías y gastadas, algunas con esquinas saltadas. No hay alfombra, ni decoración, ni rastro de pertenencias personales. Solo un escritorio metálico pegado a la pared, con una silla de respaldo recto, ambos mostrando el óxido en las juntas. Encima del escritorio, un vaso de plástico vacío y un cuaderno cerrado con las esquinas dobladas.\nEn el centro de la habitación, una cama individual con sábanas blancas, finas y arrugadas. La almohada, amarillenta por el uso, está aplastada en un lado, como si alguien hubiera dormido inquieto. El colchón emite un leve quejido con cada cambio de postura.\nSamantha está recostada de lado, en posición fetal, con las piernas encogidas y un brazo bajo la almohada. Su cabello rubio, revuelto y con mechones que le cubren parte del rostro, parece haber perdido el brillo. Lleva una camiseta blanca de manga corta y unos vaqueros algo ceñidos. Su respiración es tranquila, pero su ceño está levemente fruncido, como si soñara algo que no puede recordar.\nEl silencio es absoluto, roto solo por un leve zumbido eléctrico proveniente de algún lugar oculto. Entonces, un leve espasmo recorre su mano. Parpadea un par de veces, confundida por la luz que le golpea los ojos desde la ventana. Se incorpora lentamente, apoyándose en un codo, y observa a su alrededor, con la boca entreabierta y el pulso acelerado.\nSamantha: —¿Dónde… estoy? - dice en apenas un susurro\nSu mirada recorre las paredes desnudas, el escritorio vacío, la puerta cerrada de metal con una pequeña mirilla rectangular. Traga saliva, intentando recordar cómo llegó allí… y el dolor agudo de una migraña repentina la obliga a cerrar los ojos y llevarse una mano a la sien.\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"bfaeb7e839d9": {
+"camino": [
+3,
+0,
+1
+],
+"enlaces": [
+"Volver Habitación"
+],
+"errores": [],
+"texto": "Samantha, todavía con el pulso acelerado y la presión en las sienes, apoya una mano contra la pared para ayudarse a incorporarse. Sus piernas están tensas, y una ligera sensación de vértigo le hace vacilar antes de dar el primer paso hacia el lavabo.\nAvanza despacio, como si cada centímetro que la acerque al espejo fuera un riesgo. El suelo cruje apenas bajo sus zapatillas, y el eco hueco de la habitación parece amplificar sus propios movimientos.\nCuando llega frente al lavabo, apoya ambas manos sobre el borde frío y rugoso de la porcelana. Siente la humedad en la superficie, como si el agua que dejó caer hace un momento aún estuviera esparcida en diminutas gotas. Cierra los ojos un instante y respira profundamente, intentando estabilizar su corazón, que late rápido, casi desbocado.\nFinalmente, levanta la vista.\nEn el espejo está su propio reflejo, tal cual lo recuerda: cabello rubio ligeramente revuelto, rostro tenso por la confusión, y esos ojos azules que ahora parecen buscar respuestas en sí mismos. No hay rastro de la figura demacrada que creyó ver antes.\nSamantha ladea la cabeza a un lado y luego al otro. Su reflejo imita exactamente cada movimiento, cada pequeño gesto. Vuelve a enderezarse, y el reflejo hace lo mismo. No hay desajustes, no hay distorsiones. Solo ella… o eso parece.\nCon un suspiro corto, se aparta un poco del lavabo, frotándose las manos para disipar el frío que le dejaron los bordes del lavabo en la piel.\nSamantha: — ¿Qué ha sido eso?\nSe pregunta Samantha, aunque en su interior no encuentra una respuesta lógica.\nVolver Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"e59dd8220914": {
+"camino": [
+3,
+0
+],
+"enlaces": [
+"Volver Habitación",
+"Inspeccionar Espejo"
+],
+"errores": [],
+"texto": "Samantha empuja la puerta lateral y entra en un cuarto diminuto, apenas iluminado por una bombilla amarillenta en el techo, cuyo brillo parpadea de vez en cuando como si dudara entre seguir encendida o apagarse para siempre. El aire allí dentro es denso y húmedo, con un ligero olor a desinfectante mezclado con algo metálico, casi imperceptible, que le provoca un escalofrío.\nFrente a ella hay un lavabo pequeño, de porcelana blanca desgastada, con varias manchas que el tiempo ha vuelto imposibles de limpiar. A la izquierda, un inodoro sencillo, con la tapa bajada y un leve chirrido en las bisagras al menor contacto. A la derecha, una ducha mínima: un grifo, una manguera vieja y una alcachofa que cuelga torcida, con manchas de óxido en la conexión. El suelo, cubierto de azulejos claros, muestra líneas negras en las juntas, testigos de años de humedad.\nSobre el lavabo cuelga un espejo rectangular, sin marco, pegado a la pared con esquinas astilladas. Samantha se acerca despacio, clavando la vista en su propio reflejo. Coloca ambas manos sobre el frío borde del lavabo e inhala profundamente, como si al mirar pudiera encontrar alguna respuesta.\nCon gesto cansado, aparta un mechón rebelde de su rostro. Sus dedos se enredan en el cabello, y por un momento frunce el ceño.\nSamantha: — Está áspero… descuidado…- murmura, pasando los dedos por otra sección - ¿Cuándo dejé de cuidarme el pelo?\nLa pregunta le llega de golpe, tan sencilla y a la vez tan extraña, como si estuviera intentando recordar una rutina que ya no existe.\nDecide abrir el grifo. El agua sale primero con un chirrido seco, luego fluye helada. Se moja la cara, dejando que el líquido recorra sus mejillas y gotee sobre el lavabo. Respira hondo otra vez, como si así pudiera aclarar sus ideas.\nCuando levanta la cabeza para mirarse de nuevo… algo no encaja. La figura que le devuelve la mirada no parece ser la suya. Es una mujer demacrada, con la piel pálida y tensa sobre los huesos, el cabello mucho más largo y enmarañado cayendo como una cortina oscura sobre un rostro hundido. Apenas se distinguen los ojos entre las sombras de ese pelo descuidado. La ropa no es su camiseta ni sus vaqueros, sino una bata blanca, desgastada y manchada por el uso, como las de los pacientes de un hospital.\nUn latigazo de dolor le recorre la cabeza. Samantha ahoga un gemido, retrocede tambaleándose y se deja caer contra la puerta del baño, respirando con dificultad. Lleva ambas manos a las sienes, intentando contener el pulso frenético y la presión que late en su cráneo.\nPoco a poco, el dolor cede, pero el silencio se rompe: desde la habitación, un sonido extraño se filtra. Una risa suave… femenina… prolongada, como si estuviera muy cerca y a la vez en otro lugar.\nVolver Habitación\nInspeccionar Espejo",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"ed7759f51f8f": {
+"camino": [
+3,
+0,
+0,
+1
+],
+"enlaces": [
+"Salir de la Habitación"
+],
+"errores": [],
+"texto": "Samantha da un paso hacia la cama, sintiendo que el silencio de la habitación se espesa. La joven, recostada boca arriba, sigue con la vista fija en el libro, como si nada más existiera.\nSamantha, con un tono prudente pero cargado de curiosidad, rompe la quietud:\nSamantha: — ¿Hola?\nLa chica aparta por un momento la mirada de las páginas. Sus ojos, de azul intenso y rodeados de un maquillaje oscuro que enfatiza su profundidad, se clavan en Samantha como si la estuviera evaluando. Con calma, cierra el libro sin hacer ruido y se incorpora, quedando sentada en el borde de la cama. Apoya un codo en su rodilla, descansando la cabeza sobre la palma de la mano, y la mira de arriba a abajo con un gesto ambiguo, difícil de leer.\nChica: —No pareces tener tan mal aspecto.\nSamantha parpadea, confundida.\nSamantha: —¿Por qué debería…? —empieza a decir, pero detiene la frase a mitad y reformula—. Perdona, ¿quién eres?\nLa joven frunce el ceño, y por un instante su expresión parece la de alguien que acaba de oír una pregunta en un idioma desconocido. No responde enseguida; en cambio, se mira a sí misma, luego al libro entre sus manos, y una sonrisa ladeada se dibuja en sus labios negros.\nChica: —Puedes llamarme Cheshire.\nSamantha entrecierra los ojos, intrigada.\nSamantha: —¿Cheshire? ¿Como el gato del libro?\nCheshire: —Ajá. Creo que es un nombre apropiado… dadas las circunstancias.\nSamantha: —¿Y por qué no me dices tu nombre de verdad?\nCheshire se encoge de hombros, sin decir nada. El gesto es tan ligero y despreocupado que, en ese instante, Samantha siente que tratar con adolescentes siempre será igual de exasperante.\nSamantha: —¿Sabes qué es este lugar? Me he despertado hace poco y no consigo recordar…\nCheshire: —Puede… —su voz es ambigua, como si disfrutara de dejar las frases abiertas—. ¿Dónde crees que estás?\nSamantha: —¿Me estás devolviendo la pregunta? —suspira con resignación—. No sabría decir… Pero lo que es seguro es que no parece un hotel de cinco estrellas.\nCheshire sonríe apenas, con un brillo divertido en la mirada.\nCheshire: —Solo hay una forma de averiguarlo, ¿no?\nSin esperar respuesta, levanta una mano y señala con el dedo índice la puerta de la habitación. Luego, como si la conversación hubiera terminado, vuelve a tumbarse sobre la cama, abre el libro y hunde su atención de nuevo en las páginas.\nSalir de la Habitación",
+"vars": {
+"cheshire": "the boolean value 'true'"
+}
+},
+"fe31a138b1df": {
+"camino": [
+3,
+0,
+0,
+1,
+0
+],
+"enlaces": [
+"Fin del capítulo"
+],
+"errores": [],
+"texto": "Samantha se vuelve hacia la puerta, esta vez sin vacilar. Rodea el pomo con los dedos, notando el tacto frío y metálico contra la piel. Antes de girarlo, echa un último vistazo por encima del hombro.\nCheshire sigue allí, recostada en la cama, las piernas cruzadas, el libro abierto entre sus manos. Sus ojos, aparentemente fijos en las páginas, no transmiten interés alguno por lo que Samantha esté a punto de hacer. Es como si el mundo entero, y ella incluida, no existieran más allá de ese instante congelado.\nSamantha suspira, un aire pesado que mezcla desconcierto y cansancio. Con un giro firme del pomo, abre la puerta y cruza el umbral. El sonido sordo de la hoja cerrándose a su espalda resuena en el pasillo vacío, marcando el final de algo… y el comienzo de lo que sea que le espere fuera.\nFin del capítulo",
+"vars": {
+"cheshire": "the boolean value 'true'"
+}
+}
+},
+"paseos": [
+[
+"fb5168c14e37",
+"405766732012",
+"61c41c589b87",
+"eeabb6e4a033",
+"b281098e44b3",
+"9dc8830429e3",
+"58e30451599b",
+"16e7e6c41571",
+"5825a19a8788"
+],
+[
+"fb5168c14e37",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"345f16756b57",
+"88a164cbc3e2",
+"61c41c589b87",
+"405766732012",
+"345f16756b57",
+"88a164cbc3e2",
+"61c41c589b87",
+"eeabb6e4a033",
+"9dc8830429e3",
+"58e30451599b",
+"16e7e6c41571",
+"5825a19a8788"
+],
+[
+"fb5168c14e37",
+"405766732012",
+"345f16756b57",
+"fb2eb576a70c",
+"61c41c589b87",
+"345f16756b57",
+"61c41c589b87",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"405766732012",
+"345f16756b57",
+"405766732012",
+"88a164cbc3e2",
+"405766732012",
+"61c41c589b87",
+"405766732012",
+"345f16756b57",
+"88a164cbc3e2",
+"405766732012",
+"345f16756b57",
+"88a164cbc3e2",
+"405766732012",
+"61c41c589b87",
+"405766732012",
+"345f16756b57",
+"88a164cbc3e2",
+"405766732012",
+"345f16756b57",
+"405766732012",
+"61c41c589b87",
+"405766732012",
+"88a164cbc3e2",
+"61c41c589b87",
+"405766732012",
+"61c41c589b87",
+"345f16756b57",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"345f16756b57",
+"405766732012",
+"88a164cbc3e2",
+"61c41c589b87",
+"405766732012",
+"88a164cbc3e2",
+"345f16756b57",
+"405766732012",
+"61c41c589b87",
+"88a164cbc3e2",
+"345f16756b57",
+"61c41c589b87",
+"405766732012",
+"345f16756b57",
+"61c41c589b87",
+"88a164cbc3e2",
+"405766732012",
+"345f16756b57",
+"405766732012",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"345f16756b57",
+"405766732012",
+"61c41c589b87",
+"345f16756b57",
+"405766732012",
+"88a164cbc3e2",
+"61c41c589b87",
+"88a164cbc3e2",
+"405766732012",
+"345f16756b57",
+"88a164cbc3e2",
+"61c41c589b87",
+"345f16756b57",
+"405766732012",
+"88a164cbc3e2",
+"345f16756b57",
+"61c41c589b87",
+"405766732012",
+"61c41c589b87",
+"88a164cbc3e2",
+"345f16756b57",
+"fb2eb576a70c",
+"88a164cbc3e2",
+"61c41c589b87",
+"88a164cbc3e2",
+"345f16756b57",
+"88a164cbc3e2",
+"405766732012",
+"345f16756b57",
+"88a164cbc3e2",
+"345f16756b57",
+"61c41c589b87",
+"eeabb6e4a033",
+"9dc8830429e3",
+"58e30451599b",
+"16e7e6c41571",
+"5825a19a8788"
+],
+[
+"fb5168c14e37",
+"345f16756b57",
+"405766732012",
+"61c41c589b87",
+"eeabb6e4a033",
+"b281098e44b3",
+"9dc8830429e3",
+"450887fa9256",
+"b909c898bfbe"
+]
+],
+"pasos": {
+"16e7e6c41571": {
+"enlaces": [
+"Fin del capítulo"
+],
+"errores": [],
+"texto": "Samantha se vuelve hacia la puerta, esta vez sin vacilar. Rodea el pomo con los dedos, notando el tacto frío y metálico contra la piel. Antes de girarlo, echa un último vistazo por encima del hombro.\nCheshire sigue allí, recostada en la cama, las piernas cruzadas, el libro abierto entre sus manos. Sus ojos, aparentemente fijos en las páginas, no transmiten interés alguno por lo que Samantha esté a punto de hacer. Es como si el mundo entero, y ella incluida, no existieran más allá de ese instante congelado.\nSamantha suspira, un aire pesado que mezcla desconcierto y cansancio. Con un giro firme del pomo, abre la puerta y cruza el umbral. El sonido sordo de la hoja cerrándose a su espalda resuena en el pasillo vacío, marcando el final de algo… y el comienzo de lo que sea que le espere fuera.\nFin del capítulo",
+"vars": {
+"cheshire": "the boolean value 'true'"
+}
+},
+"345f16756b57": {
+"enlaces": [
+"Inspeccionar Libro",
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la planta de sus pies. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.\nCuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.\nEl borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.\nEn el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.\nEs tan discreto que, a primera vista, podría pasar por una libreta olvidada. Canto de cuero marrón oscuro, desgastado en las esquinas; la superficie es lisa, salvo por marcas finas de roce, como si lo hubieran sacado y guardado en un bolsillo cientos de veces. No tiene título, ni autor, ni grabado alguno. Las cubiertas parecen demasiado rígidas para ser solo cartón, y al tacto —cuando Samantha extiende la mano— siente una tibieza extraña, como si el cuero guardara calor.\nInspeccionar Libro\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"405766732012": {
+"enlaces": [
+"Inspeccionar Cama",
+"Inspeccionar Escritorio",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha se acerca hasta la ventana. Sus pasos apenas suenan sobre el suelo frío, pero cada eco parece amplificar el vacío de la habitación. La pequeña ventana se encuentra demasiado alta para una visión cómoda, lo que la obliga a inclinarse sobre la punta de los pies y apoyar una mano en la pared rugosa para mantener el equilibrio.\nLa luz que entra es blanquecina y débil, más propia de un día nublado que de un sol radiante. Un marco de metal encierra el cristal, y, justo delante de este, tres barrotes gruesos cruzan verticalmente, cubriendo todo el hueco. Samantha alarga la mano y toca uno: el metal está frío como hielo, al punto de obligarla a apartar los dedos por un segundo.\nVuelve a intentarlo, esta vez con más decisión. Rodea un barrote con los dedos y tira hacia un lado, probando su resistencia. Nada. Cambia el agarre y empuja con el hombro, tratando de percibir aunque sea un leve movimiento… pero la única respuesta es un sordo golpe metálico que vibra contra la estructura. Los barrotes están firmemente fijados, como si formaran parte del mismo esqueleto del edificio.\nSamantha apoya la frente contra el cristal, intentando ver algo al otro lado, pero lo único que distingue es un destello difuso y una bruma que distorsiona cualquier forma. Sus propios reflejos se mezclan con la penumbra del cuarto, devolviéndole una imagen distorsionada de sí misma.\nSamantha: —¿Qué clase de lugar es este? —murmura, apenas audible.\nUna pausa.\nSamantha: —Acaso… ¿Estoy en una cárcel?\nSu respiración se acelera sin que ella lo note. El aire que entra por una diminuta rendija huele a humedad y algo más… una mezcla de desinfectante antiguo y metal oxidado. La sensación es opresiva, como si la ventana no estuviera ahí para dar luz, sino para recordarle que no hay salida.\nInspeccionar Cama\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"450887fa9256": {
+"enlaces": [
+"Fin del capítulo"
+],
+"errores": [],
+"texto": "Samantha se dirige con paso firme hacia la puerta. Alarga la mano, sus dedos rozando el frío metal del pomo, cuando una voz cortante rompe el silencio:\nChica: —Vaya… eres bastante desagradable, ¿no crees?\nSamantha se gira de inmediato. La joven, que hasta ahora permanecía tumbada, está ahora incorporada. Sentada en la cama, apoya el codo en una rodilla y la cabeza en la mano, con una expresión que mezcla enfado y reproche.\nSamantha: —¿Perdona?\nChica: —Es de muy mala educación ignorar a las personas… ¿nunca te lo han enseñado?\nSamantha: —También es de mala educación colarse en las habitaciones de los demás… ¿lo sabías?\nLa chica suelta una breve risa, cargada de ironía.\nChica: —Pensé que tal vez querrías salir… ¿Me equivoqué?\nSamantha: —¿Sabes dónde estamos?\nChica: —Puede… ¿pero por qué debería decírtelo? Has sido muy borde hasta ahora…\nSamantha suspira, notando cómo la paciencia empieza a escapársele. Tratar con adolescentes siempre le resultó complicado, y esta no parece la excepción.\nSamantha: —Está bien… ¿Qué tal si empezamos de nuevo? Me llamo Samantha, ¿cómo te llamas tú?\nLa joven frunce el ceño, y por un instante parece que la pregunta le resulta tan extraña como si se la hubieran formulado en otro idioma. No responde enseguida; en cambio, se mira a sí misma, luego baja la vista al libro que aún sostiene, y una sonrisa ladeada se dibuja en sus labios negros.\nChica: —Puedes llamarme Cheshire.\nSamantha entrecierra los ojos, intrigada.\nSamantha: —¿Cheshire? ¿Como el gato del libro?\nCheshire: —Ajá. Creo que es un nombre apropiado… dadas las circunstancias.\nSamantha: —¿Y por qué no me dices tu nombre de verdad?\nCheshire se encoge de hombros, sin molestarse en contestar. El gesto es tan ligero y despreocupado que Samantha siente que seguir el hilo de esta conversación será agotador.\nSamantha: —Vale… Cheshire… ¿sabrías decirme dónde estamos?\nCheshire: —¿Dónde crees que estás?\nSamantha: —¿Me estás devolviendo la pregunta? —suspira con resignación—. No sabría decir… Pero lo que es seguro es que no parece un hotel de cinco estrellas.\nLa sonrisa de Cheshire se amplía apenas, un destello travieso brillando en su mirada.\nCheshire: —Solo hay una forma de averiguarlo, ¿no?\nSin esperar respuesta, levanta un dedo y señala la puerta. Luego, como si nada hubiera pasado, vuelve a tumbarse, abre el libro por donde lo había dejado y hunde su atención de nuevo en las páginas, como si Samantha ya no existiera.\nSamantha se vuelve hacia la puerta, esta vez sin vacilar. Rodea el pomo con los dedos, notando el tacto frío y metálico contra la piel. Antes de girarlo, echa un último vistazo por encima del hombro.\nCheshire sigue allí, recostada en la cama, las piernas cruzadas, el libro abierto entre sus manos. Sus ojos, aparentemente fijos en las páginas, no transmiten interés alguno por lo que Samantha esté a punto de hacer. Es como si el mundo entero, y ella incluida, no existieran más allá de ese instante congelado.\nSamantha suspira, un aire pesado que mezcla desconcierto y cansancio. Con un giro firme del pomo, abre la puerta y cruza el umbral. El sonido sordo de la hoja cerrándose a su espalda resuena en el pasillo vacío, marcando el final de algo… y el comienzo de lo que sea que le espere fuera.\nFin del capítulo",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"5825a19a8788": {
+"enlaces": [],
+"errores": [],
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
+"vars": {
+"cheshire": "the boolean value 'true'"
+}
+},
+"58e30451599b": {
+"enlaces": [
+"Salir de la Habitación"
+],
+"errores": [],
+"texto": "Samantha da un paso hacia la cama, sintiendo que el silencio de la habitación se espesa. La joven, recostada boca arriba, sigue con la vista fija en el libro, como si nada más existiera.\nSamantha, con un tono prudente pero cargado de curiosidad, rompe la quietud:\nSamantha: — ¿Hola?\nLa chica aparta por un momento la mirada de las páginas. Sus ojos, de azul intenso y rodeados de un maquillaje oscuro que enfatiza su profundidad, se clavan en Samantha como si la estuviera evaluando. Con calma, cierra el libro sin hacer ruido y se incorpora, quedando sentada en el borde de la cama. Apoya un codo en su rodilla, descansando la cabeza sobre la palma de la mano, y la mira de arriba a abajo con un gesto ambiguo, difícil de leer.\nChica: —No pareces tener tan mal aspecto.\nSamantha parpadea, confundida.\nSamantha: —¿Por qué debería…? —empieza a decir, pero detiene la frase a mitad y reformula—. Perdona, ¿quién eres?\nLa joven frunce el ceño, y por un instante su expresión parece la de alguien que acaba de oír una pregunta en un idioma desconocido. No responde enseguida; en cambio, se mira a sí misma, luego al libro entre sus manos, y una sonrisa ladeada se dibuja en sus labios negros.\nChica: —Puedes llamarme Cheshire.\nSamantha entrecierra los ojos, intrigada.\nSamantha: —¿Cheshire? ¿Como el gato del libro?\nCheshire: —Ajá. Creo que es un nombre apropiado… dadas las circunstancias.\nSamantha: —¿Y por qué no me dices tu nombre de verdad?\nCheshire se encoge de hombros, sin decir nada. El gesto es tan ligero y despreocupado que, en ese instante, Samantha siente que tratar con adolescentes siempre será igual de exasperante.\nSamantha: —¿Sabes qué es este lugar? Me he despertado hace poco y no consigo recordar…\nCheshire: —Puede… —su voz es ambigua, como si disfrutara de dejar las frases abiertas—. ¿Dónde crees que estás?\nSamantha: —¿Me estás devolviendo la pregunta? —suspira con resignación—. No sabría decir… Pero lo que es seguro es que no parece un hotel de cinco estrellas.\nCheshire sonríe apenas, con un brillo divertido en la mirada.\nCheshire: —Solo hay una forma de averiguarlo, ¿no?\nSin esperar respuesta, levanta una mano y señala con el dedo índice la puerta de la habitación. Luego, como si la conversación hubiera terminado, vuelve a tumbarse sobre la cama, abre el libro y hunde su atención de nuevo en las páginas.\nSalir de la Habitación",
+"vars": {
+"cheshire": "the boolean value 'true'"
+}
+},
+"61c41c589b87": {
+"enlaces": [
+"Inspeccionar Baño",
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Escritorio"
+],
+"errores": [],
+"texto": "Samantha fija la vista en la puerta. Es de metal macizo, pintada de un gris mate que deja entrever pequeños puntos de óxido en las esquinas y en la zona inferior. El marco, del mismo material, está firmemente anclado a la pared; no hay huecos ni fisuras por donde asomarse. En la parte superior hay una mirilla rectangular, protegida por una tapa corredera, demasiado alta para mirar desde su posición sin ayuda.\nSe acerca despacio, notando cómo el sonido de sus pasos se amortigua contra el suelo frío. El pomo es una manilla corta, también metálica, con la pintura desgastada justo donde la mano entra en contacto, dejando a la vista un tono cobrizo. Al tocarlo, un frío intenso le recorre los dedos, como si el metal hubiera estado mucho tiempo sin ser manipulado.\nSamantha aprieta la manilla hacia abajo y tira… nada. La puerta no se mueve ni un milímetro. Frunce el ceño, fuerza un poco más. Un golpe seco resuena en la habitación cuando empuja con el hombro, pero sigue sin ceder. Lo intenta de nuevo, esta vez girando y tirando hacia ella. El pomo hace un leve clic mecánico, pero el cerrojo interno mantiene todo bloqueado.\nSu respiración se acelera. Vuelve a empujar, una, dos, tres veces, con más fuerza, pero el resultado es el mismo: inmóvil, hermética, inquebrantable. La sensación de encierro empieza a pesarle en el pecho.\nSe apoya unos segundos en la puerta, tratando de calmarse, y es entonces cuando repara en algo: a su derecha, empotrada en la pared, hay otra puerta más estrecha y más baja, con un marco sencillo y sin mirilla. Podría ser… ¿un baño?\nInspeccionar Baño\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Escritorio",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"88a164cbc3e2": {
+"enlaces": [
+"Inspeccionar Ventana",
+"Inspeccionar Escritorio",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha se vuelve hacia el centro de la habitación. La cama está allí, esperándola, con el aspecto impersonal y áspero de un mueble que no pertenece a nadie. Se acerca despacio, sintiendo cómo el silencio se hace más espeso con cada paso.\nApoya una mano sobre el colchón. La tela de las sábanas es áspera, con un tacto seco que raspa levemente la piel. Aunque hace unos minutos había estado recostada sobre ella, la sensación de incomodidad ahora es más evidente. El colchón, delgado y hundido en algunas zonas, cede en exceso bajo la presión de su mano, revelando una estructura interna desigual.\nSamantha pasa la palma por toda la superficie, notando cómo en algunas partes se forman pequeños bultos y en otras, huecos. La sábana, de un blanco apagado, presenta pliegues profundos y arrugas marcadas, como si hubiera sido usada por muchas personas antes que ella y lavada infinidad de veces hasta perder suavidad.\nSe agacha un poco para ver mejor el estado de la almohada. El relleno está desplazado hacia un lado, y una mancha amarillenta recorre una esquina, producto del sudor acumulado. El olor que desprende la cama es neutro, casi clínico, pero con un trasfondo tenue de humedad vieja que provoca una leve incomodidad en la nariz.\nPese a que hace poco durmió aquí, Samantha no recuerda haber tenido un descanso profundo. Hay una sensación de vacío, como si la cama solo sirviera para contener su cuerpo, pero no su mente.\nAl apartarse, nota que el colchón deja escapar un leve quejido metálico, un recordatorio de que no hay verdadero confort en ese lugar, solo la mínima funcionalidad.\nInspeccionar Ventana\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"9dc8830429e3": {
+"enlaces": [
+"Salir de la Habitación",
+"Interaccionar con la chica"
+],
+"errores": [],
+"texto": "Samantha abre con cuidado la puerta del baño. El sonido de las bisagras es leve pero suficiente para que un escalofrío le recorría la espalda.\nLa penumbra de la habitación principal parece más densa que antes, y el aire… distinto, como si algo hubiera cambiado en su ausencia. La puerta que antes estaba cerrada ahora está ligeramente entreabierta, dejando pasar una fina línea de luz apagada desde el pasillo.\nSu primera reacción es de alerta: frunce el ceño y da un paso cauteloso hacia la entrada. Se asoma con un vistazo rápido y dubitativo, pero lo que ve la deja inmóvil durante unos segundos.\nEn la cama —esa cama que hace apenas unos minutos estaba vacía— hay una joven adolescente tumbada boca arriba, con los brazos estirados hacia arriba sosteniendo un libro abierto. Reconoce la portada: Alicia en el País de las Maravillas.\nSu apariencia es… inquietante. El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte. Sus ojos, de un azul intenso, están enmarcados por un maquillaje oscuro que resalta las ojeras y alarga la línea del delineado. Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación.\nViste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras. En sus brazos lleva guantes sin dedos que se ajustan hasta el codo, dejando a la vista uñas pintadas de negro que parecen garras afiladas por el contraste. Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos.\nUn detalle capta la atención de Samantha: colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo. El peluche parece viejo, con la tela algo gastada en los bordes, pero conserva esa sonrisa ancha y perturbadora.\nLa chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.\nSalir de la Habitación\nInteraccionar con la chica",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"b281098e44b3": {
+"enlaces": [
+"Volver Habitación"
+],
+"errores": [],
+"texto": "Samantha, todavía con el pulso acelerado y la presión en las sienes, apoya una mano contra la pared para ayudarse a incorporarse. Sus piernas están tensas, y una ligera sensación de vértigo le hace vacilar antes de dar el primer paso hacia el lavabo.\nAvanza despacio, como si cada centímetro que la acerque al espejo fuera un riesgo. El suelo cruje apenas bajo sus zapatillas, y el eco hueco de la habitación parece amplificar sus propios movimientos.\nCuando llega frente al lavabo, apoya ambas manos sobre el borde frío y rugoso de la porcelana. Siente la humedad en la superficie, como si el agua que dejó caer hace un momento aún estuviera esparcida en diminutas gotas. Cierra los ojos un instante y respira profundamente, intentando estabilizar su corazón, que late rápido, casi desbocado.\nFinalmente, levanta la vista.\nEn el espejo está su propio reflejo, tal cual lo recuerda: cabello rubio ligeramente revuelto, rostro tenso por la confusión, y esos ojos azules que ahora parecen buscar respuestas en sí mismos. No hay rastro de la figura demacrada que creyó ver antes.\nSamantha ladea la cabeza a un lado y luego al otro. Su reflejo imita exactamente cada movimiento, cada pequeño gesto. Vuelve a enderezarse, y el reflejo hace lo mismo. No hay desajustes, no hay distorsiones. Solo ella… o eso parece.\nCon un suspiro corto, se aparta un poco del lavabo, frotándose las manos para disipar el frío que le dejaron los bordes del lavabo en la piel.\nSamantha: — ¿Qué ha sido eso?\nSe pregunta Samantha, aunque en su interior no encuentra una respuesta lógica.\nVolver Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"b909c898bfbe": {
+"enlaces": [],
+"errores": [],
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"eeabb6e4a033": {
+"enlaces": [
+"Volver Habitación",
+"Inspeccionar Espejo"
+],
+"errores": [],
+"texto": "Samantha empuja la puerta lateral y entra en un cuarto diminuto, apenas iluminado por una bombilla amarillenta en el techo, cuyo brillo parpadea de vez en cuando como si dudara entre seguir encendida o apagarse para siempre. El aire allí dentro es denso y húmedo, con un ligero olor a desinfectante mezclado con algo metálico, casi imperceptible, que le provoca un escalofrío.\nFrente a ella hay un lavabo pequeño, de porcelana blanca desgastada, con varias manchas que el tiempo ha vuelto imposibles de limpiar. A la izquierda, un inodoro sencillo, con la tapa bajada y un leve chirrido en las bisagras al menor contacto. A la derecha, una ducha mínima: un grifo, una manguera vieja y una alcachofa que cuelga torcida, con manchas de óxido en la conexión. El suelo, cubierto de azulejos claros, muestra líneas negras en las juntas, testigos de años de humedad.\nSobre el lavabo cuelga un espejo rectangular, sin marco, pegado a la pared con esquinas astilladas. Samantha se acerca despacio, clavando la vista en su propio reflejo. Coloca ambas manos sobre el frío borde del lavabo e inhala profundamente, como si al mirar pudiera encontrar alguna respuesta.\nCon gesto cansado, aparta un mechón rebelde de su rostro. Sus dedos se enredan en el cabello, y por un momento frunce el ceño.\nSamantha: — Está áspero… descuidado…- murmura, pasando los dedos por otra sección - ¿Cuándo dejé de cuidarme el pelo?\nLa pregunta le llega de golpe, tan sencilla y a la vez tan extraña, como si estuviera intentando recordar una rutina que ya no existe.\nDecide abrir el grifo. El agua sale primero con un chirrido seco, luego fluye helada. Se moja la cara, dejando que el líquido recorra sus mejillas y gotee sobre el lavabo. Respira hondo otra vez, como si así pudiera aclarar sus ideas.\nCuando levanta la cabeza para mirarse de nuevo… algo no encaja. La figura que le devuelve la mirada no parece ser la suya. Es una mujer demacrada, con la piel pálida y tensa sobre los huesos, el cabello mucho más largo y enmarañado cayendo como una cortina oscura sobre un rostro hundido. Apenas se distinguen los ojos entre las sombras de ese pelo descuidado. La ropa no es su camiseta ni sus vaqueros, sino una bata blanca, desgastada y manchada por el uso, como las de los pacientes de un hospital.\nUn latigazo de dolor le recorre la cabeza. Samantha ahoga un gemido, retrocede tambaleándose y se deja caer contra la puerta del baño, respirando con dificultad. Lleva ambas manos a las sienes, intentando contener el pulso frenético y la presión que late en su cráneo.\nPoco a poco, el dolor cede, pero el silencio se rompe: desde la habitación, un sonido extraño se filtra. Una risa suave… femenina… prolongada, como si estuviera muy cerca y a la vez en otro lugar.\nVolver Habitación\nInspeccionar Espejo",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"fb2eb576a70c": {
+"enlaces": [
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha arrastra la silla con un chirrido metálico áspero que rompe el silencio. La sensación del asiento frío le recorre la espalda al sentarse. El libro descansa frente a ella, tan discreto que, visto desde esa posición, podría confundirse con cualquier cuaderno olvidado… salvo por ese olor a cuero y polvo que parece intensificarse.\nCon las dos manos lo toma y lo examina primero por delante: cubierta lisa, sin inscripciones, sin marcas identificables. Lo gira para revisar la contraportada, idéntica a la frontal, salvo por un arañazo diagonal en el cuero, como si algo afilado lo hubiera rozado al pasar. Inclina el libro, dejando que la tenue luz que entra por la ventana resbale sobre él; nada aparece, ningún relieve oculto.\nAl abrirlo, un crujido suave resuena, el cuero cede con lentitud, y Samantha se sorprende: las hojas están completamente en blanco… todas, menos una. A unas cuantas páginas del inicio, una hoja aislada contiene un texto escrito con trazo firme y tinta negra, centrado y sin adornos.\n\n\n\nNORMAS DEL JUEGO\n\n\n\nLee con atención cada descripción antes de elegir; algunas pistas se ocultan entre los detalles.\n\n\nNo retrocedas páginas para cambiar tu decisión una vez tomada.\n\n\nTu destino depende de tus elecciones: algunas llevarán a la verdad, otras… no.\n\n\nRecuerda: no todo lo que veas será real, y no todo lo que sea real lo verás.\n\n\n\n\nSamantha parpadea varias veces, frunciendo el ceño. Recorre la página con la yema del dedo, notando que la tinta está ligeramente en relieve, como si hubiera sido escrita a mano hace poco. Da la vuelta a la hoja esperando encontrar algo más… pero solo hay vacío.\nLevanta la vista hacia la puerta cerrada de metal. El eco de sus propios movimientos en la habitación parece más fuerte ahora. Algo en esas normas le provoca una sensación de ser observada, como si el libro supiera que lo está leyendo.\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"fb5168c14e37": {
+"enlaces": [
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Escritorio",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "CAPÍTULO 1 - EL DESPERTAR\n\nLa penumbra domina el lugar, apenas rota por la luz blanquecina que se filtra a través de una pequeña ventana con barrotes, situada demasiado alta para ver el exterior. Las paredes, de un gris pálido, muestran manchas difusas y grietas finas, como cicatrices antiguas en la piel de un edificio que ha visto demasiadas historias. Una bombilla colgante, apagada, se mece levemente, aunque el aire está quieto.\nEl suelo es de baldosas frías y gastadas, algunas con esquinas saltadas. No hay alfombra, ni decoración, ni rastro de pertenencias personales. Solo un escritorio metálico pegado a la pared, con una silla de respaldo recto, ambos mostrando el óxido en las juntas. Encima del escritorio, un vaso de plástico vacío y un cuaderno cerrado con las esquinas dobladas.\nEn el centro de la habitación, una cama individual con sábanas blancas, finas y arrugadas. La almohada, amarillenta por el uso, está aplastada en un lado, como si alguien hubiera dormido inquieto. El colchón emite un leve quejido con cada cambio de postura.\nSamantha está recostada de lado, en posición fetal, con las piernas encogidas y un brazo bajo la almohada. Su cabello rubio, revuelto y con mechones que le cubren parte del rostro, parece haber perdido el brillo. Lleva una camiseta blanca de manga corta y unos vaqueros algo ceñidos. Su respiración es tranquila, pero su ceño está levemente fruncido, como si soñara algo que no puede recordar.\nEl silencio es absoluto, roto solo por un leve zumbido eléctrico proveniente de algún lugar oculto. Entonces, un leve espasmo recorre su mano. Parpadea un par de veces, confundida por la luz que le golpea los ojos desde la ventana. Se incorpora lentamente, apoyándose en un codo, y observa a su alrededor, con la boca entreabierta y el pulso acelerado.\nSamantha: —¿Dónde… estoy? - dice en apenas un susurro\nSu mirada recorre las paredes desnudas, el escritorio vacío, la puerta cerrada de metal con una pequeña mirilla rectangular. Traga saliva, intentando recordar cómo llegó allí… y el dolor agudo de una migraña repentina la obliga a cerrar los ojos y llevarse una mano a la sien.\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+}
+}
+}

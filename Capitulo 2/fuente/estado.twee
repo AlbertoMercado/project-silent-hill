@@ -1,0 +1,25 @@
+:: Variables Globales [startup] {"position":"100,100","size":"100,100"}
+{
+(set:$codigo_final to "")
+(set:$cheshire_207 to false)
+(set:$cuchillo to false)
+(set:$ataque_planta_3 to false)
+(set:$herida to false)
+(set:$cuchillo_utilizado to false)
+(set:$libro_207_planta_2 to false)
+(set:$pagina_libro to 1)
+(set:$total_paginas to 5)
+(set:$enfermera to false)
+(set:$encuentro_samantha_pasillo to false)
+(set:$habitacion_207_planta_3 to false)
+(set:$huyendo_planta_3 to false)
+(set:$correr_puerta_principal to false)
+(set:$intento_huir_puerta_principal to false)
+(set:$ignora_cheshire to false)
+(set:$enfado_cheshire to false)
+(set:$charla_cheshire_207 to false)
+
+(set:$aceptar_cuchillo to false)
+(set:$rechazar_cuchillo to false)
+(set:$cheshire_planta_1 to false)
+}

@@ -1,0 +1,17 @@
+# Hilos abiertos y pistas sembradas [PROPUESTO]
+Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Estado: `abierto` · `pagado` · `descartado`.
+
+| Id | Hilo / pista | Sembrado en | Pago previsto | Estado |
+|---|---|---|---|---|
+| H-01 | Las NORMAS DEL JUEGO: "no todo lo que veas será real" | cap1 Libro | por decidir | abierto |
+| H-02 | Reflejo demacrado en el espejo del baño de la 207 | cap1 Baño | por decidir | abierto |
+| H-03 | Tres "207" (planta 2 izquierda, planta 2 derecha, planta 3) | cap2 | por decidir | abierto |
+| H-04 | Nota de Cheshire: "este lugar te atrapará por completo" | cap2 207 Nota | por decidir | abierto |
+| H-05 | Diario de una paciente en la 207 de la planta 2 (dejó de comer, rompió el espejo, "no soy yo") | cap2 Libro | por decidir | abierto |
+| H-06 | La mujer rubia de la planta 3: "devuélveme mi cara" | cap2 Ruido | por decidir | abierto |
+| H-07 | Barrotes en las ventanas: "¿quién querría saltar desde esta altura?" | cap2 Planta 3 | por decidir | abierto |
+| H-08 | Estatua de mármol del hall con rasgos de Hartmann | cap3 Inicio | por decidir | abierto |
+| H-09 | Tres expedientes (joven "perfecta" con doble vida; deportista con dopaje; adolescente depresivo) | cap3 Escritorio | por decidir | abierto |
+| H-10 | Marta y Hartmann: relación anterior (secretaria/enfermera) | cap3 expediente | por decidir | abierto |
+| H-11 | Cheshire sabe más de lo que dice; cierra capítulos pidiendo un código | cap1-3 | por decidir | abierto |
+| H-12 | Heridas de Sam sin recuerdo (corte en el antebrazo derecho) | cap3 Aseos | por decidir | abierto |

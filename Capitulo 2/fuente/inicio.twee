@@ -1,0 +1,17 @@
+:: Inicio [escena-principal] {"position":"1700,100","size":"100,100"}
+<span class="titulo">CAPÍTULO 2 - ¿QUÉ ES ESTE LUGAR?</span>
+
+Samantha sale de la habitación y, antes de dar siquiera dos pasos, un impulso la hace girarse para mirar la puerta desde fuera. El número grabado sobre una pequeña placa metálica, atornillada y oxidada por las esquinas, la observa con fría indiferencia: 207. Lo contempla un instante, como si pudiera encontrar en esas cifras algún significado oculto… pero nada viene a su mente, solo un vago malestar que la hace apartar la vista.
+Se encuentra ahora en un pasillo estrecho, iluminado por tubos fluorescentes que parpadean de forma irregular, acompañados de un zumbido eléctrico que parece resonar dentro de su cráneo. El color original de las paredes debió de ser blanco, pero el tiempo, la humedad y quizá el descuido lo han apagado hasta un gris mortecino. En algunos tramos, la pintura se ha descascarillado, dejando al descubierto capas más antiguas y manchadas.
+El suelo está cubierto por losetas cuadriculadas, desgastadas por el paso de incontables pies. Algunas presentan esquinas rotas y otras conservan manchas oscuras que no parecen recientes, como huellas permanentes de algo que ocurrió mucho tiempo atrás.
+Avanza despacio, pero a medida que lo hace, una sensación extraña se apodera de ella: un déjà vu insistente, como si ya hubiera caminado exactamente por allí antes. La impresión se convierte en dolor cuando una punzada aguda le atraviesa la sien. Se detiene en seco, apoyando la mano contra la pared fría para no perder el equilibrio. Cierra los ojos, respira hondo, intentando que la migraña desaparezca, y tras unos segundos logra recomponerse lo suficiente para seguir adelante.
+En el centro del pasillo, un cartel metálico cuelga ligeramente torcido, sujeto por tornillos que parecen a punto de ceder. El polvo acumulado en las esquinas revela que nadie lo limpia desde hace mucho. Las letras negras, algo desgastadas, indican:
+
+<img src="resources/images/cartel-planta-2.png" class="espejo-img">
+
+En la parte inferior, un pequeño mapa en relieve confirma su ubicación: Planta 2. Samantha lo observa, intentando comprender cómo ha llegado allí… o si, en algún momento de su vida, ya había estado en este lugar.
+
+[[Bajar a la Planta 1|Planta 1]]
+[[Subir a la Planta 3|Planta 3]]
+[[Volver a la Habitación 207|207]]
+[[Ir al Pasillo de las habitaciones 201-205|Pasillo Derecho]]

@@ -1,0 +1,2 @@
+# Cap1 — El despertar (resumen)
+Sam despierta en la 207 sin memoria. Explora la habitación (cama, ventana, escritorio, puerta) y el baño, donde ve un reflejo demacrado que luego desaparece. En el escritorio encuentra el libro con las NORMAS DEL JUEGO. Una chica gótica (Cheshire) aparece en la cama leyendo *Alicia*. Sam sale; Cheshire cierra el capítulo advirtiendo que cada decisión tendrá consecuencias.

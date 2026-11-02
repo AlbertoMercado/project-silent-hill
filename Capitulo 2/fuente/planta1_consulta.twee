@@ -1,0 +1,337 @@
+:: Consulta [escena-sin-titulo] {"position":"2500,300","size":"100,100"}
+{
+(set:$rutas_disponibles_consulta to (a:))
+
+(unless:$intento_huir_puerta_principal)[
+(if:$herida) [
+(display:"Consulta - Samantha Herida")
+
+(set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
+]
+(else-if:$cuchillo_utilizado)[
+(display:"Consulta - Cuchillo Utilizado")
+
+(set:$rutas_disponibles_consulta to it + (a: '[[Entregar cuchillo|Entregar]]'))
+(set:$rutas_disponibles_consulta to it + (a: '[[Negarse|Negarse]]'))
+]
+(else:)[
+(display:"Consulta - Sesión Sin Incidentes")
+
+(set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
+]
+]
+(else:)[
+(display:"Consulta - Intento Huir")
+
+(set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
+]
+}
+
+(for:each _o, ...$rutas_disponibles_consulta) [(print:_o) <br>]
+
+
+:: Consulta - Cuchillo Utilizado [Planta-1] {"position":"700,1200","size":"100,100"}
+Samantha entra en la Sala de Consultas, todavía con la respiración entrecortada. La estancia parece un oasis de orden: un diván de cuero negro, una mesa baja con carpetas apiladas, un sillón frente a ella, y alrededor estanterías llenas de libros médicos. La luz grisácea que entra por el gran ventanal le da al espacio una calma artificial.
+Frente al cristal, con la espalda recta y las manos juntas a la espalda, está el doctor Samuel Hartmann. Su bata blanca, impecable, contrasta con la inquietud que arrastra Samantha. Al percibirla reflejada en el vidrio, gira lentamente y le dedica una sonrisa tranquila.
+
+(text-colour:navy)[Dr. Hartmann:] —Sam, me alegro de que hayas venido…
+
+La frase se corta de golpe al fijarse en sus manos: Samantha sujeta un cuchillo, y en el filo todavía tiembla un hilo de sangre.
+Con gesto alarmado, el doctor se acerca rápido, pero no con brusquedad. Le toma los antebrazos, repasándolos con los dedos como quien busca heridas invisibles.
+
+(text-colour:navy)[Dr. Hartmann:] —¿De dónde has sacado ese cuchillo? ¿Te encuentras bien?
+
+Samantha retrocede, crispada, y lo mira con desconfianza. El doctor levanta ambas manos, dando un paso atrás, en señal de calma. Con un suspiro, se sienta en el sillón y le señala el diván.
+
+(text-colour:navy)[Dr. Hartmann:] —Por favor… siéntate.
+
+Tras unos segundos de duda, Samantha avanza despacio hasta sentarse. Su cuerpo tiembla, pero la voz del doctor parece calmar el aire.
+
+(text-colour:navy)[Dr. Hartmann:] —Tranquila, Sam… todo está bien.
+
+Ella se tumba lentamente, apretando el cuchillo contra su costado.
+
+(text-colour:navy)[Dr. Hartmann:]—Bien, dime… ¿de dónde has sacado ese cuchillo?
+(text-colour:yellow)[Samantha:] —Me lo dio una chica. Para que pudiera defenderme.
+(text-colour:navy)[Dr. Hartmann:](arqueando una ceja): —¿Una chica?
+
+Abre una carpeta, saca un bolígrafo y comienza a escribir con calma.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Puedes describírmela?
+
+Samantha lo hace: cabello oscuro, vestida de negro, ojos intensos, sonrisa extraña… El doctor la escucha con atención, pero su expresión se nubla levemente, como si algo no terminara de encajar.
+
+(text-colour:navy)[Dr. Hartmann:]—Muy bien… Y esta //“chica”//, ¿de qué quería que te defendieras exactamente?
+(text-colour:yellow)[Samantha] (nerviosa): —De… de aquella cosa en la tercera planta. Parecía una mujer, pero era… extraña. Me atacó. Yo no quería hacerle daño… solo moví mi mano sin pensar, y entonces… la sangre…
+
+Su respiración se acelera, a punto de desbordarse en un ataque de ansiedad. El doctor deja los papeles a un lado y se inclina hacia ella, colocando suavemente una mano sobre su pierna.
+
+(text-colour:navy)[Dr. Hartmann:] —Sam, mírame. Ya está todo bien. No pueden hacerte daño. Confía en mí.
+
+El tono sereno de su voz consigue calmarla. Samantha asiente lentamente, aunque su mirada se posa fugazmente en la carpeta que el doctor dejó abierta sobre la mesa. Puede leer una nota: 
+
+<div class="pagina-libro normas-juego">Paciente se autolesiona con objetos cortantes, aunque no presenta heridas visibles.</div>
+
+El ceño de Samantha se frunce.
+
+(text-colour:yellow)[Samantha:] —¿Por qué ha escrito eso?
+
+El doctor vacila un instante, acomodándose las gafas.
+
+(text-colour:navy)[Dr. Hartmann:] —Sam… son solo notas clínicas. Me ayudan a entenderte, a ayudarte.
+(text-colour:yellow)[Samantha] (con rabia contenida): —¿Ayudarme? ¿Con qué?
+(text-colour:navy)[Dr. Hartmann:] —Sam…
+(text-colour:yellow)[Samantha:] —¿Por qué me trata como una paciente? ¿Dónde estoy?
+
+El doctor la observa con paciencia, luego cierra la carpeta y se inclina hacia adelante, entrelazando los dedos.
+
+(text-colour:navy)[Dr. Hartmann:]—Estás en el Hospital Psiquiátrico Blackwood.
+
+Samantha se tensa, un escalofrío recorriéndole la espalda.
+
+(text-colour:yellow)[Samantha:] —¿Y qué hago aquí? ¡No soy ninguna paciente!
+(text-colour:navy)[Dr. Hartmann:]—Sam… fuiste ingresada después de—
+(text-colour:yellow)[Samantha:] —¡No!
+
+El grito la sacude a ella misma. Hartmann calla, dejándole espacio, hasta que retoma con voz más suave.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Qué quieres hacer, Sam?
+(text-colour:yellow)[Samantha:] —Quiero irme de aquí.
+(text-colour:navy)[Dr. Hartmann:] —Yo quiero ayudarte a conseguirlo. Pero necesito que confíes en mí.
+(text-colour:yellow)[Samantha:] —No quiero estar aquí…
+
+Lo repite varias veces, bajando la voz como un mantra. El doctor la observa con un cansancio contenido, finalmente se recuesta en su sillón y asiente.
+
+(text-colour:navy)[Dr. Hartmann:] —Está bien. Dejémoslo por hoy. Puedes irte.
+
+Samantha se levanta, con el ceño fruncido y la respiración aún inestable. Se dirige a la puerta, pero antes de que pueda salir, la voz del doctor la detiene.
+
+(text-colour:navy)[Dr. Hartmann:]—Sam… antes de que te vayas.
+
+Ella se detiene con la mano en el pomo. Hartmann se levanta, se acerca y le tiende la mano abierta, con la palma hacia arriba.
+
+(text-colour:navy)[Dr. Hartmann:] —Dame ese cuchillo, por favor. Te aseguro que no lo vas a necesitar.
+
+Samantha lo observa en silencio, con el corazón latiendo con fuerza, atrapada entre la seguridad que transmite su voz… y la duda punzante de si realmente puede confiar en él.
+
+
+:: Consulta - Intento Huir [Planta-1] {"position":"700,1000","size":"100,100"}
+Samantha entra en la Sala de Consultas siguiendo al doctor Hartmann. La estancia, en contraste con los pasillos grises y desgastados, parece un oasis de orden: un diván de cuero negro, una mesa baja con carpetas apiladas, un sillón de respaldo alto y estanterías que cubren las paredes, repletas de volúmenes médicos y archivadores. La luz fría que entra por el gran ventanal llena la sala de una calma artificial, demasiado perfecta.
+El doctor cruza la estancia sin prisa, toma asiento en el sillón y abre una de las carpetas con gesto metódico. Cruza una pierna sobre la otra y comienza a revisar los papeles.
+Cuando levanta la mirada, nota que Samantha sigue detenida junto a la puerta, los hombros tensos, recorriendo la habitación con los ojos como si buscara una salida oculta. Sonríe suavemente y le hace un gesto hacia el diván.
+
+(text-colour:navy)[Dr. Hartmann:] —Por favor, Sam, toma asiento.
+
+Samantha lo observa con recelo durante unos segundos. Finalmente, avanza despacio, como quien se adentra en terreno desconocido, y se tumba sobre el diván sin dejar de vigilarlo. Su expresión está marcada por la confusión y la desconfianza.
+
+(text-colour:navy)[Dr. Hartmann:] —Dime, ¿cómo te encuentras hoy?
+
+Samantha frunce el ceño. No está segura de entender la pregunta. Tras un silencio incómodo, responde con lo primero que acude a su mente.
+
+(text-colour:yellow)[Samantha:]  —No sabría muy bien qué decir… No recuerdo nada desde que me he despertado. Y cuando intento hacerlo… siento un dolor de cabeza insoportable.
+
+El doctor la escucha en silencio, asintiendo muy levemente, como si ya hubiera oído esas palabras antes. Sin decir nada, toma el bolígrafo de su bolsillo y empieza a escribir en la carpeta.
+El sonido de la tinta deslizándose sobre el papel se vuelve insoportable para Samantha, que se incorpora un poco, nerviosa.
+
+(text-colour:yellow)[Samantha:] —¿Qué está escribiendo?
+
+Hartmann levanta la vista y le dedica una sonrisa tranquila.
+
+(text-colour:navy)[Dr. Hartmann:] —No tienes que preocuparte, Sam. Solo son notas… para entender cómo puedo ayudarte.
+
+El ceño de Samantha se frunce. Su voz tiembla, cargada de una rabia contenida.
+
+(text-colour:yellow)[Samantha:]  —¿Ayudarme? ¿Con qué?
+(text-colour:navy)[Dr. Hartmann:] —Sam…
+(text-colour:yellow)[Samantha:]  —¿Por qué me trata como una paciente? ¿Dónde estoy?
+
+El doctor guarda silencio unos segundos. Finalmente cierra la carpeta, la deja sobre la mesa y se inclina hacia adelante, entrelazando los dedos.
+
+(text-colour:navy)[Dr. Hartmann:] —Estás en el Hospital Psiquiátrico Blackwood.
+
+Un escalofrío recorre el cuerpo de Samantha.
+
+(text-colour:yellow)[Samantha:]  —¿Y qué hago aquí? ¡No soy ninguna paciente!
+(text-colour:navy)[Dr. Hartmann:] —Sam… fuiste ingresada después de—
+(text-colour:yellow)[Samantha:] —¡No!
+
+El grito retumba en la habitación. Hartmann se detiene, la observa en silencio, y al cabo de unos segundos cambia su tono a uno más suave.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Qué quieres hacer, Sam?
+(text-colour:yellow)[Samantha:] —Quiero irme de aquí.
+(text-colour:navy)[Dr. Hartmann:]—Yo quiero ayudarte a conseguirlo. Pero necesito que confíes en mí.
+(text-colour:yellow)[Samantha:] —No quiero estar aquí…
+
+Lo repite varias veces, como un mantra, bajando cada vez más la voz. Hartmann la observa con paciencia y cansancio, hasta que finalmente se recuesta en el sillón y asiente.
+
+(text-colour:navy)[Dr. Hartmann:] —Está bien. Dejémoslo por hoy. Puedes irte.
+
+Samantha se levanta en silencio, el ceño fruncido y la mirada cargada de desconfianza. Camina hasta la puerta y la abre.
+Antes de salir, lanza una última mirada al doctor: él permanece sentado, observándola marchar, con un gesto ambiguo, mezcla de preocupación genuina y agotamiento.
+
+
+:: Consulta - Samantha Herida [Planta-1] {"position":"700,1100","size":"100,100"}
+Samantha se encuentra en la Sala de Consultas, un espacio sobrio y ordenado: un diván tapizado en cuero, una mesa baja de madera clara, y un sillón frente a él, ocupado por papeles y carpetas. El resto de la sala está dominado por estanterías repletas de libros médicos y archivos. Una amplia ventana, que ocupa casi toda una pared, baña la estancia con una luz fría.
+Frente a ella, de pie junto a la ventana, está el doctor Samuel Hartmann. Un hombre de mediana edad, entre los cuarenta y los cuarenta y cinco años, de porte sereno y aspecto cuidado. Su bata blanca resplandece bajo la luz, impecable, y las gafas rectangulares sobre su nariz le otorgan un aire intelectual. Su expresión transmite calma, casi paternal.
+El doctor gira al percibirla reflejada en el cristal y sonríe.
+
+(text-colour:navy)[Dr. Hartmann:]—Sam, me alegro de que hayas venido…
+
+La frase se le corta de inmediato al reparar en el rostro de ella: un arañazo profundo cruza su mejilla. Con gesto alarmado, se acerca rápido y le toma suavemente la cabeza entre las manos, girándola para examinar la herida.
+
+(text-colour:navy)[Dr. Hartmann:]—¿Cómo te has hecho esto? ¿Qué ha pasado?
+
+Samantha retrocede con desconfianza, alejándose de su contacto. No está segura de por qué habla, pero las palabras salen solas, como si necesitara justificarse:
+
+(text-colour:yellow)[Samantha:]  —No… no lo sé exactamente. Esa cosa… me atacó.
+(text-colour:navy)[Dr. Hartmann:]—¿Te han atacado?
+(text-colour:yellow)[Samantha:] —Sí… una mujer. Era muy extraña, no parecía… no sé… humana.
+
+El doctor la mira con atención, como si intentara ver a través de sus palabras. Tras un silencio, asiente.
+
+(text-colour:navy)[Dr. Hartmann:] —Entiendo. Siéntate, por favor.
+
+Se acomoda en el sillón frente a la mesa y señala el diván. Saca una carpeta de la mesa, extrae un bolígrafo de su bata y comienza a escribir con pulcritud. Samantha avanza con cautela, y al pasar junto a él no puede evitar mirar de reojo la hoja:
+
+<div class="pagina-libro normas-juego">Paciente se autolesiona fingiendo ser atacada.</div>
+
+Samantha frunce el ceño y se sienta, rígida, sobre el diván.
+
+(text-colour:navy)[Dr. Hartmann:]—Adelante, ponte cómoda.
+
+Ella no se tumba, manteniendo la espalda recta. El doctor suspira.
+
+(text-colour:navy)[Dr. Hartmann:]—Está bien… comencemos entonces. Háblame sobre ese ataque.
+
+Samantha guarda silencio, observándolo con recelo. Hartmann levanta la vista ante su mutismo, deja escapar otro suspiro.
+
+(text-colour:navy)[Dr. Hartmann:]—Sam… ya hemos pasado por esto muchas veces. Estas sesiones no sirven de nada si no colaboras.
+(text-colour:yellow)[Samantha:]  —¿Colaborar? Ni siquiera sé dónde estoy… ni qué hago aquí.
+
+El doctor apoya el bolígrafo sobre la mesa y murmura en voz baja, sin querer, un suspiro resignado:
+
+(text-colour:navy)[Dr. Hartmann:] —…otra vez igual.
+
+Se inclina hacia adelante, los codos sobre las rodillas, entrelazando los dedos. Sus ojos buscan los de ella.
+
+(text-colour:navy)[Dr. Hartmann:]—Samantha, quiero ayudarte, de verdad. Pero me lo pones muy difícil…
+(text-colour:yellow)[Samantha:] —¿Ayudarme? ¿Con qué?
+
+El silencio pesa. Finalmente, él toma aire.
+
+(text-colour:navy)[Dr. Hartmann:] —Muy bien, Sam. Dime entonces, ¿hay algo que quieras saber?
+
+Ella duda, pero la pregunta brota casi sola:
+
+(text-colour:yellow)[Samantha:] —¿Dónde estoy?
+(text-colour:navy)[Dr. Hartmann:]—Estás en el Hospital Psiquiátrico Blackwood.
+
+Samantha se tensa.
+
+(text-colour:yellow)[Samantha:]  —¿Y qué hago aquí? ¡No soy ninguna paciente!
+
+Interrumpe con vehemencia, los ojos encendidos. Hartmann la mira con gravedad.
+
+(text-colour:navy)[Dr. Hartmann:] —Sam… fuiste ingresada después de…
+(text-colour:yellow)[Samantha:] —¡No!
+
+El grito corta la frase. El doctor calla unos segundos, observándola con paciencia, antes de cambiar el tono.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Qué quieres hacer, Sam?
+(text-colour:yellow)[Samantha:]  —Quiero irme de aquí.
+(text-colour:navy)[Dr. Hartmann:] —Quiero ayudarte con eso. Pero necesito que confíes en mí.
+(text-colour:yellow)[Samantha:]  —No quiero estar aquí…
+
+Comienza a repetirlo, en voz baja, como un mantra, abrazándose a la negación.
+
+El doctor suspira, se recuesta en su sillón y asiente con resignación.
+
+(text-colour:navy)[Dr. Hartmann:] —Está bien… dejémoslo por hoy. Puedes irte.
+
+Samantha se levanta en silencio, con el ceño fruncido, y se dirige a la puerta. Al salir, Hartmann la observa marcharse, su gesto una mezcla de cansancio y preocupación.
+
+
+:: Consulta - Sesión Sin Incidentes [Planta-1] {"position":"700,1300","size":"100,100"}
+Samantha se encuentra en la Sala de Consultas, un espacio sobrio y ordenado: un diván tapizado en cuero, una mesa baja de madera clara, y un sillón frente a él, ocupado por papeles y carpetas. El resto de la sala está dominado por estanterías repletas de libros médicos y archivos. Una amplia ventana, que ocupa casi toda una pared, baña la estancia con una luz fría.
+Frente a ella, de pie junto a la ventana, está el doctor Samuel Hartmann. Un hombre de mediana edad, entre los cuarenta y los cuarenta y cinco años, de porte sereno y aspecto cuidado. Su bata blanca resplandece bajo la luz, impecable, y las gafas rectangulares sobre su nariz le otorgan un aire intelectual. Su expresión transmite calma, casi paternal.
+El doctor gira al percibirla reflejada en el cristal y sonríe.
+
+(text-colour:navy)[Dr. Hartmann:] —Sam, me alegro de que hayas venido
+
+El doctor cruza la estancia sin prisa, toma asiento en el sillón y abre una de las carpetas con gesto metódico. Cruza una pierna sobre la otra y comienza a revisar los papeles.
+Cuando levanta la mirada, nota que Samantha sigue detenida junto a la puerta, los hombros tensos, recorriendo la habitación con los ojos como si buscara una salida oculta. Sonríe suavemente y le hace un gesto hacia el diván.
+
+(text-colour:navy)[Dr. Hartmann:] —Por favor, Sam, toma asiento.
+
+Samantha lo observa con recelo durante unos segundos. Finalmente, avanza despacio, como quien se adentra en terreno desconocido, y se tumba sobre el diván sin dejar de vigilarlo. Su expresión está marcada por la confusión y la desconfianza.
+
+(text-colour:navy)[Dr. Hartmann:] —Dime, ¿cómo te encuentras hoy?
+
+Samantha frunce el ceño. No está segura de entender la pregunta. Tras un silencio incómodo, responde con lo primero que acude a su mente.
+
+(text-colour:yellow)[Samantha:] —No sabría muy bien qué decir… No recuerdo nada desde que me he despertado. Y cuando intento hacerlo… siento un dolor de cabeza insoportable.
+
+El doctor la escucha en silencio, asintiendo muy levemente, como si ya hubiera oído esas palabras antes. Sin decir nada, toma el bolígrafo de su bolsillo y empieza a escribir en la carpeta.
+El sonido de la tinta deslizándose sobre el papel se vuelve insoportable para Samantha, que se incorpora un poco, nerviosa.
+
+(text-colour:yellow)[Samantha:] —¿Qué está escribiendo?
+
+Hartmann levanta la vista y le dedica una sonrisa tranquila.
+
+(text-colour:navy)[Dr. Hartmann:] —No tienes que preocuparte, Sam. Solo son notas… para entender cómo puedo ayudarte.
+
+El ceño de Samantha se frunce. Su voz tiembla, cargada de una rabia contenida.
+
+(text-colour:yellow)[Samantha:] —¿Ayudarme? ¿Con qué?
+(text-colour:navy)[Dr. Hartmann:]—Sam…
+(text-colour:yellow)[Samantha:] —¿Por qué me trata como una paciente? ¿Dónde estoy?
+
+El doctor guarda silencio unos segundos. Finalmente cierra la carpeta, la deja sobre la mesa y se inclina hacia adelante, entrelazando los dedos.
+
+(text-colour:navy)[Dr. Hartmann:] —Estás en el Hospital Psiquiátrico Blackwood.
+
+Un escalofrío recorre el cuerpo de Samantha.
+
+(text-colour:yellow)[Samantha:] —¿Y qué hago aquí? ¡No soy ninguna paciente!
+(text-colour:navy)[Dr. Hartmann:] —Sam… fuiste ingresada después de—
+(text-colour:yellow)[Samantha:] —¡No!
+
+El grito retumba en la habitación. Hartmann se detiene, la observa en silencio, y al cabo de unos segundos cambia su tono a uno más suave.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Qué quieres hacer, Sam?
+(text-colour:yellow)[Samantha:] —Quiero irme de aquí.
+(text-colour:navy)[Dr. Hartmann:] —Yo quiero ayudarte a conseguirlo. Pero necesito que confíes en mí.
+(text-colour:yellow)[Samantha:] —No quiero estar aquí…
+
+Lo repite varias veces, como un mantra, bajando cada vez más la voz. Hartmann la observa con paciencia y cansancio, hasta que finalmente se recuesta en el sillón y asiente.
+
+(text-colour:navy)[Dr. Hartmann:] —Está bien. Dejémoslo por hoy. Puedes irte.
+
+Samantha se levanta en silencio, el ceño fruncido y la mirada cargada de desconfianza. Camina hasta la puerta y la abre.
+Antes de salir, lanza una última mirada al doctor: él permanece sentado, observándola marchar, con un gesto ambiguo, mezcla de preocupación genuina y agotamiento.
+
+
+:: Entregar [escena-sin-titulo] {"position":"2600,100","size":"100,100"}
+{(set:$cuchillo to false)}
+Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
+
+(text-colour:navy)[Dr. Hartmann]  (suavemente): —Gracias, Samantha… es lo mejor.
+
+Él guarda el cuchillo en un cajón de la mesa con un gesto medido, como si quisiera apartar cualquier peligro de la vista. Samantha asiente en silencio, luego agarra el pomo de la puerta y se marcha.
+Detrás de ella, el doctor la observa, sus dedos reposando un instante sobre el cajón cerrado.
+
+[[Fin capítulo 2|Final]]
+
+
+:: Negarse [escena-sin-titulo] {"position":"2800,100","size":"100,100"}
+Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el ataque y la mirada lunática de aquella mujer. Traga saliva, revive el miedo, y entonces lo ve claro: necesita defenderse, tal y como le había dicho Cheshire.
+
+(text-colour:yellow)[Samantha]  (tensa): —No…
+
+El doctor la observa con el ceño fruncido, como si una sombra de decepción le cruzara el rostro. Samantha se guarda el cuchillo de nuevo, agarra el pomo de la puerta y se marcha sin volver a mirarlo.
+
+(text-colour:navy)[Dr. Hartmann]  (alzando la voz): —¡Sam!
+
+Pero ella no se detiene. Su mano aprieta con fuerza el arma escondida, como si fuera lo único real en aquel lugar.
+
+[[Fin capítulo 2|Final]]
