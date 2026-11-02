@@ -22,6 +22,24 @@
     "from": "codigo_final",
     "to": "codigo_capitulo_anterior"
   },
+  "credits": [
+    {
+      "name": "Alberto Mercado",
+      "role": "Guion y diseño narrativo",
+      "links": {
+        "GitHub": "https://github.com/AlbertoMercado",
+        "LinkedIn": "https://www.linkedin.com/in/alberto-mercado-domingo-8a588a99"
+      }
+    },
+    {
+      "name": "Jorge Lillo",
+      "role": "Desarrollo web y diseño interactivo",
+      "links": {
+        "GitHub": "https://github.com/jorgelillo7",
+        "LinkedIn": "https://www.linkedin.com/in/jorgelillo"
+      }
+    }
+  ],
   "about": [
     "Las imágenes de las escenas están generadas con inteligencia artificial (Google Gemini), con el estilo de los fondos prerenderizados de los survival horror de los 90.",
     "La historia está escrita en Twine; esta web la lee tal cual, guarda tu progreso en el navegador y te lleva el código de un capítulo al siguiente."
