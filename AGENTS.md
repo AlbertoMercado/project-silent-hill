@@ -27,7 +27,7 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 
 ## Roles de trabajo
 Contratos completos en `docs/ROLES.md`; plan de implantación en `docs/PLAN-ROLES.md`.
-- Si el primer mensaje de la sesión es `Rol: X. Tarea: Y`, lee `docs/ROLES.md` y `prompts/roles/X.md` y actúa **solo dentro de ese rol** (`arquitectura`, `diseno-narrativo`, `diseno-capitulos`, `preparacion-pasaje`, `generacion-pasaje`, `implementacion`). Si dice `Triaje`, lee `pendientes.md` y recomienda la primera tarea. Si no hay rol, pregunta cuál toca antes de modificar nada.
+- Si el primer mensaje de la sesión es `Rol: X. Tarea: Y`, lee `docs/ROLES.md` y `prompts/roles/X.md` y actúa **solo dentro de ese rol** (`arquitectura`, `diseno-narrativo`, `diseno-capitulos`, `preparacion-pasaje`, `generacion-pasaje`, `implementacion`). Si dice `Triaje`, ejecuta `python3 tools/pendientes.py` y recomienda la primera tarea. Si no hay rol, pregunta cuál toca antes de modificar nada.
 - Solo `diseno-narrativo` escribe en `bible/`. Un rol no toca las carpetas de otro.
 - Lo que detectes fuera de tu rol se añade a `pendientes.md` (qué y qué rol lo hace); no se arregla.
 - **Nada se sube a git sin aprobación explícita del autor.** Los commits locales sí. Sin instrucción del autor, el trabajo es de análisis y propuesta: no se modifica el repo.

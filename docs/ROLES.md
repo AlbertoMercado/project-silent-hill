@@ -58,6 +58,8 @@ Un rol mueve la ficha **un solo paso**. `python3 tools/comprobar_ficha.py <ficha
 2. Tareas que bloquean a otras, por este orden de dependencia: canon → diseño de capítulo → ficha → redacción → implementación.
 3. Entre iguales, la más antigua.
 
+`python3 tools/pendientes.py` aplica estas reglas a `pendientes.md`, imprime la lista priorizada, las bloqueadas y la línea para abrir la sesión (`--comprobar` solo valida el formato; prueba: `python3 tools/test_pendientes.py`). Una tarea urgente lleva «TEST ROTO» o «BUILD ROTO» en su descripción.
+
 ## Protocolo de pendientes
 Formato en `pendientes.md`: `id · rol responsable · qué hay que hacer · bloquea a · estado (abierta / en curso / bloqueada / hecha)`. Quien detecta algo fuera de su rol lo **añade**, no lo arregla. Las dudas de canon (P-xx) siguen en `bible/pendientes.md`, que gestiona diseno-narrativo; un T-xxx puede enlazarlas.
 
