@@ -19,7 +19,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALIAS_VARIABLES = {"rutas_diponiles_": "rutas_disponibles_"}
 MAX_PANTALLAS = 5000
 PASEOS = 40          # paseos aleatorios con semilla (cubren combinaciones de estado)
-MAX_PASOS = 150
+MAX_PASOS = 300
 
 JS_SNAP = """() => {
   const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
@@ -135,11 +135,13 @@ def preparar_html(ruta):
     return f.name
 
 
-def explorar(ruta_html, procesos):
+def explorar(ruta_html, procesos, semillas=None, solo_paseos=False):
     tmp = preparar_html(os.path.abspath(ruta_html))
     pantallas, aristas = {}, {}      # id -> snap ; id -> [id hijo por enlace]
     try:
         with mp.get_context("spawn").Pool(procesos, initializer=_iniciar, initargs=(tmp,)) as pool:
+            if solo_paseos:
+                return pool.map(_pasear, [(sem, MAX_PASOS) for sem in semillas], chunksize=1)
             inicio = normalizar(pool.apply(_jugar, ([],)))
             ini_id = clave_pantalla(inicio)
             pantallas[ini_id] = inicio
@@ -163,7 +165,7 @@ def explorar(ruta_html, procesos):
                 frontera = nueva
                 print(f"  pantallas: {len(pantallas)}", file=sys.stderr)
             paseos, pasos_snap = [], {}
-            for pas in pool.map(_pasear, [(sem, MAX_PASOS) for sem in range(1, PASEOS + 1)], chunksize=1):
+            for pas in pool.map(_pasear, [(sem, MAX_PASOS) for sem in semillas], chunksize=1):
                 ids = []
                 for sn in pas:
                     k = clave(sn)
@@ -175,6 +177,26 @@ def explorar(ruta_html, procesos):
         os.unlink(tmp)
     inicio["camino"] = []
     return {"inicio": ini_id, "pantallas": pantallas, "aristas": aristas, "paseos": paseos, "pasos": pasos_snap}
+
+
+def cobertura_paseo(pasos):
+    c = {clave_pantalla(x) for x in pasos}
+    c |= {"codigo:" + x["vars"].get("codigo_final", "") for x in pasos if x["vars"].get("codigo_final", "") not in ("", "an empty string")}
+    return c
+
+
+def seleccionar_semillas(html, procesos, n, salida):
+    """Prueba las semillas 1..n y se queda con las que aportan cobertura nueva (voraz)."""
+    paseos = explorar(html, procesos, semillas=list(range(1, n + 1)), solo_paseos=True)
+    cubiertas, elegidas = set(), []
+    for sem, pas in zip(range(1, n + 1), paseos):
+        nuevo = cobertura_paseo([normalizar(x) for x in pas]) - cubiertas
+        if nuevo:
+            elegidas.append(sem)
+            cubiertas |= nuevo
+    os.makedirs(os.path.dirname(salida), exist_ok=True)
+    json.dump({"semillas": elegidas, "cubierto": len(cubiertas), "probadas": n}, open(salida, "w"), indent=1)
+    print(f"Semillas elegidas: {elegidas} · pantallas y códigos cubiertos: {len(cubiertas)} (de {n} probadas)")
 
 
 def comprobar_pantallas(grafo):
@@ -264,11 +286,17 @@ def main():
     ap.add_argument("--dorado")
     ap.add_argument("--actualizar", action="store_true", help="grabar el dorado con este HTML")
     ap.add_argument("--procesos", type=int, default=2)
+    ap.add_argument("--seleccionar", type=int, metavar="N", help="probar N semillas y guardar las que aportan cobertura (tests/semillas/capitulo-N.json)")
     a = ap.parse_args()
     html = a.html or os.path.join(RAIZ, f"Capitulo {a.capitulo}", "build", "index.html")
     dorado = a.dorado or os.path.join(RAIZ, "tests", "dorado", f"capitulo-{a.capitulo}.json")
+    fsem = os.path.join(RAIZ, "tests", "semillas", f"capitulo-{a.capitulo}.json")
+    if a.seleccionar:
+        seleccionar_semillas(html, a.procesos, a.seleccionar, fsem)
+        return 0
+    semillas = json.load(open(fsem))["semillas"] if os.path.exists(fsem) else list(range(1, PASEOS + 1))
     print(f"Explorando {os.path.relpath(html, RAIZ) if html.startswith(RAIZ) else html} ...", file=sys.stderr)
-    grafo = explorar(html, a.procesos)
+    grafo = explorar(html, a.procesos, semillas)
     print(f"Pantallas distintas: {len(grafo['pantallas'])} · enlaces recorridos: {sum(len(v) for v in grafo['aristas'].values())}")
     print(f"Paseos aleatorios: {len(grafo['paseos'])} · pasos distintos: {len(grafo['pasos'])}")
     codigos = sorted({s['vars'].get('codigo_final', '') for s in list(grafo['pantallas'].values()) + list(grafo['pasos'].values()) if s['vars'].get('codigo_final', '') not in ('', 'an empty string')})
