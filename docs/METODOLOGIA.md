@@ -6,17 +6,22 @@
 3. **Presentación** (`Capitulo N/fuente`, `shared/`): texto y código Harlowe.
 
 ## Flujo por pasaje
-ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/fuente` → lint + build → commit.
+ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/fuente` → lint + build + test de recorridos → commit.
 
 ## Estado de la migración
 | Fase | Estado |
 |---|---|
-| 0 Estructura Tweego, CSS común, caps 1 y 2 partidos por escena | ✅ hecho y verificado: compilar con Harlowe 3.3.9 reproduce los pasajes publicados (cap 1: 13, cap 2: 63) |
-| 1 Estado agrupado (enums/datamap) en caps 1-2 | pendiente |
+| 0 Estructura Tweego, CSS común, caps 1 y 2 partidos por escena | ✅ hecho y verificado: compilar con Harlowe 3.3.9 reproduce los pasajes publicados (cap 1: 13, cap 2: 63) y el test de recorridos da el mismo juego salvo dos correcciones de texto intencionadas |
+| 0b `src/` generado para el lector `web/` | ✅ `tools/build.sh` lo regenera; la CI comprueba que no esté desfasado |
+| 0c Tests de recorridos (navegador, dorado y semillas) en la CI | ✅ ver `docs/TESTS.md`; solo se prueban los capítulos modificados |
+| 0d Despliegue a Netlify (sitio único, vista previa automática, producción manual) | ✅ ver `docs/DESPLIEGUE.md` |
+| 1 Estado agrupado (enums/datamap) en caps 1-2 | en curso: renombrado `rutas_diponiles_*` → `rutas_disponibles_*`; pendiente el cuchillo como enum y los menús con arrays de enlaces |
 | 2 Códigos entre capítulos por serialización del estado | pendiente |
 | 3 Biblia completa (primera pasada hecha, sin confirmar) | en curso |
-| 4 CI (workflow incluido, formato Harlowe 3.3.9 en el repo) | preparado, sin ejecutar todavía en GitHub |
-| 5 Retomar cap3 sobre la nueva base | pendiente |
+| 4 CI en GitHub | ✅ ejecutada (build, lint, recorridos) |
+| 5 Retomar cap3 sobre la nueva base | pendiente (el cap 3 real no está en el repo) |
+
+Los cambios de la fase 1 se hacen con el test de recorridos como red: si el juego debe quedar igual, el test debe pasar sin tocar el dorado.
 
 ## Convenciones de nombres (a aplicar en la fase 1, sin renombrar antes)
 Pasajes `capN/lugar/evento` · fragmentos con prefijo `_frag/` · variables `snake_case` en español.

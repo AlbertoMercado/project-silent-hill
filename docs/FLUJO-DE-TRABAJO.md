@@ -55,7 +55,7 @@ La ficha es el contrato que impide que la IA invente.
 | Paso | Qué haces | Tarea |
 |---|---|---|
 | 1 | Implementar en Harlowe 3.3.9 con las reglas del proyecto; la IA ejecuta lint y build | **D1** (Claude Code) |
-| **Puerta 4** | Compilas, **juegas el pasaje con los estados que la IA te indica** y apruebas | tú |
+| **Puerta 4** | Compilas, pasa `tools/test_recorridos.py` (si el cambio es intencionado, regrabas el dorado), **juegas el pasaje con los estados que la IA te indica** y apruebas | tú |
 | Si falla | Depurar con el pasaje entero, el error exacto y el estado previo | **D2** |
 
 ## E. Cierre

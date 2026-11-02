@@ -11,7 +11,7 @@ Todo lo que es canon vive aquí, en Markdown, versionado con git. Se edita con *
 | `mundo.md` | Reglas del hospital, qué es real y qué no, qué sabe el lector y cuándo | corto |
 | `cronologia.md` | Eventos en orden | corto |
 | `personajes/*.md`, `lugares/*.md` | Una ficha por entidad, con **canon verificable numerado** | 150-300 palabras cada una |
-| `decisiones.md` | Variables de estado y su significado (espejo de `shared/state`) | tabla |
+| `decisiones.md` | Variables de estado y su significado (espejo de `shared/logic`) | tabla |
 | `capitulos/capN-resumen.md` | Resumen de cada capítulo (la IA lee esto, no el capítulo entero) | < 300 palabras |
 | `pasajes/` | Una ficha por pasaje (ver `_plantilla.md`) | 1 pantalla |
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Linter minimo para proyectos Twee3 + Harlowe.
-Uso: python lint_twee.py Capitulo N/src shared/logic   (carpetas o ficheros .twee; se tratan como UN proyecto)
+Uso: python lint_twee.py "Capitulo N/fuente" shared/logic   (carpetas o ficheros .twee; se tratan como UN proyecto)
 Comprueba: enlaces rotos, pasajes vacios, pasajes inalcanzables,
 variables leidas y nunca escritas / escritas y nunca leidas, nombres duplicados.
 """

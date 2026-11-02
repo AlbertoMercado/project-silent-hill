@@ -35,7 +35,7 @@ Imprime el paquete (contexto mínimo + estilo + canon de los personajes y lugare
 3. Genera el paquete y lanza la tarea **T1** (abajo).
 4. Revisa con la **checklist** (sección 5), pasa el texto a `Capitulo N/fuente/...twee`.
 5. Si la IA ha propuesto canon nuevo (DUDAS/AÑADIDOS que quieres conservar), lo mueves a la Biblia con un commit `canon: ...`.
-6. `tools/build.sh N`, juega el pasaje, commit.
+6. `tools/build.sh N`, `python3 tools/test_recorridos.py N` (ver `docs/TESTS.md`), juega el pasaje, commit.
 
 ## 4. Plantillas de petición (copia, pega y rellena)
 
