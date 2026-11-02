@@ -8,14 +8,14 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | Estático | Enlaces rotos, variables sin asignar, pasajes vacíos | `tools/lint_twee.py` |
 | Compilación | Tweego compila con Harlowe 3.3.9 | `tools/build.sh N` |
 | Copia web | `Capitulo N/src/` coincide con `fuente/` | CI (`build.yml`) |
-| **Recorridos** | Se juegan **todas** las pantallas alcanzables y se comparan con un dorado | `tools/test_recorridos.py` |
+| **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
 
 ## Cómo funcionan los recorridos
 1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).
 2. Una **pantalla** = texto visible (con sus saltos de línea) + opciones + valor de todas las variables de Harlowe (se leen con el modo debug de Harlowe, en una copia temporal).
 3. Como el estado oculto (cuchillo, enfermera, etc.) multiplica las combinaciones, además se hacen **paseos aleatorios con semilla** completos. Las semillas no son al azar: `--seleccionar N` prueba N y guarda en `tests/semillas/` las que cubren más pantallas y más códigos finales.
 4. El resultado se compara, enlace a enlace y paso a paso, con el **dorado**: el último HTML aprobado, guardado en `tests/dorado/capitulo-N.json`.
-4. En cada pantalla también se busca: errores de Harlowe, `undefined`/`NaN`, macros sin interpretar y pantallas sin salida.
+5. En cada pantalla también se busca: errores de Harlowe, `undefined`/`NaN`, macros sin interpretar y pantallas sin salida.
 
 Un párrafo pegado, una variable que cambia, una opción que desaparece o un código final distinto hacen fallar el test y muestran exactamente dónde.
 
