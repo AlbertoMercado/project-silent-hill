@@ -6,6 +6,7 @@
       "id": "01",
       "source": [
         "shared/style",
+        "shared/logic",
         "Capitulo 1/fuente"
       ],
       "scenes": "01-scenes.json"
@@ -14,6 +15,7 @@
       "id": "02",
       "source": [
         "shared/style",
+        "shared/logic",
         "Capitulo 2/fuente"
       ],
       "resources": "Capitulo 2/build/resources"

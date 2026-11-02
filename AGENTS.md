@@ -4,7 +4,7 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 
 ## Estructura
 - `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`)
-- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo N/src/` copia generada de un solo .twee para el lector `web/` (no editar a mano) · `Capitulo N/build/` HTML publicados
+- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo 3/src/` el capítulo 3, aún sin migrar (un único .twee) · `Capitulo N/build/` HTML publicados
 - `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo, fichas de pasaje)
 - `tools/` build, lint, generador de contexto · `web/` y `Concept Art/` no se tocan
 
