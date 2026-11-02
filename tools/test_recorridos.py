@@ -23,13 +23,17 @@ MAX_PASOS = 300
 
 JS_SNAP = """() => {
   const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
-  const copia = p.cloneNode(true); copia.querySelectorAll('tw-sidebar').forEach(e => e.remove());
+  // innerText solo respeta los saltos de línea (<br>) en elementos visibles: se oculta el icono de deshacer, no se clona
+  const sb = p.querySelector('tw-sidebar'); const sbAntes = sb ? sb.style.display : '';
+  if (sb) sb.style.display = 'none';
+  const texto = p.innerText.trim();
+  if (sb) sb.style.display = sbAntes;
   const vars = {};
   document.querySelectorAll('tw-debugger div.variable-row[data-name]').forEach(r => {
     if (r.dataset.path || r.dataset.scope) return;
     const v = r.querySelector('.variable-value'); vars[r.dataset.name] = v ? v.innerText : '';
   });
-  return { texto: copia.innerText.trim(), enlaces: [...p.querySelectorAll('tw-link')].map(x => x.innerText),
+  return { texto: texto, enlaces: [...p.querySelectorAll('tw-link')].map(x => x.innerText),
            vars: vars, errores: [...document.querySelectorAll('tw-error')].map(e => e.innerText) };
 }"""
 JS_CAMINO = """async ({camino, final}) => {
