@@ -26,8 +26,28 @@ jobs:
         with:
           name: builds
           path: "Capitulo */build/index.html"
+  detectar:
+    # Decide qué capítulos hay que probar (solo los modificados, o todos si cambia algo compartido)
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.calcular.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: calcular
+        run: |
+          base="${{ github.event.pull_request.base.sha || github.event.before }}"
+          lista=$(tools/capitulos_afectados.sh "$base" | paste -sd, -)
+          echo "Capítulos a probar: ${lista:-ninguno}"
+          echo "matriz=$(python3 -c "import json,sys;print(json.dumps({'cap':[c for c in sys.argv[1].split(',') if c]}))" "$lista")" >> "$GITHUB_OUTPUT"
   recorridos:
-    # Juega todas las pantallas alcanzables con un navegador y compara con tests/dorado/ (ver docs/TESTS.md)
+    # Juega el capítulo con un navegador y compara con tests/dorado/ (ver docs/TESTS.md)
+    needs: detectar
+    if: ${{ fromJSON(needs.detectar.outputs.matriz).cap[0] != null }}
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.detectar.outputs.matriz) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,9 +60,7 @@ jobs:
         run: |
           pip install playwright
           playwright install --with-deps chromium
-      - name: Compilar y probar cada capítulo
+      - name: Compilar y probar el capítulo ${{ matrix.cap }}
         run: |
-          for n in 1 2; do
-            tools/build.sh $n
-            python3 tools/test_recorridos.py $n
-          done
+          tools/build.sh ${{ matrix.cap }}
+          python3 tools/test_recorridos.py ${{ matrix.cap }}

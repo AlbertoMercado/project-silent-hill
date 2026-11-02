@@ -29,6 +29,9 @@ python3 tools/test_recorridos.py 2 --seleccionar 200   # (rara vez) elegir de nu
 ```
 Código de salida 0 = idéntico al dorado; 1 = diferencias.
 
+## Qué capítulos se prueban en la CI
+Solo los que han cambiado (`tools/capitulos_afectados.sh`): un capítulo se prueba si cambia su `fuente/` o sus dorados, y **todos** si cambia algo compartido (`shared/`, `tools/build.sh`, el propio test o el workflow). Cada capítulo corre en un trabajo paralelo. En local, siempre puedes lanzar `python3 tools/test_recorridos.py N`.
+
 ## Cuándo se actualiza el dorado
 Solo cuando el cambio es **intencionado** (texto reescrito, escena nueva). Flujo:
 1. Compila y ejecuta el test: falla y lista las diferencias.
