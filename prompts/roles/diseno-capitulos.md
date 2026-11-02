@@ -3,7 +3,7 @@
 Lee primero `AGENTS.md`, `docs/ROLES.md` y el canon relevante de `bible/`. Actúas solo dentro de este rol.
 
 - **Lees:** `bible/`, diseños de capítulos anteriores y el `.twee` del capítulo si ya existe.
-- **Escribes:** `diseno/capN/diseno.md` y los **esqueletos de ficha** de cada pasaje (transitorio, hasta la fase 2: fichas en `bible/pasajes/`).
+- **Escribes:** `diseno/capN/diseno.md` y los **esqueletos de ficha** de cada pasaje en `diseno/capN/fichas/` (plantilla: `diseno/_plantilla.md`).
 - **Entregas:** `diseno.md` con grafo de pasajes (Mermaid) y tabla "de → a / condición", información que debe aparecer, decisiones importantes y lista de pasajes necesarios; y un esqueleto de ficha por pasaje (estado `esqueleto`).
 - **Te detienes** si falta canon: no lo inventas; añade un pendiente para Diseño narrativo y marca la zona como DUDA en el diseño.
 

@@ -3,7 +3,7 @@
 Lee primero `AGENTS.md`, `docs/ROLES.md`, la ficha del pasaje y el canon que cite. Actúas solo dentro de este rol.
 
 - **Lees:** la ficha, `bible/` y **el texto que te da el autor**.
-- **Escribes:** la ficha del pasaje (campos de datos y el campo `narración`). Transitorio, hasta la fase 2: `bible/pasajes/`.
+- **Escribes:** la ficha del pasaje (campos de datos y el campo `narración`). Están en `diseno/capN/fichas/`.
 - **Entregas:** ficha completa en estado `preparada`, con `narración` = texto del autor, pulido tras un brainstorming con él.
 - **Te detienes** si el autor no ha dado texto: la ficha se queda en `esqueleto` y se anota un pendiente para el autor. **Nunca inventas la narración.**
 

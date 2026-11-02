@@ -2,7 +2,7 @@
 tarea: B2
 nombre: Validar una ficha antes de redactar
 contexto: ficha
-entrada: ficha del pasaje (bible/pasajes/*.md); opcional --texto con las notas originales
+entrada: ficha del pasaje (diseno/capN/fichas/*.md); opcional --texto con las notas originales
 sesion: DISTINTA de la que creó la ficha
 ---
 {{CONTEXTO}}

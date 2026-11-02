@@ -7,9 +7,9 @@ Uso:
 Ejemplos:
   python3 tools/prompt.py A2 bible/propuestas/P-001.md
   python3 tools/prompt.py A4 --texto "P-01, P-03"
-  python3 tools/prompt.py B1 bible/pasajes/cap3-hall.md --texto notas-hall.txt
-  python3 tools/prompt.py C1 bible/pasajes/cap3-hall.md --texto notas-hall.txt
-  python3 tools/prompt.py C2 bible/pasajes/cap3-hall.md --texto texto-redactado.txt
+  python3 tools/prompt.py B1 diseno/cap3/fichas/hall.md --texto notas-hall.txt
+  python3 tools/prompt.py C1 diseno/cap3/fichas/hall.md --texto notas-hall.txt
+  python3 tools/prompt.py C2 diseno/cap3/fichas/hall.md --texto texto-redactado.txt
   python3 tools/prompt.py --lista                (muestra todas las tareas)
 
 El prompt sale por la salida estándar; el resumen (palabras, tarea, sesión recomendada) por la de errores.
