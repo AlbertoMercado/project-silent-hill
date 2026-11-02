@@ -29,5 +29,5 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 
 ## Antes de dar nada por terminado
 - `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
-- `tools/build.sh N` compila.
+- `tools/build.sh N` compila y `python3 tools/test_recorridos.py N` pasa (ver `docs/TESTS.md`; si el cambio de texto es intencionado, regrabar con `--actualizar` en el mismo commit).
 - Cambios de canon → actualizar `bible/` en el mismo commit.

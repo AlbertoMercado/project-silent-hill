@@ -11,9 +11,10 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | **Recorridos** | Se juegan **todas** las pantallas alcanzables y se comparan con un dorado | `tools/test_recorridos.py` |
 
 ## Cómo funcionan los recorridos
-1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción, en todas las combinaciones, hasta no encontrar pantallas nuevas.
-2. Una **pantalla** = texto visible (con sus saltos de línea) + opciones + valor de todas las variables de Harlowe.
-3. El resultado es un grafo. Se compara, enlace a enlace, con el **dorado**: el grafo del último HTML aprobado, guardado en `tests/dorado/capitulo-N.json`.
+1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).
+2. Una **pantalla** = texto visible (con sus saltos de línea) + opciones + valor de todas las variables de Harlowe (se leen con el modo debug de Harlowe, en una copia temporal).
+3. Como el estado oculto (cuchillo, enfermera, etc.) multiplica las combinaciones, además se hacen **paseos aleatorios con semilla** completos. Las semillas no son al azar: `--seleccionar N` prueba N y guarda en `tests/semillas/` las que cubren más pantallas y más códigos finales.
+4. El resultado se compara, enlace a enlace y paso a paso, con el **dorado**: el último HTML aprobado, guardado en `tests/dorado/capitulo-N.json`.
 4. En cada pantalla también se busca: errores de Harlowe, `undefined`/`NaN`, macros sin interpretar y pantallas sin salida.
 
 Un párrafo pegado, una variable que cambia, una opción que desaparece o un código final distinto hacen fallar el test y muestran exactamente dónde.
@@ -24,6 +25,7 @@ pip install playwright --break-system-packages && playwright install chromium   
 python3 tools/test_recorridos.py 2                 # compara Capitulo 2/build/index.html con el dorado
 python3 tools/test_recorridos.py 2 --html /ruta/otro.html
 python3 tools/test_recorridos.py 2 --actualizar    # graba el dorado nuevo
+python3 tools/test_recorridos.py 2 --seleccionar 200   # (rara vez) elegir de nuevo las semillas si cambia mucho el juego
 ```
 Código de salida 0 = idéntico al dorado; 1 = diferencias.
 
@@ -34,7 +36,7 @@ Solo cuando el cambio es **intencionado** (texto reescrito, escena nueva). Flujo
 3. `--actualizar`, y el cambio del dorado va **en el mismo commit** que el cambio de texto. Así el diff de `tests/dorado/` es el registro de qué ha cambiado en el juego.
 
 ## Qué no cubre
-- Caminos que no existan como enlaces (no hay otros).
+- Combinaciones de estado oculto que ni el grafo ni las semillas elegidas lleguen a recorrer (se cubre mucho, no todo: es muestreo). Si añades una rama nueva, vuelve a ejecutar `--seleccionar`.
 - Audio e imágenes: solo se comprueba que el texto no se rompe.
 - Calidad o coherencia del texto con el canon: eso es el control de calidad de la Biblia.
 - Maquetación visual (colores, tipografía): se compara el texto, no capturas.
