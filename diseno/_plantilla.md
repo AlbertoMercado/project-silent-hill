@@ -2,6 +2,7 @@
 id: capN/lugar/evento          # mismo nombre que el pasaje en Twee
 capitulo: N
 estado: esqueleto              # esqueleto | preparada | enriquecida | aprobada | implementada | verificada
+pasaje:                        # nombre exacto del pasaje en Capitulo N/fuente/ (obligatorio desde «implementada»)
 aprobacion:                    # fecha AAAA-MM-DD en que el AUTOR aprobó la narración enriquecida (lo rellena el autor)
 tipo: escena | fragmento | hub | datos
 personajes: [samantha, cheshire]   # ids de bible/personajes/*.md
@@ -17,7 +18,7 @@ Estados (ver docs/ROLES.md). Cada rol mueve la ficha UN paso y solo toca su camp
   preparada     preparacion-pasaje    + "Narración" (texto del autor)
   enriquecida   generacion-pasaje     + "Narración enriquecida", "AÑADIDOS" y "DUDAS"
   aprobada      el AUTOR              + campo "aprobacion" (fecha)
-  implementada  implementacion        pasaje en Capitulo N/fuente/ con lint y build correctos
+  implementada  implementacion        + campo "pasaje"; el texto del pasaje coincide con "Narración enriquecida" (tools/comprobar_pasaje.py)
   verificada    implementacion        test de recorridos pasado y pasaje jugado por el autor
 Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->

@@ -11,7 +11,7 @@ Puertas (una ficha no puede declarar un estado si no cumple lo anterior):
   preparada     + sección "Narración" con texto
   enriquecida   + "Narración enriquecida" con texto, y secciones AÑADIDOS y DUDAS
   aprobada      + campo `aprobacion: AAAA-MM-DD` (lo rellena el autor)
-  implementada  igual que aprobada (nunca sin narración enriquecida aprobada)
+  implementada  igual que aprobada, más `pasaje: <nombre en fuente/>` (nunca sin narración enriquecida aprobada)
   verificada    igual que aprobada
 Además, los ids de personajes/lugares deben existir en bible/.
 Con --contra-git REF: una ficha solo puede avanzar un paso respecto a REF.
@@ -118,6 +118,8 @@ def comprobar(texto, personajes_ok=None, lugares_ok=None):
     if n >= ESTADOS.index('aprobada'):
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', meta.get('aprobacion', '')):
             errores.append(f'estado `{estado}` exige `aprobacion: AAAA-MM-DD` (la rellena el autor)')
+    if n >= ESTADOS.index('implementada') and not meta.get('pasaje'):
+        errores.append(f'estado `{estado}` exige `pasaje: <nombre del pasaje en fuente/>`')
     if personajes_ok is not None:
         for p in lista(meta.get('personajes', '')):
             if p not in personajes_ok:

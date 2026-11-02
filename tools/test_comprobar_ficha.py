@@ -12,12 +12,13 @@ import comprobar_ficha as cf  # noqa: E402
 PJ, LG = {'samantha', 'marta'}, {'hab207'}
 
 
-def ficha(estado='esqueleto', aprobacion='', objetivo='Sam entra.', hechos='- Abre la puerta.',
+def ficha(estado='esqueleto', aprobacion='', pasaje='Prueba', objetivo='Sam entra.', hechos='- Abre la puerta.',
           narracion='', enriquecida='', anadidos=None, dudas=None, personajes='[samantha]'):
     s = f"""---
 id: cap9/prueba
 capitulo: 9
 estado: {estado}
+pasaje: {pasaje}
 aprobacion: {aprobacion}
 tipo: escena
 personajes: {personajes}
@@ -65,6 +66,7 @@ CASOS = [
     ('implementada sin aprobación', ficha('implementada', **COMPLETA), False, 'aprobacion'),
     ('implementada sin narración enriquecida',
      ficha('implementada', aprobacion='2026-11-02', narracion='x', anadidos='Ninguno', dudas='Ninguna'), False, 'enriquecida'),
+    ('implementada sin nombre de pasaje', ficha('implementada', aprobacion='2026-11-02', pasaje='', **COMPLETA), False, 'pasaje'),
     ('verificada completa', ficha('verificada', aprobacion='2026-11-02', **COMPLETA), True, ''),
     ('estado inventado', ficha('hecha'), False, 'no válido'),
     ('personaje inexistente', ficha(personajes='[samantha, fantasma]'), False, 'fantasma'),

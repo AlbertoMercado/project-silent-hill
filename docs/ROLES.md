@@ -43,6 +43,8 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 
 `python3 tools/revisar_texto.py <ficha.md | carpeta fuente | texto>` es la revisión mecánica previa a la aprobación del autor: semáforo OK / AVISO / BLOQUEA por pasaje (markup roto, puntuación, diálogo, nombres de canon, palabras comodín, longitud ±20 % y enlaces/macros frente a «Narración»). Solo BLOQUEA (markup roto o enlaces/macros distintos de la base) devuelve error; los avisos los decide el autor. **Aún no comprueba** ortografía (opcional, necesita `pyspellchecker`) ni tiempo verbal (depende de P-03). Prueba: `python3 tools/test_revisar_texto.py`.
 
+`python3 tools/comprobar_pasaje.py <ficha|diseno>` comprueba que el pasaje de `fuente/` (campo `pasaje:` de la ficha, obligatorio desde «implementada») tiene exactamente el texto y el markup de «Narración enriquecida» (se ignoran los comentarios `<!-- -->` y los espacios finales). **`tools/comprobar_flujo.sh` ejecuta todas las comprobaciones de este documento** y es lo que corre el trabajo `flujo` de la CI (con `BASE=<rama base>` comprueba además que ninguna ficha salte de estado).
+
 ## Estados de ficha
 `esqueleto → preparada → enriquecida → aprobada → implementada → verificada`
 
