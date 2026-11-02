@@ -1,0 +1,66 @@
+name: build
+on:
+  push:
+    branches: ['**']
+  pull_request:
+jobs:
+  lint-y-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Tweego
+        run: |
+          curl -sSL -o tweego.zip https://github.com/tmedwards/tweego/releases/download/v2.1.1/tweego-2.1.1-linux-x64.zip
+          unzip -q tweego.zip tweego -d tools && chmod +x tools/tweego
+          echo "$PWD/tools" >> "$GITHUB_PATH"
+      - name: Lint y build de cada capítulo
+        run: |
+          for n in 1 2; do
+            python3 tools/lint_twee.py "Capitulo $n/fuente" shared/logic
+            tools/build.sh $n
+          done
+      - name: Comprobar que src/ (copia para la web) está al día
+        run: |
+          git diff --exit-code -- "Capitulo 1/src" "Capitulo 2/src" || { echo "::error::src/ está desfasado: ejecuta tools/build.sh y haz commit"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: builds
+          path: "Capitulo */build/index.html"
+  detectar:
+    # Decide qué capítulos hay que probar (solo los modificados, o todos si cambia algo compartido)
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.calcular.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: calcular
+        run: |
+          base="${{ github.event.pull_request.base.sha || github.event.before }}"
+          lista=$(tools/capitulos_afectados.sh "$base" | paste -sd, -)
+          echo "Capítulos a probar: ${lista:-ninguno}"
+          echo "matriz=$(python3 -c "import json,sys;print(json.dumps({'cap':[c for c in sys.argv[1].split(',') if c]}))" "$lista")" >> "$GITHUB_OUTPUT"
+  recorridos:
+    # Juega el capítulo con un navegador y compara con tests/dorado/ (ver docs/TESTS.md)
+    needs: detectar
+    if: ${{ fromJSON(needs.detectar.outputs.matriz).cap[0] != null }}
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.detectar.outputs.matriz) }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Tweego
+        run: |
+          curl -sSL -o tweego.zip https://github.com/tmedwards/tweego/releases/download/v2.1.1/tweego-2.1.1-linux-x64.zip
+          unzip -q tweego.zip tweego -d tools && chmod +x tools/tweego
+          echo "$PWD/tools" >> "$GITHUB_PATH"
+      - name: Instalar Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Compilar y probar el capítulo ${{ matrix.cap }}
+        run: |
+          tools/build.sh ${{ matrix.cap }}
+          python3 tools/test_recorridos.py ${{ matrix.cap }}

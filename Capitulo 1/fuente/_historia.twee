@@ -1,0 +1,18 @@
+:: StoryTitle
+Capitulo 1 - El Despertar
+
+
+:: StoryData
+{
+  "ifid": "A43EDFA5-DA23-4FBA-9749-050F9A5E426F",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Inicio",
+  "tag-colors": {
+    "Cheshire_Primera_Aparicion": "purple",
+    "startup": "red",
+    "escena-sin-titulo": "orange",
+    "escena-principal": "orange"
+  },
+  "zoom": 0.6
+}

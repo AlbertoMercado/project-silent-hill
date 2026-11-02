@@ -12,3 +12,14 @@ Thumbs.db
 *.log
 *.tmp
 .cache/
+# Tweego / builds de trabajo
+*/build/lint.txt
+tools/tweego
+tools/tweego.exe
+
+# Configuración personal de Obsidian
+bible/.obsidian/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,8 @@
+# Decisiones que viajan entre capítulos (borrador del contrato de estado)
+| Dimensión | Valores | Dónde nace | Dónde se usa |
+|---|---|---|---|
+| cuchillo | ninguno, aceptado, rechazado, usado, entregado | cap2 planta 3 / consulta | cap3 aseos, Marta |
+| cheshire | neutra, ignorada, enfadada, aliada | cap2 planta 1 | cap3 hall, escaleras |
+| encuentro | no, sí (ha visto a la mujer) | cap2 planta 3 | cap3 escaleras |
+| herida | no, sí (arañazo en la cara) | cap2 | cap3 aseos, cordura inicial |
+| cordura | 0-4 | cap3 | HUD |

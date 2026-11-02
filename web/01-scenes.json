@@ -1,0 +1,177 @@
+{
+  "scenes": {
+    "habitacion": {
+      "image": "scenes/habitacion.jpg",
+      "room": "207",
+      "aspect": [
+        2576,
+        1438
+      ],
+      "hotspots": [
+        {
+          "label": "Puerta del baño",
+          "targets": [
+            "Baño"
+          ],
+          "rect": [
+            7.3,
+            19.5,
+            9.8,
+            69
+          ]
+        },
+        {
+          "label": "Cama",
+          "targets": [
+            "Cama"
+          ],
+          "rect": [
+            23.5,
+            52,
+            33,
+            43
+          ]
+        },
+        {
+          "label": "Puerta",
+          "targets": [
+            "Puerta",
+            "Salir"
+          ],
+          "rect": [
+            48.3,
+            19.3,
+            14.3,
+            47.7
+          ]
+        },
+        {
+          "label": "Ventana",
+          "targets": [
+            "Ventana"
+          ],
+          "rect": [
+            77.1,
+            5.4,
+            12.8,
+            24.3
+          ]
+        },
+        {
+          "label": "Escritorio",
+          "targets": [
+            "Escritorio"
+          ],
+          "rect": [
+            67.6,
+            57.6,
+            27.5,
+            36
+          ]
+        },
+        {
+          "label": "Cuaderno",
+          "targets": [
+            "Libro"
+          ],
+          "rect": [
+            78.5,
+            62,
+            9.5,
+            8.5
+          ]
+        }
+      ]
+    },
+    "habitacion-cheshire": {
+      "image": "scenes/habitacion-cheshire.jpg",
+      "room": "207",
+      "aspect": [
+        2576,
+        1438
+      ],
+      "hotspots": [
+        {
+          "label": "La chica",
+          "targets": [
+            "Cheshire"
+          ],
+          "rect": [
+            27,
+            40,
+            33,
+            55
+          ]
+        },
+        {
+          "label": "Puerta entreabierta",
+          "targets": [
+            "Salir"
+          ],
+          "rect": [
+            48.3,
+            19.3,
+            14.3,
+            47.7
+          ]
+        }
+      ]
+    },
+    "bano": {
+      "image": "scenes/bano.jpg",
+      "room": "bano",
+      "aspect": [
+        2576,
+        1438
+      ],
+      "hotspots": [
+        {
+          "label": "Espejo",
+          "targets": [
+            "Espejo"
+          ],
+          "rect": [
+            44.5,
+            15.7,
+            14.8,
+            33.3
+          ]
+        },
+        {
+          "label": "Volver a la habitación",
+          "targets": [
+            "Habitacion"
+          ],
+          "rect": [
+            0,
+            5,
+            9,
+            90
+          ]
+        }
+      ]
+    },
+    "fin": {
+      "image": "scenes/fin.jpg",
+      "aspect": [
+        2576,
+        1438
+      ],
+      "hotspots": []
+    }
+  },
+  "passages": {
+    "Inicio": "habitacion",
+    "Cama": "habitacion",
+    "Ventana": "habitacion",
+    "Escritorio": "habitacion",
+    "Puerta": "habitacion",
+    "Libro": "habitacion",
+    "Baño": "bano",
+    "Espejo": "bano",
+    "Habitacion": "habitacion-cheshire",
+    "Cheshire": "habitacion-cheshire",
+    "Salir": "habitacion-cheshire",
+    "Fin": "fin"
+  }
+}

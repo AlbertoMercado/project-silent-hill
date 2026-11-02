@@ -1,0 +1,22 @@
+# Guía de estilo (extraída del texto publicado — [PROPUESTO])
+
+## Voz
+- Tercera persona, **presente** en las escenas. (El capítulo 3 mezcla pretérito en algunos pasajes: ver `pendientes.md`.)
+- Párrafos de 3-6 líneas. Frases medias, algún corte seco ("Nada.", "Clac.") para tensión.
+- Sensorial en este orden de prioridad: **tacto/temperatura, olor, sonido**, luego vista. Olores recurrentes: desinfectante, metal, humedad, polvo.
+- Comparaciones sobrias y siniestras ("como cicatrices antiguas en la piel de un edificio"); una por párrafo como máximo.
+
+## Diálogo
+- Formato: `(text-colour:yellow)[Samantha:] —...` · `(text-colour:purple)[Cheshire: ] —...` · `(text-colour:navy)[Dr. Hartmann:]` · `(text-colour:red)[Enfermera Marta:]`.
+- Raya larga `—`; acotaciones entre rayas. Samantha: dudas, preguntas cortas. Cheshire: ironía y frases abiertas. Hartmann: calma clínica. Marta: órdenes secas.
+
+## Reglas para la IA que enriquece texto
+1. No cambiar hechos, orden de eventos ni diálogos (salvo ortografía) sin pedirlo.
+2. Detalles sensoriales nuevos: solo si son **neutros** (textura, luz, sonido ambiente) y **coherentes con el canon**; se listan en AÑADIDOS.
+3. No introducir objetos, personas ni información sobre el pasado de Samantha que no estén en la ficha.
+4. Mantener ambigüedad: nunca confirmar si algo es real o alucinación.
+5. Respetar markup Twee/Harlowe tal cual (macros, enlaces, `//cursiva//`).
+6. Longitud: ±20% del original, salvo que la ficha diga otra cosa.
+
+## Evitar
+Palabras comodín ("extraño" cada párrafo), explicar emociones en lugar de mostrarlas, anglicismos, adverbios en -mente encadenados, finales de párrafo con moraleja.
