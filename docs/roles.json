@@ -1,0 +1,29 @@
+{
+  "_comentario": "Rol -> rutas que puede modificar (globs; ** cruza carpetas). Espejo de docs/ROLES.md: si cambia uno, cambia el otro. Lo comprueba tools/comprobar_rol.py.",
+  "comunes": ["pendientes.md"],
+  "roles": {
+    "arquitectura": [
+      "tools/**", "docs/**", "shared/**", "tests/**", "prompts/**", ".github/**",
+      "AGENTS.md", "CLAUDE.md", "README.md", ".gitignore",
+      "diseno/_plantilla.md", "diseno/_ejemplo-notas.txt", "diseno/ejemplo-*.md",
+      "Capitulo */fuente/**", "Capitulo */src/**"
+    ],
+    "diseno-narrativo": [
+      "bible/**"
+    ],
+    "diseno-capitulos": [
+      "diseno/cap*/diseno.md", "diseno/cap*/fichas/**"
+    ],
+    "preparacion-pasaje": [
+      "diseno/cap*/fichas/**"
+    ],
+    "generacion-pasaje": [
+      "diseno/cap*/fichas/**"
+    ],
+    "implementacion": [
+      "Capitulo */fuente/**", "Capitulo */src/**", "Capitulo */build/**",
+      "tests/dorado/**", "tests/semillas/**",
+      "diseno/cap*/fichas/**"
+    ]
+  }
+}

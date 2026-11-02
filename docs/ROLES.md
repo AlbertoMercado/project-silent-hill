@@ -37,6 +37,8 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | **generacion-pasaje** | ficha preparada, `bible/estilo.md` | `narración enriquecida`, más listas **AÑADIDOS** y **DUDAS** | la ficha no está preparada, o hace falta inventar algo |
 | **implementacion** | ficha aprobada | pasaje en Harlowe 3.3.9 en `fuente/`; lint, build y test; corrección de pasajes ya publicados (siempre vía pendiente) | la ficha no tiene `narración enriquecida` **aprobada por el autor** |
 
+`docs/roles.json` es la versión legible por máquina de esta tabla. Al terminar una sesión: `python3 tools/comprobar_rol.py <rol>` (cambios sin commitear) o `--contra <rama base>` (incluye los commits). Falla si se tocó una ruta de otro rol. Prueba del propio comprobador: `python3 tools/test_comprobar_rol.py`.
+
 ## Estados de ficha
 `esqueleto → preparada → enriquecida → aprobada → implementada → verificada`
 
