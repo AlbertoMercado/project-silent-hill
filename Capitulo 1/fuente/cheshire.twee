@@ -70,7 +70,8 @@ La oscuridad la va envolviendo hasta que solo queda su voz, un último susurro c
 
 (text-colour:purple)[Cheshire: ] —Ya nos veremos...
 
-<span class="titulo">FIN CAPÍTULO 1</span><br>
+<span class="titulo">FIN CAPÍTULO 1</span>
+<!-- -->
 
 :: Salir [escena-sin-titulo] {"position":"300,800","size":"100,100"}
 (unless:$cheshire)[Samantha se dirige con paso firme hacia la puerta. Alarga la mano, sus dedos rozando el frío metal del pomo, cuando una voz cortante rompe el silencio:

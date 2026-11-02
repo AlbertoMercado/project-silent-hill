@@ -741,7 +741,8 @@ Samantha parpadea, desconcertada, intentando responder, pero antes de que pueda 
 La arrastra por el pasillo sin darle oportunidad de replicar. El olor a desinfectante y medicamentos se intensifica con cada paso. Tras girar una esquina, la enfermera se detiene ante una puerta con un cartel metálico: //“Sala de consulta”//.
 La enfermera la suelta bruscamente y, antes de marcharse, le espeta con frialdad:
 
-(text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!<br>
+(text-colour:red)[Enfermera Marta:] —¡No hagas esperar al doctor!
+<!-- -->
 
 
 :: Cheshire Charla Previa [Planta-1] {"position":"700,400","size":"100,100"}
@@ -766,7 +767,8 @@ Samantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella 
 Antes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.
 Apenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía //“Sala de Consulta”//. Marta la abre de un tirón, y con un empujón seco la hice entrar.
 
-(text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.<br>
+(text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
+<!-- -->
 
 
 :: Correr Puerta Principal [Planta-1] {"position":"700,800","size":"100,100"}
@@ -1307,15 +1309,21 @@ Samantha, con la respiración agitada y un leve pinchazo en su propio brazo que 
 
 Su mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.
 
-(text-colour:yellow)[Samantha:] — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?<br><br>
+(text-colour:yellow)[Samantha:] — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?
+
+<!-- -->
 
 
 :: Enfrentamiento Mujer [Planta-3] {"position":"500,1600","size":"100,100"}
-La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.<br><br>
+La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.
+
+<!-- -->
 
 
 :: Enfrentamiento Pasillo [Planta-3] {"position":"500,1900","size":"100,100"}
-(text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me persigues?<br><br>
+(text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me persigues?
+
+<!-- -->
 
 
 :: Enfrentamiento Sin Cuchillo [Planta-3] {"position":"500,2000","size":"100,100"}
