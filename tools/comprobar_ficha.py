@@ -145,7 +145,10 @@ def recoger(rutas, incluir_plantillas):
     for r in rutas:
         if os.path.isdir(r):
             for f in sorted(glob.glob(os.path.join(r, '**', '*.md'), recursive=True)):
-                if incluir_plantillas or not os.path.basename(f).startswith('_'):
+                base = os.path.basename(f)
+                if base == 'diseno.md':
+                    continue  # el diseño del capítulo no es una ficha (lo comprueba comprobar_grafo.py)
+                if incluir_plantillas or not base.startswith('_'):
                     out.append(f)
         else:
             out.append(r)

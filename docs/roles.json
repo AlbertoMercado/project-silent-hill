@@ -5,7 +5,7 @@
     "arquitectura": [
       "tools/**", "docs/**", "shared/**", "tests/**", "prompts/**", ".github/**",
       "AGENTS.md", "CLAUDE.md", "README.md", ".gitignore",
-      "diseno/_plantilla.md", "diseno/_ejemplo-notas.txt", "diseno/ejemplo-*.md",
+      "diseno/_plantilla*.md", "diseno/_ejemplo-notas.txt", "diseno/ejemplo-*.md",
       "Capitulo */fuente/**", "Capitulo */src/**"
     ],
     "diseno-narrativo": [

@@ -39,6 +39,8 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 
 `docs/roles.json` es la versión legible por máquina de esta tabla. Al terminar una sesión: `python3 tools/comprobar_rol.py <rol>` (cambios sin commitear) o `--contra <rama base>` (incluye los commits). Falla si se tocó una ruta de otro rol. Prueba del propio comprobador: `python3 tools/test_comprobar_rol.py`.
 
+`python3 tools/comprobar_grafo.py N` compara `diseno/capN/diseno.md` (tablas «Pasajes» y «Transiciones» y el grafo Mermaid) con los enlaces reales de `Capitulo N/fuente/`; plantilla en `diseno/_plantilla-diseno.md`. Con `--generar` saca un borrador del diseño de un capítulo ya escrito. Prueba: `python3 tools/test_comprobar_grafo.py`.
+
 ## Estados de ficha
 `esqueleto → preparada → enriquecida → aprobada → implementada → verificada`
 

@@ -39,5 +39,6 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 - `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
 - `tools/build.sh N` compila y `python3 tools/test_recorridos.py N` pasa (ver `docs/TESTS.md`; si el cambio de texto es intencionado, regrabar con `--actualizar` en el mismo commit).
 - Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.
+- Si tocaste el diseño o los enlaces de un capítulo: `python3 tools/comprobar_grafo.py N` sin diferencias.
 - Si tocaste fichas: `python3 tools/comprobar_ficha.py diseno` sin errores.
 - Cambios de canon → actualizar `bible/` en el mismo commit.

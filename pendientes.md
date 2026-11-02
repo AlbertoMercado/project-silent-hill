@@ -13,3 +13,4 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 | T-005 | arquitectura | Migrar el capítulo 3 a `fuente/` siguiendo el diseño | — | bloqueada (T-002) |
 | T-006 | implementacion | Erratas de P-06 en pasajes publicados (revisar también "le recorría la espalda" en cap. 1 y "si mísma" en el Fin del cap. 1) | — | abierta |
 | T-007 | autor | Borrar la rama remota `restructure/tweego` (el entorno de la IA no puede) | — | abierta |
+| T-008 | diseno-capitulos | Completar `diseno/cap1/diseno.md` y `diseno/cap2/diseno.md` (generados desde el código: faltan objetivo, información que debe aparecer, decisiones y condiciones de las transiciones) | — | abierta |
