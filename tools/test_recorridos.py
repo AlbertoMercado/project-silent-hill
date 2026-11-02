@@ -12,12 +12,14 @@ Se lee el estado con el modo debug de Harlowe (se activa en una copia temporal; 
 Comprueba también, en cada pantalla: sin errores de Harlowe, sin "undefined"/"NaN" ni macros sin interpretar.
 Código de salida: 0 todo bien · 1 diferencias o errores.
 """
-import argparse, hashlib, json, multiprocessing as mp, os, re, sys, tempfile
+import argparse, hashlib, json, multiprocessing as mp, os, random, re, sys, tempfile
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Renombres de variables ya aprobados (nombre antiguo -> nuevo): el dorado se normaliza con ellos.
 ALIAS_VARIABLES = {"rutas_diponiles_": "rutas_disponibles_"}
-MAX_PANTALLAS = 20000
+MAX_PANTALLAS = 5000
+PASEOS = 60          # paseos aleatorios con semilla (cubren combinaciones de estado)
+MAX_PASOS = 150
 
 JS_SNAP = """() => {
   const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
@@ -75,6 +77,22 @@ def _jugar(camino):
     return _page.evaluate(JS_SNAP)
 
 
+def _pasear(args):
+    semilla, max_pasos = args
+    rng = random.Random(semilla)
+    _page.reload()
+    _page.wait_for_selector("tw-debugger", state="attached")
+    pasos = []
+    for _ in range(max_pasos):
+        _page.evaluate(JS_CAMINO, [])
+        snap = normalizar(_page.evaluate(JS_SNAP))
+        pasos.append(snap)
+        if not snap["enlaces"]:
+            break
+        _page.evaluate(JS_CAMINO, [rng.randrange(len(snap["enlaces"]))])
+    return pasos
+
+
 def normalizar(snap):
     vars_ = {}
     for k, v in snap["vars"].items():
@@ -84,6 +102,10 @@ def normalizar(snap):
     snap = dict(snap)
     snap["vars"] = dict(sorted(vars_.items()))
     return snap
+
+
+def clave_pantalla(snap):
+    return hashlib.sha1(json.dumps([snap["texto"], snap["enlaces"]], ensure_ascii=False).encode()).hexdigest()[:12]
 
 
 def clave(snap):
@@ -107,7 +129,7 @@ def explorar(ruta_html, procesos):
     try:
         with mp.get_context("spawn").Pool(procesos, initializer=_iniciar, initargs=(tmp,)) as pool:
             inicio = normalizar(pool.apply(_jugar, ([],)))
-            ini_id = clave(inicio)
+            ini_id = clave_pantalla(inicio)
             pantallas[ini_id] = inicio
             frontera = [(ini_id, [])]       # (id, camino)
             while frontera:
@@ -118,7 +140,7 @@ def explorar(ruta_html, procesos):
                     if snap is None:
                         raise RuntimeError(f"Camino no reproducible: {camino}")
                     snap = normalizar(snap)
-                    cid = clave(snap)
+                    cid = clave_pantalla(snap)
                     aristas.setdefault(pid, []).append(cid)
                     if cid not in pantallas:
                         snap["camino"] = camino
@@ -128,16 +150,26 @@ def explorar(ruta_html, procesos):
                             raise RuntimeError("Demasiadas pantallas: ¿estado sin acotar?")
                 frontera = nueva
                 print(f"  pantallas: {len(pantallas)}", file=sys.stderr)
+            paseos, pasos_snap = [], {}
+            for pas in pool.map(_pasear, [(sem, MAX_PASOS) for sem in range(1, PASEOS + 1)], chunksize=1):
+                ids = []
+                for sn in pas:
+                    k = clave(sn)
+                    pasos_snap[k] = sn
+                    ids.append(k)
+                paseos.append(ids)
+            print(f"  paseos: {len(paseos)}", file=sys.stderr)
     finally:
         os.unlink(tmp)
     inicio["camino"] = []
-    return {"inicio": ini_id, "pantallas": pantallas, "aristas": aristas}
+    return {"inicio": ini_id, "pantallas": pantallas, "aristas": aristas, "paseos": paseos, "pasos": pasos_snap}
 
 
 def comprobar_pantallas(grafo):
     problemas = []
-    for pid, s in grafo["pantallas"].items():
-        c = s.get("camino", [])
+    todas = list(grafo["pantallas"].values()) + list(grafo["pasos"].values())
+    for s in todas:
+        c = s.get("camino", "paseo")
         if s["errores"]:
             problemas.append((c, "error de Harlowe: " + s["errores"][0][:120]))
         t = s["texto"]
@@ -159,6 +191,33 @@ def diff_texto(a, b, n=3):
         if len(sal) >= n * 2:
             break
     return "\n".join(sal) if sal else "    (solo cambian espacios o saltos de línea: " + repr(a[-30:]) + " vs " + repr(b[-30:]) + ")"
+
+
+def comparar_paseos(dor, nuevo):
+    difs = []
+    if len(dor["paseos"]) != len(nuevo["paseos"]):
+        difs.append(([], [f"número de paseos distinto: {len(dor['paseos'])} vs {len(nuevo['paseos'])}"]))
+    for n, (pg, pn) in enumerate(zip(dor["paseos"], nuevo["paseos"]), 1):
+        for j in range(max(len(pg), len(pn))):
+            kg = pg[j] if j < len(pg) else None
+            kn = pn[j] if j < len(pn) else None
+            if kg == kn:
+                continue
+            if kg is None or kn is None:
+                difs.append((f"paseo {n}, paso {j}", ["el paseo " + ("termina antes" if kn is None else "sigue") + " que el dorado"]))
+                break
+            sg, sn = dor["pasos"][kg], nuevo["pasos"][kn]
+            d = []
+            if sg["texto"] != sn["texto"]:
+                d.append("texto distinto:\n" + diff_texto(sg["texto"], sn["texto"]))
+            if sg["enlaces"] != sn["enlaces"]:
+                d.append(f"opciones distintas: {sg['enlaces']} vs {sn['enlaces']}")
+            if sg["vars"] != sn["vars"]:
+                ks = sorted(k for k in set(sg["vars"]) | set(sn["vars"]) if sg["vars"].get(k) != sn["vars"].get(k))
+                d.append("variables distintas: " + ", ".join(f"{k}: {sg['vars'].get(k)!r}→{sn['vars'].get(k)!r}" for k in ks[:6]))
+            difs.append((f"paseo {n}, paso {j}", d))
+            break          # tras la primera divergencia el paseo ya no es comparable
+    return difs
 
 
 def comparar(dor, nuevo):
@@ -199,9 +258,10 @@ def main():
     print(f"Explorando {os.path.relpath(html, RAIZ) if html.startswith(RAIZ) else html} ...", file=sys.stderr)
     grafo = explorar(html, a.procesos)
     print(f"Pantallas distintas: {len(grafo['pantallas'])} · enlaces recorridos: {sum(len(v) for v in grafo['aristas'].values())}")
-    codigos = sorted({s['vars'].get('codigo_final', '') for s in grafo['pantallas'].values() if s['vars'].get('codigo_final', '') not in ('', 'an empty string')})
+    print(f"Paseos aleatorios: {len(grafo['paseos'])} · pasos distintos: {len(grafo['pasos'])}")
+    codigos = sorted({s['vars'].get('codigo_final', '') for s in list(grafo['pantallas'].values()) + list(grafo['pasos'].values()) if s['vars'].get('codigo_final', '') not in ('', 'an empty string')})
     if codigos:
-        print(f"Códigos finales distintos: {len(codigos)}")
+        print(f"Códigos finales vistos: {len(codigos)}")
     problemas = comprobar_pantallas(grafo)
     for c, p in problemas[:15]:
         print(f"  ✗ camino {c}: {p}")
@@ -214,7 +274,7 @@ def main():
         print("No hay dorado. Grábalo con --actualizar tras revisar el juego.")
         return 1
     dor = json.load(open(dorado, encoding="utf8"))
-    difs = comparar(dor, grafo)
+    difs = comparar(dor, grafo) + comparar_paseos(dor, grafo)
     if len(dor["pantallas"]) != len(grafo["pantallas"]):
         print(f"  ✗ número de pantallas distinto: dorado {len(dor['pantallas'])} · nuevo {len(grafo['pantallas'])}")
     for camino, d in difs[:25]:
