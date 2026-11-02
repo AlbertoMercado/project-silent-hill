@@ -6,7 +6,7 @@
 3. **Presentación** (`Capitulo N/fuente`, `shared/`): texto y código Harlowe.
 
 ## Flujo por pasaje
-ficha (`bible/pasajes`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/fuente` → lint + build + test de recorridos → commit.
+ficha (`diseno/capN/fichas`) → paquete de contexto (`tools/contexto.py`) → IA (T1) → revisión (checklist) → `Capitulo N/fuente` → lint + build + test de recorridos → commit.
 
 ## Estado de la migración
 | Fase | Estado |

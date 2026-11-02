@@ -1,0 +1,17 @@
+# Pendientes entre roles
+
+Tareas que pasan de un rol a otro. Reglas en `docs/ROLES.md`. Las dudas de canon (P-xx) viven en `bible/pendientes.md`.
+
+Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo fuera de su rol **lo añade aquí**; cada rol solo cierra las suyas.
+
+| id | rol responsable | tarea | bloquea a | estado |
+|---|---|---|---|---|
+| T-001 | diseno-narrativo | Revisar el canon: cerrar P-01…P-06 (`bible/pendientes.md`) y los hechos marcados `[PROPUESTO]`, empezando por lo que afecta al capítulo 3 | T-002 | abierta |
+| T-002 | diseno-capitulos | Diseño del capítulo 3 (grafo y esqueletos de ficha) a partir del `.twee` real de la rama `integration` | T-005 | bloqueada (T-001) |
+| T-003 | arquitectura | Plan de roles: fases 2-8 de `docs/PLAN-ROLES.md` | — | abierta |
+| T-004 | arquitectura | Estado del cuchillo como enum en vez de booleanos sueltos (con el test de recorridos como red de seguridad) | — | abierta |
+| T-005 | arquitectura | Migrar el capítulo 3 a `fuente/` siguiendo el diseño | — | bloqueada (T-002) |
+| T-006 | implementacion | Erratas de P-06 en pasajes publicados (revisar también "le recorría la espalda" en cap. 1 y "si mísma" en el Fin del cap. 1) | — | abierta |
+| T-009 | arquitectura | Revisión de texto: prueba de viabilidad de un diccionario español (`pyspellchecker` u otro) también en CI, regla de ortografía con `tools/diccionario-proyecto.txt`, y regla de tiempo verbal cuando se cierre P-03 (en la sesión de la fase 7 no había acceso a PyPI) | — | abierta |
+| T-007 | autor | Borrar la rama remota `restructure/tweego` (el entorno de la IA no puede) | — | abierta |
+| T-008 | diseno-capitulos | Completar `diseno/cap1/diseno.md` y `diseno/cap2/diseno.md` (generados desde el código: faltan objetivo, información que debe aparecer, decisiones y condiciones de las transiciones) | — | abierta |

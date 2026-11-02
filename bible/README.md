@@ -13,7 +13,6 @@ Todo lo que es canon vive aquí, en Markdown, versionado con git. Se edita con *
 | `personajes/*.md`, `lugares/*.md` | Una ficha por entidad, con **canon verificable numerado** | 150-300 palabras cada una |
 | `decisiones.md` | Variables de estado y su significado (espejo de `shared/logic`) | tabla |
 | `capitulos/capN-resumen.md` | Resumen de cada capítulo (la IA lee esto, no el capítulo entero) | < 300 palabras |
-| `pasajes/` | Una ficha por pasaje (ver `_plantilla.md`) | 1 pantalla |
 
 ## Reglas
 1. **Cada hecho con id** (`SAM-03`, `CHE-02`...): así la IA puede citarlo y tú revisar contra él.
