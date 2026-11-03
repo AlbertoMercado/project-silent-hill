@@ -10,3 +10,4 @@ tipo: personaje
 - MAR-04 Obedece a Hartmann: se retira cuando él interviene.
 - MAR-05 [CANON] Es **enfermera de profesión** y además hace las tareas de **secretaria del Dr. Hartmann** (recepción, citas, pasar pacientes a la consulta). Por eso el expediente la llama "mi secretaria" y el resto del texto la muestra como enfermera: no hay contradicción. *Porqué (P-02, decidido por el autor):* une los dos papeles que ya están en el texto sin corregir ningún pasaje y explica MAR-03 y MAR-04.
 - MAR-06 `[SPOILER-NO-REVELAR]` Ya trabajaba con Hartmann cuando Sam tenía unos 8 años (cap3 expediente, Página 3). Mismo estado que HAR-07.
+- MAR-07 `[SPOILER-NO-REVELAR]` [CANON] Es una **proyección** de Samantha de la Marta real, a la que siempre vio "como un ogro". Por eso se comporta con tanta dureza (MAR-02) (decidido por el autor, 2026-11-03).

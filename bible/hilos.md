@@ -5,7 +5,7 @@ Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Est
 |---|---|---|---|---|
 | H-01 | Las NORMAS DEL JUEGO: "no todo lo que veas será real" | cap1 Libro | por decidir | abierto |
 | H-02 | Reflejo demacrado en el espejo del baño de la 207 | cap1 Baño | identidad: es Sam y la mujer de la planta 3 (SAM-09, spoiler); cuándo se revela, por decidir. Cuidado N1 ("espejo que dice la verdad"): el espejo nunca explica, solo muestra | abierto |
-| H-03 | Tres "207" (planta 2 izquierda, planta 2 derecha, planta 3) | cap2 | por decidir | abierto |
+| H-03 | Tres "207" (planta 2 izquierda, planta 2 derecha, planta 3) | cap2 | no se paga con explicación: señal de que no es la realidad (M-06, M-07) | abierto |
 | H-04 | Nota de Cheshire: "este lugar te atrapará por completo" | cap2 207 Nota | por decidir | abierto |
 | H-05 | Diario de una paciente en la 207 de la planta 2 (dejó de comer, rompió el espejo, "no soy yo") | cap2 Libro | por decidir | abierto |
 | H-06 | La mujer rubia de la planta 3: "devuélveme mi cara" | cap2 Ruido | identidad: es Sam (SAM-09, MUJ-05, spoiler); cuándo y cómo se revela, por decidir. AVISO N1 abierto ("todos eran ella": ahora son tres versiones, SAM-10): falta fijar la subversión concreta antes de revelarlo | abierto |
@@ -15,3 +15,4 @@ Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Est
 | H-10 | Marta trabaja con Hartmann desde la infancia de Sam (MAR-05, MAR-06): ¿por qué sigue a su lado tantos años después? | cap3 expediente | por decidir | abierto |
 | H-11 | Cheshire sabe más de lo que dice; cierra capítulos pidiendo un código | cap1-3 | identidad: Sam adolescente (CHE-09, SAM-10, spoiler); cuándo se revela, por decidir | abierto |
 | H-12 | Heridas de Sam sin recuerdo (corte en el antebrazo derecho) | cap3 Aseos | por decidir | abierto |
+| H-13 | Sam se exaspera con los adolescentes (SAM-05) | cap1 | su adolescencia: no se entendía con los demás (spoiler); relación con Cheshire, versión adolescente | abierto |
