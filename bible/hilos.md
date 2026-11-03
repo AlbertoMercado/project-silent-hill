@@ -12,6 +12,6 @@ Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Est
 | H-07 | Barrotes en las ventanas: "¿quién querría saltar desde esta altura?" | cap2 Planta 3 | por decidir | abierto |
 | H-08 | Estatua de mármol del hall con rasgos de Hartmann | cap3 Inicio | por decidir | abierto |
 | H-09 | Tres expedientes (joven "perfecta" con doble vida; deportista con dopaje; adolescente depresivo) | cap3 Escritorio | por decidir | abierto |
-| H-10 | Marta y Hartmann: relación anterior (secretaria/enfermera) | cap3 expediente | por decidir | abierto |
+| H-10 | Marta trabaja con Hartmann desde la infancia de Sam (MAR-05, MAR-06): ¿por qué sigue a su lado tantos años después? | cap3 expediente | por decidir | abierto |
 | H-11 | Cheshire sabe más de lo que dice; cierra capítulos pidiendo un código | cap1-3 | por decidir | abierto |
 | H-12 | Heridas de Sam sin recuerdo (corte en el antebrazo derecho) | cap3 Aseos | por decidir | abierto |

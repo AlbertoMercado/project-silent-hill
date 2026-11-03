@@ -8,4 +8,5 @@ tipo: personaje
 - MAR-02 Trata a Sam con desprecio ("incorregible", "siempre tú") y la agarra por la muñeca.
 - MAR-03 Vigila la recepción de la planta 1.
 - MAR-04 Obedece a Hartmann: se retira cuando él interviene.
-- MAR-05 `[DUDA]` En el expediente del cap3 aparece como "mi secretaria" (ver P-02).
+- MAR-05 [CANON] Es **enfermera de profesión** y además hace las tareas de **secretaria del Dr. Hartmann** (recepción, citas, pasar pacientes a la consulta). Por eso el expediente la llama "mi secretaria" y el resto del texto la muestra como enfermera: no hay contradicción. *Porqué (P-02, decidido por el autor):* une los dos papeles que ya están en el texto sin corregir ningún pasaje y explica MAR-03 y MAR-04.
+- MAR-06 `[SPOILER-NO-REVELAR]` Ya trabajaba con Hartmann cuando Sam tenía unos 8 años (cap3 expediente, Página 3). Mismo estado que HAR-07.
