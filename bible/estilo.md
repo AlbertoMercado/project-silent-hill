@@ -1,7 +1,7 @@
-# Guía de estilo (extraída del texto publicado — [PROPUESTO])
+# Guía de estilo (extraída del texto publicado — [PROPUESTO] salvo lo marcado [CANON])
 
 ## Voz
-- Tercera persona, **presente** en las escenas. (El capítulo 3 mezcla pretérito en algunos pasajes: ver `pendientes.md`.)
+- EST-01 [CANON] **Presente** en toda la narración de escena, en tercera persona. **Pasado** solo en lo que dentro de la ficción ya es pasado: documentos (el expediente de Hartmann, notas, cartas) y flashbacks o recuerdos narrados como tales. Un pasaje de escena en pretérito es un error, no una variante de estilo. *Porqué (P-03, decidido por el autor):* es la voz del 80 % de lo publicado y la que sostiene la inmediatez del terror; el contraste presente/pasado marca además qué es la vivencia de Samantha y qué es la versión escrita por otros. Los pasajes en pasado de los caps. 2-3 vienen probablemente de un mal uso del contexto de la IA al redactarlos.
 - Párrafos de 3-6 líneas. Frases medias, algún corte seco ("Nada.", "Clac.") para tensión.
 - Sensorial en este orden de prioridad: **tacto/temperatura, olor, sonido**, luego vista. Olores recurrentes: desinfectante, metal, humedad, polvo.
 - Comparaciones sobrias y siniestras ("como cicatrices antiguas en la piel de un edificio"); una por párrafo como máximo.
