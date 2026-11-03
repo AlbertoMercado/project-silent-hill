@@ -14,3 +14,4 @@ Adolescente gótica; aparece y desaparece. No se sabe qué es.
 - CHE-06 Habla con ironía, responde con preguntas, deja frases abiertas, canturrea y da saltitos.
 - CHE-07 Entrega un cuchillo a Sam en cap2 (planta 3); la empuja a distraer a Marta en planta 1.
 - CHE-08 Entre capítulos aparece en una oscuridad y pide el código de cierre del capítulo anterior.
+- CHE-09 `[SPOILER-NO-REVELAR]` [CANON] Es la **versión adolescente de Samantha** (SAM-10). Lo siembran CHE-01 (ojos azules, pelo rubio teñido de negro: puntas descoloridas) y CHE-05 (no da su nombre real). No se revela al lector todavía.

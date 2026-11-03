@@ -13,5 +13,10 @@ Protagonista. Estado: `[PROPUESTO]` salvo indicación.
 - SAM-05 Le resulta exasperante tratar con adolescentes ("siempre le resultó complicado") (cap1). `[DUDA]` ¿qué implica sobre su pasado?
 - SAM-06 Duda entre rendirse y actuar; decide salir ("Me niego a creer que deba estar aquí") (cap3 Inicio).
 - SAM-07 `[SPOILER-NO-REVELAR]` De niña (8 años) fue paciente de Hartmann: apariencia de falta de emoción, le gustan los puzzles, se hirió con un cuchillo y dijo "Ahora soy como los demás" (cap3 expediente).
-- SAM-08 Zapatos: ver pendientes.md P-01 (descalza vs zapatillas).
+- SAM-08 [CANON] Calza unas **zapatillas simples** desde que despierta (P-01, decidido por el autor). El cap1 Escritorio que habla de "la planta de sus pies" es un error a corregir (T-012).
 - SAM-09 `[SPOILER-NO-REVELAR]` [CANON] La figura demacrada del espejo del baño de la 207 (cap1 Espejo) y la mujer de la planta 3 (cap2) son **la misma persona, y es la propia Samantha**: mismos ojos azules, mismo pelo rubio, solo que demacrada, con bata, el pelo más largo y descuidado. *Porqué (P-05, decidido por el autor):* el texto ya lo siembra en cada rasgo; es el eje de H-02 y H-06. Al lector **no se le confirma todavía** (M-01, MUJ-04).
+- SAM-10 `[SPOILER-NO-REVELAR]` [CANON] **Tres versiones de una misma Samantha** (decidido por el autor, 2026-11-03):
+  - **La mujer de la planta 3 / el reflejo** (SAM-09): la Samantha *actual*, tras años encerrada en el hospital, en un profundo estado de negación.
+  - **Cheshire** (CHE-09): su versión *adolescente*.
+  - **La protagonista**: la imagen *adulta idealizada* que Samantha tiene de sí misma.
+  Ninguna se revela al lector todavía (C5). Las preguntas que esto abre y no están decididas van en `pendientes.md` P-07.
