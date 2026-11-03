@@ -84,7 +84,7 @@
       ]
     },
     "habitacion-cheshire": {
-      "image": "scenes/habitacion-cheshire.jpg",
+      "image": "scenes/habitacion-cheshire-v2.jpg",
       "room": "207",
       "aspect": [
         2576,
@@ -152,7 +152,7 @@
       ]
     },
     "fin": {
-      "image": "scenes/fin.jpg",
+      "image": "scenes/fin-v2.jpg",
       "aspect": [
         2576,
         1438
