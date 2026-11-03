@@ -1,4 +1,4 @@
-# Hilos abiertos y pistas sembradas [PROPUESTO]
+# Hilos abiertos y pistas sembradas (registro de trabajo)
 Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Estado: `abierto` · `pagado` · `descartado`.
 
 | Id | Hilo / pista | Sembrado en | Pago previsto | Estado |
@@ -8,7 +8,7 @@ Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Est
 | H-03 | Tres "207" (planta 2 izquierda, planta 2 derecha, planta 3) | cap2 | no se paga con explicación: señal de que no es la realidad (M-06, M-07) | abierto |
 | H-04 | Nota de Cheshire: "este lugar te atrapará por completo" | cap2 207 Nota | por decidir | abierto |
 | H-05 | Diario de una paciente en la 207 de la planta 2 (dejó de comer, rompió el espejo, "no soy yo") | cap2 Libro | por decidir | abierto |
-| H-06 | La mujer rubia de la planta 3: "devuélveme mi cara" | cap2 Ruido | identidad: es Sam (SAM-09, MUJ-05, spoiler); cuándo y cómo se revela, por decidir. AVISO N1 abierto ("todos eran ella": ahora son tres versiones, SAM-10): falta fijar la subversión concreta antes de revelarlo | abierto |
+| H-06 | La mujer rubia de la planta 3: "devuélveme mi cara" | cap2 Ruido | identidad: es Sam (SAM-09, MUJ-05, spoiler); cuándo y cómo se revela, por decidir. AVISO N1 aceptado por el autor: la premisa la dan las normas (M-02, "no todo lo que veas será real, ni todo lo real lo verás") y nunca se explica (M-07); no es un giro final | abierto |
 | H-07 | Barrotes en las ventanas: "¿quién querría saltar desde esta altura?" | cap2 Planta 3 | por decidir | abierto |
 | H-08 | Estatua de mármol del hall con rasgos de Hartmann | cap3 Inicio | por decidir | abierto |
 | H-09 | Tres expedientes (joven "perfecta" con doble vida; deportista con dopaje; adolescente depresivo) | cap3 Escritorio | por decidir | abierto |

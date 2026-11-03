@@ -1,4 +1,4 @@
-# Contexto mínimo (se incluye SIEMPRE)
+# Contexto mínimo (se incluye SIEMPRE) — resumen derivado del canon
 
 **Obra:** novela interactiva de terror psicológico en español. Hospital psiquiátrico Blackwood. Protagonista: **Samantha ("Sam")**, rubia, ojos azules, se despierta sin memoria en la habitación 207 con camiseta blanca y vaqueros. Narración en **tercera persona focalizada en Samantha, presente** (pasado solo en documentos y flashbacks), muy sensorial; el narrador no sabe más que ella. Lo que ve puede ser real, alucinación o manipulación: el lector no debe saberlo todavía.
 

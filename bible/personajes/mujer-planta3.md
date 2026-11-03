@@ -4,9 +4,9 @@ tipo: personaje
 ---
 # La mujer de la planta 3
 ## Canon verificable
-- MUJ-01 Rubia, demacrada, bata blanca manchada y grande, piel casi translúcida, uñas largas; ojos azules desorbitados.
-- MUJ-02 Repite "devuélveme mi cara" / "ladrona"; ataca a Sam. Se mueve de forma antinatural (a cuatro patas, como una araña).
-- MUJ-03 Hay una enfermera muerta cerca de ella en la habitación contigua a la "207" de la planta 3.
-- MUJ-04 No se debe aclarar qué o quién es.
+- MUJ-01 [CANON] Rubia, demacrada, bata blanca manchada y grande, piel casi translúcida, uñas largas; ojos azules desorbitados.
+- MUJ-02 [CANON] Repite "devuélveme mi cara" / "ladrona"; ataca a Sam. Se mueve de forma antinatural (a cuatro patas, como una araña).
+- MUJ-03 [CANON] Hay una enfermera muerta cerca de ella en la habitación contigua a la "207" de la planta 3.
+- MUJ-04 [CANON] No se debe aclarar qué o quién es.
 - MUJ-05 `[SPOILER-NO-REVELAR]` [CANON] Es Samantha —su versión *actual*, tras años encerrada, en profunda negación (SAM-10)—, y es la misma figura que el reflejo del cap1 (ver SAM-09). MUJ-04 sigue vigente para el texto: no se aclara al lector.
 - MUJ-06 [CANON] En cap1 Espejo, "cayendo como una cortina oscura" describe la **cortina de pelo que oscurece el rostro**, no el color: el pelo del reflejo es rubio, apagado y descuidado, como en MUJ-01. No se corrige el texto (P-05).

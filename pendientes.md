@@ -6,8 +6,8 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
-| T-001 | diseno-narrativo | Revisar el canon: cerrar P-01…P-06 (`bible/pendientes.md`) y los hechos marcados `[PROPUESTO]`, empezando por lo que afecta al capítulo 3 | T-002 | abierta |
-| T-002 | diseno-capitulos | Diseño del capítulo 3 (grafo y esqueletos de ficha) a partir del `.twee` real de la rama `integration` | T-005 | bloqueada (T-001) |
+| T-001 | diseno-narrativo | Revisar el canon: cerrar P-01…P-06 (`bible/pendientes.md`) y los hechos marcados `[PROPUESTO]`, empezando por lo que afecta al capítulo 3 | T-002 | hecha |
+| T-002 | diseno-capitulos | Diseño del capítulo 3 (grafo y esqueletos de ficha) a partir del `.twee` real de la rama `integration`. Decidir también qué ocurre con cordura 0 (M-05) y si existen cafetería y biblioteca (HOS-06); canon nuevo de spoilers en `bible/` (SAM-10, M-06, M-07) | T-005 | abierta |
 | T-003 | arquitectura | Plan de roles: fases 2-8 de `docs/PLAN-ROLES.md` | — | abierta |
 | T-004 | arquitectura | Estado del cuchillo como enum en vez de booleanos sueltos (con el test de recorridos como red de seguridad) | — | abierta |
 | T-005 | arquitectura | Migrar el capítulo 3 a `fuente/` siguiendo el diseño | — | bloqueada (T-002) |
