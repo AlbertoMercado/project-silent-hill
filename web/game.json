@@ -7,7 +7,12 @@
     "default": "drone",
     "rooms": {
       "207": "hum",
-      "bano": "drip"
+      "bano": "drip",
+      "yellowRoom": "hum",
+      "dirtyBathroom": "drip",
+      "roomP3": "hum",
+      "noiseRoom": "silence",
+      "whiteRoom": "silence"
     },
     "stings": [
       {

@@ -16,7 +16,8 @@
         "shared/style",
         "Capitulo 2/fuente"
       ],
-      "resources": "Capitulo 2/build/resources"
+      "resources": "Capitulo 2/build/resources",
+      "scenes": "02-scenes.json"
     },
     {
       "id": "03",

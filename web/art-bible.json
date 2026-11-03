@@ -330,17 +330,19 @@
       "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin"
     },
     "pasillo-p2": {
-      "status": "planned",
+      "status": "generated",
       "location": "corridorP2",
       "scene": "on the left a stairwell with white-painted metal stairs going both up and down; on the right wall, close to the camera, a grey metal patient door with a small rusty number plate; a crooked metal sign hangs mid-corridor; the corridor continues far to the right into shadow; no people",
       "passages": {
         "02": [
           "Inicio"
         ]
-      }
+      },
+      "file": "scenes/pasillo-p2.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a narrow hospital corridor lit by flickering fluorescent tubes that hum, walls once white now a dull grey with peeling paint, chequered worn floor tiles with old dark stains\n\nShot: on the left a stairwell with white-painted metal stairs going both up and down; on the right wall, close to the camera, a grey metal patient door with a small rusty number plate; a crooked metal sign hangs mid-corridor; the corridor continues far to the right into shadow; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "pasillo-derecho-p2": {
-      "status": "planned",
+      "status": "generated",
       "location": "corridorRightP2",
       "scene": "looking down the corridor; near the end one door is clearly different from the rest; no people",
       "passages": {
@@ -348,10 +350,12 @@
           "Pasillo Derecho",
           "Salir"
         ]
-      }
+      },
+      "file": "scenes/pasillo-derecho-p2.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a corridor of identical closed grey metal patient doors with riveted number plates, dirty white walls with grey streaks, faint old-disinfectant feel; one door near the end is different, older and darker\n\nShot: looking down the corridor; near the end one door is clearly different from the rest; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "habitacion-amarilla": {
-      "status": "planned",
+      "status": "generated",
       "editOf": "habitacion",
       "location": "yellowRoom",
       "scene": "turn the room into an abandoned copy: dust over everything, dirty coppery-yellow walls with dark stains climbing to the ceiling, frantic illegible phrases scratched into the walls and the desk top; the notebook on the desk replaced by an old book; no people",
@@ -362,10 +366,12 @@
           "Escritorio",
           "Cerrar"
         ]
-      }
+      },
+      "file": "scenes/habitacion-amarilla.jpg",
+      "prompt": "Edit the attached image (scenes/habitacion.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nIt becomes: an abandoned copy of room 207 with the same layout: dust over everything, walls a dirty coppery yellow with dark stains climbing to the ceiling like rotten roots, frantic phrases scratched into the walls and the desk\n\nShot: turn the room into an abandoned copy: dust over everything, dirty coppery-yellow walls with dark stains climbing to the ceiling, frantic illegible phrases scratched into the walls and the desk top; the notebook on the desk replaced by an old book; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "bano-sucio": {
-      "status": "planned",
+      "status": "generated",
       "editOf": "bano",
       "location": "dirtyBathroom",
       "scene": "same bathroom, far worse: dried reddish-brown puddles, grime and mould, the mirror cracked into a starburst with words smeared on it in dripping red; no people",
@@ -373,7 +379,9 @@
         "02": [
           "Baño"
         ]
-      }
+      },
+      "file": "scenes/bano-sucio.jpg",
+      "prompt": "Edit the attached image (scenes/bano.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nIt becomes: the same tiny bathroom, far filthier: dried reddish-brown puddles on the floor, grime and mould, rancid air\n\nShot: same bathroom, far worse: dried reddish-brown puddles, grime and mould, the mirror cracked into a starburst with words smeared on it in dripping red; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "habitacion-nota": {
       "status": "planned",
@@ -381,17 +389,19 @@
       "scene": "keep everything identical; only add a small folded paper note resting on the pillow of the empty bed"
     },
     "escalera": {
-      "status": "planned",
+      "status": "generated",
       "location": "stairs",
       "scene": "seen from the mid-landing, cold daylight through the barred window, echoing emptiness; no people",
       "passages": {
         "02": [
           "Planta 3"
         ]
-      }
+      },
+      "file": "scenes/escalera.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: white-painted metal stairs worn at the edges; on the mid-landing a long narrow window with thick rusty bars casting finger-like shadows\n\nShot: seen from the mid-landing, cold daylight through the barred window, echoing emptiness; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "pasillo-p3": {
-      "status": "planned",
+      "status": "generated",
       "location": "corridorP3",
       "scene": "two branches, left and right; halfway down the left one the ajar door with its line of light; no people",
       "passages": {
@@ -399,10 +409,12 @@
           "Pasillo Izquierdo, Planta 3",
           "Salir 207, Planta 3"
         ]
-      }
+      },
+      "file": "scenes/pasillo-p3.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a dimmer third-floor corridor, bulbs at the end of their life, clean but duller walls, waxed tile floor; one patient door halfway down stands ajar with a thin line of light across the floor\n\nShot: two branches, left and right; halfway down the left one the ajar door with its line of light; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "pasillo-p3-enfermera": {
-      "status": "planned",
+      "status": "generated",
       "editOf": "pasillo-p3",
       "characters": [
         "nurse"
@@ -412,10 +424,12 @@
         "02": [
           "Pasillo Derecho, Planta 3"
         ]
-      }
+      },
+      "file": "scenes/pasillo-p3-enfermera.jpg",
+      "prompt": "Edit the attached image (pasillo-p3). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nThe nurse on the third floor: a nurse in a perfectly pressed white uniform and shiny shoes\n\nShot: same corridor; add at the far end the nurse turning round after closing a door, startled\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "habitacion-p3": {
-      "status": "planned",
+      "status": "generated",
       "editOf": "habitacion",
       "location": "roomP3",
       "scene": "same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people",
@@ -423,10 +437,12 @@
         "02": [
           "\"207\" Planta 3"
         ]
-      }
+      },
+      "file": "scenes/habitacion-p3.jpg",
+      "prompt": "Edit the attached image (scenes/habitacion.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nIt becomes: a room furnished exactly like room 207 (metal desk against the wall, single bed with white sheets, barred window too high, side door to a bathroom) but unvisited, with heavier air smelling of dust and metal\n\nShot: same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "habitacion-ruido": {
-      "status": "planned",
+      "status": "generated",
       "location": "noiseRoom",
       "characters": [
         "woman"
@@ -437,10 +453,12 @@
           "Ruido",
           "Enfrentar"
         ]
-      }
+      },
+      "file": "scenes/habitacion-ruido.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a dim patient room with stale metallic air and a small metal object rolled against the wall\n\nThe crouching woman: a hunched, crouching woman in an oversized, stained and wrinkled white hospital gown, tangled dull blonde hair hiding her face\n\nShot: the woman crouches motionless in the centre of the floor, back arched, face hidden by her hair; very dark, only a little light from the doorway behind the camera\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "planta1": {
-      "status": "planned",
+      "status": "generated",
       "location": "groundFloor",
       "characters": [
         "marta"
@@ -456,10 +474,12 @@
           "Distraccion Cheshire",
           "Arrepentirse"
         ]
-      }
+      },
+      "file": "scenes/planta1.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nAn attached image is the author's concept art for Nurse Marta: keep that face, hair, build and uniform, rendered in the game's style.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: the ground-floor hall with a waxed floor: a reception counter, a door with a metal plate (the consulting room), the bottom of the white metal staircase, and a heavy double metal main entrance door with cold polished handles\n\nNurse Marta: a rigid, stern nurse in a perfectly pressed white uniform, lips pressed into a severe line, icy impatient eyes\n\nShot: Marta sits very upright at the reception counter on the left behind a closed folder, staring; the consulting-room door in the back wall; the stairs on the right; the double main door at the far end\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "consulta": {
-      "status": "planned",
+      "status": "generated",
       "location": "consultingRoom",
       "characters": [
         "hartmann"
@@ -471,10 +491,12 @@
           "Negarse",
           "Entregar"
         ]
-      }
+      },
+      "file": "scenes/consulta.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nAn attached image is the author's concept art for Dr. Samuel Hartmann: keep that face, hair, build and uniform, rendered in the game's style.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a sober, tidy consulting room: a leather-upholstered couch, a low light-wood table, an armchair covered in papers and folders, shelves full of medical books and files, a huge window covering almost a whole wall with cold light\n\nDr. Samuel Hartmann: a man in his early forties, calm and well-groomed, spotless white coat, rectangular glasses, an intellectual and faintly paternal air\n\nShot: the doctor stands by the huge window, turning with a calm smile\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "sala-blanca": {
-      "status": "planned",
+      "status": "generated",
       "location": "whiteRoom",
       "characters": [
         "hartmann"
@@ -484,7 +506,9 @@
         "02": [
           "Final"
         ]
-      }
+      },
+      "file": "scenes/sala-blanca.jpg",
+      "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nAn attached image is the author's concept art for Dr. Samuel Hartmann: keep that face, hair, build and uniform, rendered in the game's style.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a vast completely white room with no shadows, blinding clinical light\n\nDr. Samuel Hartmann: a man in his early forties, calm and well-groomed, spotless white coat, rectangular glasses, an intellectual and faintly paternal air\n\nShot: in the centre the doctor sits in an armchair, one leg crossed over the other, a folder on his lap, a pen in hand; eerie calm\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "fin-v2": {
       "status": "planned",
