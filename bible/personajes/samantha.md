@@ -14,3 +14,4 @@ Protagonista. Estado: `[PROPUESTO]` salvo indicación.
 - SAM-06 Duda entre rendirse y actuar; decide salir ("Me niego a creer que deba estar aquí") (cap3 Inicio).
 - SAM-07 `[SPOILER-NO-REVELAR]` De niña (8 años) fue paciente de Hartmann: apariencia de falta de emoción, le gustan los puzzles, se hirió con un cuchillo y dijo "Ahora soy como los demás" (cap3 expediente).
 - SAM-08 Zapatos: ver pendientes.md P-01 (descalza vs zapatillas).
+- SAM-09 `[SPOILER-NO-REVELAR]` [CANON] La figura demacrada del espejo del baño de la 207 (cap1 Espejo) y la mujer de la planta 3 (cap2) son **la misma persona, y es la propia Samantha**: mismos ojos azules, mismo pelo rubio, solo que demacrada, con bata, el pelo más largo y descuidado. *Porqué (P-05, decidido por el autor):* el texto ya lo siembra en cada rasgo; es el eje de H-02 y H-06. Al lector **no se le confirma todavía** (M-01, MUJ-04).
