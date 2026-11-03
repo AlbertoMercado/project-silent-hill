@@ -1,5 +1,6 @@
 {
   "style": "Pre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.",
+  "styleReference": "scenes/habitacion.jpg",
   "characters": {
     "samantha": {
       "name": "Samantha",
@@ -14,7 +15,7 @@
     },
     "cheshire": {
       "name": "Cheshire",
-      "description": "a gothic teenage girl: black hair with faded dyed tips, intense blue eyes with dark eye makeup, black lipstick, black sleeveless top with a big grin printed on it, fingerless gloves up to the elbows, black nails, worn denim shorts, purple and black horizontally striped stockings tucked into tall tight leather boots; an old worn plush Cheshire-cat keychain with a wide grin dangles from a small chain on her shorts",
+      "description": "a gothic teenage girl: black hair with faded dyed tips, intense blue eyes with dark eye makeup, black lipstick, black sleeveless top with a big grin printed on it, fingerless gloves up to the elbows, black nails, worn denim shorts, purple and black horizontally striped stockings tucked into tall tight leather boots; an old worn black plush Cheshire-cat keychain with purple eyes and a wide grin dangles from a small chain on her shorts",
       "sources": [
         {
           "chapter": "01",
@@ -41,7 +42,8 @@
           "passage": "Habitacion",
           "text": "colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo."
         }
-      ]
+      ],
+      "reference": "../Concept Art/Personajes/Cheshire/Cheshire - color v1.0.png"
     },
     "hartmann": {
       "name": "Dr. Samuel Hartmann",
@@ -57,7 +59,8 @@
           "passage": "Consulta - Sesión Sin Incidentes",
           "text": "Su bata blanca resplandece bajo la luz, impecable, y las gafas rectangulares sobre su nariz le otorgan un aire intelectual."
         }
-      ]
+      ],
+      "reference": "../Concept Art/Personajes/Doctor Samuel Hartmann/Doctor Samuel Hartmann - boceto - color v0.2.png"
     },
     "marta": {
       "name": "Nurse Marta",
@@ -68,7 +71,8 @@
           "passage": "Puerta Consulta",
           "text": "Allí está la enfermera Marta, sentada muy recta, con una carpeta cerrada frente a ella."
         }
-      ]
+      ],
+      "reference": "../Concept Art/Personajes/Enfermera Marta/Enfermera Marta - boceto - color v0.3.png"
     },
     "nurse": {
       "name": "The nurse on the third floor",
@@ -327,9 +331,9 @@
     "habitacion-cheshire-v2": {
       "status": "generated",
       "editOf": "habitacion-cheshire",
-      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin",
+      "scene": "keep everything identical; only add a keychain, and it must read as a keychain, not a toy or a doll: a key-ring charm in the shape of a tiny old, worn black plush Cheshire cat with purple eyes and a wide grin, about six centimetres tall — no bigger than two of her fingers — hanging from a short thin metal chain clipped to a belt loop of her denim shorts, the whole charm above the hem of the shorts",
       "file": "scenes/habitacion-cheshire-v2.jpg",
-      "prompt": "Edit the attached image (scenes/habitacion-cheshire.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nIt is a small keychain, not a toy: only a few centimetres tall, about as long as one of her fingers, hanging from a short chain clipped to a belt loop of her shorts, purple and dark grey stripes. Change nothing else: same pose, framing, colours and lighting.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachment: the full-size original of the image it edits.)"
+      "prompt": "Edit the attached image (scenes/habitacion-cheshire.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add a keychain, and it must read as a keychain, not a toy or a doll: a key-ring charm in the shape of a tiny old, worn black plush Cheshire cat with purple eyes and a wide grin, about six centimetres tall — no bigger than two of her fingers — hanging from a short thin metal chain clipped to a belt loop of her denim shorts, the whole charm above the hem of the shorts\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nThe keychain appears once, on her shorts, at its real small size. Do not add any close-up, inset, detail view or second copy of it anywhere else: the rest of the image stays exactly as in the attached one.\n\n(gemini-3.1-flash-image, 16:9, 2K, 1 image(s) attached.)"
     },
     "pasillo-p2": {
       "status": "generated",
@@ -515,9 +519,9 @@
     "fin-v2": {
       "status": "generated",
       "editOf": "fin",
-      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin",
+      "scene": "keep everything identical; only add a keychain, and it must read as a keychain, not a toy or a doll: a key-ring charm in the shape of a tiny old, worn black plush Cheshire cat with purple eyes and a wide grin, about six centimetres tall — no bigger than two of her fingers — hanging from a short thin metal chain clipped to a belt loop of her denim shorts, the whole charm above the hem of the shorts",
       "file": "scenes/fin-v2.jpg",
-      "prompt": "Edit the attached image (scenes/fin.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nIt is a tiny keychain, the size of a matchbox and clearly smaller than her hand; it hangs no lower than the hem of her shorts, from a short chain clipped to a belt loop. Purple and dark grey stripes, wide grin. Change nothing else: same pose, framing, colours and lighting.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachment: the full-size original of the image it edits.)"
+      "prompt": "Edit the attached image (scenes/fin.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add a keychain, and it must read as a keychain, not a toy or a doll: a key-ring charm in the shape of a tiny old, worn black plush Cheshire cat with purple eyes and a wide grin, about six centimetres tall — no bigger than two of her fingers — hanging from a short thin metal chain clipped to a belt loop of her denim shorts, the whole charm above the hem of the shorts\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nThe keychain appears once, on her shorts, at its real small size. Do not add any close-up, inset, detail view or second copy of it anywhere else: the rest of the image stays exactly as in the attached one.\n\n(gemini-3.1-flash-image, 16:9, 2K, 1 image(s) attached.)"
     }
   }
 }
