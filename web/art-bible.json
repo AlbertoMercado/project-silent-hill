@@ -325,9 +325,11 @@
       "prompt": "Chapter 1 kit prompt 4 (fin), pasted in the Gemini app. Missed the plush keychain."
     },
     "habitacion-cheshire-v2": {
-      "status": "planned",
+      "status": "generated",
       "editOf": "habitacion-cheshire",
-      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin"
+      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin",
+      "file": "scenes/habitacion-cheshire-v2.jpg",
+      "prompt": "Edit the attached image (scenes/habitacion-cheshire.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nIt is a small keychain, not a toy: only a few centimetres tall, about as long as one of her fingers, hanging from a short chain clipped to a belt loop of her shorts, purple and dark grey stripes. Change nothing else: same pose, framing, colours and lighting.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachment: the full-size original of the image it edits.)"
     },
     "pasillo-p2": {
       "status": "generated",
@@ -511,9 +513,11 @@
       "prompt": "The first attached image is another room of the same game: match its rendering style, palette, lighting and camera language exactly, but do not copy its contents.\n\nAn attached image is the author's concept art for Dr. Samuel Hartmann: keep that face, hair, build and uniform, rendered in the game's style.\n\nPre-rendered background in the style of the original Resident Evil games on the first PlayStation (1996-1998): fixed cinematic camera, high oblique angle from an upper corner of the room, late-90s CG render with baked lighting and soft shadows, subtle film grain, desaturated greens, greys and browns, survival-horror mood, abandoned psychiatric hospital.\n\nPlace: a vast completely white room with no shadows, blinding clinical light\n\nDr. Samuel Hartmann: a man in his early forties, calm and well-groomed, spotless white coat, rectangular glasses, an intellectual and faintly paternal air\n\nShot: in the centre the doctor sits in an armchair, one leg crossed over the other, a folder on his lap, a pen in hand; eerie calm\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
     "fin-v2": {
-      "status": "planned",
+      "status": "generated",
       "editOf": "fin",
-      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin"
+      "scene": "keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin",
+      "file": "scenes/fin-v2.jpg",
+      "prompt": "Edit the attached image (scenes/fin.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add, dangling from a small chain on the girl's denim shorts, an old worn plush Cheshire-cat keychain with a wide grin\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nIt is a tiny keychain, the size of a matchbox and clearly smaller than her hand; it hangs no lower than the hem of her shorts, from a short chain clipped to a belt loop. Purple and dark grey stripes, wide grin. Change nothing else: same pose, framing, colours and lighting.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachment: the full-size original of the image it edits.)"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "scenes": {
     "habitacion-cheshire": {
-      "image": "scenes/habitacion-cheshire.jpg",
+      "image": "scenes/habitacion-cheshire-v2.jpg",
       "room": "207",
       "aspect": [
         16,
