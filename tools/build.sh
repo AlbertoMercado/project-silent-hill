@@ -11,13 +11,4 @@ python3 tools/lint_twee.py "$dir/fuente" shared/logic > "$dir/build/lint.txt" ||
 # Capítulos ya migrados (llevan _historia.twee) usan el CSS común; los demás conservan el suyo
 if [ -f "$dir/fuente/_historia.twee" ]; then inc=(shared/style shared/logic); else inc=(); fi
 tweego "$@" -o "$dir/build/index.html" "${inc[@]}" "$dir/fuente"
-# Copia de compatibilidad para el lector web (lee un único .twee por capítulo en src/)
-case "$n" in
-  1) compat="$dir/src/Capitulo 1 - El Despertar.twee";;
-  2) compat="$dir/src/Capitulo 2 - _Qu_ es este lugar_.twee";;
-  *) compat="";;
-esac
-if [ -n "$compat" ] && [ -f "$dir/fuente/_historia.twee" ]; then
-  mkdir -p "$dir/src"; tweego -d "$dir/build/index.html" -o "$compat"
-fi
 echo "OK -> $dir/build/index.html   (lint: $dir/build/lint.txt)"
