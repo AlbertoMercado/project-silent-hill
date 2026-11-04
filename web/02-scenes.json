@@ -7,7 +7,19 @@
         16,
         9
       ],
-      "hotspots": []
+      "hotspots": [
+        {
+          "label": "Salir al pasillo",
+          "targets": [],
+          "view": "pasillo-p2",
+          "rect": [
+            48.3,
+            19.3,
+            14.3,
+            47.7
+          ]
+        }
+      ]
     },
     "pasillo-p2": {
       "image": "scenes/pasillo-p2.jpg",
@@ -166,7 +178,19 @@
         16,
         9
       ],
-      "hotspots": []
+      "hotspots": [
+        {
+          "label": "Volver a la habitación",
+          "targets": [],
+          "view": "habitacion-amarilla",
+          "rect": [
+            3,
+            6,
+            10,
+            86
+          ]
+        }
+      ]
     },
     "escalera": {
       "image": "scenes/escalera.jpg",
@@ -186,6 +210,19 @@
             60,
             38,
             40
+          ]
+        },
+        {
+          "label": "Subir a la planta 3",
+          "targets": [
+            "Pasillo Derecho, Planta 3",
+            "Pasillo Izquierdo, Planta 3"
+          ],
+          "rect": [
+            64,
+            12,
+            34,
+            48
           ]
         }
       ]
@@ -345,7 +382,22 @@
         16,
         9
       ],
-      "hotspots": []
+      "hotspots": [
+        {
+          "label": "Doctor Hartmann",
+          "targets": [
+            "Final",
+            "Entregar",
+            "Negarse"
+          ],
+          "rect": [
+            56,
+            20,
+            11,
+            60
+          ]
+        }
+      ]
     },
     "sala-blanca": {
       "image": "scenes/sala-blanca.jpg",
