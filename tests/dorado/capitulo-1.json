@@ -2,7 +2,7 @@
 "aristas": {
 "04b9237411fc": [
 "294b16e00c1c",
-"1d08cf5d4383",
+"4a9900707e50",
 "7ad1a127e7eb"
 ],
 "054918b557c0": [
@@ -12,22 +12,22 @@
 "054918b557c0",
 "ed7759f51f8f"
 ],
-"1d08cf5d4383": [
+"294b16e00c1c": [
+"04b9237411fc",
+"4a9900707e50",
+"7ad1a127e7eb"
+],
+"4a9900707e50": [
 "7cd84c712f11",
 "04b9237411fc",
 "294b16e00c1c",
-"7ad1a127e7eb"
-],
-"294b16e00c1c": [
-"04b9237411fc",
-"1d08cf5d4383",
 "7ad1a127e7eb"
 ],
 "7ad1a127e7eb": [
 "e59dd8220914",
 "04b9237411fc",
 "294b16e00c1c",
-"1d08cf5d4383"
+"4a9900707e50"
 ],
 "7cd84c712f11": [
 "04b9237411fc",
@@ -37,7 +37,7 @@
 "8874e19443fd": [
 "04b9237411fc",
 "294b16e00c1c",
-"1d08cf5d4383",
+"4a9900707e50",
 "7ad1a127e7eb"
 ],
 "bfaeb7e839d9": [
@@ -103,22 +103,6 @@
 "cheshire": "the boolean value 'false'"
 }
 },
-"1d08cf5d4383": {
-"camino": [
-2
-],
-"enlaces": [
-"Inspeccionar Libro",
-"Inspeccionar Cama",
-"Inspeccionar Ventana",
-"Inspeccionar Puerta Habitación"
-],
-"errores": [],
-"texto": "Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la planta de sus pies. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.\nCuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.\nEl borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.\nEn el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.\nEs tan discreto que, a primera vista, podría pasar por una libreta olvidada. Canto de cuero marrón oscuro, desgastado en las esquinas; la superficie es lisa, salvo por marcas finas de roce, como si lo hubieran sacado y guardado en un bolsillo cientos de veces. No tiene título, ni autor, ni grabado alguno. Las cubiertas parecen demasiado rígidas para ser solo cartón, y al tacto —cuando Samantha extiende la mano— siente una tibieza extraña, como si el cuero guardara calor.\nInspeccionar Libro\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
-"vars": {
-"cheshire": "the boolean value 'false'"
-}
-},
 "294b16e00c1c": {
 "camino": [
 1
@@ -130,6 +114,22 @@
 ],
 "errores": [],
 "texto": "Samantha se acerca hasta la ventana. Sus pasos apenas suenan sobre el suelo frío, pero cada eco parece amplificar el vacío de la habitación. La pequeña ventana se encuentra demasiado alta para una visión cómoda, lo que la obliga a inclinarse sobre la punta de los pies y apoyar una mano en la pared rugosa para mantener el equilibrio.\nLa luz que entra es blanquecina y débil, más propia de un día nublado que de un sol radiante. Un marco de metal encierra el cristal, y, justo delante de este, tres barrotes gruesos cruzan verticalmente, cubriendo todo el hueco. Samantha alarga la mano y toca uno: el metal está frío como hielo, al punto de obligarla a apartar los dedos por un segundo.\nVuelve a intentarlo, esta vez con más decisión. Rodea un barrote con los dedos y tira hacia un lado, probando su resistencia. Nada. Cambia el agarre y empuja con el hombro, tratando de percibir aunque sea un leve movimiento… pero la única respuesta es un sordo golpe metálico que vibra contra la estructura. Los barrotes están firmemente fijados, como si formaran parte del mismo esqueleto del edificio.\nSamantha apoya la frente contra el cristal, intentando ver algo al otro lado, pero lo único que distingue es un destello difuso y una bruma que distorsiona cualquier forma. Sus propios reflejos se mezclan con la penumbra del cuarto, devolviéndole una imagen distorsionada de sí misma.\nSamantha: —¿Qué clase de lugar es este? —murmura, apenas audible.\nUna pausa.\nSamantha: —Acaso… ¿Estoy en una cárcel?\nSu respiración se acelera sin que ella lo note. El aire que entra por una diminuta rendija huele a humedad y algo más… una mezcla de desinfectante antiguo y metal oxidado. La sensación es opresiva, como si la ventana no estuviera ahí para dar luz, sino para recordarle que no hay salida.\nInspeccionar Cama\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"4a9900707e50": {
+"camino": [
+2
+],
+"enlaces": [
+"Inspeccionar Libro",
+"Inspeccionar Cama",
+"Inspeccionar Ventana",
+"Inspeccionar Puerta Habitación"
+],
+"errores": [],
+"texto": "Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la fina suela de sus zapatillas. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.\nCuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.\nEl borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.\nEn el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.\nEs tan discreto que, a primera vista, podría pasar por una libreta olvidada. Canto de cuero marrón oscuro, desgastado en las esquinas; la superficie es lisa, salvo por marcas finas de roce, como si lo hubieran sacado y guardado en un bolsillo cientos de veces. No tiene título, ni autor, ni grabado alguno. Las cubiertas parecen demasiado rígidas para ser solo cartón, y al tacto —cuando Samantha extiende la mano— siente una tibieza extraña, como si el cuero guardara calor.\nInspeccionar Libro\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
 "vars": {
 "cheshire": "the boolean value 'false'"
 }
@@ -276,113 +276,12 @@
 "88a164cbc3e2",
 "405766732012",
 "88a164cbc3e2",
-"345f16756b57",
+"1cdb5073befb",
 "88a164cbc3e2",
 "61c41c589b87",
 "405766732012",
-"345f16756b57",
+"1cdb5073befb",
 "88a164cbc3e2",
-"61c41c589b87",
-"eeabb6e4a033",
-"aed3476226fe",
-"58e30451599b",
-"16e7e6c41571",
-"3235fd3b8b32"
-],
-[
-"fb5168c14e37",
-"405766732012",
-"345f16756b57",
-"fb2eb576a70c",
-"61c41c589b87",
-"345f16756b57",
-"61c41c589b87",
-"88a164cbc3e2",
-"405766732012",
-"88a164cbc3e2",
-"405766732012",
-"345f16756b57",
-"405766732012",
-"88a164cbc3e2",
-"405766732012",
-"61c41c589b87",
-"405766732012",
-"345f16756b57",
-"88a164cbc3e2",
-"405766732012",
-"345f16756b57",
-"88a164cbc3e2",
-"405766732012",
-"61c41c589b87",
-"405766732012",
-"345f16756b57",
-"88a164cbc3e2",
-"405766732012",
-"345f16756b57",
-"405766732012",
-"61c41c589b87",
-"405766732012",
-"88a164cbc3e2",
-"61c41c589b87",
-"405766732012",
-"61c41c589b87",
-"345f16756b57",
-"88a164cbc3e2",
-"405766732012",
-"88a164cbc3e2",
-"345f16756b57",
-"405766732012",
-"88a164cbc3e2",
-"61c41c589b87",
-"405766732012",
-"88a164cbc3e2",
-"345f16756b57",
-"405766732012",
-"61c41c589b87",
-"88a164cbc3e2",
-"345f16756b57",
-"61c41c589b87",
-"405766732012",
-"345f16756b57",
-"61c41c589b87",
-"88a164cbc3e2",
-"405766732012",
-"345f16756b57",
-"405766732012",
-"88a164cbc3e2",
-"405766732012",
-"88a164cbc3e2",
-"345f16756b57",
-"405766732012",
-"61c41c589b87",
-"345f16756b57",
-"405766732012",
-"88a164cbc3e2",
-"61c41c589b87",
-"88a164cbc3e2",
-"405766732012",
-"345f16756b57",
-"88a164cbc3e2",
-"61c41c589b87",
-"345f16756b57",
-"405766732012",
-"88a164cbc3e2",
-"345f16756b57",
-"61c41c589b87",
-"405766732012",
-"61c41c589b87",
-"88a164cbc3e2",
-"345f16756b57",
-"fb2eb576a70c",
-"88a164cbc3e2",
-"61c41c589b87",
-"88a164cbc3e2",
-"345f16756b57",
-"88a164cbc3e2",
-"405766732012",
-"345f16756b57",
-"88a164cbc3e2",
-"345f16756b57",
 "61c41c589b87",
 "eeabb6e4a033",
 "aed3476226fe",
@@ -392,7 +291,108 @@
 ],
 [
 "fb5168c14e37",
-"345f16756b57",
+"405766732012",
+"1cdb5073befb",
+"fb2eb576a70c",
+"61c41c589b87",
+"1cdb5073befb",
+"61c41c589b87",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"405766732012",
+"88a164cbc3e2",
+"405766732012",
+"61c41c589b87",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"405766732012",
+"61c41c589b87",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"405766732012",
+"61c41c589b87",
+"405766732012",
+"88a164cbc3e2",
+"61c41c589b87",
+"405766732012",
+"61c41c589b87",
+"1cdb5073befb",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"1cdb5073befb",
+"405766732012",
+"88a164cbc3e2",
+"61c41c589b87",
+"405766732012",
+"88a164cbc3e2",
+"1cdb5073befb",
+"405766732012",
+"61c41c589b87",
+"88a164cbc3e2",
+"1cdb5073befb",
+"61c41c589b87",
+"405766732012",
+"1cdb5073befb",
+"61c41c589b87",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"405766732012",
+"88a164cbc3e2",
+"405766732012",
+"88a164cbc3e2",
+"1cdb5073befb",
+"405766732012",
+"61c41c589b87",
+"1cdb5073befb",
+"405766732012",
+"88a164cbc3e2",
+"61c41c589b87",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"61c41c589b87",
+"1cdb5073befb",
+"405766732012",
+"88a164cbc3e2",
+"1cdb5073befb",
+"61c41c589b87",
+"405766732012",
+"61c41c589b87",
+"88a164cbc3e2",
+"1cdb5073befb",
+"fb2eb576a70c",
+"88a164cbc3e2",
+"61c41c589b87",
+"88a164cbc3e2",
+"1cdb5073befb",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"1cdb5073befb",
+"61c41c589b87",
+"eeabb6e4a033",
+"aed3476226fe",
+"58e30451599b",
+"16e7e6c41571",
+"3235fd3b8b32"
+],
+[
+"fb5168c14e37",
+"1cdb5073befb",
 "405766732012",
 "61c41c589b87",
 "eeabb6e4a033",
@@ -413,15 +413,7 @@
 "cheshire": "the boolean value 'true'"
 }
 },
-"3235fd3b8b32": {
-"enlaces": [],
-"errores": [],
-"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre sí misma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
-"vars": {
-"cheshire": "the boolean value 'true'"
-}
-},
-"345f16756b57": {
+"1cdb5073befb": {
 "enlaces": [
 "Inspeccionar Libro",
 "Inspeccionar Cama",
@@ -429,9 +421,17 @@
 "Inspeccionar Puerta Habitación"
 ],
 "errores": [],
-"texto": "Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la planta de sus pies. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.\nCuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.\nEl borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.\nEn el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.\nEs tan discreto que, a primera vista, podría pasar por una libreta olvidada. Canto de cuero marrón oscuro, desgastado en las esquinas; la superficie es lisa, salvo por marcas finas de roce, como si lo hubieran sacado y guardado en un bolsillo cientos de veces. No tiene título, ni autor, ni grabado alguno. Las cubiertas parecen demasiado rígidas para ser solo cartón, y al tacto —cuando Samantha extiende la mano— siente una tibieza extraña, como si el cuero guardara calor.\nInspeccionar Libro\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
+"texto": "Samantha da un paso, luego otro, sintiendo cómo las baldosas frías transmiten un cosquilleo helado a través de la fina suela de sus zapatillas. El escritorio está apenas a dos metros de la cama, pero el silencio y el eco apagado de sus propios movimientos lo convierten en un pequeño viaje.\nCuando se detiene frente a él, puede apreciar mejor sus heridas de tiempo: la superficie metálica, pintada en un gris industrial, está salpicada de arañazos que se cruzan como si alguien hubiera pasado años arrastrando puntas y bordes sobre ella. Hay manchas oscuras en las esquinas, óxido que borda un marco irregular donde la pintura ha cedido.\nEl borde frontal presenta una abolladura grande, lo bastante profunda como para doblar el metal hacia dentro, dejando un filo donde el esmalte se ha levantado. Las patas, de tubo redondo, están unidas por travesaños en forma de “H”; en las uniones, pequeñas flores de óxido crecen como si fueran líquenes sobre una roca húmeda. El aire cercano huele levemente a metal caliente y polvo viejo.\nEn el lado derecho, el vaso de plástico translúcido descansa boca arriba, con un anillo blanquecino en el fondo como huella de agua estancada. Justo al lado, desplazado unos centímetros hacia el centro del escritorio, hay un libro pequeño.\nEs tan discreto que, a primera vista, podría pasar por una libreta olvidada. Canto de cuero marrón oscuro, desgastado en las esquinas; la superficie es lisa, salvo por marcas finas de roce, como si lo hubieran sacado y guardado en un bolsillo cientos de veces. No tiene título, ni autor, ni grabado alguno. Las cubiertas parecen demasiado rígidas para ser solo cartón, y al tacto —cuando Samantha extiende la mano— siente una tibieza extraña, como si el cuero guardara calor.\nInspeccionar Libro\nInspeccionar Cama\nInspeccionar Ventana\nInspeccionar Puerta Habitación",
 "vars": {
 "cheshire": "the boolean value 'false'"
+}
+},
+"3235fd3b8b32": {
+"enlaces": [],
+"errores": [],
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre sí misma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
+"vars": {
+"cheshire": "the boolean value 'true'"
 }
 },
 "405766732012": {
