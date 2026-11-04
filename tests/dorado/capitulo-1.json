@@ -6,9 +6,9 @@
 "7ad1a127e7eb"
 ],
 "054918b557c0": [
-"82e5268d7ca6"
+"804fc30f6bf0"
 ],
-"1ac5c0d259ec": [
+"0fd577ddde1d": [
 "054918b557c0",
 "ed7759f51f8f"
 ],
@@ -41,17 +41,17 @@
 "7ad1a127e7eb"
 ],
 "bfaeb7e839d9": [
-"1ac5c0d259ec"
+"0fd577ddde1d"
 ],
 "e59dd8220914": [
-"1ac5c0d259ec",
+"0fd577ddde1d",
 "bfaeb7e839d9"
 ],
 "ed7759f51f8f": [
 "fe31a138b1df"
 ],
 "fe31a138b1df": [
-"82e5268d7ca6"
+"804fc30f6bf0"
 ]
 },
 "inicio": "8874e19443fd",
@@ -87,7 +87,7 @@
 "cheshire": "the boolean value 'false'"
 }
 },
-"1ac5c0d259ec": {
+"0fd577ddde1d": {
 "camino": [
 3,
 0,
@@ -98,7 +98,7 @@
 "Interaccionar con la chica"
 ],
 "errores": [],
-"texto": "Samantha abre con cuidado la puerta del baño. El sonido de las bisagras es leve pero suficiente para que un escalofrío le recorría la espalda.\nLa penumbra de la habitación principal parece más densa que antes, y el aire… distinto, como si algo hubiera cambiado en su ausencia. La puerta que antes estaba cerrada ahora está ligeramente entreabierta, dejando pasar una fina línea de luz apagada desde el pasillo.\nSu primera reacción es de alerta: frunce el ceño y da un paso cauteloso hacia la entrada. Se asoma con un vistazo rápido y dubitativo, pero lo que ve la deja inmóvil durante unos segundos.\nEn la cama —esa cama que hace apenas unos minutos estaba vacía— hay una joven adolescente tumbada boca arriba, con los brazos estirados hacia arriba sosteniendo un libro abierto. Reconoce la portada: Alicia en el País de las Maravillas.\nSu apariencia es… inquietante. El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte. Sus ojos, de un azul intenso, están enmarcados por un maquillaje oscuro que resalta las ojeras y alarga la línea del delineado. Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación.\nViste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras. En sus brazos lleva guantes sin dedos que se ajustan hasta el codo, dejando a la vista uñas pintadas de negro que parecen garras afiladas por el contraste. Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos.\nUn detalle capta la atención de Samantha: colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo. El peluche parece viejo, con la tela algo gastada en los bordes, pero conserva esa sonrisa ancha y perturbadora.\nLa chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.\nSalir de la Habitación\nInteraccionar con la chica",
+"texto": "Samantha abre con cuidado la puerta del baño. El sonido de las bisagras es leve pero suficiente para que un escalofrío le recorra la espalda.\nLa penumbra de la habitación principal parece más densa que antes, y el aire… distinto, como si algo hubiera cambiado en su ausencia. La puerta que antes estaba cerrada ahora está ligeramente entreabierta, dejando pasar una fina línea de luz apagada desde el pasillo.\nSu primera reacción es de alerta: frunce el ceño y da un paso cauteloso hacia la entrada. Se asoma con un vistazo rápido y dubitativo, pero lo que ve la deja inmóvil durante unos segundos.\nEn la cama —esa cama que hace apenas unos minutos estaba vacía— hay una joven adolescente tumbada boca arriba, con los brazos estirados hacia arriba sosteniendo un libro abierto. Reconoce la portada: Alicia en el País de las Maravillas.\nSu apariencia es… inquietante. El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte. Sus ojos, de un azul intenso, están enmarcados por un maquillaje oscuro que resalta las ojeras y alarga la línea del delineado. Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación.\nViste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras. En sus brazos lleva guantes sin dedos que se ajustan hasta el codo, dejando a la vista uñas pintadas de negro que parecen garras afiladas por el contraste. Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos.\nUn detalle capta la atención de Samantha: colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo. El peluche parece viejo, con la tela algo gastada en los bordes, pero conserva esa sonrisa ancha y perturbadora.\nLa chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.\nSalir de la Habitación\nInteraccionar con la chica",
 "vars": {
 "cheshire": "the boolean value 'false'"
 }
@@ -166,7 +166,7 @@
 "cheshire": "the boolean value 'false'"
 }
 },
-"82e5268d7ca6": {
+"804fc30f6bf0": {
 "camino": [
 3,
 0,
@@ -176,7 +176,7 @@
 ],
 "enlaces": [],
 "errores": [],
-"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre sí misma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
 "vars": {
 "cheshire": "the boolean value 'false'"
 }
@@ -266,10 +266,10 @@
 "61c41c589b87",
 "eeabb6e4a033",
 "b281098e44b3",
-"9dc8830429e3",
+"aed3476226fe",
 "58e30451599b",
 "16e7e6c41571",
-"5825a19a8788"
+"3235fd3b8b32"
 ],
 [
 "fb5168c14e37",
@@ -284,10 +284,10 @@
 "88a164cbc3e2",
 "61c41c589b87",
 "eeabb6e4a033",
-"9dc8830429e3",
+"aed3476226fe",
 "58e30451599b",
 "16e7e6c41571",
-"5825a19a8788"
+"3235fd3b8b32"
 ],
 [
 "fb5168c14e37",
@@ -385,10 +385,10 @@
 "345f16756b57",
 "61c41c589b87",
 "eeabb6e4a033",
-"9dc8830429e3",
+"aed3476226fe",
 "58e30451599b",
 "16e7e6c41571",
-"5825a19a8788"
+"3235fd3b8b32"
 ],
 [
 "fb5168c14e37",
@@ -397,9 +397,9 @@
 "61c41c589b87",
 "eeabb6e4a033",
 "b281098e44b3",
-"9dc8830429e3",
+"aed3476226fe",
 "450887fa9256",
-"b909c898bfbe"
+"b0025728dfb4"
 ]
 ],
 "pasos": {
@@ -409,6 +409,14 @@
 ],
 "errores": [],
 "texto": "Samantha se vuelve hacia la puerta, esta vez sin vacilar. Rodea el pomo con los dedos, notando el tacto frío y metálico contra la piel. Antes de girarlo, echa un último vistazo por encima del hombro.\nCheshire sigue allí, recostada en la cama, las piernas cruzadas, el libro abierto entre sus manos. Sus ojos, aparentemente fijos en las páginas, no transmiten interés alguno por lo que Samantha esté a punto de hacer. Es como si el mundo entero, y ella incluida, no existieran más allá de ese instante congelado.\nSamantha suspira, un aire pesado que mezcla desconcierto y cansancio. Con un giro firme del pomo, abre la puerta y cruza el umbral. El sonido sordo de la hoja cerrándose a su espalda resuena en el pasillo vacío, marcando el final de algo… y el comienzo de lo que sea que le espere fuera.\nFin del capítulo",
+"vars": {
+"cheshire": "the boolean value 'true'"
+}
+},
+"3235fd3b8b32": {
+"enlaces": [],
+"errores": [],
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre sí misma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
 "vars": {
 "cheshire": "the boolean value 'true'"
 }
@@ -448,14 +456,6 @@
 "cheshire": "the boolean value 'false'"
 }
 },
-"5825a19a8788": {
-"enlaces": [],
-"errores": [],
-"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
-"vars": {
-"cheshire": "the boolean value 'true'"
-}
-},
 "58e30451599b": {
 "enlaces": [
 "Salir de la Habitación"
@@ -491,13 +491,21 @@
 "cheshire": "the boolean value 'false'"
 }
 },
-"9dc8830429e3": {
+"aed3476226fe": {
 "enlaces": [
 "Salir de la Habitación",
 "Interaccionar con la chica"
 ],
 "errores": [],
-"texto": "Samantha abre con cuidado la puerta del baño. El sonido de las bisagras es leve pero suficiente para que un escalofrío le recorría la espalda.\nLa penumbra de la habitación principal parece más densa que antes, y el aire… distinto, como si algo hubiera cambiado en su ausencia. La puerta que antes estaba cerrada ahora está ligeramente entreabierta, dejando pasar una fina línea de luz apagada desde el pasillo.\nSu primera reacción es de alerta: frunce el ceño y da un paso cauteloso hacia la entrada. Se asoma con un vistazo rápido y dubitativo, pero lo que ve la deja inmóvil durante unos segundos.\nEn la cama —esa cama que hace apenas unos minutos estaba vacía— hay una joven adolescente tumbada boca arriba, con los brazos estirados hacia arriba sosteniendo un libro abierto. Reconoce la portada: Alicia en el País de las Maravillas.\nSu apariencia es… inquietante. El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte. Sus ojos, de un azul intenso, están enmarcados por un maquillaje oscuro que resalta las ojeras y alarga la línea del delineado. Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación.\nViste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras. En sus brazos lleva guantes sin dedos que se ajustan hasta el codo, dejando a la vista uñas pintadas de negro que parecen garras afiladas por el contraste. Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos.\nUn detalle capta la atención de Samantha: colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo. El peluche parece viejo, con la tela algo gastada en los bordes, pero conserva esa sonrisa ancha y perturbadora.\nLa chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.\nSalir de la Habitación\nInteraccionar con la chica",
+"texto": "Samantha abre con cuidado la puerta del baño. El sonido de las bisagras es leve pero suficiente para que un escalofrío le recorra la espalda.\nLa penumbra de la habitación principal parece más densa que antes, y el aire… distinto, como si algo hubiera cambiado en su ausencia. La puerta que antes estaba cerrada ahora está ligeramente entreabierta, dejando pasar una fina línea de luz apagada desde el pasillo.\nSu primera reacción es de alerta: frunce el ceño y da un paso cauteloso hacia la entrada. Se asoma con un vistazo rápido y dubitativo, pero lo que ve la deja inmóvil durante unos segundos.\nEn la cama —esa cama que hace apenas unos minutos estaba vacía— hay una joven adolescente tumbada boca arriba, con los brazos estirados hacia arriba sosteniendo un libro abierto. Reconoce la portada: Alicia en el País de las Maravillas.\nSu apariencia es… inquietante. El cabello es negro, pero las puntas lucen algo descoloridas, revelando que probablemente sea un tinte. Sus ojos, de un azul intenso, están enmarcados por un maquillaje oscuro que resalta las ojeras y alarga la línea del delineado. Los labios, pintados de negro absoluto, refuerzan ese aspecto gótico que parece absorber la luz de la habitación.\nViste una camiseta sin mangas, negra, con el dibujo de una gran sonrisa estampada en el centro, como una burla sin palabras. En sus brazos lleva guantes sin dedos que se ajustan hasta el codo, dejando a la vista uñas pintadas de negro que parecen garras afiladas por el contraste. Sus pantalones cortos, de mezclilla desgastada, dejan ver unas medias a rayas horizontales en morado y negro, que terminan metidas dentro de unas botas de cuero altas, firmes y ajustadas alrededor de los tobillos.\nUn detalle capta la atención de Samantha: colgando de una pequeña cadena sujeta al pantalón, se balancea un llavero de peluche con forma de gato Cheshire, igual al personaje del libro que está leyendo. El peluche parece viejo, con la tela algo gastada en los bordes, pero conserva esa sonrisa ancha y perturbadora.\nLa chica no parece notar la presencia de Samantha. Sus ojos recorren las páginas lentamente, como si leyera en voz baja para sí misma, aunque sus labios no se mueven.\nSalir de la Habitación\nInteraccionar con la chica",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"b0025728dfb4": {
+"enlaces": [],
+"errores": [],
+"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre sí misma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
 "vars": {
 "cheshire": "the boolean value 'false'"
 }
@@ -508,14 +516,6 @@
 ],
 "errores": [],
 "texto": "Samantha, todavía con el pulso acelerado y la presión en las sienes, apoya una mano contra la pared para ayudarse a incorporarse. Sus piernas están tensas, y una ligera sensación de vértigo le hace vacilar antes de dar el primer paso hacia el lavabo.\nAvanza despacio, como si cada centímetro que la acerque al espejo fuera un riesgo. El suelo cruje apenas bajo sus zapatillas, y el eco hueco de la habitación parece amplificar sus propios movimientos.\nCuando llega frente al lavabo, apoya ambas manos sobre el borde frío y rugoso de la porcelana. Siente la humedad en la superficie, como si el agua que dejó caer hace un momento aún estuviera esparcida en diminutas gotas. Cierra los ojos un instante y respira profundamente, intentando estabilizar su corazón, que late rápido, casi desbocado.\nFinalmente, levanta la vista.\nEn el espejo está su propio reflejo, tal cual lo recuerda: cabello rubio ligeramente revuelto, rostro tenso por la confusión, y esos ojos azules que ahora parecen buscar respuestas en sí mismos. No hay rastro de la figura demacrada que creyó ver antes.\nSamantha ladea la cabeza a un lado y luego al otro. Su reflejo imita exactamente cada movimiento, cada pequeño gesto. Vuelve a enderezarse, y el reflejo hace lo mismo. No hay desajustes, no hay distorsiones. Solo ella… o eso parece.\nCon un suspiro corto, se aparta un poco del lavabo, frotándose las manos para disipar el frío que le dejaron los bordes del lavabo en la piel.\nSamantha: — ¿Qué ha sido eso?\nSe pregunta Samantha, aunque en su interior no encuentra una respuesta lógica.\nVolver Habitación",
-"vars": {
-"cheshire": "the boolean value 'false'"
-}
-},
-"b909c898bfbe": {
-"enlaces": [],
-"errores": [],
-"texto": "Una habitación oscura.\nDurante unos segundos, lo único que se escucha es un murmullo, como un ronroneo lejano que se acerca poco a poco. El eco de una melodía infantil flota en la oscuridad, tarareada con un ritmo casi hipnótico.\nUna silueta comienza a perfilarse: Cheshire.\nLa chica gótica avanza dando pequeños saltitos, como si jugara a la rayuela, moviéndose con ligereza de casilla en casilla invisible bajo sus pies. Su risa se mezcla con el canturreo, llenando el vacío.\nDe un último salto, se detiene. Levanta la cabeza, y su sonrisa torcida resplandece en la penumbra.\nCheshire: —¡Hola!\nLevanta la mano, saludando con un gesto exageradamente alegre mientras se acerca un poco más.\nCheshire: —¿Qué te ha parecido? Ya sé, ya sé… apenas ha ocurrido gran cosa todavía… Pero piensa que este solo ha sido el primer paso.\nSu risa vibra en la oscuridad, ligera y burlona.\nCheshire: —A partir de ahora se volverá mucho más interesante… o eso espero.\nSe gira, dando saltitos de nuevo hacia la nada, como si el suelo siguiera marcado con su juego secreto. Pero se detiene de golpe. Se vuelve sobre si mísma, sus ojos emiten un brillo intenso.\nDe pronto corre hacia delante, acercándose con rapidez, demasiado cerca.\nCheshire: —Solo para que quede claro…\nSu voz se vuelve más baja, más afilada.\nCheshire: —De ahora en adelante, toda decisión tendrá consecuencias. Lo que ocurra depende enteramente de ti. Quizá al principio cueste imaginarlo… pero tarde o temprano tendrás que enfrentarte a todo lo que hayas provocado.\nSu sonrisa se ensancha de nuevo, y comienza a retroceder con pasos suaves, casi flotando, despidiéndose con la mano.\nLa oscuridad la va envolviendo hasta que solo queda su voz, un último susurro cantado:\nCheshire: —Ya nos veremos...\n\nFIN CAPÍTULO 1",
 "vars": {
 "cheshire": "the boolean value 'false'"
 }
