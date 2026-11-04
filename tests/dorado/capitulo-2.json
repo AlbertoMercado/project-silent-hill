@@ -9,8 +9,8 @@
 "ace08bd38e35",
 "b0d7571378ca"
 ],
-"0f4a366e1692": [
-"e091fbde48df"
+"19c54c974cab": [
+"f6f550676e50"
 ],
 "252ac0b6a887": [
 "2ccf45822e52"
@@ -38,8 +38,11 @@
 "d60f7fe9884a",
 "bc54d66e07c4"
 ],
-"5720fdb0625c": [
-"e091fbde48df"
+"4998f274366a": [
+"f6f550676e50"
+],
+"51c37b71be4d": [
+"f6f550676e50"
 ],
 "62ccbd9842e6": [
 "6c20ecde786b",
@@ -51,6 +54,9 @@
 "e2a0894bd5b3",
 "3a7d1ed2367d"
 ],
+"676e22bc4141": [
+"f6f550676e50"
+],
 "6c20ecde786b": [
 "62ccbd9842e6",
 "a69ecce175a6",
@@ -61,28 +67,21 @@
 "a3f2f4d92c53",
 "b19b599bd544"
 ],
-"7bc637d8356d": [
-"e091fbde48df"
-],
 "8a86a7d92a8b": [
 "6fef76ed0e07",
 "252e9be2d68a",
 "ec67d9ea27dc"
 ],
 "8e4db2ca1d15": [
-"e091fbde48df",
-"7bc637d8356d"
+"f6f550676e50",
+"4998f274366a"
 ],
 "992d3623b5b3": [
 "ffeb7529e8f7"
 ],
-"a02458ded500": [
-"bb4c4504d77c",
-"252ac0b6a887"
-],
 "a0609dd5a762": [
-"e091fbde48df",
-"5720fdb0625c"
+"f6f550676e50",
+"19c54c974cab"
 ],
 "a3f2f4d92c53": [
 "ffeb7529e8f7"
@@ -91,6 +90,10 @@
 "6c20ecde786b",
 "09467a768142",
 "b0d7571378ca"
+],
+"a7053bc62270": [
+"bb4c4504d77c",
+"252ac0b6a887"
 ],
 "ace08bd38e35": [
 "09467a768142",
@@ -120,17 +123,14 @@
 "ffeb7529e8f7"
 ],
 "bc2ef2f8a55f": [
-"e091fbde48df",
-"0f4a366e1692"
+"f6f550676e50",
+"51c37b71be4d"
 ],
 "bc54d66e07c4": [
 "6fef76ed0e07",
 "e6115182a2a0",
 "e2a0894bd5b3",
 "3a7d1ed2367d"
-],
-"d0d8ec411f06": [
-"e091fbde48df"
 ],
 "d60f7fe9884a": [
 "b319311d12fa",
@@ -143,10 +143,7 @@
 ],
 "df92a2ffa77c": [
 "992d3623b5b3",
-"a02458ded500"
-],
-"e091fbde48df": [
-"ffeb7529e8f7"
+"a7053bc62270"
 ],
 "e2a0894bd5b3": [
 "6fef76ed0e07",
@@ -159,9 +156,12 @@
 "db5615628300"
 ],
 "ec67d9ea27dc": [
-"e091fbde48df",
-"d0d8ec411f06",
+"f6f550676e50",
+"676e22bc4141",
 "2de50d6a0e59"
+],
+"f6f550676e50": [
+"ffeb7529e8f7"
 ],
 "f72d1a6abbf5": [
 "6fef76ed0e07",
@@ -253,42 +253,42 @@
 "total_paginas": "the number 5"
 }
 },
-"0f4a366e1692": {
+"19c54c974cab": {
 "camino": [
 1,
 1,
 1,
 2,
 2,
-0,
+1,
 1
 ],
 "enlaces": [
 "Correr a la planta 1"
 ],
 "errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me persigues?\nTodo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.\nLa mujer no respondió; seguía murmurando palabras incoherentes, pero algo en ella había cambiado. Al ver el cuchillo, su cuerpo se encorvó más, y su mirada adquirió un matiz distinto, una mezcla de miedo y hostilidad.\nSamantha: — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha bajó el cuchillo un par de centímetros, intentando que su tono no sonara amenazante.\nEse pequeño gesto fue suficiente para que la mujer reaccionara. De repente, lanzó un grito tan agudo y desgarrador que le hizo vibrar los tímpanos y se abalanzó sobre ella con la violencia de un depredador acorralado.\nEl impacto derribó a ambas. Samantha sintió las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto tomó el control: giró la muñeca y movió el cuchillo en un arco horizontal. Sintió la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.\nEl grito que escapó de la mujer esta vez fue de dolor. Se echó hacia atrás, tambaleante, y terminó acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre caía desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.\nSamantha, con la respiración agitada y un leve pinchazo en su propio brazo que decidió ignorar, se incorporó y salió corriendo de la habitación, sin mirar atrás.\nSamantha: — ¡Estás completamente loca! —exclamó, aunque no estaba segura de si lo decía para ella o para sí misma.\nCorrer a la planta 1",
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Tú… o-otra vez tú… —su voz vacila por un instante, pero la fuerza a sonar más firme—. ¿P-por qué me persigues?\nSamantha, a pesar del miedo que le hiela la espalda, planta los pies en el suelo y decide no retroceder. Su voz sale firme, aunque un nudo se le forma en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reacciona como si aquellas palabras fueran una ofensa. Se lleva las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujen las raíces. Su voz se quiebra en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanza hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derriba a ambas contra el suelo. Samantha siente el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer ataca con manotazos descontrolados, uñas largas y afiladas que arañan el aire hasta encontrar piel.\nSamantha: —¡Ah! — grita cuando una de esas uñas le corta la mejilla, dejando un hilo cálido de sangre que desciende por su rostro.\nReuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpea con violencia mientras se levanta de un salto. No se atreve a mirar atrás; solo corre hacia la puerta y sale disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclama, sin saber si se lo grita a ella o a sí misma, mientras se aleja.\nCorrer a la planta 1",
 "vars": {
-"aceptar_cuchillo": "the boolean value 'true'",
+"aceptar_cuchillo": "the boolean value 'false'",
 "ataque_planta_3": "the boolean value 'true'",
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
 "cheshire_planta_1": "the boolean value 'false'",
 "codigo_final": "an empty string",
 "correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'true'",
-"cuchillo_utilizado": "the boolean value 'true'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
 "encuentro_samantha_pasillo": "the boolean value 'true'",
 "enfado_cheshire": "the boolean value 'false'",
 "enfermera": "the boolean value 'true'",
 "habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
+"herida": "the boolean value 'true'",
 "huyendo_planta_3": "the boolean value 'true'",
 "ignora_cheshire": "the boolean value 'false'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
+"rechazar_cuchillo": "the boolean value 'true'",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
@@ -519,13 +519,12 @@
 "total_paginas": "the number 5"
 }
 },
-"5720fdb0625c": {
+"4998f274366a": {
 "camino": [
 1,
-1,
-1,
 2,
-2,
+1,
+0,
 1,
 1
 ],
@@ -533,28 +532,69 @@
 "Correr a la planta 1"
 ],
 "errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me persigues?\nSamantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanzó hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.\nSamantha: —¡Ah! — gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.\nReuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.\nCorrer a la planta 1",
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Oye… no sé quién eres… —su voz vacila por un instante, pero la fuerza a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvía, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre forma un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nTodo el cuerpo de Samantha le suplica que huya, pero entonces recuerda el cuchillo que Cheshire le ha entregado. Con manos temblorosas, busca en su cintura y lo saca, colocándolo entre ambas como una frágil barrera de acero.\nLa mujer no responde; sigue murmurando palabras incoherentes, pero algo en ella ha cambiado. Al ver el cuchillo, su cuerpo se encorva más, y su mirada adquiere un matiz distinto, una mezcla de miedo y hostilidad.\nSamantha: — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha baja el cuchillo un par de centímetros, intentando que su tono no suene amenazante.\nEse pequeño gesto es suficiente para que la mujer reaccione. De repente, lanza un grito tan agudo y desgarrador que le hace vibrar los tímpanos y se abalanza sobre ella con la violencia de un depredador acorralado.\nEl impacto derriba a ambas. Samantha siente las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto toma el control: gira la muñeca y mueve el cuchillo en un arco horizontal. Siente la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.\nEl grito que escapa de la mujer esta vez es de dolor. Se echa hacia atrás, tambaleante, y termina acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre cae desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.\nSamantha, con la respiración agitada y un leve pinchazo en su propio brazo que decide ignorar, se incorpora y sale corriendo de la habitación, sin mirar atrás.\nSamantha: — ¡Estás completamente loca! —exclama, aunque no está segura de si lo dice para ella o para sí misma.\nCorrer a la planta 1",
 "vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
+"aceptar_cuchillo": "the boolean value 'true'",
 "ataque_planta_3": "the boolean value 'true'",
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
 "cheshire_planta_1": "the boolean value 'false'",
 "codigo_final": "an empty string",
 "correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
+"cuchillo": "the boolean value 'true'",
+"cuchillo_utilizado": "the boolean value 'true'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
+"51c37b71be4d": {
+"camino": [
+1,
+1,
+1,
+2,
+2,
+0,
+1
+],
+"enlaces": [
+"Correr a la planta 1"
+],
+"errores": [],
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Tú… o-otra vez tú… —su voz vacila por un instante, pero la fuerza a sonar más firme—. ¿P-por qué me persigues?\nTodo el cuerpo de Samantha le suplica que huya, pero entonces recuerda el cuchillo que Cheshire le ha entregado. Con manos temblorosas, busca en su cintura y lo saca, colocándolo entre ambas como una frágil barrera de acero.\nLa mujer no responde; sigue murmurando palabras incoherentes, pero algo en ella ha cambiado. Al ver el cuchillo, su cuerpo se encorva más, y su mirada adquiere un matiz distinto, una mezcla de miedo y hostilidad.\nSamantha: — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha baja el cuchillo un par de centímetros, intentando que su tono no suene amenazante.\nEse pequeño gesto es suficiente para que la mujer reaccione. De repente, lanza un grito tan agudo y desgarrador que le hace vibrar los tímpanos y se abalanza sobre ella con la violencia de un depredador acorralado.\nEl impacto derriba a ambas. Samantha siente las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto toma el control: gira la muñeca y mueve el cuchillo en un arco horizontal. Siente la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.\nEl grito que escapa de la mujer esta vez es de dolor. Se echa hacia atrás, tambaleante, y termina acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre cae desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.\nSamantha, con la respiración agitada y un leve pinchazo en su propio brazo que decide ignorar, se incorpora y sale corriendo de la habitación, sin mirar atrás.\nSamantha: — ¡Estás completamente loca! —exclama, aunque no está segura de si lo dice para ella o para sí misma.\nCorrer a la planta 1",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'true'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'true'",
+"cuchillo_utilizado": "the boolean value 'true'",
 "encuentro_samantha_pasillo": "the boolean value 'true'",
 "enfado_cheshire": "the boolean value 'false'",
 "enfermera": "the boolean value 'true'",
 "habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
 "huyendo_planta_3": "the boolean value 'true'",
 "ignora_cheshire": "the boolean value 'false'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'true'",
+"rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
@@ -633,6 +673,44 @@
 "total_paginas": "the number 5"
 }
 },
+"676e22bc4141": {
+"camino": [
+1,
+1,
+1,
+2,
+1
+],
+"enlaces": [
+"Correr a la planta 1"
+],
+"errores": [],
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Oye… no sé quién eres… —su voz vacila por un instante, pero la fuerza a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvía, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre forma un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nSamantha, a pesar del miedo que le hiela la espalda, planta los pies en el suelo y decide no retroceder. Su voz sale firme, aunque un nudo se le forma en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reacciona como si aquellas palabras fueran una ofensa. Se lleva las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujen las raíces. Su voz se quiebra en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanza hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derriba a ambas contra el suelo. Samantha siente el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer ataca con manotazos descontrolados, uñas largas y afiladas que arañan el aire hasta encontrar piel.\nSamantha: —¡Ah! — grita cuando una de esas uñas le corta la mejilla, dejando un hilo cálido de sangre que desciende por su rostro.\nReuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpea con violencia mientras se levanta de un salto. No se atreve a mirar atrás; solo corre hacia la puerta y sale disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclama, sin saber si se lo grita a ella o a sí misma, mientras se aleja.\nCorrer a la planta 1",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
 "6c20ecde786b": {
 "camino": [
 3,
@@ -705,46 +783,6 @@
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
-"7bc637d8356d": {
-"camino": [
-1,
-2,
-1,
-0,
-1,
-1
-],
-"enlaces": [
-"Correr a la planta 1"
-],
-"errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nTodo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.\nLa mujer no respondió; seguía murmurando palabras incoherentes, pero algo en ella había cambiado. Al ver el cuchillo, su cuerpo se encorvó más, y su mirada adquirió un matiz distinto, una mezcla de miedo y hostilidad.\nSamantha: — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha bajó el cuchillo un par de centímetros, intentando que su tono no sonara amenazante.\nEse pequeño gesto fue suficiente para que la mujer reaccionara. De repente, lanzó un grito tan agudo y desgarrador que le hizo vibrar los tímpanos y se abalanzó sobre ella con la violencia de un depredador acorralado.\nEl impacto derribó a ambas. Samantha sintió las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto tomó el control: giró la muñeca y movió el cuchillo en un arco horizontal. Sintió la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.\nEl grito que escapó de la mujer esta vez fue de dolor. Se echó hacia atrás, tambaleante, y terminó acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre caía desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.\nSamantha, con la respiración agitada y un leve pinchazo en su propio brazo que decidió ignorar, se incorporó y salió corriendo de la habitación, sin mirar atrás.\nSamantha: — ¡Estás completamente loca! —exclamó, aunque no estaba segura de si lo decía para ella o para sí misma.\nCorrer a la planta 1",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'true'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'true'",
-"cuchillo_utilizado": "the boolean value 'true'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -854,43 +892,6 @@
 "herida": "the boolean value 'false'",
 "huyendo_planta_3": "the boolean value 'false'",
 "ignora_cheshire": "the boolean value 'true'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
-"a02458ded500": {
-"camino": [
-0,
-0,
-1
-],
-"enlaces": [
-"Arrepentirse y entrar en la sala de consultas",
-"Correr hacía la puerta principal"
-],
-"errores": [],
-"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacía la puerta principal",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
@@ -1048,6 +1049,43 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 3",
 "rechazar_cuchillo": "the boolean value 'false'",
+"total_paginas": "the number 5"
+}
+},
+"a7053bc62270": {
+"camino": [
+0,
+0,
+1
+],
+"enlaces": [
+"Arrepentirse y entrar en la sala de consultas",
+"Correr hacia la puerta principal"
+],
+"errores": [],
+"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacia la puerta principal",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
 }
 },
@@ -1354,44 +1392,6 @@
 "total_paginas": "the number 5"
 }
 },
-"d0d8ec411f06": {
-"camino": [
-1,
-1,
-1,
-2,
-1
-],
-"enlaces": [
-"Correr a la planta 1"
-],
-"errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nSamantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanzó hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.\nSamantha: —¡Ah! — gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.\nReuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.\nCorrer a la planta 1",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "d60f7fe9884a": {
 "camino": [
 3,
@@ -1501,45 +1501,6 @@
 "total_paginas": "the number 5"
 }
 },
-"e091fbde48df": {
-"camino": [
-1,
-1,
-1,
-2,
-0
-],
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "e2a0894bd5b3": {
 "camino": [
 2
@@ -1646,6 +1607,45 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"f6f550676e50": {
+"camino": [
+1,
+1,
+1,
+2,
+0
+],
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
@@ -1850,7 +1850,7 @@
 "0ddcc4f6a90b",
 "10e5b99d1057",
 "e8488709c5a1",
-"db86abcd2abe",
+"b4d70339558d",
 "9ed07425a78c",
 "c2224535150e"
 ],
@@ -1860,8 +1860,8 @@
 "89cf33aaa060",
 "ddba5c2e6026",
 "0f49798b0ea7",
-"1a92107c6359",
-"e12f10ad7204",
+"0e84dbb5a32d",
+"2be0f95fbbbb",
 "fc1b995c17dd",
 "fd4800a201fb"
 ],
@@ -1870,7 +1870,7 @@
 "2ddd9c57decc",
 "313447d4f49b",
 "e4a899119598",
-"32b7dfdc5574",
+"c2d13ffca2a4",
 "b635b766f409",
 "bac4b0ef9e73",
 "555a65ff8ca4"
@@ -1880,7 +1880,7 @@
 "47f950d49b89",
 "ac1f0321f26c",
 "aaf2e1459ebd",
-"d55157a2572a",
+"ac9d5eb61752",
 "53a90fda85d9",
 "8c1282ec8bff",
 "42614166e805"
@@ -1893,8 +1893,8 @@
 "0f49798b0ea7",
 "b0eced2ef934",
 "931fe4087ec8",
-"acc9feedd715",
-"b76f0b412e61",
+"bfb4c505351e",
+"dd3fcb0d6300",
 "f8d7c8474818",
 "3509f1182c4b"
 ],
@@ -1906,7 +1906,7 @@
 "6a42c9c1ec28",
 "2723b93e47aa",
 "139e49ff3ad2",
-"e31139d868cc",
+"400732377d1d",
 "5c44d6744038",
 "b1c37ea8dd88"
 ],
@@ -1929,8 +1929,8 @@
 "04fb1587007b",
 "b056f4c2f49d",
 "1179d880faf7",
-"34140bbb8544",
-"25061a5966e2",
+"1e8048a407fe",
+"d0578f8cac91",
 "204fa396259f",
 "998c53ac3b5d"
 ],
@@ -1940,7 +1940,7 @@
 "89cf33aaa060",
 "ddba5c2e6026",
 "0f49798b0ea7",
-"ac93d292f63c",
+"c3d66f623793",
 "7a61adccd740",
 "06906aa86af2"
 ],
@@ -1966,7 +1966,7 @@
 "e46b669c7f91",
 "cea4c0686ca3",
 "b3d60aef912e",
-"5314ff622b97",
+"2d48a7c0d7f1",
 "2f7a2d8c174e",
 "1051d92700da",
 "2c607f7a0a61"
@@ -2004,7 +2004,7 @@
 "528e1756db93",
 "5a57d332baea",
 "e0a8653e119f",
-"994ae31a725c",
+"fbf2002b68ba",
 "7bb8df610f61",
 "aa2386693d46"
 ],
@@ -2017,8 +2017,8 @@
 "6a42c9c1ec28",
 "7d8ab3bf3ec7",
 "3aaf070a6c8e",
-"ed8b724d4605",
-"f8b07b905989",
+"b7e1a3108c67",
+"46898280dc56",
 "fbd072e124c6",
 "17cbdee8295f",
 "47a2f8ca6e2d"
@@ -2235,6 +2235,37 @@
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"0e84dbb5a32d": {
+"enlaces": [
+"Correr a la planta 1"
+],
+"errores": [],
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Oye… no sé quién eres… —su voz vacila por un instante, pero la fuerza a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvía, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre forma un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nSamantha, a pesar del miedo que le hiela la espalda, planta los pies en el suelo y decide no retroceder. Su voz sale firme, aunque un nudo se le forma en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reacciona como si aquellas palabras fueran una ofensa. Se lleva las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujen las raíces. Su voz se quiebra en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanza hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derriba a ambas contra el suelo. Samantha siente el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer ataca con manotazos descontrolados, uñas largas y afiladas que arañan el aire hasta encontrar piel.\nSamantha: —¡Ah! — grita cuando una de esas uñas le corta la mejilla, dejando un hilo cálido de sangre que desciende por su rostro.\nReuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpea con violencia mientras se levanta de un salto. No se atreve a mirar atrás; solo corre hacia la puerta y sale disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclama, sin saber si se lo grita a ella o a sí misma, mientras se aleja.\nCorrer a la planta 1",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
@@ -2538,37 +2569,6 @@
 "total_paginas": "the number 5"
 }
 },
-"1a92107c6359": {
-"enlaces": [
-"Correr a la planta 1"
-],
-"errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nSamantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanzó hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.\nSamantha: —¡Ah! — gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.\nReuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.\nCorrer a la planta 1",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "1cb114b74566": {
 "enlaces": [
 "Inspeccionar Baño",
@@ -2630,6 +2630,39 @@
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
+"1e8048a407fe": {
+"enlaces": [
+"Correr a la planta 1"
+],
+"errores": [],
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Oye… no sé quién eres… —su voz vacila por un instante, pero la fuerza a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvía, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre forma un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nSamantha, a pesar del miedo que le hiela la espalda, planta los pies en el suelo y decide no retroceder. Su voz sale firme, aunque un nudo se le forma en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reacciona como si aquellas palabras fueran una ofensa. Se lleva las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujen las raíces. Su voz se quiebra en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanza hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derriba a ambas contra el suelo. Samantha siente el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer ataca con manotazos descontrolados, uñas largas y afiladas que arañan el aire hasta encontrar piel.\nSamantha: —¡Ah! — grita cuando una de esas uñas le corta la mejilla, dejando un hilo cálido de sangre que desciende por su rostro.\nReuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpea con violencia mientras se levanta de un salto. No se atreve a mirar atrás; solo corre hacia la puerta y sale disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclama, sin saber si se lo grita a ella o a sí misma, mientras se aleja.\nCorrer a la planta 1",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'true'",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -2736,40 +2769,6 @@
 "total_paginas": "the number 5"
 }
 },
-"25061a5966e2": {
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'true'",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"total_paginas": "the number 5"
-}
-},
 "2723b93e47aa": {
 "enlaces": [
 "Bajar Planta 1",
@@ -2832,6 +2831,38 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
+"total_paginas": "the number 5"
+}
+},
+"2be0f95fbbbb": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -2899,6 +2930,40 @@
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"2d48a7c0d7f1": {
+"enlaces": [
+"Arrepentirse y entrar en la sala de consultas",
+"Correr hacia la puerta principal"
+],
+"errores": [],
+"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacia la puerta principal",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -3030,71 +3095,6 @@
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
-"32b7dfdc5574": {
-"enlaces": [
-"Arrepentirse y entrar en la sala de consultas",
-"Correr hacía la puerta principal"
-],
-"errores": [],
-"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacía la puerta principal",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
-"34140bbb8544": {
-"enlaces": [
-"Correr a la planta 1"
-],
-"errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nSamantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanzó hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.\nSamantha: —¡Ah! — gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.\nReuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.\nCorrer a la planta 1",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'true'",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -3362,6 +3362,39 @@
 "total_paginas": "the number 5"
 }
 },
+"400732377d1d": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'true'",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
 "42614166e805": {
 "enlaces": [],
 "errores": [],
@@ -3456,6 +3489,39 @@
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
+"46898280dc56": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'true'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'true'",
+"cuchillo_utilizado": "the boolean value 'true'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -3621,40 +3687,6 @@
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"5314ff622b97": {
-"enlaces": [
-"Arrepentirse y entrar en la sala de consultas",
-"Correr hacía la puerta principal"
-],
-"errores": [],
-"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacía la puerta principal",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -4507,40 +4539,6 @@
 "total_paginas": "the number 5"
 }
 },
-"994ae31a725c": {
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'true'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'true'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'true'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "998c53ac3b5d": {
 "enlaces": [],
 "errores": [],
@@ -4972,67 +4970,36 @@
 "total_paginas": "the number 5"
 }
 },
-"ac93d292f63c": {
+"ac9d5eb61752": {
 "enlaces": [
-"Sala de Consultas"
+"Arrepentirse y entrar en la sala de consultas",
+"Correr hacia la puerta principal"
 ],
 "errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacia la puerta principal",
 "vars": {
 "aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'true'",
 "codigo_final": "an empty string",
 "correr_puerta_principal": "the boolean value 'false'",
 "cuchillo": "the boolean value 'false'",
 "cuchillo_utilizado": "the boolean value 'false'",
 "encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
+"enfermera": "the boolean value 'false'",
 "habitacion_207_planta_3": "the boolean value 'false'",
 "herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'false'",
 "ignora_cheshire": "the boolean value 'false'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"acc9feedd715": {
-"enlaces": [
-"Correr a la planta 1"
-],
-"errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me persigues?\nSamantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanzó hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.\nSamantha: —¡Ah! — gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.\nReuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.\nCorrer a la planta 1",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'true'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'true'",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
 }
 },
@@ -5233,6 +5200,40 @@
 "total_paginas": "the number 5"
 }
 },
+"b4d70339558d": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'true'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'true'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
 "b635b766f409": {
 "enlaces": [
 "Sala de consultas"
@@ -5298,35 +5299,34 @@
 "total_paginas": "the number 5"
 }
 },
-"b76f0b412e61": {
+"b7e1a3108c67": {
 "enlaces": [
-"Sala de Consultas"
+"Correr a la planta 1"
 ],
 "errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Oye… no sé quién eres… —su voz vacila por un instante, pero la fuerza a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvía, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre forma un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nTodo el cuerpo de Samantha le suplica que huya, pero entonces recuerda el cuchillo que Cheshire le ha entregado. Con manos temblorosas, busca en su cintura y lo saca, colocándolo entre ambas como una frágil barrera de acero.\nLa mujer no responde; sigue murmurando palabras incoherentes, pero algo en ella ha cambiado. Al ver el cuchillo, su cuerpo se encorva más, y su mirada adquiere un matiz distinto, una mezcla de miedo y hostilidad.\nSamantha: — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha baja el cuchillo un par de centímetros, intentando que su tono no suene amenazante.\nEse pequeño gesto es suficiente para que la mujer reaccione. De repente, lanza un grito tan agudo y desgarrador que le hace vibrar los tímpanos y se abalanza sobre ella con la violencia de un depredador acorralado.\nEl impacto derriba a ambas. Samantha siente las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto toma el control: gira la muñeca y mueve el cuchillo en un arco horizontal. Siente la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.\nEl grito que escapa de la mujer esta vez es de dolor. Se echa hacia atrás, tambaleante, y termina acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre cae desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.\nSamantha, con la respiración agitada y un leve pinchazo en su propio brazo que decide ignorar, se incorpora y sale corriendo de la habitación, sin mirar atrás.\nSamantha: — ¡Estás completamente loca! —exclama, aunque no está segura de si lo dice para ella o para sí misma.\nCorrer a la planta 1",
 "vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
+"aceptar_cuchillo": "the boolean value 'true'",
 "ataque_planta_3": "the boolean value 'true'",
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
 "cheshire_planta_1": "the boolean value 'false'",
 "codigo_final": "an empty string",
 "correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'true'",
+"cuchillo": "the boolean value 'true'",
+"cuchillo_utilizado": "the boolean value 'true'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
 "enfermera": "the boolean value 'true'",
 "habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
 "ignora_cheshire": "the boolean value 'false'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'true'",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
@@ -5363,6 +5363,38 @@
 "total_paginas": "the number 5"
 }
 },
+"bfb4c505351e": {
+"enlaces": [
+"Correr a la planta 1"
+],
+"errores": [],
+"texto": "La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.\nSamantha: — Tú… o-otra vez tú… —su voz vacila por un instante, pero la fuerza a sonar más firme—. ¿P-por qué me persigues?\nSamantha, a pesar del miedo que le hiela la espalda, planta los pies en el suelo y decide no retroceder. Su voz sale firme, aunque un nudo se le forma en la garganta:\nSamantha: —No sé quién eres…\nLa mujer reacciona como si aquellas palabras fueran una ofensa. Se lleva las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujen las raíces. Su voz se quiebra en un balbuceo histérico, cada sílaba más rota que la anterior.\nDe pronto, se lanza hacia adelante con una velocidad sorprendente.\nMujer — ¡Ladrona!\nEl choque derriba a ambas contra el suelo. Samantha siente el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer ataca con manotazos descontrolados, uñas largas y afiladas que arañan el aire hasta encontrar piel.\nSamantha: —¡Ah! — grita cuando una de esas uñas le corta la mejilla, dejando un hilo cálido de sangre que desciende por su rostro.\nReuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpea con violencia mientras se levanta de un salto. No se atreve a mirar atrás; solo corre hacia la puerta y sale disparada al pasillo, con la respiración cortada.\nSamantha: —¡Estás completamente loca! —exclama, sin saber si se lo grita a ella o a sí misma, mientras se aleja.\nCorrer a la planta 1",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'true'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'true'",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
 "c2224535150e": {
 "enlaces": [],
 "errores": [],
@@ -5391,6 +5423,70 @@
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"c2d13ffca2a4": {
+"enlaces": [
+"Arrepentirse y entrar en la sala de consultas",
+"Correr hacia la puerta principal"
+],
+"errores": [],
+"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacia la puerta principal",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
+"c3d66f623793": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
@@ -5529,19 +5625,18 @@
 "total_paginas": "the number 5"
 }
 },
-"d55157a2572a": {
+"d0578f8cac91": {
 "enlaces": [
-"Arrepentirse y entrar en la sala de consultas",
-"Correr hacía la puerta principal"
+"Sala de Consultas"
 ],
 "errores": [],
-"texto": "Samantha mantiene la mano en el pomo de la Sala de Consultas, dudando. La voz traviesa de Cheshire aún resuena en su mente, como una tentación. Al mirarla, la chica gótica la observa con los ojos brillantes y una sonrisa cargada de malicia, esperando su respuesta.\nFinalmente, Samantha aparta la mano del pomo y asiente en silencio.\nCheshire arquea una ceja, complacida, y su sonrisa se abre de par en par.\nCheshire: —Bien… que comience la diversión, jiji.\nCon un andar ligero, casi felino, se aleja hacia el vestíbulo. Samantha, con el estómago encogido, apenas logra susurrar:\nSamantha: —¿Qué piensas hacer?\nCheshire gira la cabeza, mostrándole una sonrisa traviesa.\nCheshire: —Espera y verás.\nSamantha la sigue con la mirada mientras la chica se oculta tras una esquina, a pocos pasos de la recepción. El corazón de Samantha late con fuerza, preguntándose si ha cometido un error al alentarla.\nEntonces, unos enfermeros aparecen cargando cajas de archivos y libros. Caminan despacio, concentrados en mantener el equilibrio. Cheshire capta la atención de Samantha y le guiña un ojo antes de señalar con el dedo a los desprevenidos.\nUn instante después, la joven salta desde su escondite como un felino abalanzándose sobre su presa. Golpea con precisión las cajas, que se desparraman por el suelo en un estrépito de papeles, carpetas y libros cayendo por todas partes.\nLos enfermeros pierden pie y chocan entre sí, maldiciendo y tratando de recoger el desastre. La escena atrae la atención inmediata de la enfermera Marta, que abandona su puesto en recepción y corre hacia ellos, visiblemente alterada. Otras personas del vestíbulo también se apresuran a ayudar.\nDurante unos segundos, el caos se apodera del lugar.\nSamantha permanece paralizada, con la respiración entrecortada, incapaz de reaccionar. Entonces, entre el alboroto, sus ojos se cruzan con los de Cheshire. La chica, aún medio agazapada, sonríe con un brillo travieso y la señala con el dedo, apuntando hacia la puerta de entrada.\nCheshire: —¡Ahora! ¿A qué esperas?\nArrepentirse y entrar en la sala de consultas\nCorrer hacía la puerta principal",
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
 "vars": {
 "aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
 "charla_cheshire_207": "the boolean value 'true'",
 "cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
 "codigo_final": "an empty string",
 "correr_puerta_principal": "the boolean value 'false'",
 "cuchillo": "the boolean value 'false'",
@@ -5549,50 +5644,18 @@
 "encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
 "enfermera": "the boolean value 'false'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
-"db86abcd2abe": {
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'true'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'true'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
 "habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
+"herida": "the boolean value 'true'",
 "huyendo_planta_3": "the boolean value 'true'",
 "ignora_cheshire": "the boolean value 'false'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
+"rechazar_cuchillo": "the boolean value 'true'",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -5656,6 +5719,39 @@
 "pagina_libro": "the number 1",
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"dd3fcb0d6300": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'false'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'false'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'true'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'true'",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -5785,71 +5881,6 @@
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"e12f10ad7204": {
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"e31139d868cc": {
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'false'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'false'",
-"cuchillo_utilizado": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'true'",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
@@ -6050,38 +6081,6 @@
 "total_paginas": "the number 5"
 }
 },
-"ed8b724d4605": {
-"enlaces": [
-"Correr a la planta 1"
-],
-"errores": [],
-"texto": "La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.\nSamantha: — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.\nSu mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.\nSamantha: — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?\nTodo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.\nLa mujer no respondió; seguía murmurando palabras incoherentes, pero algo en ella había cambiado. Al ver el cuchillo, su cuerpo se encorvó más, y su mirada adquirió un matiz distinto, una mezcla de miedo y hostilidad.\nSamantha: — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha bajó el cuchillo un par de centímetros, intentando que su tono no sonara amenazante.\nEse pequeño gesto fue suficiente para que la mujer reaccionara. De repente, lanzó un grito tan agudo y desgarrador que le hizo vibrar los tímpanos y se abalanzó sobre ella con la violencia de un depredador acorralado.\nEl impacto derribó a ambas. Samantha sintió las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto tomó el control: giró la muñeca y movió el cuchillo en un arco horizontal. Sintió la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.\nEl grito que escapó de la mujer esta vez fue de dolor. Se echó hacia atrás, tambaleante, y terminó acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre caía desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.\nSamantha, con la respiración agitada y un leve pinchazo en su propio brazo que decidió ignorar, se incorporó y salió corriendo de la habitación, sin mirar atrás.\nSamantha: — ¡Estás completamente loca! —exclamó, aunque no estaba segura de si lo decía para ella o para sí misma.\nCorrer a la planta 1",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'true'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'true'",
-"cuchillo_utilizado": "the boolean value 'true'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "eed188f638c8": {
 "enlaces": [],
 "errores": [],
@@ -6178,39 +6177,6 @@
 "total_paginas": "the number 5"
 }
 },
-"f8b07b905989": {
-"enlaces": [
-"Sala de Consultas"
-],
-"errores": [],
-"texto": "Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.\nAl llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.\nSamantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hice entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
-"vars": {
-"aceptar_cuchillo": "the boolean value 'true'",
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "an empty string",
-"correr_puerta_principal": "the boolean value 'false'",
-"cuchillo": "the boolean value 'true'",
-"cuchillo_utilizado": "the boolean value 'true'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rechazar_cuchillo": "the boolean value 'false'",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "f8d7c8474818": {
 "enlaces": [
 "Fin capítulo 2"
@@ -6275,6 +6241,40 @@
 "rechazar_cuchillo": "the boolean value 'false'",
 "rutas_disponibles_consulta": "an array (with the string \"[[Entregar cuchillo|Entregar]]\", and 1 other item)",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"fbf2002b68ba": {
+"enlaces": [
+"Sala de Consultas"
+],
+"errores": [],
+"texto": "Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.\nAl llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.\nSamantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.\nEnfermera Marta: —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!\nAntes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.\nApenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice “Sala de Consulta”. Marta la abre de un tirón, y con un empujón seco la hace entrar.\nEnfermera Marta: —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.\n\nSala de Consultas",
+"vars": {
+"aceptar_cuchillo": "the boolean value 'true'",
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_final": "an empty string",
+"correr_puerta_principal": "the boolean value 'false'",
+"cuchillo": "the boolean value 'true'",
+"cuchillo_utilizado": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'true'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rechazar_cuchillo": "the boolean value 'false'",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
