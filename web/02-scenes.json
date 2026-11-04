@@ -9,12 +9,9 @@
       ],
       "hotspots": [
         {
-          "label": "Puerta",
-          "targets": [
-            "Planta 1",
-            "Planta 3",
-            "Pasillo Derecho"
-          ],
+          "label": "Salir al pasillo",
+          "targets": [],
+          "view": "pasillo-p2",
           "rect": [
             48.3,
             19.3,
@@ -184,11 +181,8 @@
       "hotspots": [
         {
           "label": "Volver a la habitación",
-          "targets": [
-            "Cama",
-            "Escritorio",
-            "Salir"
-          ],
+          "targets": [],
+          "view": "habitacion-amarilla",
           "rect": [
             3,
             6,
