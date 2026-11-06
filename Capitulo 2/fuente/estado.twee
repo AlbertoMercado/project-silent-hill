@@ -2,10 +2,9 @@
 {
 (set:$codigo_final to "")
 (set:$cheshire_207 to false)
-(set:$cuchillo to false)
+(set:$estado to (dm:"cuchillo", "sin_ofrecer"))
 (set:$ataque_planta_3 to false)
 (set:$herida to false)
-(set:$cuchillo_utilizado to false)
 (set:$libro_207_planta_2 to false)
 (set:$pagina_libro to 1)
 (set:$total_paginas to 5)
@@ -19,7 +18,5 @@
 (set:$enfado_cheshire to false)
 (set:$charla_cheshire_207 to false)
 
-(set:$aceptar_cuchillo to false)
-(set:$rechazar_cuchillo to false)
 (set:$cheshire_planta_1 to false)
 }

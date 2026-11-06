@@ -1,5 +1,5 @@
 :: "207" Planta 3 [escena-sin-titulo] {"position":"1000,900","size":"100,100"}
-{(unless:$ataque_planta_3)[(display:"207 Comun")]
+<!-- lee: $ataque_planta_3 | escribe: $estado's cuchillo (en los enlaces), $habitacion_207_planta_3 -->{(unless:$ataque_planta_3)[(display:"207 Comun")]
 (else:)[(display:"207 Refugio")]}
 
 (text-colour:yellow)[Samantha:] — ¿De dónde has sacado eso?
@@ -8,13 +8,11 @@
 La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo mucho más peligroso que un arma.
 
 (link:"Aceptar cuchillo")[
-(set:$cuchillo to true)
-(set:$aceptar_cuchillo to true)
+(set:$estado's cuchillo to "aceptado")
 (goto:"Salir 207, Planta 3")
 ]
 (link:"Rechazar cuchillo")[
-(set:$cuchillo to false)
-(set:$rechazar_cuchillo to true)
+(set:$estado's cuchillo to "rechazado")
 (goto:"Salir 207, Planta 3")
 ]
 
@@ -156,13 +154,13 @@ Reuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance.
 
 
 :: Enfrentar [escena-sin-titulo] {"position":"1300,1100","size":"100,100"}
-{
+<!-- lee: $encuentro_samantha_pasillo, $estado's cuchillo | escribe: $estado's cuchillo, $herida, $huyendo_planta_3 (en el enlace) -->{
 (display:"Enfrentamiento Mujer")
 (if:$encuentro_samantha_pasillo) [(display:"Enfrentamiento Pasillo")]
 (else:)[(display:"Enfrentamiento Habitación")]
-(if:$cuchillo) [
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado")) [
 (display:"Enfrentamiento Cuchillo")
-(set:$cuchillo_utilizado to true)
+(set:$estado's cuchillo to "utilizado")
 ]
 (else:)[
 (display:"Enfrentamiento Sin Cuchillo")
@@ -237,10 +235,10 @@ Samantha siente un leve cosquilleo en la nuca, como si alguien la observara desd
 
 
 :: Pasillo Ruido [Planta-3] {"position":"500,1100","size":"100,100"}
-Samantha sale de la habitación y cierra la puerta con cuidado, intentando que el chirrido del metal no retumbe demasiado en el pasillo silencioso. Se queda unos segundos quieta, como si necesitara asegurarse de que la extraña conversación con Cheshire no había sido más que un mal sueño.
+<!-- lee: $enfermera, $estado's cuchillo | escribe: nada -->Samantha sale de la habitación y cierra la puerta con cuidado, intentando que el chirrido del metal no retumbe demasiado en el pasillo silencioso. Se queda unos segundos quieta, como si necesitara asegurarse de que la extraña conversación con Cheshire no había sido más que un mal sueño.
 {(if:$enfermera)[(display:"Habitación Ruido")]
 (else:)[(display:"Ruido Enfermera")]
-(if:$cuchillo)[(display:"Con Cuchillo")]
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado"))[(display:"Con Cuchillo")]
 (else:)[(display:"Sin Cuchillo")]}
 
 
@@ -316,10 +314,10 @@ Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la hab
 
 
 :: Salir 207, Planta 3 [escena-sin-titulo] {"position":"1100,1100","size":"100,100"}
-{
+<!-- lee: $estado's cuchillo, $ataque_planta_3 | escribe: $rutas_disponibles_pasillo, $encuentro_samantha_pasillo, $huyendo_planta_3 -->{
 (set:$rutas_disponibles_pasillo to (a:))
 
-(if:$cuchillo)[(display:"Aceptar Cuchillo")]
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado"))[(display:"Aceptar Cuchillo")]
 (else:)[(display:"Rechazar Cuchillo")]
 (unless:$ataque_planta_3)[
 (display:"Pasillo Ruido")

@@ -1,5 +1,5 @@
 :: Consulta [escena-sin-titulo] {"position":"2500,300","size":"100,100"}
-{
+<!-- lee: $intento_huir_puerta_principal, $herida, $estado's cuchillo | escribe: $rutas_disponibles_consulta -->{
 (set:$rutas_disponibles_consulta to (a:))
 
 (unless:$intento_huir_puerta_principal)[
@@ -8,7 +8,7 @@
 
 (set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
 ]
-(else-if:$cuchillo_utilizado)[
+(else-if:$estado's cuchillo is in (a:"utilizado", "entregado"))[
 (display:"Consulta - Cuchillo Utilizado")
 
 (set:$rutas_disponibles_consulta to it + (a: '[[Entregar cuchillo|Entregar]]'))
@@ -312,7 +312,11 @@ Antes de salir, lanza una última mirada al doctor: él permanece sentado, obser
 
 
 :: Entregar [escena-sin-titulo] {"position":"2600,100","size":"100,100"}
-{(set:$cuchillo to false)}
+<!-- lee: $estado's cuchillo | escribe: $estado's cuchillo (primera vez: "utilizado" → "entregado") -->{
+(if:$estado's cuchillo is "utilizado")[
+(set:$estado's cuchillo to "entregado")
+]
+}
 Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
 
 (text-colour:navy)[Dr. Hartmann]  (suavemente): —Gracias, Samantha… es lo mejor.

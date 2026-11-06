@@ -39,6 +39,14 @@ Solo cuando el cambio es **intencionado** (texto reescrito, escena nueva). Flujo
 2. Compruebas que son exactamente las que querías.
 3. `--actualizar`, y el cambio del dorado va **en el mismo commit** que el cambio de texto. Así el diff de `tests/dorado/` es el registro de qué ha cambiado en el juego.
 
+## Refactors de estado (sin cambiar el texto)
+Un refactor que solo cambia **cómo se guarda** el estado no regraba el dorado: debe pasar tal cual. Para eso `tools/test_recorridos.py` normaliza el dorado y las pantallas nuevas antes de comparar:
+- `ALIAS_VARIABLES`: renombres (nombre antiguo → nuevo).
+- `MIGRACIONES_VARIABLES`: varias variables antiguas → una nueva, con una tabla que da el valor nuevo para **cada** combinación de valores antiguos. Si aparece una combinación que no está en la tabla, la variable vale `NO MIGRABLE: …` y el test falla.
+- `DATAMAPS_ESTADO`: datamaps de estado agrupado (`$estado`) cuyas claves se leen como variables (`estado.cuchillo`) en lugar de su resumen.
+
+Cuando el autor lo aprueba, se regraba el dorado con `--actualizar` y se quita la migración (p. ej. T-013).
+
 ## Qué no cubre
 - Combinaciones de estado oculto que ni el grafo ni las semillas elegidas lleguen a recorrer (se cubre mucho, no todo: es muestreo). Si añades una rama nueva, vuelve a ejecutar `--seleccionar`.
 - Audio e imágenes: solo se comprueba que el texto no se rompe.

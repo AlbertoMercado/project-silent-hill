@@ -258,10 +258,9 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
 {
 (set:$codigo_final to "")
 (set:$cheshire_207 to false)
-(set:$cuchillo to false)
+(set:$estado to (dm:"cuchillo", "sin_ofrecer"))
 (set:$ataque_planta_3 to false)
 (set:$herida to false)
-(set:$cuchillo_utilizado to false)
 (set:$libro_207_planta_2 to false)
 (set:$pagina_libro to 1)
 (set:$total_paginas to 5)
@@ -275,14 +274,14 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
 (set:$enfado_cheshire to false)
 (set:$charla_cheshire_207 to false)
 
-(set:$aceptar_cuchillo to false)
-(set:$rechazar_cuchillo to false)
 (set:$cheshire_planta_1 to false)
 }
 
 
 :: Final [escena-sin-titulo] {"position":"2700,300","size":"100,100"}
-{
+<!-- lee: $habitacion_207_planta_3, $ataque_planta_3, $cheshire_planta_1, $ignora_cheshire, $enfado_cheshire, $correr_puerta_principal, $herida, $estado's cuchillo | escribe: $codigo_final -->{
+(set:_cuchillo to $estado's cuchillo)
+(set:_acepto_cuchillo to _cuchillo is in (a:"aceptado", "utilizado", "entregado"))
 (set:$codigo_final to (cond:
 (not $habitacion_207_planta_3) and (not $ataque_planta_3) and (not $cheshire_planta_1), "SPEED",
 (not $habitacion_207_planta_3) and (not $ataque_planta_3) and $ignora_cheshire, "IGNORE",
@@ -290,19 +289,19 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
 (not $habitacion_207_planta_3) and (not $ataque_planta_3) and $correr_puerta_principal, "HELP",
 (not $habitacion_207_planta_3) and (not $herida) and $ataque_planta_3, "SCARE",
 (not $habitacion_207_planta_3) and $herida, "BLOOD",
-$rechazar_cuchillo and $herida, "REJECT",
-$rechazar_cuchillo and $ataque_planta_3 and (not $herida), "FEAR",
-$rechazar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "MY-WAY",
-$rechazar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "MAD",
-$rechazar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "OUR-WAY",
-$rechazar_cuchillo and (not $ataque_planta_3) and (not $herida), "NOTHING",
-$aceptar_cuchillo and $ataque_planta_3 and (not $cuchillo_utilizado), "HIDDEN",
-$aceptar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "CHANGE",
-$aceptar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "CRAZY",
-$aceptar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "NO-ESCAPE",
-$aceptar_cuchillo and (not $ataque_planta_3) and (not $cuchillo_utilizado), "GRATEFUL",
-$aceptar_cuchillo and $cuchillo_utilizado and $cuchillo, "KNIFE",
-$aceptar_cuchillo and $cuchillo_utilizado and (not $cuchillo), "HOPE",
+(_cuchillo is "rechazado") and $herida, "REJECT",
+(_cuchillo is "rechazado") and $ataque_planta_3 and (not $herida), "FEAR",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and $ignora_cheshire, "MY-WAY",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and $enfado_cheshire, "MAD",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and $correr_puerta_principal, "OUR-WAY",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and (not $herida), "NOTHING",
+(_cuchillo is "aceptado") and $ataque_planta_3, "HIDDEN",
+_acepto_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "CHANGE",
+_acepto_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "CRAZY",
+_acepto_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "NO-ESCAPE",
+(_cuchillo is "aceptado") and (not $ataque_planta_3), "GRATEFUL",
+(_cuchillo is "utilizado"), "KNIFE",
+(_cuchillo is "entregado"), "HOPE",
 true, "UNKNOWN"))
 }
 Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.
@@ -345,7 +344,7 @@ En la parte inferior, un pequeño mapa en relieve confirma su ubicación: Planta
 
 
 :: Consulta [escena-sin-titulo] {"position":"2500,300","size":"100,100"}
-{
+<!-- lee: $intento_huir_puerta_principal, $herida, $estado's cuchillo | escribe: $rutas_disponibles_consulta -->{
 (set:$rutas_disponibles_consulta to (a:))
 
 (unless:$intento_huir_puerta_principal)[
@@ -354,7 +353,7 @@ En la parte inferior, un pequeño mapa en relieve confirma su ubicación: Planta
 
 (set:$rutas_disponibles_consulta to it + (a: '[[Fin capítulo 2|Final]]'))
 ]
-(else-if:$cuchillo_utilizado)[
+(else-if:$estado's cuchillo is in (a:"utilizado", "entregado"))[
 (display:"Consulta - Cuchillo Utilizado")
 
 (set:$rutas_disponibles_consulta to it + (a: '[[Entregar cuchillo|Entregar]]'))
@@ -658,7 +657,11 @@ Antes de salir, lanza una última mirada al doctor: él permanece sentado, obser
 
 
 :: Entregar [escena-sin-titulo] {"position":"2600,100","size":"100,100"}
-{(set:$cuchillo to false)}
+<!-- lee: $estado's cuchillo | escribe: $estado's cuchillo (primera vez: "utilizado" → "entregado") -->{
+(if:$estado's cuchillo is "utilizado")[
+(set:$estado's cuchillo to "entregado")
+]
+}
 Samantha observa el cuchillo por un segundo. El hilo de sangre seca en el filo le recuerda el encuentro con la extraña mujer, y su cuerpo comienza a temblar sin control. Respira hondo, y con un gesto casi automático, deposita el arma en la mano del doctor.
 
 (text-colour:navy)[Dr. Hartmann]  (suavemente): —Gracias, Samantha… es lo mejor.
@@ -1186,7 +1189,7 @@ La manilla está gastada, como si se hubiera usado cientos de veces, y una liger
 
 
 :: "207" Planta 3 [escena-sin-titulo] {"position":"1000,900","size":"100,100"}
-{(unless:$ataque_planta_3)[(display:"207 Comun")]
+<!-- lee: $ataque_planta_3 | escribe: $estado's cuchillo (en los enlaces), $habitacion_207_planta_3 -->{(unless:$ataque_planta_3)[(display:"207 Comun")]
 (else:)[(display:"207 Refugio")]}
 
 (text-colour:yellow)[Samantha:] — ¿De dónde has sacado eso?
@@ -1195,13 +1198,11 @@ La manilla está gastada, como si se hubiera usado cientos de veces, y una liger
 La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo mucho más peligroso que un arma.
 
 (link:"Aceptar cuchillo")[
-(set:$cuchillo to true)
-(set:$aceptar_cuchillo to true)
+(set:$estado's cuchillo to "aceptado")
 (goto:"Salir 207, Planta 3")
 ]
 (link:"Rechazar cuchillo")[
-(set:$cuchillo to false)
-(set:$rechazar_cuchillo to true)
+(set:$estado's cuchillo to "rechazado")
 (goto:"Salir 207, Planta 3")
 ]
 
@@ -1346,13 +1347,13 @@ Reuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance.
 
 
 :: Enfrentar [escena-sin-titulo] {"position":"1300,1100","size":"100,100"}
-{
+<!-- lee: $encuentro_samantha_pasillo, $estado's cuchillo | escribe: $estado's cuchillo, $herida, $huyendo_planta_3 (en el enlace) -->{
 (display:"Enfrentamiento Mujer")
 (if:$encuentro_samantha_pasillo) [(display:"Enfrentamiento Pasillo")]
 (else:)[(display:"Enfrentamiento Habitación")]
-(if:$cuchillo) [
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado")) [
 (display:"Enfrentamiento Cuchillo")
-(set:$cuchillo_utilizado to true)
+(set:$estado's cuchillo to "utilizado")
 ]
 (else:)[
 (display:"Enfrentamiento Sin Cuchillo")
@@ -1427,10 +1428,10 @@ Samantha siente un leve cosquilleo en la nuca, como si alguien la observara desd
 
 
 :: Pasillo Ruido [Planta-3] {"position":"500,1100","size":"100,100"}
-Samantha sale de la habitación y cierra la puerta con cuidado, intentando que el chirrido del metal no retumbe demasiado en el pasillo silencioso. Se queda unos segundos quieta, como si necesitara asegurarse de que la extraña conversación con Cheshire no había sido más que un mal sueño.
+<!-- lee: $enfermera, $estado's cuchillo | escribe: nada -->Samantha sale de la habitación y cierra la puerta con cuidado, intentando que el chirrido del metal no retumbe demasiado en el pasillo silencioso. Se queda unos segundos quieta, como si necesitara asegurarse de que la extraña conversación con Cheshire no había sido más que un mal sueño.
 {(if:$enfermera)[(display:"Habitación Ruido")]
 (else:)[(display:"Ruido Enfermera")]
-(if:$cuchillo)[(display:"Con Cuchillo")]
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado"))[(display:"Con Cuchillo")]
 (else:)[(display:"Sin Cuchillo")]}
 
 
@@ -1506,10 +1507,10 @@ Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la hab
 
 
 :: Salir 207, Planta 3 [escena-sin-titulo] {"position":"1100,1100","size":"100,100"}
-{
+<!-- lee: $estado's cuchillo, $ataque_planta_3 | escribe: $rutas_disponibles_pasillo, $encuentro_samantha_pasillo, $huyendo_planta_3 -->{
 (set:$rutas_disponibles_pasillo to (a:))
 
-(if:$cuchillo)[(display:"Aceptar Cuchillo")]
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado"))[(display:"Aceptar Cuchillo")]
 (else:)[(display:"Rechazar Cuchillo")]
 (unless:$ataque_planta_3)[
 (display:"Pasillo Ruido")
