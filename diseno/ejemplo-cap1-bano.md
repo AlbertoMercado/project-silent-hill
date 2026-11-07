@@ -1,6 +1,7 @@
 ---
 id: cap1/bano/espejo-primera-vez
 capitulo: 1
+estado: esqueleto
 tipo: escena
 personajes: [samantha]
 lugares: [hab207]

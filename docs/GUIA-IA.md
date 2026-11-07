@@ -25,13 +25,13 @@ Objetivo: que la IA te ayude a redactar y a programar **sin inventar** y **sin p
 
 **C. Un paquete por tarea (lo que usarás el 90% del tiempo)**
 ```
-python3 tools/contexto.py bible/pasajes/mi-ficha.md --tarea enriquecer
+python3 tools/contexto.py diseno/cap3/fichas/mi-ficha.md --tarea enriquecer
 ```
 Imprime el paquete (contexto mínimo + estilo + canon de los personajes y lugares de la ficha + la ficha). Lo copias y lo pegas al principio de la petición. Si la ficha cita personajes/lugares nuevos, el paquete se amplía solo; si pasa del presupuesto (`--max`), recorta lo menos importante y te avisa.
 
 ## 3. El ciclo para cada pasaje
 1. Escribe tu **narrativa en bruto** (en Docs, notas, donde quieras).
-2. Crea la **ficha** (`bible/pasajes/_plantilla.md`): objetivo, hechos obligatorios, prohibido, tono, estado que lee/escribe. La ficha es lo que impide que la IA invente.
+2. Crea la **ficha** (`diseno/_plantilla.md`): objetivo, hechos obligatorios, prohibido, tono, estado que lee/escribe. La ficha es lo que impide que la IA invente.
 3. Genera el paquete y lanza la tarea **T1** (abajo).
 4. Revisa con la **checklist** (sección 5), pasa el texto a `Capitulo N/fuente/...twee`.
 5. Si la IA ha propuesto canon nuevo (DUDAS/AÑADIDOS que quieres conservar), lo mueves a la Biblia con un commit `canon: ...`.

@@ -1,4 +1,6 @@
-# Decisiones que viajan entre capítulos (borrador del contrato de estado)
+# Decisiones que viajan entre capítulos (borrador del contrato de estado) [PROPUESTO]
+
+*Motivo: el código usa aún booleanos sueltos; se confirma cuando se cierren T-002 (diseño del cap. 3) y T-004 (enums).*
 | Dimensión | Valores | Dónde nace | Dónde se usa |
 |---|---|---|---|
 | cuchillo | ninguno, aceptado, rechazado, usado, entregado | cap2 planta 3 / consulta | cap3 aseos, Marta |

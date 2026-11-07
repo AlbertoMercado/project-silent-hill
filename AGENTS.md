@@ -4,8 +4,9 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 
 ## Estructura
 - `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`)
-- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo 3/src/` el capítulo 3, aún sin migrar (un único .twee) · `Capitulo N/build/` HTML publicados
-- `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo, fichas de pasaje)
+- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo 3/deployment/` el capítulo 3, provisionalmente en un único .twee sin build ni tests (hasta T-005) · `Capitulo N/build/` HTML publicados
+- `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo)
+- `diseno/` producción: `capN/diseno.md` y `capN/fichas/` (una ficha por pasaje); `_plantilla.md` y un ejemplo
 - `tools/` build, lint, generador de contexto · `web/` y `Concept Art/` no se tocan
 
 ## Reglas de narrativa (ver `bible/estilo.md`)
@@ -24,10 +25,22 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 8. Nombres de pasaje sin comillas ni símbolos raros. Variables en `snake_case` español, sin typos.
 9. Cada pasaje de escena lleva al inicio un comentario `<!-- lee: ... | escribe: ... -->`.
 
+## Roles de trabajo
+Contratos completos en `docs/ROLES.md`; plan de implantación en `docs/PLAN-ROLES.md`.
+- Si el primer mensaje de la sesión es `Rol: X. Tarea: Y`, lee `docs/ROLES.md` y `prompts/roles/X.md` y actúa **solo dentro de ese rol** (`arquitectura`, `diseno-narrativo`, `diseno-capitulos`, `preparacion-pasaje`, `generacion-pasaje`, `implementacion`). Si dice `Triaje`, ejecuta `python3 tools/pendientes.py` y recomienda la primera tarea. Si no hay rol, pregunta cuál toca antes de modificar nada.
+- Solo `diseno-narrativo` escribe en `bible/`. Un rol no toca las carpetas de otro.
+- Lo que detectes fuera de tu rol se añade a `pendientes.md` (qué y qué rol lo hace); no se arregla.
+- **Nada se sube a git sin aprobación explícita del autor.** Los commits locales sí. Sin instrucción del autor, el trabajo es de análisis y propuesta: no se modifica el repo.
+
 ## Flujo con la IA
 Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor decide. Nunca edites `bible/` sin una propuesta aceptada; quien revisa no es quien creó.
 
 ## Antes de dar nada por terminado
 - `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
 - `tools/build.sh N` compila y `python3 tools/test_recorridos.py N` pasa (ver `docs/TESTS.md`; si el cambio de texto es intencionado, regrabar con `--actualizar` en el mismo commit).
+- `tools/comprobar_flujo.sh` sin fallos (es lo que ejecuta la CI en el trabajo `flujo`).
+- Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.
+- Si tocaste el diseño o los enlaces de un capítulo: `python3 tools/comprobar_grafo.py N` sin diferencias.
+- Antes de proponer una narración enriquecida al autor: `python3 tools/revisar_texto.py <ficha>` sin BLOQUEA.
+- Si tocaste fichas: `python3 tools/comprobar_ficha.py diseno` sin errores; si una ficha está implementada, `python3 tools/comprobar_pasaje.py diseno`.
 - Cambios de canon → actualizar `bible/` en el mismo commit.

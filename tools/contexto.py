@@ -55,7 +55,7 @@ def entidades(ids):
     """Fichas de personajes/lugares. Sin ids: todas (útil en las tareas de canon)."""
     out = []
     for f in sorted(glob.glob(os.path.join(B, '**', '*.md'), recursive=True)):
-        if os.sep + 'pasajes' + os.sep in f or os.sep + 'propuestas' + os.sep in f:
+        if os.sep + 'propuestas' + os.sep in f:
             continue
         t = open(f, encoding='utf-8').read()
         meta = frontmatter(t)

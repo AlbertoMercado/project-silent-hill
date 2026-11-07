@@ -72,14 +72,14 @@ Samantha levanta la vista. Cheshire está recostada contra la pared, un pie apoy
 
 
 :: Correr Planta 1 [Planta-1] {"position":"700,100","size":"100,100"}
-Samantha corría sin mirar atrás. El eco de sus pasos resonaba en el pasillo vacío, acompasado con su respiración agitada. Descendió las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le subía por las piernas. No se detuvo en ninguno de los descansillos; solo quería poner la mayor distancia posible entre ella y aquella mujer que la había atacado.
-Al llegar a la planta 1, siguió corriendo sin rumbo, guiada solo por la urgencia de escapar. Giró una esquina a toda velocidad… y chocó contra alguien con tal fuerza que ambas casi cayeron al suelo.
-Samantha retrocedió un paso, intentando recuperar el equilibrio. Frente a ella estaba una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro estaba recogido en un moño tirante aunque se dejaban ver algunas mechones blanquecinos frutos de la edad, y en sus ojos había una mezcla de severidad y cansancio que hizo que a Samantha se le encogiera el estómago. No la conocía, pero su sola presencia le transmitía incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tenia un distintivo en su pecho que indicaba su nombre: Marta.
+Samantha corre sin mirar atrás. El eco de sus pasos resuena en el pasillo vacío, acompasado con su respiración agitada. Desciende las escaleras a toda prisa, saltando los últimos peldaños de cada tramo, ignorando el dolor que le sube por las piernas. No se detiene en ninguno de los descansillos; solo quiere poner la mayor distancia posible entre ella y aquella mujer que la ha atacado.
+Al llegar a la planta 1, sigue corriendo sin rumbo, guiada solo por la urgencia de escapar. Gira una esquina a toda velocidad… y choca contra alguien con tal fuerza que ambas casi caen al suelo.
+Samantha retrocede un paso, intentando recuperar el equilibrio. Frente a ella está una mujer vestida con uniforme de enfermería blanco, perfectamente planchado pero con un aire de rigidez casi militar. Su cabello oscuro está recogido en un moño tirante aunque se dejan ver algunos mechones blanquecinos frutos de la edad, y en sus ojos hay una mezcla de severidad y cansancio que hace que a Samantha se le encoja el estómago. No la conoce, pero su sola presencia le transmite incomodidad, como si pudiera leerla de un vistazo y emitir un juicio inmediato. Tiene un distintivo en su pecho que indica su nombre: Marta.
 
-(text-colour:red)[Enfermera Marta:] —Tú… siempre tú… —dice, con un tono que no dejaba claro si se trataba de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!
+(text-colour:red)[Enfermera Marta:] —Tú… siempre tú… —dice, con un tono que no deja claro si se trata de una acusación o un reproche repetido mil veces—. ¿Qué demonios estás haciendo? El doctor te espera en la sala de consultas. ¡Vamos!
 
 Antes de que Samantha pueda articular palabra, Marta le agarra la muñeca con fuerza. El apretón le arranca una mueca de dolor y un cierre instintivo de los ojos. Sin aflojar, tira de ella por el pasillo con paso decidido, como si arrastrara a una niña que se hubiera escapado de clase.
-Apenas caminan unos metros antes de detenerse frente a una puerta con una placa que decía //“Sala de Consulta”//. Marta la abre de un tirón, y con un empujón seco la hice entrar.
+Apenas caminan unos metros antes de detenerse frente a una puerta con una placa que dice //“Sala de Consulta”//. Marta la abre de un tirón, y con un empujón seco la hace entrar.
 
 (text-colour:red)[Enfermera Marta:] —Deja de hacerle perder el tiempo al doctor —espeta, clavándole una última mirada de desaprobación antes de cerrar la puerta tras de sí.
 <!-- -->
@@ -151,7 +151,7 @@ Samantha permanece paralizada, con la respiración entrecortada, incapaz de reac
 (text-colour:purple)[Cheshire: ]—¡Ahora! ¿A qué esperas?
 
 [[Arrepentirse y entrar en la sala de consultas|Arrepentirse]]
-(link:"Correr hacía la puerta principal")[
+(link:"Correr hacia la puerta principal")[
 (set:$correr_puerta_principal to true)
 (goto:"Puerta Principal")
 ]

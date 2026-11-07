@@ -25,4 +25,4 @@ MIS NOTAS (narrativa en bruto):
 - Longitud (`corta/media/larga`) según la cantidad de eventos.
 
 # SALIDA
-1) La ficha completa lista para guardar en `bible/pasajes/`. 2) PREGUNTAS (máx. 6). 3) ESTADO NUEVO PROPUESTO. 4) Avisos de coherencia con id.
+1) La ficha completa lista para guardar en `diseno/capN/fichas/`. 2) PREGUNTAS (máx. 6). 3) ESTADO NUEVO PROPUESTO. 4) Avisos de coherencia con id.

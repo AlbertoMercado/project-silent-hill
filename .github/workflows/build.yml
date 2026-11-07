@@ -23,6 +23,17 @@ jobs:
         with:
           name: builds
           path: "Capitulo */build/index.html"
+  flujo:
+    # Flujo de trabajo por roles (docs/ROLES.md): fichas, pendientes, diseño de capítulos, pasajes y revisión de texto
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Comprobaciones del flujo
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: tools/comprobar_flujo.sh
   detectar:
     # Decide qué capítulos hay que probar (solo los modificados, o todos si cambia algo compartido)
     runs-on: ubuntu-latest

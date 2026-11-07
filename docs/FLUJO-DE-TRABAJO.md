@@ -1,5 +1,7 @@
 # Flujo de trabajo con la IA
 
+> **Roles.** Las sesiones se organizan ahora por roles (`docs/ROLES.md`, `prompts/roles/`): cada sesión abre con "Rol: X. Tarea: Y" y las tareas entre roles se registran en `pendientes.md`. Las fases A–E de abajo y sus prompts siguen siendo las **herramientas** de cada rol (A y E → diseño narrativo, B → preparación, C → generación, D → implementación).
+
 Reglas del juego: **la IA propone y revisa; tú decides.** Cada fase termina en una *puerta* donde pasas tú. Nada llega al canon, a un pasaje o al juego sin pasar por su puerta.
 
 ```
@@ -38,7 +40,7 @@ La ficha es el contrato que impide que la IA invente.
 
 | Paso | Qué haces | Tarea |
 |---|---|---|
-| 1 | Copia `bible/pasajes/_plantilla.md`, rellena id, capítulo, personajes, lugares. Escribe tus notas del pasaje en un `.txt` | — |
+| 1 | Copia `diseno/_plantilla.md`, rellena id, capítulo, personajes, lugares. Escribe tus notas del pasaje en un `.txt` | — |
 | 2 | La IA genera la ficha completa y te lista sus **preguntas** (nunca rellena un hueco inventando) | **B1** |
 | 3 | Validación: "¿podría redactar sin preguntar y sin inventar?" | **B2**, otra sesión |
 | **Puerta 2** | Contestas las preguntas y apruebas la ficha. Sin "LISTA PARA REDACTAR: SÍ" no se pasa a C. | tú |

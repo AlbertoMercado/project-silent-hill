@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Pruebas de tools/comprobar_pasaje.py. Uso: python3 tools/test_comprobar_pasaje.py"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comprobar_pasaje as cp  # noqa: E402
+
+fallos = 0
+TEXTO = ('Samantha empuja la puerta.\n\n(text-colour:yellow)[Samantha:] —¿Hay alguien?\n\n'
+         'El eco no responde.\n\n[[Salir|Pasillo]]')
+
+
+def ficha(estado='implementada', narracion_enriquecida=TEXTO, pasaje='Puerta'):
+    cab = f'---\nid: cap9/puerta\ncapitulo: 9\nestado: {estado}\n' + (f'pasaje: {pasaje}\n' if pasaje else '') + '---\n'
+    return cab + f'## Narración\nbase\n\n## Narración enriquecida\n{narracion_enriquecida}\n\n## AÑADIDOS\nNinguno\n'
+
+
+def pasajes(texto):
+    return {'Puerta': {'text': texto, 'tags': []}}
+
+
+def caso(nombre, errores, debe_pasar, fragmento=''):
+    global fallos
+    bien = (not errores) if debe_pasar else (bool(errores) and any(fragmento in e for e in errores))
+    print(('ok    ' if bien else 'FALLA ') + nombre + ('' if bien else f'  -> {errores}'))
+    fallos += 0 if bien else 1
+
+
+CABECERA = '<!-- lee: $estado | escribe: nada -->\n'
+caso('texto idéntico', cp.comparar(ficha(), pasajes(TEXTO)), True)
+caso('la cabecera «lee/escribe» y la marca final no cuentan',
+     cp.comparar(ficha(), pasajes(CABECERA + TEXTO + '\n\n<!-- -->')), True)
+caso('espacios al final de línea no cuentan', cp.comparar(ficha(), pasajes(TEXTO.replace('puerta.', 'puerta.   '))), True)
+caso('una palabra cambiada', cp.comparar(ficha(), pasajes(TEXTO.replace('empuja', 'abre'))), False, 'no coincide')
+caso('se pierde un enlace', cp.comparar(ficha(), pasajes(TEXTO.replace('[[Salir|Pasillo]]', ''))), False, 'no coincide')
+caso('párrafos pegados (falta una línea vacía)', cp.comparar(ficha(), pasajes(TEXTO.replace('puerta.\n\n', 'puerta.\n'))), False, 'no coincide')
+caso('el pasaje no existe', cp.comparar(ficha(pasaje='Otra'), pasajes(TEXTO)), False, 'no existe')
+caso('falta el campo pasaje', cp.comparar(ficha(pasaje=''), pasajes(TEXTO)), False, 'falta `pasaje')
+caso('verificada también se comprueba', cp.comparar(ficha('verificada'), pasajes('otro texto')), False, 'no coincide')
+caso('ficha aún no implementada: se salta', cp.comparar(ficha('aprobada'), pasajes('otro texto')), True)
+caso('sin narración enriquecida', cp.comparar(ficha(narracion_enriquecida=''), pasajes(TEXTO)), False, 'Narración enriquecida')
+caso('sin cabecera', cp.comparar('## Narración\nx', pasajes(TEXTO)), False, 'cabecera')
+
+print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
+sys.exit(1 if fallos else 0)

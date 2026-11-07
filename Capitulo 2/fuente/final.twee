@@ -1,5 +1,7 @@
 :: Final [escena-sin-titulo] {"position":"2700,300","size":"100,100"}
-{
+<!-- lee: $habitacion_207_planta_3, $ataque_planta_3, $cheshire_planta_1, $ignora_cheshire, $enfado_cheshire, $correr_puerta_principal, $herida, $estado's cuchillo | escribe: $codigo_final -->{
+(set:_cuchillo to $estado's cuchillo)
+(set:_acepto_cuchillo to _cuchillo is in (a:"aceptado", "utilizado", "entregado"))
 (set:$codigo_final to (cond:
 (not $habitacion_207_planta_3) and (not $ataque_planta_3) and (not $cheshire_planta_1), "SPEED",
 (not $habitacion_207_planta_3) and (not $ataque_planta_3) and $ignora_cheshire, "IGNORE",
@@ -7,19 +9,19 @@
 (not $habitacion_207_planta_3) and (not $ataque_planta_3) and $correr_puerta_principal, "HELP",
 (not $habitacion_207_planta_3) and (not $herida) and $ataque_planta_3, "SCARE",
 (not $habitacion_207_planta_3) and $herida, "BLOOD",
-$rechazar_cuchillo and $herida, "REJECT",
-$rechazar_cuchillo and $ataque_planta_3 and (not $herida), "FEAR",
-$rechazar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "MY-WAY",
-$rechazar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "MAD",
-$rechazar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "OUR-WAY",
-$rechazar_cuchillo and (not $ataque_planta_3) and (not $herida), "NOTHING",
-$aceptar_cuchillo and $ataque_planta_3 and (not $cuchillo_utilizado), "HIDDEN",
-$aceptar_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "CHANGE",
-$aceptar_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "CRAZY",
-$aceptar_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "NO-ESCAPE",
-$aceptar_cuchillo and (not $ataque_planta_3) and (not $cuchillo_utilizado), "GRATEFUL",
-$aceptar_cuchillo and $cuchillo_utilizado and $cuchillo, "KNIFE",
-$aceptar_cuchillo and $cuchillo_utilizado and (not $cuchillo), "HOPE",
+(_cuchillo is "rechazado") and $herida, "REJECT",
+(_cuchillo is "rechazado") and $ataque_planta_3 and (not $herida), "FEAR",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and $ignora_cheshire, "MY-WAY",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and $enfado_cheshire, "MAD",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and $correr_puerta_principal, "OUR-WAY",
+(_cuchillo is "rechazado") and (not $ataque_planta_3) and (not $herida), "NOTHING",
+(_cuchillo is "aceptado") and $ataque_planta_3, "HIDDEN",
+_acepto_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "CHANGE",
+_acepto_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "CRAZY",
+_acepto_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "NO-ESCAPE",
+(_cuchillo is "aceptado") and (not $ataque_planta_3), "GRATEFUL",
+(_cuchillo is "utilizado"), "KNIFE",
+(_cuchillo is "entregado"), "HOPE",
 true, "UNKNOWN"))
 }
 Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.

@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Pruebas de tools/comprobar_rol.py: rutas válidas/ajenas, coherencia con prompts y repo git de prueba.
+
+Uso: python3 tools/test_comprobar_rol.py     (código de salida 0 = todo bien)
+"""
+import os
+import subprocess
+import sys
+import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comprobar_rol as cr  # noqa: E402
+
+CFG = cr.cargar()
+fallos = 0
+
+
+def comprobar(nombre, condicion, detalle=''):
+    global fallos
+    print(('ok    ' if condicion else 'FALLA ') + nombre + ('' if condicion else f'  -> {detalle}'))
+    fallos += 0 if condicion else 1
+
+
+def prueba_rutas(rol, rutas, esperadas):
+    malas = cr.infractoras(rol, rutas, CFG)
+    comprobar(f'{rol}: {rutas} -> fuera de rol {esperadas}', malas == sorted(esperadas), malas)
+
+
+# --- Rutas: casos válidos y ajenos --------------------------------------
+prueba_rutas('diseno-narrativo', ['bible/personajes/marta.md', 'pendientes.md'], [])
+prueba_rutas('diseno-narrativo', ['bible/estilo.md', 'Capitulo 2/fuente/planta3.twee'], ['Capitulo 2/fuente/planta3.twee'])
+prueba_rutas('arquitectura', ['tools/build.sh', 'docs/ROLES.md', '.github/workflows/build.yml', 'tests/dorado/capitulo-1.json'], [])
+prueba_rutas('arquitectura', ['bible/estilo.md', 'diseno/cap3/fichas/hall.md'], ['bible/estilo.md', 'diseno/cap3/fichas/hall.md'])
+prueba_rutas('diseno-capitulos', ['diseno/cap3/diseno.md', 'diseno/cap3/fichas/hall.md'], [])
+prueba_rutas('diseno-capitulos', ['Capitulo 3/fuente/hall.twee'], ['Capitulo 3/fuente/hall.twee'])
+prueba_rutas('preparacion-pasaje', ['diseno/cap3/fichas/hall.md'], [])
+prueba_rutas('preparacion-pasaje', ['diseno/cap3/diseno.md'], ['diseno/cap3/diseno.md'])
+prueba_rutas('generacion-pasaje', ['diseno/cap3/fichas/hall.md', 'pendientes.md'], [])
+prueba_rutas('generacion-pasaje', ['bible/estilo.md'], ['bible/estilo.md'])
+prueba_rutas('implementacion', ['Capitulo 3/fuente/hall.twee', 'tests/dorado/capitulo-3.json', 'diseno/cap3/fichas/hall.md'], [])
+prueba_rutas('implementacion', ['tools/build.sh', 'bible/lugares/hall.md'], ['tools/build.sh', 'bible/lugares/hall.md'])
+prueba_rutas('implementacion', ['web/index.html', 'Concept Art/a.png'], ['web/index.html', 'Concept Art/a.png'])
+
+# --- Coherencia: un prompt de rol por cada rol de roles.json ----------------
+prompts = {f[:-3] for f in os.listdir(os.path.join(cr.ROOT, 'prompts', 'roles')) if f.endswith('.md')}
+comprobar('roles.json y prompts/roles/ tienen los mismos roles', prompts == set(CFG['roles']), (prompts ^ set(CFG['roles'])))
+
+# --- Repo git de prueba: working tree, nuevos y commits con --contra ----------
+def git(*args, cwd):
+    subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *args], cwd=cwd, check=True, capture_output=True)
+
+
+with tempfile.TemporaryDirectory() as d:
+    git('init', '-q', cwd=d)
+    for ruta in ('bible/estilo.md', 'tools/x.py'):
+        os.makedirs(os.path.join(d, os.path.dirname(ruta)), exist_ok=True)
+        open(os.path.join(d, ruta), 'w').write('a\n')
+    git('add', '-A', cwd=d)
+    git('commit', '-q', '-m', 'base', cwd=d)
+    git('tag', 'base', cwd=d)
+    comprobar('repo limpio: sin cambios', cr.rutas_cambiadas(d) == set())
+    open(os.path.join(d, 'bible/estilo.md'), 'w').write('b\n')
+    open(os.path.join(d, 'nuevo.txt'), 'w').write('n\n')
+    cambiadas = cr.rutas_cambiadas(d)
+    comprobar('detecta modificado y nuevo', cambiadas == {'bible/estilo.md', 'nuevo.txt'}, cambiadas)
+    comprobar('arquitectura no puede tocar bible/', 'bible/estilo.md' in cr.infractoras('arquitectura', cambiadas, CFG))
+    git('add', '-A', cwd=d)
+    git('commit', '-q', '-m', 'cambio', cwd=d)
+    comprobar('tras commit, sin --contra no hay cambios', cr.rutas_cambiadas(d) == set())
+    comprobar('con --contra ve los commits', cr.rutas_cambiadas(d, 'base') == {'bible/estilo.md', 'nuevo.txt'}, cr.rutas_cambiadas(d, 'base'))
+
+print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
+sys.exit(1 if fallos else 0)

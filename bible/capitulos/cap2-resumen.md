@@ -1,2 +1,2 @@
-# Cap2 — ¿Qué es este lugar? (resumen)
+# Cap2 — ¿Qué es este lugar? (resumen) [CANON]
 Sam recorre planta 2 (otra "207" con pintadas, un libro con el diario de una paciente), planta 3 (otra "207", una mujer que la ataca, la enfermera muerta, el cuchillo de Cheshire) y planta 1 (Marta, Hartmann, puerta principal, sala de consultas). Hartmann le dice que está en el Hospital Blackwood. Cierra con un código según lo que decidió (cuchillo, Cheshire, herida).

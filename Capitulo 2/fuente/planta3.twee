@@ -1,5 +1,5 @@
 :: "207" Planta 3 [escena-sin-titulo] {"position":"1000,900","size":"100,100"}
-{(unless:$ataque_planta_3)[(display:"207 Comun")]
+<!-- lee: $ataque_planta_3 | escribe: $estado's cuchillo (en los enlaces), $habitacion_207_planta_3 -->{(unless:$ataque_planta_3)[(display:"207 Comun")]
 (else:)[(display:"207 Refugio")]}
 
 (text-colour:yellow)[Samantha:] — ¿De dónde has sacado eso?
@@ -8,13 +8,11 @@
 La chica sonríe, extendiendo el cuchillo hacia ella, como si le ofreciera algo mucho más peligroso que un arma.
 
 (link:"Aceptar cuchillo")[
-(set:$cuchillo to true)
-(set:$aceptar_cuchillo to true)
+(set:$estado's cuchillo to "aceptado")
 (goto:"Salir 207, Planta 3")
 ]
 (link:"Rechazar cuchillo")[
-(set:$cuchillo to false)
-(set:$rechazar_cuchillo to true)
+(set:$estado's cuchillo to "rechazado")
 (goto:"Salir 207, Planta 3")
 ]
 
@@ -104,65 +102,65 @@ Su mano todavía tiembla ligeramente al recordar el peso frío del cuchillo que 
 
 
 :: Enfrentamiento Cuchillo [Planta-3] {"position":"500,1700","size":"100,100"}
-Todo el cuerpo de Samantha le suplicaba que huyera, pero entonces recordó el cuchillo que Cheshire le había entregado. Con manos temblorosas, buscó en su cintura y lo sacó, colocándolo entre ambas como una frágil barrera de acero.
-La mujer no respondió; seguía murmurando palabras incoherentes, pero algo en ella había cambiado. Al ver el cuchillo, su cuerpo se encorvó más, y su mirada adquirió un matiz distinto, una mezcla de miedo y hostilidad.
+Todo el cuerpo de Samantha le suplica que huya, pero entonces recuerda el cuchillo que Cheshire le ha entregado. Con manos temblorosas, busca en su cintura y lo saca, colocándolo entre ambas como una frágil barrera de acero.
+La mujer no responde; sigue murmurando palabras incoherentes, pero algo en ella ha cambiado. Al ver el cuchillo, su cuerpo se encorva más, y su mirada adquiere un matiz distinto, una mezcla de miedo y hostilidad.
 
-(text-colour:yellow)[Samantha:] — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha bajó el cuchillo un par de centímetros, intentando que su tono no sonara amenazante.
+(text-colour:yellow)[Samantha:] — Voy a ir a avisar a alguien… no puedes estar por ahí suelta… —Samantha baja el cuchillo un par de centímetros, intentando que su tono no suene amenazante.
 
-Ese pequeño gesto fue suficiente para que la mujer reaccionara. De repente, lanzó un grito tan agudo y desgarrador que le hizo vibrar los tímpanos y se abalanzó sobre ella con la violencia de un depredador acorralado.
-El impacto derribó a ambas. Samantha sintió las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto tomó el control: giró la muñeca y movió el cuchillo en un arco horizontal. Sintió la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.
-El grito que escapó de la mujer esta vez fue de dolor. Se echó hacia atrás, tambaleante, y terminó acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre caía desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.
-Samantha, con la respiración agitada y un leve pinchazo en su propio brazo que decidió ignorar, se incorporó y salió corriendo de la habitación, sin mirar atrás.
+Ese pequeño gesto es suficiente para que la mujer reaccione. De repente, lanza un grito tan agudo y desgarrador que le hace vibrar los tímpanos y se abalanza sobre ella con la violencia de un depredador acorralado.
+El impacto derriba a ambas. Samantha siente las uñas largas intentando arañarle la piel del rostro, la presión en sus hombros, el peso asfixiante. El instinto toma el control: gira la muñeca y mueve el cuchillo en un arco horizontal. Siente la resistencia de la carne, seguida por un calor repentino y húmedo en la hoja.
+El grito que escapa de la mujer esta vez es de dolor. Se echa hacia atrás, tambaleante, y termina acurrucándose en una esquina, cubriéndose el brazo con las manos. Un hilo de sangre cae desde una profunda herida en su antebrazo, tiñendo de rojo sus dedos.
+Samantha, con la respiración agitada y un leve pinchazo en su propio brazo que decide ignorar, se incorpora y sale corriendo de la habitación, sin mirar atrás.
 
-(text-colour:yellow)[Samantha:] — ¡Estás completamente loca! —exclamó, aunque no estaba segura de si lo decía para ella o para sí misma.
+(text-colour:yellow)[Samantha:] — ¡Estás completamente loca! —exclama, aunque no está segura de si lo dice para ella o para sí misma.
 
 
 :: Enfrentamiento Habitación [Planta-3] {"position":"500,1800","size":"100,100"}
-(text-colour:yellow)[Samantha:] — Oye… no sé quién eres… —su voz vaciló por un instante, pero la forzó a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.
+(text-colour:yellow)[Samantha:] — Oye… no sé quién eres… —su voz vacila por un instante, pero la fuerza a sonar más firme—. Pero no puedes ir por ahí atacando a la gente así.
 
-Su mirada se desvió, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre formaba un charco oscuro bajo su cabeza.
+Su mirada se desvía, inevitablemente, hacia el cuerpo inmóvil de la enfermera tendido en el suelo. La sangre forma un charco oscuro bajo su cabeza.
 
 (text-colour:yellow)[Samantha:] — ¿También has sido tú la que ha hecho eso? ¿Has hecho daño a alguien más?
 
 <!-- -->
 
 :: Enfrentamiento Mujer [Planta-3] {"position":"500,1600","size":"100,100"}
-La mujer se incorporó lentamente, sin apartar de Samantha esos ojos desorbitados que parecían perforarla. Su respiración era irregular, y cada vez que exhalaba, su pecho hundido se agitaba como si fuera a colapsar en cualquier momento. La señalaba con un dedo huesudo mientras balbuceaba frases incomprensibles, como un eco roto que no cesaba.
+La mujer se incorpora lentamente, sin apartar de Samantha esos ojos desorbitados que parecen perforarla. Su respiración es irregular, y cada vez que exhala, su pecho hundido se agita como si fuera a colapsar en cualquier momento. La señala con un dedo huesudo mientras balbucea frases incomprensibles, como un eco roto que no cesa.
 
 <!-- -->
 
 :: Enfrentamiento Pasillo [Planta-3] {"position":"500,1900","size":"100,100"}
-(text-colour:yellow)[Samantha:] — Tu… o-otra vez tu… —su voz vaciló por un instante, pero la forzó a sonar más firme—. ¿P-por qué me persigues?
+(text-colour:yellow)[Samantha:] — Tú… o-otra vez tú… —su voz vacila por un instante, pero la fuerza a sonar más firme—. ¿P-por qué me persigues?
 
 <!-- -->
 
 :: Enfrentamiento Sin Cuchillo [Planta-3] {"position":"500,2000","size":"100,100"}
-Samantha, a pesar del miedo que le helaba la espalda, plantó los pies en el suelo y decidió no retroceder. Su voz salió firme, aunque un nudo se le formaba en la garganta:
+Samantha, a pesar del miedo que le hiela la espalda, planta los pies en el suelo y decide no retroceder. Su voz sale firme, aunque un nudo se le forma en la garganta:
 
 (text-colour:yellow)[Samantha:] —No sé quién eres…
 
-La mujer reaccionó como si aquellas palabras fueran una ofensa. Se llevó las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujieron las raíces. Su voz se quebró en un balbuceo histérico, cada sílaba más rota que la anterior.
-De pronto, se lanzó hacia adelante con una velocidad sorprendente.
+La mujer reacciona como si aquellas palabras fueran una ofensa. Se lleva las manos a la cabeza, clavando los dedos en su propio cabello sucio y enmarañado, tirando de él con fuerza hasta que crujen las raíces. Su voz se quiebra en un balbuceo histérico, cada sílaba más rota que la anterior.
+De pronto, se lanza hacia adelante con una velocidad sorprendente.
 
 (text-colour:#cece3b)[Mujer] — ¡Ladrona!
 
-El choque derribó a ambas contra el suelo. Samantha sintió el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer atacaba con manotazos descontrolados, uñas largas y afiladas que arañaban el aire hasta encontrar piel.
+El choque derriba a ambas contra el suelo. Samantha siente el peso del cuerpo frágil, pero increíblemente fuerte, aplastándola. La mujer ataca con manotazos descontrolados, uñas largas y afiladas que arañan el aire hasta encontrar piel.
 
-(text-colour:yellow)[Samantha:]  —¡Ah! — gritó cuando una de esas uñas le cortó la mejilla, dejando un hilo cálido de sangre que descendió por su rostro.
+(text-colour:yellow)[Samantha:]  —¡Ah! — grita cuando una de esas uñas le corta la mejilla, dejando un hilo cálido de sangre que desciende por su rostro.
 
-Reuniendo fuerzas, consiguió empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpeaba con violencia mientras se levantaba de un salto. No se atrevió a mirar atrás; solo corrió hacia la puerta y salió disparada al pasillo, con la respiración cortada.
+Reuniendo fuerzas, consigue empujarla hacia un lado y rodar fuera de su alcance. El corazón le golpea con violencia mientras se levanta de un salto. No se atreve a mirar atrás; solo corre hacia la puerta y sale disparada al pasillo, con la respiración cortada.
 
-(text-colour:yellow)[Samantha:] —¡Estás completamente loca! —exclamó, sin saber si se lo gritaba a ella o a sí misma, mientras se alejaba.
+(text-colour:yellow)[Samantha:] —¡Estás completamente loca! —exclama, sin saber si se lo grita a ella o a sí misma, mientras se aleja.
 
 
 :: Enfrentar [escena-sin-titulo] {"position":"1300,1100","size":"100,100"}
-{
+<!-- lee: $encuentro_samantha_pasillo, $estado's cuchillo | escribe: $estado's cuchillo, $herida, $huyendo_planta_3 (en el enlace) -->{
 (display:"Enfrentamiento Mujer")
 (if:$encuentro_samantha_pasillo) [(display:"Enfrentamiento Pasillo")]
 (else:)[(display:"Enfrentamiento Habitación")]
-(if:$cuchillo) [
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado")) [
 (display:"Enfrentamiento Cuchillo")
-(set:$cuchillo_utilizado to true)
+(set:$estado's cuchillo to "utilizado")
 ]
 (else:)[
 (display:"Enfrentamiento Sin Cuchillo")
@@ -237,10 +235,10 @@ Samantha siente un leve cosquilleo en la nuca, como si alguien la observara desd
 
 
 :: Pasillo Ruido [Planta-3] {"position":"500,1100","size":"100,100"}
-Samantha sale de la habitación y cierra la puerta con cuidado, intentando que el chirrido del metal no retumbe demasiado en el pasillo silencioso. Se queda unos segundos quieta, como si necesitara asegurarse de que la extraña conversación con Cheshire no había sido más que un mal sueño.
+<!-- lee: $enfermera, $estado's cuchillo | escribe: nada -->Samantha sale de la habitación y cierra la puerta con cuidado, intentando que el chirrido del metal no retumbe demasiado en el pasillo silencioso. Se queda unos segundos quieta, como si necesitara asegurarse de que la extraña conversación con Cheshire no había sido más que un mal sueño.
 {(if:$enfermera)[(display:"Habitación Ruido")]
 (else:)[(display:"Ruido Enfermera")]
-(if:$cuchillo)[(display:"Con Cuchillo")]
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado"))[(display:"Con Cuchillo")]
 (else:)[(display:"Sin Cuchillo")]}
 
 
@@ -316,10 +314,10 @@ Y entonces, un ruido sordo, seco y breve —como algo cayendo al suelo en la hab
 
 
 :: Salir 207, Planta 3 [escena-sin-titulo] {"position":"1100,1100","size":"100,100"}
-{
+<!-- lee: $estado's cuchillo, $ataque_planta_3 | escribe: $rutas_disponibles_pasillo, $encuentro_samantha_pasillo, $huyendo_planta_3 -->{
 (set:$rutas_disponibles_pasillo to (a:))
 
-(if:$cuchillo)[(display:"Aceptar Cuchillo")]
+(if:$estado's cuchillo is in (a:"aceptado", "utilizado"))[(display:"Aceptar Cuchillo")]
 (else:)[(display:"Rechazar Cuchillo")]
 (unless:$ataque_planta_3)[
 (display:"Pasillo Ruido")

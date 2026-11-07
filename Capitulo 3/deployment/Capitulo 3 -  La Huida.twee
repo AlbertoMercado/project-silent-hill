@@ -1,0 +1,1266 @@
+:: StoryTitle
+Capitulo 3 -  La Huida
+
+
+:: StoryData
+{
+  "ifid": "C27A6800-7914-48A5-87B4-4EC461E9E2C4",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Recapitulación",
+  "tag-colors": {
+    "startup": "red",
+    "Inicio": "orange",
+    "Configuracion-Inicial": "red",
+    "escena-sin-titulo": "orange",
+    "comprobaciones": "yellow",
+    "escena-principal": "orange",
+    "configuracion": "red",
+    "header": "red",
+    "no-hud": "orange",
+    "hud": "orange",
+    "Hall": "green",
+    "Escaleras": "blue",
+    "Aseos": "purple",
+    "Expediente": "red",
+    "Cerrar-Expediente": "orange",
+    "Marta": "yellow"
+  },
+  "zoom": 1
+}
+
+
+:: Archivador [escena-sin-titulo hud] {"position":"700,700","size":"100,100"}
+Samantha se coloca frente al archivador.
+El cajón abierto parecía una boca entreabierta, rebosante de carpetas apiladas con nombres que apenas reconoce.
+Recorre con sus dedos los lomos ásperos, uno tras otro. El roce del cartón y el sonido seco del papel es lo único que rompe el silencio de la sala.
+Entonces se detiene.
+Sus ojos se abren de golpe.
+El aire se vuelve más denso.
+Allí estaba.
+Un nombre escrito con letra inclinada, firme, inconfundible:
+//Samantha.//
+El temblor comienza en sus dedos y se extiende por sus muñecas.
+Toca la carpeta con la yema de los dedos, como si quemara. La retira al instante.
+Vuelve a posar la mano.
+Su respiración se acelera.
+El expediente esta justo ahí. Esperando.
+Apenas un movimiento, y podría abrirlo.
+Pero algo en su interior se resiste.
+Como si una voz susurrara en la oscuridad de su mente: //“No lo leas… no querrás saber…”//
+Samantha traga saliva.
+Mira hacia la puerta, aún entreabierta.
+El doctor Hartmann podía regresar en cualquier momento.
+
+[[Leer expediente|Expediente]]
+[[Salir|Salir]]
+
+
+:: Aseos [escena-sin-titulo hud] {"position":"700,500","size":"100,100"}
+{(set:$aseos_disponibles to false)
+(set:$cheshire_escaleras to false)
+(set:$objeto to "Cuchillo")
+(set:$cuchillo_inventario to false)
+(if:$objeto is in $inventario) [(set:$cuchillo_inventario to true)]
+(if:$cordura < $cordura_maxima)[(set:$cordura to $cordura + 1)]
+(cond:$herida_cara, [(display:"Aseos - Herida")], $cuchillo_utilizado and (not $cuchillo_inventario), [(display:"Aseos - Sin Cuchillo")],$cuchillo_utilizado and $objeto is in $inventario, [(display:"Aseos - Cuchillo")], true, [(display:"Aseos - Sin Incidentes")])}
+
+[[Salir|Salir]]
+
+
+:: Aseos - Cuchillo [Aseos] {"position":"500,400","size":"100,100"}
+La luz de la bombilla parpadeó como un pulso débil cuando Samantha empujó la puerta del baño. Un olor metálico, mezclado con lejía rancia, la abrazó. El espejo sobre el lavabo estaba empañado en los bordes; el fluorescente emitía un zumbido contínuo que clavaba una nota aguda en la cabeza.
+Sin pensar mucho, abrió el grifo y dejó correr un hilo de agua hasta que sonó claro. Cogió un poco en las manos y se arrojó el frío a la cara; el líquido la separó, por un momento, del mareo que la habitaba. Respiró. Contó las respiraciones. Intentó devolver la calma al latido apresurado.
+Entonces recordó la hoja enterrada entre la cintura del pantalón: el cuchillo que Cheshire le había dado. Lo sacó con un gesto mecánico. La sangre reseca en el filo se veía más oscura bajo la luz mortecina. Un nudo descendió por su garganta. Lo sostuvo un instante, sin mirar, sintiendo la textura fría del metal contra la base de los dedos.
+Cogió unas servilletas del dispensador y empezó a frotar la hoja con manos temblorosas, como si el acto de limpiarla pudiera borrar algo más que la sangre. El ruido del papel raspando el metal le resultó excesivo en la habitación silenciosa. Cada pasada era una pregunta sin respuesta.
+Mientras apartaba el cuchillo para dejar las servilletas a un lado, su mirada se quedó fija en el antebrazo derecho. Allí, rozando la piel, una línea roja le llamaba la atención. No era profunda, pero sí fresca; la piel alrededor, ligeramente inflamada, ofrecía el contraste de un color más vivo que el resto. Samantha se quedó inmóvil, el corazón dándole un vuelco.
+
+(text-colour:yellow)[Samantha ]: —¿Cuándo… me he hecho esto?
+
+Buscó en la memoria, rebuscando por los minutos que acababan de ocurrir: el ataque, la carrera, la respiración cortada al abrir la puerta. Pero los bordes de esos recuerdos venían difuminados, como si alguien hubiera pasado un paño húmedo por encima. No encontraba el momento. La incertidumbre le clavó otra puntada de inquietud en la sien.
+Volvió a mojarse la cara con un gesto automático, esperando casi por inercia que el agua borrara la mancha o aclarara el porqué. El agua resbaló y no encontró explicación. La marca permanecía —testigo silencioso de algo que su mente no le ofrecía.
+Guardó el cuchillo con cuidado en la mismo lugar donde lo había llevado, entre sus pantalones, con movimientos rápidos que pretendían ser tranquilos, y lo cubrió con la camiseta como si, ocultándolo, pudiera ocultar también la sensación de vértigo que la invadía. Se obligó a erguirse.
+Dejó las servilletas arrugadas en el borde del lavabo, respiró hondo y dio un paso hacia la puerta.
+
+
+:: Aseos - Herida [Aseos] {"position":"500,300","size":"100,100"}
+Samantha empujó la puerta con el símbolo femenino grabado en la chapa metálica. El chirrido de las bisagras resonó demasiado fuerte en el pasillo vacío.
+El interior la recibió con un aire frío y húmedo. El olor era una mezcla desagradable de desinfectante barato y tuberías oxidadas. Las luces parpadeaban, dejando sombras en los rincones.
+Se acercó al lavamanos. El espejo, rajado en una esquina, le devolvió su propia imagen bajo una luz mortecina. Allí estaba la herida en su rostro: un arañazo profundo, recuerdo del encuentro con aquella mujer en la tercera planta.
+Samantha levantó la mano y rozó la cicatriz con la yema de los dedos.
+
+(text-colour:yellow)[Samantha]: —¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
+
+Giró el grifo. El agua salió primero marrón, después clara. La recogió en las manos temblorosas y se lavó la cara, dejando que el líquido frío le devolviera un poco de calma.
+El eco de las gotas repicando en la loza fue lo único que sonó en toda la estancia.
+
+
+:: Aseos - Sin Cuchillo [Aseos] {"position":"500,500","size":"100,100"}
+La puerta del baño chirrió al cerrarse. El espacio olía a lejía y a humedad vieja; la bombilla encima del espejo titubeaba con un zumbido que parecía marcar el tiempo en pequeños latidos. Samantha se quedó un instante en el umbral, paralizada por la costumbre de no quedarse demasiado tiempo en un lugar demasiado iluminado.
+Avanzó hacia el lavabo con pasos cortos. Abrió el grifo y dejó correr el agua hasta que llenó sus manos; el frío le golpeó la cara y arrastró, por un segundo, la niebla que había en su cabeza. Cerró los ojos. Sintió cómo la temperatura le despejaba la voluntad de un mareo. Inspiró. Contó hasta tres. Exhaló.
+Cuando se apartó el cabello del rostro con la palma mojada, descubrió la marca en el antebrazo derecho. Era una línea fina, rojiza, apenas inflamada en los bordes, como el dibujo de algo que había ocurrido hace poco. Samantha se quedó inmóvil; el sonido del agua pareció quedarse en pausa. Buscó en la memoria el instante en que se hubiera podido producir, recorrió la última cadena de recuerdos —el pasillo, la carrera, la puerta— y sólo encontró vértices borrosos, destellos sin continuidad.
+
+(text-colour:yellow)[Samantha ]:—¿Cuándo…? ¿Cuándo me he hecho esto?
+
+Se pasó la mano por la piel, con cuidado, sin presionar. No había dolor punzante, sólo una ligera molestia que le recordaba que algo había pasado y que, por alguna razón, su cabeza no lo guardaba entero. El espejo le devolvió una imagen pálida: ojeras, el cabello alborotado, una expresión de desconcierto que no terminaba de encajar con lo que esperaba ver.
+Por un momento se quedó mirando su reflejo, intentando que la cara que veía le devolviera una pista. Nada. Sólo la sensación de vacío y la marca insistente en la piel. Se echó otra vez agua en la cara, más por inercia que por necesidad, y dejó que el frío le anclara el presente un segundo más.
+Y salió, con la marca en el brazo clavada en la mente, sin respuestas y con la determinación de no quedarse a comprobarlas allí mismo.
+
+
+:: Aseos - Sin Incidentes [Aseos] {"position":"500,600","size":"100,100"}
+El silencio del baño la envolvió en cuanto cruzó la puerta. Un silencio extraño, roto solo por el goteo intermitente de un grifo mal cerrado y el zumbido eléctrico de la bombilla que pendía del techo.
+Samantha se apoyó en el lavabo con ambas manos. El mármol frío bajo su piel la ancló en el presente. Respiró hondo, dejando que la tensión de los últimos minutos se escapara poco a poco de sus hombros.
+La conversación con el doctor Hartmann seguía dando vueltas en su cabeza, como un eco insistente. Sus palabras parecían tener sentido, pero al mismo tiempo había algo en ellas que le provocaba rechazo, como si se tratara de una verdad disfrazada.
+Se inclinó hacia el espejo. Sus propios ojos la observaban con cansancio. Ojeras, la piel algo apagada, el rastro aún visible del miedo y la confusión. Por un momento pensó en lo fácil que sería rendirse allí mismo, dejarse llevar por la inercia de ese lugar…
+Pero no.
+Apretó los labios, abrió el grifo y dejó correr el agua. Recogió un poco entre las manos y se la llevó a la cara. El contacto frío le devolvió la claridad, barriendo los pensamientos espesos y obligándola a centrarse en lo que importaba: salir.
+El reflejo del espejo, aunque cansado, ya no parecía tan frágil. Con un último vistazo al lavabo, giró sobre sus pasos y salió del baño, decidida a continuar el camino.
+
+
+:: Atrapada [Marta] {"position":"300,1000","size":"100,100"}
+El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta una mano dura se cierra sobre su brazo.
+
+(text-colour:red)[Marta]: —¿Dónde crees que vas? —la voz áspera de Marta resuena detrás de ella.
+
+Samantha intenta zafarse, pero el apretón es como una garra.
+
+(text-colour:red)[Marta]: —Vas a dejar de dar problemas de una vez…
+
+Sin darle oportunidad de responder, Marta la arrastra con brusquedad. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
+Llegaron a una habitación. La misma en la que había despertado. Su //“celda disfrazada”//.
+Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hizo trastabillar, y cierra tras ella con un portazo.
+Samantha se lleva la mano a la muñeca. El lugar donde la había sujetado ardía, enrojecido, palpitante por la presión. Afuera, el sonido metálico de una llave girando retumba como una sentencia.
+Clac.
+Silencio.
+Está atrapada de nuevo.
+
+
+:: Baño [escena-sin-titulo hud] {"position":"1500,1100","size":"100,100"}
+{(if:$cordura < $cordura_maxima)[(set:$cordura to $cordura + 1)]}
+Samantha se acerca al pequeño baño y empuja la puerta con la palma.
+El chirrido de las bisagras resuena en el silencio, y una ráfaga de aire húmedo la envuelve.
+El espacio es tan estrecho que casi puede tocar las paredes con ambos brazos.
+El lavabo, manchado por el óxido y el tiempo, la espera bajo el parpadeo errático de una bombilla amarillenta.
+Samantha se apoya sobre el borde frío del lavabo y baja la cabeza unos segundos.
+El agua atrapada en la tubería emite un gorgoteo sordo, como si algo respirara ahí dentro.
+Cuando levanta la vista, su reflejo en el espejo la observa con un gesto agotado, los ojos sin brillo, el rostro resignado a quedarse allí para siempre.
+Aprieta el puño y golpea el lavabo con un leve impacto que hace vibrar el espejo.
+El sonido se apaga rápido, absorbido por las paredes.
+Entonces abre el grifo: el agua sale tibia, sucia al principio, y se echa un poco en la cara.
+El contacto la despierta.
+Se incorpora, respira hondo y vuelve a mirarse en el reflejo. Esta vez, hay algo distinto en su mirada: determinación.
+De repente, un ruido a su espalda la hace tensarse.
+Un leve crujido, como si algo rozara el suelo en la habitación.
+Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
+Nada. Solo oscuridad y la cama vacía al fondo.
+Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
+
+(text-colour:purple)[Cheshire]: - ¿Estás ahí?
+
+[[Ignorar a Cheshire|Ignorar]]
+[[Acercarse a la puerta|Puerta 207]]
+
+
+:: Biblioteca {"position":"1900,500","size":"100,100"}
+
+
+
+:: Cafeteria {"position":"1300,500","size":"100,100"}
+
+
+
+:: Cama [escena-sin-titulo hud] {"position":"1300,1100","size":"100,100"}
+Samantha se acerca a la cama como si las piernas le pesaran. Cada paso arrastra la resignación de saber que está encerrada, sin salida posible.
+El colchón hundido la recibe con un crujido leve cuando se sienta en el borde. Por un instante, solo escucha su respiración y el golpeteo suave del corazón en las sienes.
+Al cabo de unos segundos, se deja caer hacia atrás, quedando boca arriba, mirando el techo gris.
+Coloca una mano sobre la frente y cierra los ojos. El aire estancado de la habitación parece aplastarla, y el silencio le recuerda el peso de todo lo que ha intentado negar.
+Las sombras del techo se deforman con la luz mortecina del fluorescente, dibujando formas que parecen moverse lentamente, casi con vida propia.
+Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, escuchando el leve zumbido eléctrico que llena el vacío.
+Entonces, un pequeño ruido en la puerta la sobresalta.
+El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
+Una voz familiar, suave y burlona, atraviesa el silencio:
+
+(text-colour:purple)[Cheshire]: - ¿Estás ahí?
+
+[[Ignorar a Cheshire|Ignorar]]
+[[Acercarse a la puerta|Puerta 207]]
+
+
+:: Cerrar [escena-sin-titulo hud] {"position":"900,900","size":"100,100"}
+{(if:$pagina_expediente is $total_paginas)[(set:$pagina_expediente to 1)]
+(if:$expediente_leido)[(display:"Expediente Completo") (set:$consulta_hartman_disponible to false) <br> (link:"Esquivar a Marta")[(set:$esquivar_marta to true)(goto:"Marta")]  <br> (set:$objeto to "Cuchillo") (if:$objeto is in $inventario) [(link:"Defenderse con cuchillo")[(set:$cuchillo_vs_marta to true)(goto:"Marta")]]]
+(else:)[(display:"Expediente Incompleto") <br> (link:"Leer expediente")[(goto:"Expediente")] <br> (link:"Salir")[(goto:"Salir")]]}
+
+
+
+
+:: Cheshire Escaleras [Escaleras] {"position":"300,700","size":"100,100"}
+Samantha se acercó a las escaleras con paso inseguro. Entre los barrotes de la escalera, una silueta la observaba. Cheshire.
+La chica gótica asomó medio rostro desde su escondite, sus ojos brillando con picardía mientras le hacía señas con la mano.
+
+(text-colour:purple)[Cheshire ]: —Espero que ese peñazo de doctor no te haya dado mucho la lata. Es una pena que el plan no saliera bien…
+
+Samantha suspiró, bajando la mirada por un instante.
+
+(text-colour:yellow)[Samantha ]: —No fue culpa tuya. Esa enfermera… ¿por qué me tendrá tanta manía?
+
+Cheshire rodó los ojos y salió un poco más de su escondite.
+
+(text-colour:purple)[Cheshire ]: —Olvídate de esa amargada. Tengo otra idea. Si aún quieres salir de aquí, claro.
+
+Los ojos de Samantha se entrecerraron con duda, pero al final asintió.
+Eso fue todo lo que Cheshire necesitó. Su sonrisa traviesa se ensanchó mientras señalaba con un gesto amplio hacia un rincón oculto detrás de las escaleras.
+
+(text-colour:purple)[Cheshire ]: —Esa puerta da al patio. Y desde allí… conozco un modo de salir al exterior. Te espero fuera.
+
+Con un movimiento ligero, casi saltarín, Cheshire bajó los últimos peldaños. Sus botas resonaron apenas sobre la piedra antes de perderse tras la pequeña puerta. La hoja se cerró sola con un chirrido leve.
+Samantha la observó, inmóvil, con el estómago encogido.
+Finalmente, se armó de valor, inspiró hondo y se preparó para continuar.
+
+
+:: Cheshire Hall [Hall] {"position":"500,100","size":"100,100"}
+Samantha echa un vistazo a su alrededor preguntandose por donde ir, entonces.. algo llama su atención.
+Entre las sombras, detrás de la escalera, percibe una figura menuda que la observa en silencio. Samantha entrecierra los ojos, su corazón acelerado.
+Un destello de azul, una sonrisa ladeada, unas medias de rayas moradas y negras.
+Cheshire.
+La chica gótica la saluda con la mano, divertida, como si el caos del vestíbulo anterior nunca hubiera ocurrido. Luego, llevándose un dedo a los labios en gesto de complicidad, le hace señas para que se acerque.
+
+
+:: Cicatriz [Cerrar-Expediente] {"position":"100,900","size":"100,100"}
+La piel esta marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
+Entonces ve una marca más fresca.
+En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún esta sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.
+
+
+:: Comprobación Código Capítulo 2 [escena-sin-titulo no-hud] {"position":"1000,100","size":"100,100"}
+{(set:$rutas_inicio to (a:))
+(cond:
+(uppercase:$codigo_capitulo_anterior) is in $lista_finales_capitulo_anterior, [(display:"Código Válido")
+(set:$rutas_inicio to it + (a:"[[Comenzar capítulo 3|Inicio]]"))
+(display:"Configuración Variables Finales")
+(set:$mostrar_hud to true)],
+(uppercase:$codigo_capitulo_anterior) is "UNKNOWN", [(display:"Código Desconocido")],
+true, [(display:"Código Erróneo")
+(set:$rutas_inicio to it + (a:"[[Introducir código de nuevo|Nuevo código]]"))])}
+
+(for:each _o, ...$rutas_inicio) [(print:_o) <br>]
+
+
+:: Configuración Variables Finales [configuracion] {"position":"100,300","size":"100,100"}
+{(cond:
+(uppercase:$codigo_capitulo_anterior) is "IGNORE", [(set:$cheshire_molesta to true)],
+(uppercase:$codigo_capitulo_anterior) is "ANGRY", [(set:$cheshire_enfadada to true)],
+(uppercase:$codigo_capitulo_anterior) is "HELP", [(set:$cheshire_ayuda to true)],
+(uppercase:$codigo_capitulo_anterior) is "SCARE",[(set:$encuentro_samantha_paciente to true)],
+(uppercase:$codigo_capitulo_anterior) is "BLOOD",[(set:$encuentro_samantha_paciente to true)
+(set:$herida_cara to true)
+(set:$cordura to 3)],
+(uppercase:$codigo_capitulo_anterior) is "REJECT",[(set:$encuentro_samantha_paciente to true)
+(set:$herida_cara to true)
+(set:$cordura to 3)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "FEAR", [(set:$encuentro_samantha_paciente to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "MY-WAY", [(set:$cheshire_molesta to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "MAD", [(set:$cheshire_enfadada to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "OUR-WAY", [(set:$cheshire_ayuda to true)
+(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "NOTHING", [(set:$rechazar_cuchillo to true)],
+(uppercase:$codigo_capitulo_anterior) is "HIDDEN", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$encuentro_samantha_paciente to true)],
+(uppercase:$codigo_capitulo_anterior) is "CHANGE", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$cheshire_molesta to true)],
+(uppercase:$codigo_capitulo_anterior) is "CRAZY", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$cheshire_enfadada to true)],
+(uppercase:$codigo_capitulo_anterior) is "NO-ESCAPE", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))
+(set:$cheshire_ayuda to true)],
+(uppercase:$codigo_capitulo_anterior) is "GRATEFUL", [(set:$aceptar_cuchillo to true)
+(set:$inventario to it + (a:"Cuchillo"))],
+(uppercase:$codigo_capitulo_anterior) is "KNIFE", [(set:$aceptar_cuchillo to true)
+(set:$cuchillo_utilizado to true)
+(set:$inventario to it + (a:"Cuchillo"))],
+(uppercase:$codigo_capitulo_anterior) is "HOPE", [(set:$aceptar_cuchillo to true) (set:$cuchillo_utilizado to true)],
+true, "")}
+
+
+:: Código Desconocido [comprobaciones] {"position":"300,200","size":"100,100"}
+Cheshire sostiene el papel frente a su rostro. Sus ojos recorren las líneas una y otra vez, en silencio. Por primera vez, no sonríe. Sus labios se tensan y una ceja se arquea con evidente desconcierto.
+
+(text-colour:purple)[Cheshire: ]—Es extraño. No consigo entenderlo... —levanta la mirada— Tal vez deberías dar un repaso a lo que has hecho hasta ahora… —su voz suena más baja, más seria, carente de la habitual musicalidad traviesa—. Después… vuelve a verme.
+
+Un silencio espeso llena la habitación.
+La oscuridad comienza a extenderse a su alrededor, subiendo por sus piernas, envolviéndola como un velo líquido. Cheshire no se resiste: deja que la sombra la consuma poco a poco, como si se fundiera con ella.
+Y justo antes de desaparecer por completo… sus labios se curvan.
+Una sonrisa.
+Lenta. Inquietante.
+Lo último que queda en la penumbra es esa sonrisa suspendida en el aire… hasta desvanecerse también.
+
+
+:: Código Erróneo [comprobaciones] {"position":"300,300","size":"100,100"}
+Cheshire se queda mirando en silencio.  
+Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desconcierto.  
+
+(text-colour:purple)[Cheshire: ]—¿Eh? ¿Estás intentando hacerte la graciosa conmigo? 
+
+Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.  
+Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.  
+
+(text-colour:purple)[Cheshire: ]—O tal vez… es que tienes demasiado miedo para continuar.
+
+
+:: Código Válido [comprobaciones] {"position":"300,100","size":"100,100"}
+Cheshire sostiene el papel entre sus dedos, ladeando la cabeza como si degustara cada letra, cada número, como si el código fuera más un acertijo que una simple clave.
+Sus labios se curvan lentamente en una sonrisa que ilumina su rostro pálido.
+
+(text-colour:purple)[Cheshire: ]—Ya veo… —su voz mezcla sorpresa y satisfacción—. Así que este ha sido tu camino por ahora…
+
+Levanta la vista, y sus ojos centellean de expectación.
+
+(text-colour:purple)[Cheshire: ]—Es… interesante—su sonrisa crece como un filo afilado—. Me muero de ganas de ver qué ocurrirá ahora.
+
+Una risita breve, traviesa, se escapa de su garganta.
+Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbe lentamente. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
+El silencio ocupa el lugar que deja tras de sí.
+
+
+:: Defensa [Marta] {"position":"300,1100","size":"100,100"}
+Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de fastidio.
+Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
+Saca el cuchillo.
+El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+
+(text-colour:red)[Marta]: —¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+
+Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+
+(text-colour:red)[Marta]: —No sabes lo que estás haciendo… —muruma, avanzando un paso más.
+
+De pronto, la enfermera se abalanza sobre ella.
+El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el brazo.
+El grito de la enfermera resuena por la habitación.
+Samantha, con los ojos muy abiertos, no espera a ver más. Sale corriendo, el eco de sus pasos se mezcla con la respiración agitada y el sonido distante de la maldición de Marta.
+Cuando llega al hall principal, se detiene, apoyándose contra la pared. Se lleva la mano al brazo derecho, y entonces siente un dolor punzante que no había estado ahí antes.
+Mira.
+Una línea roja, idéntica a la herida que le había hecho a Marta, se abre en su propia piel.
+Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+
+(text-colour:yellow)[Samantha]: —¿Qué… qué me está pasando…?
+
+El filo sigue manchado. Y ahora, también, lo está ella.
+
+
+:: Escaleras [hud escena-sin-titulo] {"position":"1100,500","size":"100,100"}
+{(set:$patio_disponible to true)
+(set:$rutas_escaleras to (a: ))
+(set:$rutas_escaleras to (a:"[[Salir al patio|Patio]]"))
+(set:$rutas_escaleras to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(if:$aseos_disponibles) [(set:$rutas_escaleras to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_escaleras to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$consulta_hartman_disponible) [(set:$rutas_escaleras to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$recepcion_disponible) [(set:$rutas_escaleras to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
+(else:)[(set:$rutas_escaleras to it + (a:"[[Puerta Principal|Puerta Principal]]"))]
+(unless:$cheshire_escaleras) [(if:$encuentro_samantha_paciente)[(display:"Susto Escaleras")](else:)[(display:"Susto Escaleras Version 2")](set:$cordura to $cordura - 1)]
+(else:)[(display:"Cheshire Escaleras")]}
+
+(for:each _o, ...$rutas_escaleras) [(print:_o) <br>]
+
+
+:: Escritorio [escena-sin-titulo hud] {"position":"900,700","size":"100,100"}
+Samantha se acerca al escritorio.
+El olor a papel viejo y tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe ubicar de dónde procede.
+Los documentos estan esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados.
+Entre el desorden, destacan tres expedientes.
+El primero habla de una joven de buena presencia, descrita con palabras pulidas:
+<div class="pagina-libro normas-juego">
+porte elegante, conducta envidiable, modelo de perfección ante los demás.
+</div>
+Pero conforme avanza la lectura, las frases se tuercen:
+<div class="pagina-libro normas-juego">
+oculto secreto que genera vergüenza persistente.
+
+doble vida que amenaza con destruir su autoimagen.
+</div>
+Samantha traga saliva.
+Una punzada incómoda le recorre el pecho.
+El segundo expediente esta encabezado por un nombre tachado con bolígrafo.
+Habla de un muchacho deportista, obsesionado con su rendimiento físico.
+<div class="pagina-libro normas-juego">
+Entrenamientos compulsivos, obsesión con la imagen corporal, dependencia creciente de sustancias dopantes. Conducta asociada a cuadros de drogadicción.
+</div>
+Las últimas líneas parecen escritas con mayor prisa:
+<div class="pagina-libro normas-juego">
+pérdida de control, agresividad en aumento, riesgo para sí mismo y para otros.
+</div>
+El tercero es el más desordenado. Dibujos en los márgenes, trazos torpes de tinta negra que parecen reproducir siluetas de cuerpos caídos, paisajes derruidos.
+El informe lo describía como un adolescente introvertido, con severas dificultades para socializar y tendencias a la depresión extrema.
+<div class="pagina-libro normas-juego">
+Manifiesta pensamientos recurrentes de vacío existencial. Expresión de la autodestrucción mediante ilustraciones y escritos sombríos. Riesgo elevado de conducta autolesiva.
+</div>
+Samantha deja escapar un leve suspiro.
+No sabe por qué… pero cada expediente parece resonar con algo en su memoria, como si esos rostros invisibles fueran más cercanos de lo que debería admitir.
+De pronto, un leve ruido en el pasillo la hace levantar la cabeza.
+El cajón del archivador seguía abierto y los papeles, aún sobre la mesa.
+
+[[Inspeccionar archivador|Archivador]]
+[[Salir|Salir]]
+
+
+:: Escritorio 207 [escena-sin-titulo hud] {"position":"1100,1100","size":"100,100"}
+Samantha se acerca al escritorio con pasos lentos, arrastrando el cansancio.
+Agarra la silla y la aparta con un leve chirrido de patas contra el suelo. El sonido rompe el silencio denso de la habitación.
+Crea el hueco justo para sentarse y lo hace despacio, como si cada movimiento pesara más que el anterior.
+Apoya los codos sobre la mesa y se lleva las manos a la cabeza.
+El polvo que cubre la superficie se adhiere a su piel, y bajo la yema de los dedos siente la rugosidad de la madera, las pequeñas grietas que recorren el mueble como venas secas.
+
+(text-colour:yellow)[Samantha]: - Debe haber alguna forma... —murmura, frotándose las sienes con los dedos.
+
+Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes.
+El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
+De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
+Samantha levanta la vista y mira por encima del hombro.
+Nada. La puerta sigue igual, inmóvil, muda.
+Entonces lo escucha:
+Una voz suave, familiar, cargada de ironía y ternura a la vez.
+
+(text-colour:purple)[Cheshire]: - ¿Estás ahí?
+
+[[Ignorar a Cheshire|Ignorar]]
+[[Acercarse a la puerta|Puerta 207]]
+
+
+:: Expediente [escena-sin-titulo no-hud] {"position":"700,900","size":"100,100"}
+{(display:"Página " + (str:$pagina_expediente))}
+
+<div class="nav-libro">
+  (if: $pagina_expediente > 1)[
+    (link: "← Anterior")[
+      (set: $pagina_expediente to $pagina_expediente - 1)
+      (goto: "Expediente")
+    ]
+  ]
+  (if: $pagina_expediente < $total_paginas)[
+    (link: "Siguiente →")[
+      (set: $pagina_expediente to $pagina_expediente + 1)
+      (goto: "Expediente")
+    ]
+  ]
+</div>
+[[Cerrar expediente|Cerrar]]
+{(if:$pagina_expediente is $total_paginas)[(set:$expediente_leido to true)]}
+
+
+:: Expediente Completo [Cerrar-Expediente] {"position":"100,800","size":"100,100"}
+Las hojas caen de sus manos y se esparcen como un abanico roto por el suelo. El eco del papel contra las baldosas le parece atronador.
+Samantha respira de manera entrecortado, cada inhalación más rápida que la anterior. La habitación gira a su alrededor como si las palabras que había leído se hubieran tatuado en las paredes.
+¿De verdad había pasado todo aquello?
+¿Esos recuerdos eran suyos?
+¿Por qué no lograba situarlos en su propia vida?
+Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente. 
+{(if:$cuchillo_utilizado)[(display:"Cicatriz")]
+(else:)[(display:"Sin Cicatriz")]}
+Un golpe seco la arranca de golpe de su trance.
+La puerta se abre.
+Samantha levanta la cabeza.
+Allí esta Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
+
+(text-colour:red)[Marta ]: —¡Tú! —su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
+
+Avanza un paso, su silueta proyecta una sombra sobre el suelo.
+
+(text-colour:red)[Marta ]: —Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
+
+Da otro paso, más rápido esta vez.
+
+(text-colour:red)[Marta ]: —Ven conmigo. Ahora mismo.
+
+El corazón de Samantha estalla en su pecho. La enfermera avanza con decisión, cada taconeo más cercano, más violento.
+
+
+:: Expediente Incompleto [Cerrar-Expediente] {"position":"100,700","size":"100,100"}
+La respiración de Samantha se vuelve agitada, como si hubiera corrido. Sus dedos tiemblan todavía sobre la carpeta cuando, de pronto, la cierra de golpe y la devuelve al cajón abierto del archivador.
+No entiende nada de lo que acaba de leer. Cada palabra del expediente le resulta ajena, como si hablara de otra persona que no era ella.
+Intenta forzar un recuerdo, cualquier cosa que le confirme que aquellas páginas hablan de ella.
+Una punzada la atraviesa la sien, tan aguda que tiene que llevarse la mano a la cabeza. El dolor le nubla la vista, como si su mente misma rechazara el contacto con la verdad escrita.
+Un ruido en el pasillo la saca de su ensimismamiento. Pasos. Voces lejanas.
+El pánico la devuelve al presente.
+Cierra con torpeza el cajón, respira hondo y mira hacia la puerta entreabierta de la consulta. En cualquier momento alguien podía entrar.
+Tenía que moverse. Rápido.
+
+
+:: HUD [header] {"position":"100,500","size":"100,100"}
+{(if:$mostrar_hud) [
+<div id="hud">
+  <div class="hud-row">
+    <span>Cordura: {(cond:$cordura is 4, [(text-colour:green)[''(print:"Normal")'']],$cordura is 3, [(text-colour:yellow)[''(print:"Nerviosa")'']],$cordura is 2, [(text-colour:orange)[''(print:"Ansiosa")'']],$cordura is 1, [(text-colour:red)[''(print:"Panico")'']],true, "")}</span>
+    <span>Inventario: (for:each _o, ...$inventario) [(print:_o) <br>]</span>
+  </div>
+</div>
+]}
+
+
+:: Habitacion 207 [escena-sin-titulo hud] {"position":"1300,900","size":"100,100"}
+El sonido del cerrojo resuena como una sentencia.
+Samantha permanece quieta unos segundos, escuchando los pasos de Marta alejarse por el pasillo. Solo entonces se atreve a girarse hacia el interior de la habitación.
+Todo está exactamente igual que la primera vez.
+La mesa vieja, con una esquina astillada, seguía junto a la ventana opaca por la que apenas entraba la luz. El cajón torcido aún parece pedir ayuda para cerrarse, y sobre la madera, el polvo ha vuelto a dibujar las mismas líneas que sus dedos borraron horas atrás.
+El somier oxidado sigue chirriando al menor movimiento del aire, como si respirara con ella. La puerta del baño, entreabierta, deja ver el reflejo velado del espejo interior, un rectángulo gris donde el rostro de Samantha parecía negarse a existir.
+El tiempo no había pasado, o tal vez lo había hecho solo para ella.
+Una parte de su mente quiere creer que todo lo anterior —la consulta, la huida, la persecución— ha sido un sueño. Pero el dolor en el brazo, la garganta seca y el temblor en las manos le recuerda que es real.
+O tan real como podía ser en aquel lugar.
+Samantha se acerca a la ventana.
+El cristal, cubierto de una fina película blanquecina, devuelve su sombra desdibujada. Se apoya con la frente en el vidrio frío y siente cómo el aire estancado le oprime el pecho.
+Todo huele igual que antes: a desinfectante barato, a ropa húmeda, a resignación.
+Volver a esta habitación es como volver a un pensamiento del que había intentado escapar.
+El silencio es tan espeso que parecía observarla.
+Durante un instante cree oír algo —un leve maullido, un eco familiar—, pero se desvanece antes de que pueda distinguirlo.
+Samantha respira hondo.
+
+[[Tumbarse en la cama|Cama]]
+[[Inspeccionar escritorio|Escritorio 207]]
+[[Ir al baño|Baño]]
+
+
+:: Huida [Marta] {"position":"300,900","size":"100,100"}
+Marta avanza con paso decidido, sus son ojos fríos como bisturís.
+
+(text-colour:red)[Marta]: —¡Tú! —exclama—. Siempre metiéndote donde no debes…
+
+Samantha retrocede un par de pasos, pero antes de poder reaccionar, la mujer se abalanza sobre ella. Su mano busca de nuevo su muñeca, esa garra implacable que tantas veces la ha reducido a la impotencia.
+Pero esta vez, Samantha no lo permite.
+Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
+El sonido de los tacones de Marta se escucha por la habitación, persiguiéndola como un depredador.
+
+(text-colour:red)[Marta]: —¡Ven aquí ahora mismo!
+
+Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
+Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar.
+Samantha se apoya contra la pared, jadeante. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.
+Se había librado de momento.
+
+
+:: Ignorar [escena-sin-titulo hud] {"position":"1300,1300","size":"100,100"}
+Samantha se gira hacia la puerta, de donde proviene aquella voz tan inconfundible.
+Durante un instante siente el impulso de acercarse, pero algo dentro de ella —cansancio, miedo o simple resignación— la detiene.
+Permanece inmóvil, observando la madera desconchada del marco, como si esperara que la puerta respondiera por sí sola.
+
+(text-colour:purple)[Cheshire]: - ¿Hola?
+
+La voz resuena otra vez, suave, casi juguetona, seguida de tres golpes secos.
+Samantha no contesta.
+El eco de los nudillos rebota en las paredes y se disuelve en el silencio.
+Por unos segundos, solo se oye el zumbido eléctrico del fluorescente, ese sonido que se clava en la cabeza cuando todo lo demás calla.
+Cheshire insiste, esta vez más cerca, como si hablara desde el otro lado del pensamiento.
+
+(text-colour:purple)[Cheshire]: - Sé que me oyes...
+
+Los golpes continúan, rítmicos, casi hipnóticos.
+Samantha cierra los ojos.
+Cada impacto resuena en su pecho como si golpeara por dentro.
+Respira hondo y suspira, tratando de convencerse de que ignorarla es lo correcto, de que si no responde, todo se detendrá.
+Finalmente, los ruidos cesan.
+Silencio.
+Samantha abre los ojos lentamente, esperando no ver nada distinto.
+Por un momento, lo consigue: todo sigue igual.
+Hasta que un pequeño chasquido metálico rompe la quietud.
+El cerrojo se mueve con un clic casi imperceptible.
+La puerta, antes cerrada, se abre lentamente, dejando pasar una rendija de sombra hacia el interior de la habitación.
+
+[[Salir|Pasillo 207]]
+
+
+:: Inicio [escena-principal hud] {"position":"700,300","size":"100,100"}
+{(set:$rutas_hall to (a:"
+[[Puerta Principal|Puerta Principal]]","[[Ir a los Aseos|Aseos]]","[[Ir a la Cafeteria|Cafeteria]]","[[Ir a la Biblioteca|Biblioteca]]"))}
+<span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
+
+El eco de sus pasos resuena en el vasto hall principal del hospital. Samantha camina despacio, con la cabeza gacha, los hombros pesados como si cada movimiento le costara un mundo. El suelo de baldosas refleja la luz grisácea que entra por los altos ventanales, aunque nada en aquel lugar transmite calor ni vida.
+En el centro del vestíbulo, se detiene frente a una estatua de mármol. Representa a un hombre erguido, con gesto solemne, sosteniendo un libro contra el pecho. 
+Samantha lo observa fijamente, frunciendo el ceño.
+La escultura, con sus rasgos finos y el porte distinguido, le resulta inquietantemente familiar.
+
+(text-colour:yellow)[Samantha ](murmurando): —¿Hartmann…? No… no puede ser… ¿o sí?
+
+Insegura, sacude la cabeza. El cansancio la vence: se sienta en el suelo, apoyando la espalda contra el pedestal frío de la estatua. Abraza sus rodillas y trata de poner en orden sus pensamientos.
+Si de verdad está en un hospital psiquiátrico… ¿cómo había llegado hasta allí? ¿Desde cuándo llevaba en ese lugar?
+Y lo más importante… ¿por qué alguien como ella iba a estar en un sitio así?
+La última pregunta retumba en su mente como un golpe, y un dolor punzante la atraviesa de inmediato. Samantha se lleva ambas manos a la cabeza, apretando los ojos con fuerza para soportar la migraña. Su respiración se acelera, hasta que una voz áspera la arranca de su ensimismamiento.
+
+(text-colour:red)[Marta: ]  —¿Qué haces ahí tirada?
+
+Samantha abre los ojos y alza la mirada con cautela. Frente a ella, la figura rígida de la enfermera Marta la contempla con gesto de desaprobación, los labios apretados en una línea severa. Su uniforme blanco está perfectamente planchado, pero sus ojos transmiten una impaciencia gélida.
+Samantha, incómoda, se incorpora lentamente ayudándose de la estatua como apoyo. No se atreve a responder.
+
+(text-colour:red)[Marta: ] —¿Ya terminaste la sesión con el doctor? —dice, echando un vistazo fugaz a la Sala de Consultas de la que Samantha había salido hacía apenas unos minutos.
+
+Samantha asiente tímidamente, sin pronunciar palabra
+
+(text-colour:red)[Marta: ]— Entonces vuelve a tu habitación y deja de estorbar de una vez.
+
+Su tono es cortante, casi cruel. Sin darle más importancia, Marta se gira y camina con paso firme hacia uno de los pasillos, desapareciendo tras una esquina.
+Samantha se queda en silencio, observando cómo se aleja. Cuando baja la vista de nuevo al vestíbulo, repara en los carteles de las grandes puertas dobles:
+//“Cafetería”//, al fondo a la izquierda. //“Biblioteca”//, al otro lado del hall.
+Cerca, una pequeña puerta marcada con el símbolo de los Aseos.
+Además, distingue la Recepción, donde la enfermera Marta suele vigilar, la puerta principal cerrada al exterior y, en el centro, la amplia escalera que conecta con los pisos superiores.
+Por primera vez desde que despertó, Samantha percibe el hospital en toda su extensión. Y con ello, el peso de una certeza la oprime:
+
+(text-colour:yellow)[Samantha ] (susurrando): —Ahora solo tengo que encontrar una manera de salir de aquí… Me niego a creer que deba estar aquí.
+
+Se inclina hacia adelante, preparada para levantarse y ponerse en marcha.
+{(if:$cheshire_ayuda)[(display:"Cheshire Hall") (set:$rutas_hall to it + (a:"[[Acercarse a Cheshire|Escaleras]]"))(set:$cheshire_escaleras to true)]
+(else:) [(set:$rutas_hall to it + (a:"[[Subir las escaleras|Escaleras]]"))]}
+(for:each _o, ...$rutas_hall) [(print:_o) <br>]
+
+
+:: Marta [escena-sin-titulo hud] {"position":"1100,900","size":"100,100"}
+{(set:$rutas_marta to (a: ))
+(set:$cordura to $cordura - 1)
+(set:$rutas_marta to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(if:$consulta_hartman_disponible)[(set:$rutas_marta to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$aseos_disponibles) [(set:$rutas_marta to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_marta to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$recepcion_disponible) [(set:$rutas_marta to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
+(else:)[(set:$rutas_marta to it + (a:"[[Puerta Principal|Puerta Principal]]"))]
+(if:$patio_disponible) [(set:$rutas_marta to it + (a:"[[Salir al patio|Patio]]"))]
+(else:)[(set:$rutas_marta to it + (a:"[[Subir Escaleras|Escaleras]]"))]
+(if:$esquivar_marta)[(if:$atrapada)[(display:"Huida")](else:)[(display:"Atrapada")(set:$rutas_marta to (a:"[[Habitacion 207|Habitacion 207]]" ))]](else-if:$cuchillo_vs_marta)[(if:$marta_herida)[(display:"Perder cuchillo")(set:$inventario to (find: _item where _item is not "Cuchillo", ...$inventario))](else:)[(display:"Defensa")]]}
+
+(for:each _o, ...$rutas_marta) [(print:_o) <br>]
+
+
+:: Nuevo código [escena-sin-titulo no-hud] {"position":"1200,100","size":"100,100"}
+La oscuridad vibra como si respirara. En medio de ella, Cheshire, tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso.
+Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
+
+(text-colour:purple)[Cheshire: ]—Vamos, vamos… ¿qué esperas? Enséñame un código nuevo. Quiero ver hasta dónde has llegado…
+
+Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus colmillos apenas visibles brillan en la penumbra.
+
+(text-colour:purple)[Cheshire: ]—No me hagas esperar. Odio esperar…
+
+(input: bind $codigo_capitulo_anterior)
+[[Inicio|Comprobación Código Capítulo 2]]
+
+
+:: Pasillo 207 {"position":"1300,1500","size":"100,100"}
+
+
+
+:: Patio {"position":"1500,500","size":"100,100"}
+
+
+
+:: Perder cuchillo [Marta] {"position":"300,1200","size":"100,100"}
+La respiración de Samantha se acelera.
+El silencio de la habitación se rompe cuando saca el cuchillo y lo sostiene con ambas manos, temblorosa pero decidida.
+La hoja refleja el parpadeo intermitente de la luz del techo.
+Marta se detiene en seco.
+Su mirada pasa del rostro de Samantha al cuchillo, y un gesto de molestia, casi de cansancio, cruza su rostro.
+Con la mano derecha se toca el antebrazo izquierdo, cubierto por vendas frescas, justo donde Samantha la hirió antes.
+
+(text-colour:red)[Marta]: - Otra vez con eso...
+
+Samantha retrocede un paso, sin bajar el arma.
+
+(text-colour:yellow)[Samantha]: - No dejaré que me cojas...
+
+Durante un segundo, ambas se observan, inmóviles.
+Entonces Marta se lanza hacia adelante.
+Samantha reacciona por instinto, girando el cuerpo y tratando de cortar en horizontal, pero la enfermera le agarra la muñeca antes de que logre completar el movimiento.
+El impacto es seco.
+Marta le retuerce el brazo con fuerza.
+Samantha suelta un pequeño quejido de dolor.
+
+(text-colour:yellow)[Samantha]: - Me haces daño...
+
+Marta la mira con una calma inquietante, como si disfrutara del control.
+
+(text-colour:red)[Marta]: - ¿No te han enseñado que no se juega con cuchillos?
+
+El dolor recorre el brazo de Samantha como una corriente eléctrica.
+Trata de liberarse, pero el agarre de Marta es firme, implacable.
+Su respiración se vuelve entrecortada; el cuchillo tiembla entre sus dedos.
+Finalmente, no puede resistir más: lo deja caer.
+El sonido metálico del arma al chocar con el suelo resuena por toda la habitación.
+En ese instante, Marta relaja un poco la presión, lo justo para que Samantha logre zafarse.
+Sin pensarlo, retrocede y sale corriendo.
+El eco de sus pasos se mezcla con el jadeo desesperado que le quema los pulmones.
+No mira atrás.
+Corre por el pasillo hasta alcanzar el hall principal, donde el eco de la persecución se disuelve entre el murmullo lejano del hospital.
+
+
+:: Puerta 207 {"position":"1500,1300","size":"100,100"}
+
+
+
+:: Puerta Principal [escena-sin-titulo hud] {"position":"900,300","size":"100,100"}
+{(set:$cheshire_escaleras to false)
+(set:$recepcion_disponible to true)
+(set:$rutas_puerta to (a: ))
+(set:$rutas_puerta to (a:"[[Asomarse a la Recepción|Recepcion]]"))
+(set:$rutas_puerta to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(if:$aseos_disponibles) [(set:$rutas_puerta to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_puerta to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$consulta_hartman_disponible) [(set:$rutas_puerta to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$patio_disponible) [(set:$rutas_puerta to it + (a:"[[Salir al patio|Patio]]"))]
+(else:)[(set:$rutas_puerta to it + (a:"[[Subir Escaleras|Escaleras]]"))]}
+El vestíbulo parecía contener la respiración con ella. Samantha se acercó despacio a la puerta principal, cada paso resonaba con un eco metálico en el suelo pulido. Su pecho se agitaba con la expectativa.
+Se detuvo frente al portón doble de madera y cristal, tan imponente como las rejas de una prisión. Alzó la mano hacia el pomo. Dudó. Miró a su alrededor: las enfermeras en recepción hojeaban papeles, un enfermero cruzaba el pasillo cargando una caja. Nadie parecía prestarle atención.
+Tragó saliva.
+Sus dedos temblorosos se cerraron sobre el pomo frío. Giró con fuerza.
+
+—Clac.
+
+El sonido de un cerrojo fue suficiente para helarle la sangre. Tiró con rabia, golpeó la puerta con la palma. Nada.
+Frustrada, se dejó caer contra la madera, apoyando la espalda y la cabeza. Cerró los ojos. El murmullo lejano de voces, el zumbido de las luces, todo se desdibujaba.
+Entonces algo distinto llamó su atención.
+Un destello.
+Samantha abrió los ojos y giró la cabeza. Desde detrás del mostrador de recepción, entre el desorden de carpetas y archivadores, un brillo diminuto la reclamaba. No era un reflejo casual: parpadeaba, insistente, como si la llamara.
+Su respiración se aceleró.
+
+(text-colour:yellow)[Samantha ]: —¿Qué es eso…?
+
+El plan de salir por la puerta principal había fallado… pero tal vez aquel destello escondiera la clave.
+
+(for:each _o, ...$rutas_puerta) [(print:_o) <br>]
+
+
+:: Página 1 [Expediente] {"position":"500,800","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 1</h3></div>
+La primera vez que vi a Samantha apenas tenía ocho años. Sus padres habían sido derivados a mi por su pediatra, preocupados por lo que describían como una //“incapacidad para mostrar emociones”// y su creciente aislamiento. Manifestaban miedo de no poder comprenderla ni saber cómo ayudar a su propia hija.
+La encontré sentada en el diván de la sala de consultas, observando por la ventana con una quietud poco común para su edad. Al oír la puerta abrirse, giró el rostro hacia mí, aunque su expresión permaneció inmutable.
+Me presenté de la forma más cálida posible:
+
+—Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
+
+No respondió. Me observaba en silencio, sin el menor rastro de incomodidad o de timidez. Ni confusión, ni miedo. Resultaba imposible determinar qué estaba pensando por su cabeza.
+Formulé varias preguntas sencillas sobre sus gustos o actividades cotidianas, sin obtener reacción. Estuve a punto de dar por terminada la sesión cuando, de improviso, abrió la boca.
+
+—Me gustan los puzzles —dijo.
+
+Su voz no mostraba emoción alguna. No había entusiasmo, ni timidez, ni simple cortesía. Solo un dato objetivo, entregado con la neutralidad de una respuesta mecánica.
+Añadió, tras un breve silencio:
+
+—Mamá siempre me regala puzzles.
+
+En ese momento supe que la niña expresaba lo que podía, no lo que sentía. Su lenguaje emocional estaba ahí, pero fragmentado… como las piezas de un puzzle que aún debía armar.
+</div>
+
+
+:: Página 2 [Expediente] {"position":"500,900","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 2</h3></div>
+En una de las sesiones decidí introducir varios puzzles en la consulta. Le expliqué a Samantha que no teníamos por qué hablar de nada en particular, que podía relajarse simplemente resolviéndolos si así lo prefería.
+La niña me miró unos instantes en silencio, se levantó del diván y se acercó a la mesa. Examinó las cajas con calma hasta escoger una. Luego volcó las piezas con cuidado, como si cada fragmento fuera algo delicado que no debía romperse, y comenzó a ensamblarlas una a una, sin inmutarse por mi presencia.
+Aproveché aquel momento para salir de la sala y conversar brevemente con sus padres. Les pregunté si habían observado algún comportamiento inusual en ella. Algo nerviosos, me confesaron que no: siempre había sido una niña //“buena”//, obediente, sin problemas. Hasta que una profesora del colegio pidió una tutoría. Les comentó que, en celebraciones o dinámicas grupales, Samantha parecía completamente ajena a la emoción compartida. No participaba en risas, juegos o festejos, simplemente observaba. Desde entonces habían comenzado a fijarse más… y descubrieron que era cierto: su hija nunca parecía transmitir emoción alguna.
+Al regresar a la consulta, encontré a Samantha a punto de terminar el puzzle. Me senté en el suelo junto a ella.
+
+—Ya casi lo has terminado. Es impresionante, Sam —le dije—. Dime, ¿qué sientes cuando acabas un puzzle? ¿Te hace feliz, quizá?
+
+Ella giró el rostro hacia mí. Su expresión permaneció imperturbable. Parecía buscar una respuesta, pero sin mostrar gesto alguno que diera pista de lo que ocurría en su interior.
+Intenté afinar la pregunta:
+
+—¿Y qué haces cuando lo terminas? ¿Aplaudes? ¿Saltas? ¿Se lo enseñas a tus padres?
+
+En ese momento colocó la última pieza. Observó la imagen completa unos segundos, asegurándose de que todo encajaba. Luego se centro en el resto de cajas de puzzle, las observo un momento y eligió otra.
+
+—Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
+
+Ese fue, para mí, un indicio claro: Samantha comprendía la acción, la meta, el resultado… pero no parecía conectar con la experiencia emocional que se le atribuye a completar un logro.
+</div>
+
+
+:: Página 3 [Expediente] {"position":"500,1000","size":"100,100"}
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 3</h3></div>
+El teléfono retumbó en la madrugada. Con los ojos aún cerrados, respondí medio dormido. Al otro lado, la voz de la madre de Samantha estaba completamente alterada. Apenas podía articular palabra; cada frase era un tropiezo desesperado. Su angustia era tan evidente que decidí citarlos para la mañana siguiente, a primera hora.
+Cuando llegué al hospital, ya estaban allí. Mi secretaria, Marta, les atendía en la recepción. No había rastro de la niña. Marta me indicó que la había hecho pasar directamente a la sala de consultas. Le agradecí el gesto: necesitaba hablar primero con los padres.
+Lo que me relataron aún hoy me resulta difícil de procesar.
+
+Todo habia comenzado en el viaje de vuelta a casa, la tarde anterior. Samantha iba en el asiento trasero jugando con un pequeño cubo de puzzles que yo mismo le había prestado. De repente, les preguntó con voz serena si había hecho //“algo malo”//. Sus padres, desconcertados, le respondieron que no, que por qué decía eso. Y la niña contestó algo que los dejó helados: aseguró haber visto a su madre triste //“por todo lo que ocurría”//.
+
+Aquello me hizo reflexionar: Samantha no era ajena a las emociones. Era capaz de percibirlas en los demás. Lo que no podía —o no quería— era manifestarlas en sí misma.
+Pero lo que me contaron a continuación resultó aún más inquietante.
+
+Esa misma noche, mientras la madre preparaba la cena, se cortó con un cuchillo al pelar unas zanahorias. Fue al baño a desinfectarse con rapidez y, al regresar a la cocina, encontró a Samantha con el cuchillo en las manos. La niña lo hundía en su propio brazo.
+La herida era superficial, apenas un hilo rojo en la piel. La madre corrió a arrebatarle el cuchillo, temblando de miedo. Y entonces ocurrió lo más perturbador: Samantha no lloraba, no se quejaba. Sonreía.
+Le dijo con una calma desconcertante:
+
+—Estoy bien, mamá. Ahora soy como los demás.
+
+Escuchar ese relato me heló la sangre.
+Al entrar después a la sala de consultas, la encontré como siempre: sentada en el diván, mirando por la ventana. Al escuchar la puerta, se giró hacia mí. Durante un instante creí que vería el rostro inexpresivo de siempre. Pero no.
+En su cara había una amplia sonrisa.
+
+—Hola, doctor —me saludó antes de que pudiera decir palabra.
+
+No sé cómo describirlo.
+Algo dentro de Samantha había cambiado. Y lo cierto es que no sé si para bien.
+</div>
+
+
+:: Recapitulación [escena-sin-titulo no-hud] {"position":"800,100","size":"100,100"}
+La oscuridad es densa, casi tangible.  
+En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
+De repente, la chica se detiene. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
+
+(text-colour:purple)[Cheshire ]:—Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
+
+Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.  
+
+(text-colour:purple)[Cheshire ]: —Antes de dejarte continuar, necesito que me digas el código de seguridad. Vamos, no seas tímida… seguro que encontraste uno durante tu viaje, ¿no es así?
+
+(input: bind $codigo_capitulo_anterior)
+[[Inicio|Comprobación Código Capítulo 2]]
+
+
+:: Recepcion {"position":"1700,500","size":"100,100"}
+
+
+
+:: Sala de Consulta [escena-sin-titulo hud] {"position":"900,500","size":"100,100"}
+Samantha empujó la puerta con cautela. El chirrido de la bisagra le sonó más fuerte de lo que esperaba, como si todo el hospital la escuchara entrar.
+El interior de la sala de consultas estaba exactamente igual que minutos antes:
+El sillón donde el doctor Hartmann se había sentado, aún con la hendidura marcada en el respaldo.
+El diván donde ella había permanecido inmóvil, ahora vacío, como si todavía guardara el calor de su cuerpo.
+El escritorio dominaba la estancia, abarrotado de papeles apilados sin demasiado orden. Carpetas abiertas, notas rápidas en hojas arrugadas, y un bolígrafo que parecía abandonado a toda prisa.
+Junto a la mesa, un archivador metálico permanecía entreabierto. Uno de sus cajones estaba abierto lo suficiente para dejar ver un borde de carpetas de color crema con etiquetas apenas legibles desde la distancia.
+Samantha se acercó despacio. El aire aquí parecía más pesado, cargado de una calma que rozaba lo inquietante.
+Con la punta de los dedos, recorrió el respaldo del diván. Luego, su mirada regresó al cajón entreabierto.
+La curiosidad la quemaba.
+Tragó saliva.
+
+[[Inspeccionar escritorio|Escritorio]]
+[[Inspeccionar archivador|Archivador]]
+[[Salir|Salir]]
+
+
+:: Salir [escena-sin-titulo hud] {"position":"1100,300","size":"100,100"}
+{(set:$rutas_salir to (a:))
+(set:$rutas_salir to it + (a:"[[Ir a la Biblioteca|Biblioteca]]"))
+(if:$consulta_hartman_disponible)[(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))]
+(if:$aseos_disponibles) [(set:$rutas_salir to it + (a:"[[Ir a los Aseos|Aseos]]"))]
+(if:$cafeteria_disponible) [(set:$rutas_salir to it + (a:"[[Ir a la Cafeteria|Cafeteria]]"))]
+(if:$recepcion_disponible) [(set:$rutas_salir to it + (a:"[[Asomarse a la Recepción|Recepcion]]"))]
+(else:)[(set:$rutas_salir to it + (a:"[[Puerta Principal|Puerta Principal]]"))]
+(if:$patio_disponible) [(set:$rutas_salir to it + (a:"[[Salir al patio|Patio]]"))]
+(else:)[(set:$rutas_salir to it + (a:"[[Subir Escaleras|Escaleras]]"))]}
+La puerta chirrió al abrirse, dejando escapar un eco metálico que se perdió en la vastedad del hall principal.
+Samantha dio un paso al interior. El suelo de mármol frío reflejaba las luces mortecinas de las lámparas que colgaban del techo, algunas parpadeando con un zumbido eléctrico que aumentaba la sensación de abandono.
+El aire era más pesado allí, cargado de polvo y humedad. A lo lejos, la escalera central ascendía como la columna vertebral de un gigante dormido, cubierta de sombras que parecían respirar con la penumbra.
+Sus pasos resonaron demasiado fuertes. Cada movimiento reverberaba contra las paredes como si el lugar entero estuviera escuchando.
+Se detuvo. Miró en todas direcciones. Puertas cerradas, pasillos que se perdían en la oscuridad, una recepción en penumbra al fondo. Nadie. Nada. Y aun así, no podía sacudirse la sensación de que alguien —o algo— la observaba desde lo alto.
+Samantha tragó saliva, llevándose instintivamente la mano al pecho para calmar la presión que crecía en su interior.
+
+(text-colour:yellow)[Samantha ]:  —Solo… sigue adelante.
+
+La vastedad del hall la envolvía, imponiendo un recordatorio constante: estaba atrapada en un lugar demasiado grande para estar sola.
+(unless:$consulta_hartman_disponible)[Samantha se detuvo a mitad del pasillo cuando escuchó el crujido de una bisagra.
+El doctor Hartmann salió de la sala de consultas, cerrándose la bata mientras avanzaba con paso firme. No la vio, o fingió no hacerlo. Sus zapatos resonaron sobre el suelo encerado hasta perderse en la penumbra de otro pasillo.
+Samantha giró la cabeza. La puerta de la consulta había quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta.
+{(set:$rutas_salir to it + (a:"[[Entrar a la sala de consultas|Sala de Consulta]]"))
+(set:$consulta_hartman_disponible to true)}]
+
+(for:each _o, ...$rutas_salir) [(print:_o) <br>]
+
+
+:: Sin Cicatriz [Cerrar-Expediente] {"position":"100,1000","size":"100,100"}
+Pero su piel está limpia.
+Los antebrazos, pálidos bajo la luz fría de la sala, no muestran ninguna marca. Ni cortes antiguos, ni cicatrices, ni señales frescas. Solo la textura natural de la piel, suave y sin historias que contar.
+Se queda observándolos largo rato, como si la ausencia de heridas fuera en sí misma una anomalía.
+El expediente hablaba de cortes, de autolesiones… pero allí no había nada.
+Solo vacío.
+La contradicción le hiela el pecho.
+¿Estaba el doctor mintiendo?
+¿O eran sus propios recuerdos los que estaban fallando?
+
+
+:: Susto Escaleras [Escaleras] {"position":"300,500","size":"100,100"}
+Samantha se acercó lentamente a las escaleras. Su pie se posó sobre el primer peldaño, pero una punzada recorrió su espalda. El recuerdo del tercer piso, de aquella mujer de movimientos antinaturales, aún la perseguía.
+Le temblaron las piernas.
+Alzó la vista hacia la oscuridad que cubría los pisos superiores. Allí, en la penumbra, algo pareció moverse. Una silueta.
+Su respiración se agitó.
+
+(text-colour:yellow)[Samantha ]: —No… no puede ser… 
+
+Entrecerró los ojos, intentando distinguir si de verdad había alguien… o si su mente le jugaba otra mala pasada. Entonces, un destello azul. La figura se inclinó y, de pronto, saltó hacia ella.
+
+(text-colour:purple)[Cheshire ]: —¡Boo!
+
+El grito de Cheshire retumbó justo antes de que su cuerpo aterrizara con agilidad frente a Samantha.
+La sorpresa fue tan brutal que las piernas de Samantha cedieron. Tropezó hacia atrás y su cabeza chocó con la pared en un golpe seco.
+Samantha gimió, llevándose una mano a la nuca mientras la rabia hervía en sus ojos.
+Alzó la mirada. Cheshire estaba al pie de las escaleras, con las manos tapándose la boca como una niña que había llevado una broma demasiado lejos.
+
+(text-colour:yellow)[Samantha ]: —¿Qué demonios crees que estás haciendo?
+
+Cheshire corrió hacia ella, juntando las manos frente al rostro en un gesto teatral de disculpa.
+
+(text-colour:purple)[Cheshire ]: —¡Lo siento, lo siento! No pensé que te asustarías tanto…
+
+Samantha la fulminó con la mirada.
+
+(text-colour:yellow)[Samantha ]: —Creía que eras otra persona…
+
+La gótica arqueó una ceja, ladeando la cabeza con genuina curiosidad.
+
+(text-colour:purple)[Cheshire ]: —¿Y quién iba a ser?
+(text-colour:yellow)[Samantha ]: —Olvídalo…
+
+Una sonrisa traviesa volvió a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+
+(text-colour:purple)[Cheshire ]: —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad? Pues conozco un modo.
+
+Con un ademán cómplice, señaló una pequeña puerta oculta tras las escaleras.
+
+(text-colour:purple)[Cheshire ]: —Esa puerta lleva hasta el patio. Y créeme… hay un modo de escapar por allí. Te espero fuera.
+
+Soltó una risita aguda y salió correteando hacia la puerta, perdiéndose tras ella.
+Samantha suspiró, aún aturdida. Se incorporó con esfuerzo, restregando la parte de la cabeza que se había golpeado. Miró su mano: no había sangre.
+Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa tanto como una salida.
+
+
+:: Susto Escaleras Version 2 [Escaleras] {"position":"300,600","size":"100,100"}
+Samantha se acercó lentamente a las escaleras. Su pie se posó sobre el primer peldaño, pero una punzada recorrió su espalda. No sabía explicarlo, pero se notaba observada por alguién en la oscuridad.
+Le temblaron las piernas.
+Alzó la vista hacia esa inquieta oscuridad que cubría los pisos superiores. Allí, en la penumbra, algo pareció moverse. Una silueta.
+Su respiración se agitó.
+
+(text-colour:yellow)[Samantha ]: —¿Qué es eso...?
+
+Entrecerró los ojos, intentando distinguir si de verdad había alguien… o si su mente le jugaba otra mala pasada. Entonces, un destello azul. La figura se inclinó y, de pronto, saltó hacia ella.
+
+(text-colour:purple)[Cheshire ]: —¡Boo!
+
+El grito de Cheshire retumbó justo antes de que su cuerpo aterrizara con agilidad frente a Samantha.
+La sorpresa fue tan brutal que las piernas de Samantha cedieron. Tropezó hacia atrás y su cabeza chocó con la pared en un golpe seco.
+Samantha gimió, llevándose una mano a la nuca mientras la rabia hervía en sus ojos.
+Alzó la mirada. Cheshire estaba al pie de las escaleras, con las manos tapándose la boca como una niña que había llevado una broma demasiado lejos.
+
+(text-colour:yellow)[Samantha ]: —¿Qué demonios crees que estás haciendo?
+
+Cheshire corrió hacia ella, juntando las manos frente al rostro en un gesto teatral de disculpa.
+
+(text-colour:purple)[Cheshire ]: —¡Lo siento, lo siento! No pensé que te asustarías tanto…
+
+Samantha la fulminó con la mirada.
+Una sonrisa traviesa volvió a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+
+(text-colour:purple)[Cheshire ]: —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad? Pues conozco un modo.
+
+Con un ademán cómplice, señaló una pequeña puerta oculta tras las escaleras.
+
+(text-colour:purple)[Cheshire ]: —Esa puerta lleva hasta el patio. Y créeme… hay un modo de escapar por allí. Te espero fuera.
+
+Soltó una risita aguda y salió correteando hacia la puerta, perdiéndose tras ella.
+Samantha suspiró, aún aturdida. Se incorporó con esfuerzo, restregando la parte de la cabeza que se había golpeado. Miró su mano: no había sangre.
+Se preparó para continuar, sabiendo que ese nuevo camino podía ser una trampa tanto como una salida.
+
+
+:: Variables Globales [startup] {"position":"100,100","size":"100,100"}
+{(set:$codigo_final to "")
+(set:$codigo_capitulo_anterior to "")
+(set:$lista_finales_capitulo_anterior to (a: "SPEED", "IGNORE", "ANGRY", "HELP", "BLOOD", "REJECT", "FEAR", "MY-WAY", "MAD", "OUR-WAY", "NOTHING", "HIDDEN", "CHANGE", "CRAZY", "NO-ESCAPE", "GRATEFUL", "KNIFE", "HOPE"))
+(set:$codigo_valido to false)
+(set:$codigo_desconocido to false)
+(set:$codigo_error to false)
+
+(set:$encuentro_samantha_paciente to false)
+(set:$cheshire_molesta to false)
+(set:$cheshire_enfadada to false)
+(set:$cheshire_ayuda to false)
+(set:$herida_cara to false)
+(set:$rechazar_cuchillo to false)
+(set:$aceptar_cuchillo to false)
+(set:$cuchillo_utilizado to false)
+
+(set:$mostrar_hud to false)
+(set:$cordura to 4)
+(set:$cordura_maxima to 4)
+(set:$inventario to (a:))
+
+(set:$cheshire_escaleras to false)
+(set:$aseos_disponibles to true)
+(set:$cafeteria_disponible to true)
+(set:$biblioteca_primera_visita to true)
+(set:$recepcion_disponible to false)
+(set:$consulta_hartman_disponible to false)
+(set:$patio_disponible to false)
+
+(set:$pagina_expediente to 1)
+(set:$total_paginas to 3)
+(set:$expediente_leido to false)
+
+(set:$esquivar_marta to false)
+(set:$cuchillo_vs_marta to false)
+(set:$atrapada to false)
+(set:$marta_herida to false)}
+
+
+:: StoryStylesheet [stylesheet]
+/* Quita límites globales que pone Harlowe */
+tw-story{
+  max-width:none !important;
+  width:100vw !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+tw-story tw-passage{
+  max-width:none !important;
+  width:100% !important;
+  scroll-padding-top: 56px;
+}
+
+/* Solo cuando el pasaje tiene la etiqueta 'escena' */
+tw-story tw-passage[tags~="escena-principal"],
+tw-story tw-passage[tags~="escena-sin-titulo"] {
+  width: 92vw !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+
+  /* Solo laterales → no tocamos top ni bottom */
+  padding-left: 4vw !important;
+  padding-right: 4vw !important;
+
+  text-align: justify !important;
+  text-justify: inter-word !important;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Ajuste para 'escena-sin-titulo': añade espacio arriba */
+tw-story tw-passage[tags~="escena-sin-titulo"][tags~="no-hud"] {
+  padding-top: 6vh !important;
+}
+
+tw-story tw-passage[tags~="escena-sin-titulo"][tags~="hud"] {
+  padding-top: 6vh !important;
+}
+
+tw-story tw-passage[tags~="escena-sin-titulo"] .titulo,
+tw-story tw-passage[tags~="escena-principal"] .titulo {
+  display:block;
+  font-size:clamp(2rem,4vw,3.2rem);
+  font-weight:700;
+  text-transform:uppercase;
+  text-align:center;
+  letter-spacing:.06em;
+  line-height:1.15;
+  margin:6vh 0 4vh;
+  padding-top: 1.5vh !important;
+}
+
+.normas-juego {
+  text-align: center;
+  margin: 2em auto;
+  max-width: 45em;
+  font-style: italic;
+}
+
+.normas-juego h3 {
+  margin-bottom: 1em;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.normas-juego ol {
+  display: inline-block;   /* centra la lista entera */
+  text-align: left;        /* los items alineados a la izquierda */
+}
+
+/* CONTENEDOR DE “PÁGINA DE LIBRO” */
+.pagina-libro{
+  --papel:#f3e8c9;
+  --tinta:#2a1f14;
+  --borde:#d1bfa3;
+
+  position: relative;
+  margin: 2.5rem auto;
+  padding: 2.25rem 2rem;
+  max-width: 48rem;
+  color: var(--tinta);
+  background: var(--papel);
+
+  /* Texturas suaves a base de gradientes (sin imágenes) */
+  background-image:
+    radial-gradient(1200px 800px at 20% 10%, rgba(0,0,0,.06), transparent 60%),
+    radial-gradient(800px 600px at 80% 90%, rgba(0,0,0,.05), transparent 55%),
+    linear-gradient(transparent 96%, rgba(0,0,0,.08) 100%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,.02) 0 2px, rgba(0,0,0,.03) 2px 4px);
+  background-blend-mode: multiply;
+
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  box-shadow:
+    0 10px 24px rgba(0,0,0,.25),
+    0 2px 0 rgba(255,255,255,.7) inset,
+    0 0 0 100vmax rgba(0,0,0,0) ; /* aislado */
+  filter: sepia(.12) saturate(.95) contrast(.98);
+  transform: rotate(-0.25deg);   /* leve “orgánico” de papel */
+}
+
+/* Borde “gastado” con un pseudo-elemento */
+.pagina-libro::before{
+  content:"";
+  position:absolute; inset:0;
+  border-radius:6px;
+  box-shadow:
+    0 0 0 1px rgba(0,0,0,.05) inset,
+    0 0 24px rgba(0,0,0,.15) inset;
+  pointer-events:none;
+}
+
+/* Tipografía clásica y composición */
+.pagina-libro, .pagina-libro *{
+  font-family: "Georgia","Garamond","Times New Roman",serif;
+  line-height: 1.6;
+}
+
+/* Título de la sección */
+.pagina-libro h3{
+  margin: 0 0 1rem 0;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: .06em;
+  font-variant: small-caps;
+  font-size: 1.35rem;
+}
+
+/* Lista numerada centrada, pero con ítems alineados a la izquierda */
+.pagina-libro ol{
+  display: inline-block;
+  text-align: left;
+  margin: 0 auto;
+  padding-left: 1.25rem;     /* hueco para los números */
+  counter-reset: item;
+}
+
+/* Ítems con numeración elegante */
+.pagina-libro ol li{
+  margin: .4rem 0;
+}
+
+/* Sutil “mancha” de uso en esquinas (decorativo) */
+.pagina-libro::after{
+  content:"";
+  position:absolute;
+  width: 140px; height: 140px;
+  bottom: -10px; right: -10px;
+  background: radial-gradient(circle at 30% 30%, rgba(0,0,0,.12), rgba(0,0,0,0) 60%);
+  filter: blur(1px);
+  pointer-events:none;
+}
+
+/* Modo oscuro: conserva el efecto pergamino pero con contraste adecuado */
+@media (prefers-color-scheme: dark){
+  .pagina-libro{
+    --papel:#e7dcb9;
+    --tinta:#22170f;
+    filter: sepia(.16) contrast(1.05);
+    box-shadow: 0 10px 24px rgba(0,0,0,.5);
+  }
+}
+
+.pagina-libro p:first-of-type::first-letter{
+  float:left; font-size:2.6rem; line-height:1; padding: .1rem .4rem 0 0;
+  color: #4b3526;
+}
+
+.pagina-libro{ text-shadow: 0 .03em 0 rgba(255,255,255,.35); }
+
+/* contenedor que simula una pared */
+.pared {
+  position: relative;
+  width: 100%;
+  height: 14em;              /* alto de la "pared" */
+  margin: 2em 0;
+  background: #111;          /* fondo oscuro de pared */
+  overflow: hidden;
+  border: 2px solid #333;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+/* estilo general de frases */
+.frase {
+  position: absolute;
+  font-family: "Courier New", monospace;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #ccc;
+  opacity: 0.7;
+  white-space: nowrap;
+  transform: rotate(-2deg);
+}
+
+/* algunas frases gastadas */
+.frase.gastada {
+  opacity: 0.3;
+  font-style: italic;
+}
+
+/* algunas frescas y perturbadoras */
+.frase.fresca {
+  color: #BFBFBF;
+  text-shadow: 0 0 6px rgba(255,0,0,0.6);
+  opacity: 1;
+}
+
+/* posiciones aleatorias (puedes añadir más .frase con estilos inline en el pasaje) */
+.pared .frase:nth-child(1) { top: 10%; left: 15%; }
+.pared .frase:nth-child(2) { top: 35%; left: 40%; transform: rotate(3deg); }
+.pared .frase:nth-child(3) { top: 55%; left: 20%; }
+.pared .frase:nth-child(4) { top: 70%; left: 5%; transform: rotate(-5deg); }
+.pared .frase:nth-child(5) { top: 20%; left: 60%; }
+.pared .frase:nth-child(6) { top: 80%; left: 35%; transform: rotate(2deg); }
+
+/* leve temblor para algunas frescas */
+.frase.fresca { animation: pulse 2.8s ease-in-out infinite alternate; }
+@keyframes pulse {
+  from { text-shadow: 0 0 6px rgba(178,34,34,.55); transform: translateY(0) rotate(var(--rot,0deg)); }
+  to   { text-shadow: 0 0 14px rgba(178,34,34,.35); transform: translateY(-1px) rotate(var(--rot,0deg)); }
+}
+
+.espejo-img {
+  display: block;
+  margin: 2em auto;
+  max-width: 90%;
+  border: 6px solid #3a2e2e;
+  box-shadow: 0 0 18px rgba(0,0,0,.7);
+}
+
+.nav-libro{
+  display:flex; justify-content:space-between; align-items:center;
+  max-width:40rem; margin:0 auto; gap:1rem;
+}
+.nav-libro a{ font-weight:600; }
+
+/* Barra fija arriba que sigue el scroll */
+#hud{
+  position: fixed;          /* clave para “seguir” el scroll */
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  backdrop-filter: blur(6px);
+  background: rgba(15,15,15,.65);
+  color: #f0f0f0;
+  padding: .6rem 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,.35);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: .95rem;
+}
+
+/* Distribución del contenido */
+#hud .hud-row{
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  align-items: center; justify-content: center;
+}
+
+/* Modo claro/oscuro adaptable (opcional) */
+@media (prefers-color-scheme: light){
+  #hud{ background: rgba(245,245,245,.7); color:#111; }
+}

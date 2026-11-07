@@ -23,7 +23,7 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | Ruta | Contenido |
 |---|---|
 | `Capitulo N/fuente` | pasajes, **un fichero por localización o escena** (`_historia.twee` tiene título e ifid). Es la fuente de verdad |
-| `Capitulo 3/src` | el capítulo 3, aún sin migrar a `fuente/`: un único `.twee` |
+| `Capitulo 3/deployment` | el capítulo 3, provisionalmente: un único `.twee`, sin build ni tests, hasta que se migre a `fuente/` (T-005) |
 | `Capitulo N/build` | HTML publicado (las versiones anteriores están en el historial de git) |
 | `shared/` | CSS y lógica comunes a los capítulos migrados |
 | `bible/` | canon: personajes, lugares, estilo, fichas de pasaje |
@@ -34,7 +34,7 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | `Concept Art/` | bocetos de personajes; la web los usa como referencia para sus imágenes |
 | `web/` | lo que necesita la web point & click además de los capítulos: escenas, sonido, biblia de arte e imágenes (ver `web/README.md`) |
 
-Los capítulos 1 y 2 están migrados a `fuente/`. El capítulo 3 todavía no: conserva su `.twee` único en `src/` y su CSS propio (en el repo es un esqueleto; el trabajo en curso no está aquí).
+Los capítulos 1 y 2 están migrados a `fuente/`. El capítulo 3 todavía no: vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee` con su CSS propio, sin build ni tests) hasta T-005 (en el repo es un esqueleto; el trabajo en curso no está aquí).
 
 ## La web point & click
 
@@ -44,4 +44,4 @@ Además de Netlify, los capítulos se publican en <https://historias.interactive
 Un único sitio de Netlify con una carpeta por capítulo (`/capitulo-1/`, `/capitulo-2/`...) y una portada con la lista. GitHub Actions lo compila y lo sube: vista previa automática en cada push a ramas `restructure/*`, producción solo a mano. Guía en `docs/DESPLIEGUE.md`.
 
 ## Documentación
-`docs/FLUJO-DE-TRABAJO.md` (cómo se trabaja con la IA, tarea por tarea) · `docs/METODOLOGIA.md` · `docs/GUIA-IA.md` · `docs/TESTS.md` · `docs/DESPLIEGUE.md` · `AGENTS.md` (reglas para cualquier IA que toque el repo)
+`docs/ROLES.md` (roles de trabajo, abrir una sesión con "Rol: X. Tarea: Y") · `pendientes.md` (tareas entre roles) · `docs/FLUJO-DE-TRABAJO.md` (cómo se trabaja con la IA, tarea por tarea) · `docs/METODOLOGIA.md` · `docs/GUIA-IA.md` · `docs/TESTS.md` · `docs/DESPLIEGUE.md` · `AGENTS.md` (reglas para cualquier IA que toque el repo)

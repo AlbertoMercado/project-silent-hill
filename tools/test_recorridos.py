@@ -17,6 +17,24 @@ import argparse, hashlib, json, multiprocessing as mp, os, random, re, sys, temp
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Renombres de variables ya aprobados (nombre antiguo -> nuevo): el dorado se normaliza con ellos.
 ALIAS_VARIABLES = {"rutas_diponiles_": "rutas_disponibles_"}
+# Datamaps de estado agrupado: en vez de su resumen ("a datamap with N names") se leen sus claves
+# (filas anidadas del panel de depuración) como variables "estado.cuchillo".
+DATAMAPS_ESTADO = ["estado"]
+_B = lambda v: "the boolean value '%s'" % ("true" if v else "false")
+_S = lambda v: 'the string "%s"' % v
+# Refactors de estado ya aprobados: variables antiguas -> forma nueva, como función de las antiguas.
+# Se aplican al dorado (y a cualquier pantalla) al normalizar; una combinación que no está en la
+# tabla se marca como NO MIGRABLE y hace fallar el test. Se quitan al regrabar el dorado.
+MIGRACIONES_VARIABLES = [
+    # T-004: cuchillo como enum en $estado's cuchillo (cuchillo, utilizado, aceptar, rechazar)
+    (("cuchillo", "cuchillo_utilizado", "aceptar_cuchillo", "rechazar_cuchillo"), "estado.cuchillo", {
+        (_B(0), _B(0), _B(0), _B(0)): _S("sin_ofrecer"),
+        (_B(0), _B(0), _B(0), _B(1)): _S("rechazado"),
+        (_B(1), _B(0), _B(1), _B(0)): _S("aceptado"),
+        (_B(1), _B(1), _B(1), _B(0)): _S("utilizado"),
+        (_B(0), _B(1), _B(1), _B(0)): _S("entregado"),
+    }),
+]
 MAX_PANTALLAS = 5000
 PASEOS = 40          # paseos aleatorios con semilla (cubren combinaciones de estado)
 MAX_PASOS = 300
@@ -29,13 +47,17 @@ JS_SNAP = """() => {
   const texto = p.innerText.trim();
   if (sb) sb.style.display = sbAntes;
   const vars = {};
+  const datamaps = DATAMAPS_ESTADO;
   document.querySelectorAll('tw-debugger div.variable-row[data-name]').forEach(r => {
-    if (r.dataset.path || r.dataset.scope) return;
-    const v = r.querySelector('.variable-value'); vars[r.dataset.name] = v ? v.innerText : '';
+    if (r.dataset.scope) return;
+    const ruta = r.dataset.path ? r.dataset.path.split(',') : [];
+    if (ruta.length ? !datamaps.includes(ruta[0]) : datamaps.includes(r.dataset.name)) return;
+    const v = r.querySelector('.variable-value'); vars[[...ruta, r.dataset.name].join('.')] = v ? v.innerText : '';
   });
   return { texto: texto, enlaces: [...p.querySelectorAll('tw-link')].map(x => x.innerText),
            vars: vars, errores: [...document.querySelectorAll('tw-error')].map(e => e.innerText) };
 }"""
+JS_SNAP = JS_SNAP.replace("DATAMAPS_ESTADO", json.dumps(DATAMAPS_ESTADO))
 JS_CAMINO = """async ({camino, final}) => {
   const dormir = ms => new Promise(r => setTimeout(r, ms));
   const firmaDom = () => { const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
@@ -115,6 +137,10 @@ def normalizar(snap):
         for a, b in ALIAS_VARIABLES.items():
             k = k.replace(a, b)
         vars_[k] = v
+    for antiguas, nueva, tabla in MIGRACIONES_VARIABLES:
+        if any(a in vars_ for a in antiguas):
+            combinacion = tuple(vars_.pop(a, None) for a in antiguas)
+            vars_[nueva] = tabla.get(combinacion, "NO MIGRABLE: " + repr(combinacion))
     snap = dict(snap)
     snap["vars"] = dict(sorted(vars_.items()))
     return snap
@@ -253,6 +279,8 @@ def comparar_paseos(dor, nuevo):
             if sg["vars"] != sn["vars"]:
                 ks = sorted(k for k in set(sg["vars"]) | set(sn["vars"]) if sg["vars"].get(k) != sn["vars"].get(k))
                 d.append("variables distintas: " + ", ".join(f"{k}: {sg['vars'].get(k)!r}→{sn['vars'].get(k)!r}" for k in ks[:6]))
+            if not d:
+                continue   # misma pantalla; la clave cambia solo por variables migradas
             difs.append((f"paseo {n}, paso {j}", d))
             break          # tras la primera divergencia el paseo ya no es comparable
     return difs
@@ -318,6 +346,8 @@ def main():
         print("No hay dorado. Grábalo con --actualizar tras revisar el juego.")
         return 1
     dor = json.load(open(dorado, encoding="utf8"))
+    for parte in ("pantallas", "pasos"):     # el dorado también pasa por alias y migraciones
+        dor[parte] = {k: normalizar(v) for k, v in dor[parte].items()}
     difs = comparar(dor, grafo) + comparar_paseos(dor, grafo)
     if len(dor["pantallas"]) != len(grafo["pantallas"]):
         print(f"  ✗ número de pantallas distinto: dorado {len(dor['pantallas'])} · nuevo {len(grafo['pantallas'])}")

@@ -1,11 +1,11 @@
-# Contexto mínimo (se incluye SIEMPRE)
+# Contexto mínimo (se incluye SIEMPRE) — resumen derivado del canon
 
-**Obra:** novela interactiva de terror psicológico en español. Hospital psiquiátrico Blackwood. Protagonista: **Samantha ("Sam")**, rubia, ojos azules, se despierta sin memoria en la habitación 207 con camiseta blanca y vaqueros. Narración en **tercera persona, presente**, muy sensorial, cerca de Samantha. Lo que ve puede ser real, alucinación o manipulación: el lector no debe saberlo todavía.
+**Obra:** novela interactiva de terror psicológico en español. Hospital psiquiátrico Blackwood. Protagonista: **Samantha ("Sam")**, rubia, ojos azules, se despierta sin memoria en la habitación 207 con camiseta blanca y vaqueros. Narración en **tercera persona focalizada en Samantha, presente** (pasado solo en documentos y flashbacks), muy sensorial; el narrador no sabe más que ella. Lo que ve puede ser real, alucinación o manipulación: el lector no debe saberlo todavía.
 
 **Personajes:**
 - **Cheshire** — adolescente gótica (pelo negro con puntas descoloridas, ojos azules, labios negros, camiseta con sonrisa, medias moradas y negras, llavero del Gato de Cheshire). Burlona, cantarina, evasiva; deja frases abiertas. Responde preguntas con preguntas. Su nombre real no se revela.
 - **Dr. Samuel Hartmann** — 40-45 años, gafas rectangulares, bata impecable, tono sereno y paternal; escribe notas clínicas que Sam lee de reojo.
-- **Enfermera Marta** — moño tirante, uniforme rígido, desaprobación constante; agarra a Sam por la muñeca.
+- **Enfermera Marta** — enfermera que además hace de secretaria de Hartmann; moño tirante, uniforme rígido, desaprobación constante; agarra a Sam por la muñeca.
 - **La mujer de la planta 3** — rubia demacrada con bata blanca sucia, movimientos antinaturales, ojos azules desorbitados; repite "devuélveme mi cara".
 
 **Lugares:** planta 1 (hall, recepción, sala de consultas, puerta principal cerrada), planta 2 (habitación 207), planta 3 (pasillos 301-310, otra "207"), patio.
