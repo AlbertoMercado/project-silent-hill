@@ -7,9 +7,10 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 |---|---|---|
 | Estático | Enlaces rotos, variables sin asignar, pasajes vacíos | `tools/lint_twee.py` |
 | Compilación | Tweego compila con Harlowe 3.3.9 | `tools/build.sh N` |
-| Copia web | `Capitulo N/src/` coincide con `fuente/` | CI (`build.yml`) |
 | Flujo por roles | Fichas, pendientes, diseño de capítulo vs. enlaces, pasaje vs. ficha, revisión mecánica de texto (markup roto) | `tools/comprobar_flujo.sh` (trabajo `flujo` de la CI) |
 | **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
+
+El capítulo 3 vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee`) y no tiene build ni tests hasta que se migre a `fuente/` (T-005).
 
 ## Cómo funcionan los recorridos
 1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).

@@ -4,17 +4,25 @@
   "chapters": [
     {
       "id": "01",
-      "source": "Capitulo 1/src/Capitulo 1 - El Despertar.twee",
+      "source": [
+        "shared/style",
+        "shared/logic",
+        "Capitulo 1/fuente"
+      ],
       "scenes": "01-scenes.json"
     },
     {
       "id": "02",
-      "source": "Capitulo 2/src/Capitulo 2 - _Qu_ es este lugar_.twee",
+      "source": [
+        "shared/style",
+        "shared/logic",
+        "Capitulo 2/fuente"
+      ],
       "resources": "Capitulo 2/build/resources"
     },
     {
       "id": "03",
-      "source": "Capitulo 3/src/Capitulo 3 -  La Huida.twee",
+      "source": "Capitulo 3/deployment/Capitulo 3 -  La Huida.twee",
       "draft": true
     }
   ],

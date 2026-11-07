@@ -3,7 +3,8 @@
 Everything the web reader at
 <https://historias.interactive-fiction.workers.dev> needs **on top of** the
 Twine chapters. Nothing outside this folder is touched: the chapters are read
-straight from `Capitulo N/src/*.twee`, as they are.
+straight from `Capitulo N/fuente/` and `shared/`, as `tools/build.sh` compiles
+them (chapter 3, still unmigrated, from `Capitulo 3/deployment/`).
 
 ## What is here
 
@@ -37,8 +38,8 @@ If anything fails, nothing is published, and the message names the passage.
 
 ## What this changes for you
 
-- **Nothing in how you write.** Keep exporting Twee to `Capitulo N/src/` and
-  your own `build/` for Netlify, on whatever branch you like.
+- **Nothing in how you write.** Keep writing in `Capitulo N/fuente/` and
+  building for Netlify, on whatever branch you like.
 - **The site publishes `master`.** Work in progress on `integration` stays
   private until it reaches `master`. A chapter marked `"draft": true` in
   `series.json` is never published, even from `master`.
