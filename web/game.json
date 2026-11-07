@@ -1,13 +1,18 @@
 {
   "title": {
-    "image": "scenes/fin.jpg",
+    "image": "scenes/fin-v2.jpg",
     "warning": "Contiene terror psicológico, violencia, sangre y temas de salud mental. Mejor con auriculares y a oscuras."
   },
   "audio": {
     "default": "drone",
     "rooms": {
       "207": "hum",
-      "bano": "drip"
+      "bano": "drip",
+      "yellowRoom": "hum",
+      "dirtyBathroom": "drip",
+      "roomP3": "hum",
+      "noiseRoom": "silence",
+      "whiteRoom": "silence"
     },
     "stings": [
       {

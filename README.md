@@ -31,9 +31,14 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | `tests/` | `dorado/` (pantallas aprobadas de cada capítulo) y `semillas/` (paseos de prueba) |
 | `tools/` | build, lint, test de recorridos, portada del sitio, `prompt.py` (prompt listo para pegar), formato Harlowe |
 | `docs/` | metodología, guía de trabajo con la IA, tests y despliegue |
-| `Concept Art/`, `web/` | sin cambios |
+| `Concept Art/` | bocetos de personajes; la web los usa como referencia para sus imágenes |
+| `web/` | lo que necesita la web point & click además de los capítulos: escenas, sonido, biblia de arte e imágenes (ver `web/README.md`) |
 
 Los capítulos 1 y 2 están migrados a `fuente/`. El capítulo 3 todavía no: vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee` con su CSS propio, sin build ni tests) hasta T-005 (en el repo es un esqueleto; el trabajo en curso no está aquí).
+
+## La web point & click
+
+Además de Netlify, los capítulos se publican en <https://historias.interactive-fiction.workers.dev>, con imágenes clicables, sonido y logros. La web lee directamente `Capitulo N/fuente/` y `shared/` de `master`; lo suyo vive en `web/`. El flujo, en resumen: escribes en `fuente/` y mergeas a `master` → Jorge comprueba los capítulos (enlaces, variables, todos los caminos, y que cada página coincida con Harlowe) y te avisa si algo falla → los cambios de `web/` (imágenes, zonas clicables) te llegan como PR → Jorge despliega. Detalle de carpetas y pasos en `web/README.md`.
 
 ## Despliegue
 Un único sitio de Netlify con una carpeta por capítulo (`/capitulo-1/`, `/capitulo-2/`...) y una portada con la lista. GitHub Actions lo compila y lo sube: vista previa automática en cada push a ramas `restructure/*`, producción solo a mano. Guía en `docs/DESPLIEGUE.md`.
