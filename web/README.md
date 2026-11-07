@@ -1,7 +1,7 @@
 # web/ — the point-and-click reader's files
 
 Everything the web reader at
-<https://historias.interactive-fiction.workers.dev> needs **on top of** the
+<https://interactive-fiction.jorgelillo.workers.dev> needs **on top of** the
 Twine chapters. Nothing outside this folder is touched: the chapters are read
 straight from `Capitulo N/fuente/` and `shared/`, as `tools/build.sh` compiles
 them.

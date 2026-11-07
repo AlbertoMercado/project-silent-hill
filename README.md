@@ -38,7 +38,7 @@ Los capítulos 1 y 2 están migrados a `fuente/`. El capítulo 3 todavía no: vi
 
 ## La web point & click
 
-Además de Netlify, los capítulos se publican en <https://historias.interactive-fiction.workers.dev>, con imágenes clicables, sonido y logros. La web lee directamente `Capitulo N/fuente/` y `shared/` de `master`; lo suyo vive en `web/`. El flujo, en resumen: escribes en `fuente/` y mergeas a `master` → Jorge comprueba los capítulos (enlaces, variables, todos los caminos, y que cada página coincida con Harlowe) y te avisa si algo falla → los cambios de `web/` (imágenes, zonas clicables) te llegan como PR → Jorge despliega. Detalle de carpetas y pasos en `web/README.md`.
+Además de Netlify, los capítulos se publican en <https://interactive-fiction.jorgelillo.workers.dev>, con imágenes clicables, sonido y logros. La web lee directamente `Capitulo N/fuente/` y `shared/` de `master`; lo suyo vive en `web/`. El flujo, en resumen: escribes en `fuente/` y mergeas a `master` → Jorge comprueba los capítulos (enlaces, variables, todos los caminos, y que cada página coincida con Harlowe) y te avisa si algo falla → los cambios de `web/` (imágenes, zonas clicables) te llegan como PR → Jorge despliega. Detalle de carpetas y pasos en `web/README.md`.
 
 ## Despliegue
 Un único sitio de Netlify con una carpeta por capítulo (`/capitulo-1/`, `/capitulo-2/`...) y una portada con la lista. GitHub Actions lo compila y lo sube: vista previa automática en cada push a ramas `restructure/*`, producción solo a mano. Guía en `docs/DESPLIEGUE.md`.
