@@ -132,3 +132,21 @@ Independientemente, Cheshire muestra al final un hueco entre los arbustos y pued
 
 Epilogo
 Al igual que los capitulos anteriores se mostrara una pequeña escena. En esta ocasion se muestra una habitacion oscura en la que se escucha unos ruidos de algo rascando la pared. La oscuridad se esclarece y se puede ver a la extraña mujer de la planta 3 encorvada arañando incansable la pared. Entonces por un momento se detiene, gira su cabeza para mirar por encima del hombre, entonces sale corriendo a cuatro patas adentrandose en la oscuridad, dejando a la vista la pared. Los arañazos parecen formar una palabra. Esta palabra debe ser similar a la del capitulo 2, es decir una palabra que permita que al acceder al capitulo 4 permita saber que ha ocurrido anteriormente.
+
+---
+
+## Añadido del autor (2026-11-08): afinidad con Cheshire
+
+> Texto literal del autor, entregado después del esquema. Quién lo resuelve: canon de la mecánica,
+> diseno-narrativo (T-024); qué decisiones del cap. 3 la mueven, diseno-capitulos (T-002,
+> `diseno/cap3/diseno.md` D-26); el valor que trae el cap. 2 y su paso entre capítulos, arquitectura (T-023).
+
+Una cosa que es importante, que olvide mencionarlo en el esquema, y es que a partir de este capitulo hay que empezar a "jugar" con la afinidad con Cheshire, ya que sera clave de cara al final de la historia.
+
+No se quien tendra que resolverlo, pero añadelo al esquema e indica quien tiene que hacerlo. Basicamente, dan afinidad con Cheshire todas aquellas decisiones que conlleven hacer caso a la joven gotica, mientras que llevarle la contraria, discutir con ella o no aceptar su ayuda bajarian la afinidad.-
+
+Como ejemplos del capitulo 2:
+Aceptar el cuchillo -> Subiria la afinidad.
+Rechazarlo -> La bajaria.
+
+Pedirle ayuda para distraer a marta la subiria. Pero arrepentrise tras el alboroto y entrar en la sala de consultas recriinandola que no deberia haber hecho eso, la bajaria
