@@ -18,9 +18,15 @@ here, next to the rest of the story's art, so the art lives in one place.
 | `worlds/cheshire-green.jpg` | The same picture with everything but Cheshire in green: the matte for her cut-out |
 | `worlds/cheshire-cutout.png` | Cheshire cut out of the original picture, laid onto the bed in 3D so she stays sharp |
 | `worlds/icon-1024.png`, `icon-cheshire-cat.jpg` | The home-screen icon (Cheshire's keychain) |
+| `worlds/*-empty.jpg`, `*-inside.jpg` | The pictures worlds grow from, when not the scene's own |
+| `worlds/*-cutout.png`, `*-mask.*` | Characters laid into their rooms, and the masks they were cut with |
+| `prompts/` | The Gemini requests behind each picture, by chapter |
 
-Chapter 1: room 207, the Cheshire room and the bathroom. The ending stays a
-picture.
+Every scene of chapters 1 and 2 is here: one world per room, the pictures the
+worlds grow from where they differ from the scene's own (a room painted
+without its character, a bathroom painted from inside), each character's
+cut-out and the mask it was cut with, and `prompts/` — the exact Gemini
+requests behind every picture, by chapter.
 
 ## How they are made
 
