@@ -66,19 +66,31 @@ decisión pendiente que resuelve.
 - **D-22 El dibujo no tiene uso en el cap. 3; es para el futuro,** así que su posesión tiene que llegar al cap. 4 (D-25).
 - **D-24 La habitación 207 tras el encierro es un mini-hub** (cama, escritorio, baño con +1 de cordura) antes de que Cheshire abra la puerta.
 
+### Afinidad con Cheshire
+Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
+- **D-27 Es un dato oculto.** El lector nunca sabe cuánta afinidad tiene: no sale en el HUD. Se nota en cómo trata Cheshire a Samantha (más hostil o más amigable) en capítulos futuros, y como dato es clave para llegar a un final concreto de la historia.
+- **Regla:** sube al hacer caso a Cheshire; baja al llevarle la contraria, discutir con ella o no aceptar su ayuda.
+- **D-26 Qué la mueve en el cap. 3.** ++ sube, + sube poco, − baja poco, −− baja, 0 sin efecto. Cuánto vale cada paso se calibra en T-024.
+
+| dónde | decisión | afinidad | porqué (autor) |
+|---|---|---|---|
+| Inicio | acercarse a Cheshire cuando hace señas tras la escalera | ++ | le hace caso nada más verla |
+| Inicio | elegir otro destino | 0 | no es rechazarla |
+| Escalera | preguntarle por el acertijo | + | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
+| 207 tras el encierro | ignorar a Cheshire | −− | |
+| 207 tras el encierro | acercarse a la puerta | ++ | |
+| 207 tras el encierro | Cheshire le reprocha que no fuera al patio que ya le enseñó | −− | |
+| Marta | defenderse con el cuchillo | ++ | |
+| Patio | ayudar al deportista (de cualquier forma; acaba en reproche) | −− | |
+| Patio | ir directa con Cheshire | ++ | |
+| Salida | por el patio, por donde indicó Cheshire | ++ | |
+| Salida | por la puerta principal | −− | |
+| Consulta | leer el expediente completo | − | Samantha se da cuenta de que Cheshire no le cuenta todo |
+
 ## Decisiones pendientes
 
 - **D-01 y D-02: propuesta aprobada por el autor (2026-11-08).** Paso de estado con una tabla común por frontera (ver abajo). La ejecuta arquitectura (T-023); el cambio del `Final` del cap. 2 será después una tarea de implementacion. Hasta entonces, el diseño del cap. 3 lee el estado con los supuestos de la tabla «Estado que llega del cap. 2». UNKNOWN deja de existir para los códigos nuevos y queda como código antiguo válido sin estado.
 - **D-23 (decidida):** el sándwich solo sirve para el deportista. No se puede comer.
-- **D-26 Afinidad con Cheshire en el cap. 3** (añadido del autor, 2026-11-08, al final del esquema). Regla del autor: **sube** cuando Samantha hace caso a Cheshire; **baja** cuando le lleva la contraria, discute con ella o no acepta su ayuda. Es clave para el final de la historia. Qué es y cómo se mide lo canoniza diseno-narrativo (T-024, conflicto C-16); el valor que trae del cap. 2 y su paso al cap. 4 van en T-023. Aquí se decide **qué decisiones del cap. 3 la mueven**. Candidatas sacadas del esquema, que confirma el autor (+ sube, − baja, ? a decidir):
-  - Hall, Cheshire hace señas tras la escalera: acercarse (+); elegir otro destino (? cuenta como no aceptar su ayuda).
-  - Escalera: preguntarle por el acertijo (+, le pide ayuda).
-  - 207 tras el encierro: ignorar a Cheshire en el mini-hub (−) o acercarse a la puerta (+). Si ya había revelado el patio y Samantha no le hizo caso, ella se lo reprocha (? −).
-  - Marta: defenderse con el cuchillo que le dio Cheshire (?).
-  - Patio: ayudar al deportista (?, Cheshire le reprocha que ayude a los demás); ofrecerle el sándwich (?); ir directa con Cheshire (+).
-  - Salida: por el patio, el plan de Cheshire (+), o por la puerta principal con la llave (? −, no sigue su plan).
-  - Leer el expediente completo (? −): solo si diseno-narrativo lo confirma, porque Cheshire es el mecanismo que la aparta de la verdad (CHE-10, spoiler). No se aplica sin canon.
-- **D-27 Afinidad: forma** (la cierra T-024 con el autor): ¿se ve en el HUD o es oculta? ¿escala numérica o niveles? ¿valor inicial? En el cap. 2, ¿aceptar el plan de distracción y luego arrepentirse da +1 −1 = 0 o queda en negativo?
 - **D-25 Palabra de salida al cap. 4.** Usará el mecanismo de D-01. Debe transmitir al menos: Verdad (expediente completo), salida (puerta o patio), cuchillo (lo tiene, lo perdió, nunca lo tuvo), dibujo (D-22), cordura final y afinidad con Cheshire (D-26). El sándwich y el acertijo **no** cruzan (D-23). La lista definitiva depende de T-018.
 
 ### Propuesta para D-01 (y D-02, D-25), aprobada por el autor el 2026-11-08: una palabra por recorrido, sacada de una tabla común
@@ -175,9 +187,9 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Registro de conflictos (C-01…C-12, C-15; tareas T-016…T-020).
   - Decisiones del autor: G-1…G-4, D-01…D-24 salvo D-25, y S-1 y S-2. S-3 rechazado: Hartmann solo aparece al volver de aseos, cafetería o biblioteca.
   - Tareas de arquitectura T-021, T-022 y T-023 (esta, aprobada).
-  - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16, tarea T-024 y candidatas en D-26.
+  - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
-- **Decisiones pendientes:** D-25 (depende de T-018 y T-023); D-26 (qué decisiones del cap. 3 mueven la afinidad, la confirma el autor) y D-27 (forma de la afinidad, T-024).
+- **Decisiones pendientes:** D-25 (depende de T-018 y T-023); calibrar la afinidad: escala, cuánto vale cada paso de D-26, valor inicial y cómo cuenta el cap. 2 (T-024).
 - **Conflictos abiertos:** todos, pendientes de canonizar (T-016…T-020 y T-024).
 - **Ubicación provisional del esquema:** `diseno/cap3/fichas/_esquema-autor.md` **no es una ficha**. Está ahí porque las comprobaciones aún no admiten `diseno/cap3/esquema-autor.md` (T-021). Cuando arquitectura cierre T-021: `git mv diseno/cap3/fichas/_esquema-autor.md diseno/cap3/esquema-autor.md`, quitar el aviso de su cabecera y actualizar las referencias (cabecera de este fichero, T-002, T-016 y T-021 en `pendientes.md`).
 - **Por dónde seguir:**
