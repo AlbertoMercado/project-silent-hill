@@ -439,11 +439,6 @@
       "editOf": "habitacion",
       "location": "roomP3",
       "scene": "same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people",
-      "passages": {
-        "02": [
-          "\"207\" Planta 3"
-        ]
-      },
       "file": "scenes/habitacion-p3.jpg",
       "prompt": "Edit the attached image (scenes/habitacion.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nIt becomes: a room furnished exactly like room 207 (metal desk against the wall, single bed with white sheets, barred window too high, side door to a bathroom) but unvisited, with heavier air smelling of dust and metal\n\nShot: same layout and furniture, but colder bluish light from the barred window, dust motes in the air, the bed perfectly made and untouched, the desk empty; no people\n\n16:9 landscape. No readable text, no UI, no watermark.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: the base image for an edit, else scenes/habitacion.jpg as style reference; the author's concept art for Marta and Hartmann.)"
     },
@@ -522,6 +517,22 @@
       "scene": "keep everything identical; only add a keychain, and it must read as a keychain, not a toy or a doll: a key-ring charm in the shape of a tiny old, worn black plush Cheshire cat with purple eyes and a wide grin, about six centimetres tall — no bigger than two of her fingers — hanging from a short thin metal chain clipped to a belt loop of her denim shorts, the whole charm above the hem of the shorts",
       "file": "scenes/fin-v2.jpg",
       "prompt": "Edit the attached image (scenes/fin.jpg). Keep exactly the same place, camera angle, furniture and lighting unless told otherwise.\n\nShot: keep everything identical; only add a keychain, and it must read as a keychain, not a toy or a doll: a key-ring charm in the shape of a tiny old, worn black plush Cheshire cat with purple eyes and a wide grin, about six centimetres tall — no bigger than two of her fingers — hanging from a short thin metal chain clipped to a belt loop of her denim shorts, the whole charm above the hem of the shorts\n\n16:9 landscape. No readable text, no UI, no watermark.\n\nThe keychain appears once, on her shorts, at its real small size. Do not add any close-up, inset, detail view or second copy of it anywhere else: the rest of the image stays exactly as in the attached one.\n\n(gemini-3.1-flash-image, 16:9, 2K, 1 image(s) attached.)"
+    },
+    "habitacion-p3-cheshire": {
+      "status": "generated",
+      "editOf": "habitacion-p3",
+      "location": "roomP3",
+      "characters": [
+        "cheshire"
+      ],
+      "scene": "the same unvisited room with its cold bluish light; Cheshire stands between the bed and the desk, facing the viewer, smiling, holding out a small knife as if offering it",
+      "passages": {
+        "02": [
+          "\"207\" Planta 3"
+        ]
+      },
+      "file": "scenes/habitacion-p3-cheshire.jpg",
+      "prompt": "Edit the first attached picture (patient room 207 on floor 3, cold bluish light from the barred window): add Cheshire standing in the room between the bed and the desk, turned towards the viewer, smiling, holding out a small knife in one hand as if offering it. Cheshire is the girl of the second and third attached pictures (her concept art, and how she looks in the game): a gothic teenage girl, black hair with faded dyed tips, dark eye makeup, black lipstick, black sleeveless top with a big grin printed on it, fingerless fishnet gloves to the elbows, worn denim shorts, purple-and-black striped stockings, tall laced black boots, and a small black plush cat keychain with purple eyes hanging from a chain on her shorts. Keep her the same size as a real person standing at that spot. Change NOTHING else in the room: same camera, same framing, same light, same bed, desk, chair, doors, window and dust motes, pixel for pixel wherever she is not. Keep the dark rounded frame of the picture as it is. No other people.\n\nRender her EXACTLY like the girl in the third attached picture — the same realistic late-90s CG render, the same face, hair and proportions — NOT a cartoon, NOT anime, NOT a drawing: she must look like she belongs to the room's own render. Her black top has a big white toothy grin printed on it (as in the third picture), not a cat. The knife is small and ordinary, held out towards the viewer.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: scenes/habitacion-p3.jpg, Cheshire's concept art, scenes/habitacion-cheshire-v2.jpg.)"
     }
   }
 }
