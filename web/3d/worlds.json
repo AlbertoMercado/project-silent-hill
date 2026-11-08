@@ -1,0 +1,74 @@
+{
+  "habitacion": {
+    "world": "fb93c4d6-e3b9-449a-9942-a2f1234b7497",
+    "splats": "worlds/habitacion-500k.spz",
+    "collider": "worlds/habitacion-collider.glb",
+    "crop": [
+      0.03494,
+      0.06259
+    ],
+    "fovY": 47,
+    "pitch": -9,
+    "model": "marble-1.1",
+    "bounds": [
+      -58,
+      72
+    ]
+  },
+  "habitacion-cheshire": {
+    "world": "577d45c1-67a1-4b88-bcad-9f6ceba5c33f",
+    "model": "marble-1.1",
+    "picture": "worlds/cheshire-room-empty.jpg",
+    "splats": "worlds/habitacion-cheshire-500k.spz",
+    "collider": "worlds/habitacion-cheshire-collider.glb",
+    "crop": [
+      0.03488,
+      0.0625
+    ],
+    "fovY": 44,
+    "pitch": -10,
+    "figures": [
+      {
+        "image": "worlds/cheshire-cutout.png",
+        "rect": [
+          29.126,
+          41.776,
+          34.814,
+          48.906
+        ]
+      }
+    ],
+    "bounds": [
+      -40,
+      70
+    ],
+    "dolly": 0
+  },
+  "bano": {
+    "world": "232e0865-2c8a-4341-bb34-5fcde8c3823d",
+    "picture": "worlds/bano-inside.jpg",
+    "splats": "worlds/bano-500k.spz",
+    "collider": "worlds/bano-collider.glb",
+    "crop": [
+      0,
+      0
+    ],
+    "fovY": 53,
+    "pitch": -15,
+    "anchors": {
+      "Espejo": [
+        0.515,
+        0.33
+      ],
+      "Volver a la habitación": [
+        0.74,
+        0.55
+      ]
+    },
+    "model": "marble-1.1",
+    "bounds": [
+      -40,
+      62
+    ]
+  }
+}
