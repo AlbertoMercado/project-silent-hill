@@ -4,7 +4,7 @@
 > El `.twee` de `Capitulo 3/deployment/` es material de partida, no contrato: el autor ha decidido
 > rehacer el capítulo casi por completo. Las tablas «Pasajes» y «Transiciones» y el grafo se
 > comprobarán con `python3 tools/comprobar_grafo.py 3` cuando el capítulo esté en `fuente/` (T-005).
-> **Estado: borrador. Análisis inicial hecho; esperando decisiones del autor y canon.**
+> **Estado: borrador. Primeras decisiones del autor recogidas (2026-11-08); siguiente paso, el grafo.**
 
 ## Objetivo del capítulo
 
@@ -16,105 +16,77 @@
 
 ## Decisiones importantes
 
-Decisiones tomadas por el autor, con su porqué. Las abiertas están en «Decisiones pendientes».
+Decididas por el autor el 2026-11-08, salvo las marcadas «(rol)», que el autor delegó. El id es el de la
+decisión pendiente que resuelve.
 
-- (ninguna todavía)
+### Generales
+- **G-1 El `.twee` se reescribe por completo** y se recupera de él lo que sea útil. Sus pasajes vacíos son trabajo a medias, no decisiones. *Porqué:* el capítulo quedó a medio hacer.
+- **G-2 Donde el esquema y el `.twee` difieren en cordura y en Marta, manda el esquema.**
+- **G-3 El esquema no narra.** Que no mencione un detalle del `.twee` (la estatua del hall, el contenido del expediente) no lo descarta. Solo se descarta lo que el esquema contradice.
+- **G-4 Inventario: un objeto se conserva salvo que el diseño diga que se pierde.** Solo se pierden el cuchillo (segundo intento de defensa contra Marta) y el sándwich (si el deportista lo tira). Todo lo demás se conserva, también la llave tras un encierro (D-11).
+
+### Estado de entrada
+- **D-03 Cordura inicial: 4. Baja solo si Samantha llegó herida del cap. 2** (códigos BLOOD y REJECT). Supuesto pendiente de confirmar (S-1): baja a 3, un nivel, como en el `.twee`.
+- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: códigos HELP, OUR-WAY y NO-ESCAPE (más lo que resuelva D-01).
+- **KNIFE implica que vio a la mujer.** *Porqué:* en el cap. 2 el cuchillo solo se usa contra ella.
+
+### Cordura y Game Over
+- **Niveles:** Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo). Nunca pasa de 4. Canon en T-017.
+- **Solo resta cordura que Marta atrape a Samantha y la encierre en la 207 (−1).** El susto de la escalera **ya no resta** (cambia el esquema original).
+- **Suben la cordura:** los aseos (+1, una sola visita) y el baño de la 207 (+1). El baño de la 207 sirve para recuperarla tras un encierro. Supuesto S-2: suma en cada visita, siempre con tope 4.
+- **D-04 Game Over es un pasaje común a todo el juego.** No importa que en el cap. 3 sea difícil de alcanzar. Vive fuera del capítulo: T-022, arquitectura.
+- **D-05 Momento del Game Over:** en el pasaje donde la cordura baja de 1 el texto se muestra completo, pero cualquier enlace que elija lleva a `Game Over`.
+
+### Hall y navegación
+- **D-06 (rol) Hub único `Hall`.** Inicio (primera vez, Marta) y `Hall` (vueltas) pintan el mismo menú con un bucle sobre una tabla de destinos disponibles (regla 6). Todos los destinos vuelven a `Hall`. *Porqué:* el grafo es una estrella, hay un solo menú que mantener, los eventos del hall (Hartmann, Cheshire) viven en un único sitio y es más fácil de probar. *Descartado:* menú repetido en cada pasaje (malla, como el `.twee`), que ahorra un clic desde la puerta y la recepción, pero multiplica las transiciones.
+- **Hartmann sale de la consulta la primera vez que Samantha llega a `Hall` después de visitar cualquier destino.** Desbloquea «Ir a la sala de consultas». Supuesto S-3: con el hub único cuenta también volver desde la puerta principal; el esquema hablaba solo de «habitaciones».
+- **D-07 La escalera está disponible desde el principio hasta la primera visita.** Lo único que cambia es si Cheshire está allí haciendo señas, solo en Inicio y con los códigos de ayuda. Si Samantha elige otra cosa, Cheshire ya no estará; la escalera sigue disponible, ahora con el susto.
+- **D-08 Al visitar la escalera se habilita el patio y la escalera desaparece del menú:** la opción pasa a ser «Salir al patio».
+- **D-09 El final de la escalera es el mismo con o sin Cheshire esperando** (revela el patio y, si lleva el acertijo, se puede preguntar por él). El susto solo ocurre si Cheshire no esperaba.
+- **D-10 Se puede preguntar a Cheshire por el acertijo en la escalera y en la 207,** cuando Cheshire abre la puerta. En el patio no: no hay vuelta atrás.
+
+### Marta
+- **D-11 Si Marta encierra a Samantha, ella conserva la llave** (G-4).
+- **D-12 La recepción solo se puede visitar mientras no se tenga la llave.** Marta aparece al salir de la recepción con la llave recién cogida, y solo puede ocurrir una vez.
+- **D-13 Segundo intento con el cuchillo:** Marta se lo quita y la encierra en la 207. Manda el esquema sobre el `.twee`.
+- **D-14 Sin cuchillo y con el esquive gastado se muestra igualmente «Esquivar a Marta», que falla.**
+
+### Consulta y expediente
+- **D-15 (rol; el autor aceptó las dos opciones) Hay cicatriz reciente al leer el expediente si usó el cuchillo en el cap. 2 o si hirió a Marta en el cap. 3.** *Porqué:* la cicatriz que aparece al herir a Marta no puede desaparecer al mirarse los brazos después.
+- **D-16 Se mantienen las cicatrices antiguas** del `.twee` (canon en C-11, T-020).
+- **D-17 La consulta se cierra tras leer el expediente completo.**
+- **D-18 El texto del expediente sigue la versión del `.twee` y de SAM-07** (G-3); el esquema solo lo resumía.
+- **D-19 La estatua de Hartmann se mantiene en Inicio** (HAR-05, H-08).
+
+### Salas
+- **D-20 Cafetería:** revisitable siempre; «Acercarse a la mesa» (y coger la hoja) y «Hacer cola» siguen disponibles hasta hacerlas. Las visitas siguientes tienen texto corto.
+- **D-21 Biblioteca:** revisitable siempre; «Explorar los pasillos» está disponible hasta obtener el acertijo. Después, solo la descripción y la recepcionista mirando mal a Samantha.
+- **D-22 El dibujo no tiene uso en el cap. 3; es para el futuro,** así que su posesión tiene que llegar al cap. 4 (D-25).
+- **D-24 La habitación 207 tras el encierro es un mini-hub** (cama, escritorio, baño con +1 de cordura) antes de que Cheshire abra la puerta.
 
 ## Decisiones pendientes
 
-Cada una con sus opciones y lo que supone para el grafo. Las decide el autor; al decidir se pasa a
-«Decisiones importantes».
+- **D-01 Estado que el código no transmite.** Propuesta abajo; el mecanismo es de arquitectura (T-023) y el cambio del cap. 2, de implementacion.
+- **D-02 Código UNKNOWN.** Se resuelve con D-01.
+- **D-23 Sándwich.** ¿Tiene otro uso aparte de ofrecérselo al deportista (p. ej., comérselo con +1 de cordura)? Si no, se queda en el inventario.
+- **D-25 Palabra de salida al cap. 4.** Usará el mismo mecanismo que D-01. Debe transmitir al menos: Verdad (expediente completo), salida (puerta o patio), cuchillo (lo tiene, lo perdió, nunca lo tuvo), dibujo (D-22) y cordura final. Depende de T-018 y T-023.
+- **Supuestos a confirmar:**
+  - S-1: la herida resta 1 nivel de cordura inicial.
+  - S-2: el baño de la 207 suma en cada visita.
+  - S-3: Hartmann aparece en la primera vuelta a `Hall` desde cualquier destino.
 
-### Entrada desde el cap. 2
-- **D-01 Estado que el código del cap. 2 no transmite.** El código es una sola palabra con prioridad (`Capitulo 2/fuente/final.twee`) y pierde información. Ver la tabla «Estado que llega del cap. 2». Se pierde: si pidió ayuda a Cheshire cuando además vio a la mujer (SCARE, BLOOD, REJECT, FEAR, HIDDEN, KNIFE); si conserva el cuchillo o lo entregó (CHANGE, CRAZY, NO-ESCAPE); y si lo usó antes de entregarlo (HOPE).
-  - A. Aceptar la pérdida con supuestos fijos (tabla). El grafo no cambia; algunos jugadores que ayudaron a Cheshire no la verán tras la escalera.
-  - B. Cambiar los códigos del cap. 2 para que transmitan todo (otra palabra o códigos compuestos): tarea para implementacion sobre un capítulo publicado, manteniendo válidos los códigos antiguos con la tabla A.
-  - C. Como A, pero con supuestos favorables a la experiencia, p. ej. CHANGE, CRAZY y NO-ESCAPE cuentan como «tiene el cuchillo», y HOPE como «lo usó».
-- **D-02 Códigos especiales.** `UNKNOWN` (el cap. 2 lo emite si ninguna condición encaja) y `SPEED` (válido, sin estado).
-  - A. Como el `.twee`: UNKNOWN da un pasaje sin salida («repasa lo que has hecho») y SPEED entra con el estado por defecto.
-  - B. UNKNOWN se trata como código válido sin estado: nadie se queda bloqueado.
-  - C. UNKNOWN se trata como código erróneo: vuelve a pedir la clave.
-- **D-03 Cordura inicial.**
-  - A. Siempre 4.
-  - B. 3 si llega herida (BLOOD, REJECT), como el `.twee`.
-  - C. Calculada con más factores (mujer vista, cuchillo usado…).
+### Propuesta para D-01 (y D-02, D-25): una palabra por recorrido, sacada de una tabla común
+**Problema.** El código del cap. 2 es una palabra elegida por una cadena de condiciones con prioridad. Solo transmite la primera dimensión que encaja. El cap. 3 reconstruye el estado con otra tabla escrita a mano, y las dos pueden desalinearse (el caso de KNIFE).
 
-### Cordura y Game Over
-- **D-04 ¿Se puede llegar a Game Over?** Con el esquema, la cordura solo baja con el susto de la escalera (−1) y con cada encierro de Marta (−1, como mucho 2), y sube una vez en los aseos (+1). Desde 4 no se llega a 0; desde 3 (D-03 B), solo con el peor recorrido y sin pasar por los aseos.
-  - A. Aceptarlo: Game Over raro, solo en el peor camino.
-  - B. Añadir pérdidas: leer el expediente completo, ver la cicatriz, la mujer en la escalera, la reacción del chico deportista…
-  - C. Cambiar los valores: p. ej. el encierro resta 2.
-- **D-05 ¿Cuándo se comprueba el Game Over?** En cuanto la cordura baja de 1 (en el mismo pasaje que la resta), o al volver al hall. Un solo pasaje `Game Over` en ambos casos.
+**Propuesta.**
+1. **El código sigue siendo una sola palabra** (M-04 y «una palabra similar» del esquema), pero cada palabra corresponde a **una combinación completa** de las dimensiones que cruzan, no a la primera condición que se cumple.
+2. **Hay una única tabla de datos por frontera** (cap. 2→3, cap. 3→4) en `shared/logic`: palabra → datamap con todas las dimensiones (p. ej. `mujer`, `herida`, `cuchillo`, `cheshire`). El capítulo que termina busca la palabra de su estado. El que empieza lee el estado de la palabra. Es la misma tabla en los dos lados, así que no pueden desalinearse.
+3. **Las palabras antiguas del cap. 2 siguen valiendo:** entran en la tabla con los supuestos de la tabla «Estado que llega del cap. 2». Nadie que ya tenga un código se queda fuera.
+4. **No hay palabra «desconocida»:** el capítulo que termina siempre encuentra su fila, porque la tabla cubre todas las combinaciones posibles. UNKNOWN deja de existir para los códigos nuevos y queda como código antiguo válido sin estado (D-02).
+5. **Cuántas palabras:** las combinaciones alcanzables, que se cuentan con el grafo del cap. 2 (unas pocas decenas). Si son demasiadas, se reducen las dimensiones que cruzan, no la tabla.
+6. **Las palabras las elige el autor** (tienen que «leerse» como resumen del recorrido, como HOPE o KNIFE).
 
-### Hall y navegación
-- **D-06 Forma del hub.**
-  - A. Un pasaje `Hall` único: todo vuelve a él y desde él se pinta un menú con las opciones disponibles (regla 6 de Harlowe). El aviso de Hartmann la primera vez vive en `Hall`.
-  - B. Como el `.twee` y el esquema («desde la puerta principal se puede ir a cualquiera de los otros pasajes»): cada pasaje pinta el mismo menú con un fragmento compartido, y «Volver al hall» solo existe desde las salas (aseos, cafetería, biblioteca, consulta, recepción).
-  - Consecuencia: A da un grafo en estrella y fácil de probar; B evita un clic, pero el grafo es una malla.
-- **D-07 La escalera desde el hall.** El esquema lista 4 destinos iniciales, pero la sección Escaleras supone que se puede subir sin Cheshire.
-  - A. «Subir las escaleras» siempre disponible.
-  - B. Solo cuando Cheshire espera allí; si no, aparece tras otro evento.
-- **D-08 Escalera ya visitada.** El esquema no dice qué pasa al volver.
-  - A. Tras la primera visita, la opción pasa a «Salir al patio» (`.twee`): el susto no se repite.
-  - B. Escalera revisitable con texto corto, sin restar cordura, y con «Salir al patio».
-- **D-09 Diálogo con Cheshire esperando en la escalera.** ¿Revela también la puerta del patio y permite preguntar por el acertijo, como el susto?
-  - A. Sí: el mismo cierre en los dos casos.
-  - B. Solo revela el patio.
-- **D-10 Preguntar por el acertijo si se consigue después de la escalera.**
-  - A. Solo en la escalera: si no lo llevas entonces, te lo pierdes.
-  - B. También en la escalera revisitada (requiere D-08 B).
-  - C. También en el patio, antes de la valla, o en la 207.
-
-### Marta
-- **D-11 La llave y Marta.** Si Marta la encierra al salir de recepción con la llave:
-  - A. Conserva la llave: tras la 207 puede salir por la puerta.
-  - B. Marta devuelve la llave a la vitrina: hay que volver a abrir el candado.
-  - C. Marta se queda la llave: solo queda el patio.
-- **D-12 ¿Cuántas veces sale Marta al salir de recepción con la llave?**
-  - A. Solo la primera vez.
-  - B. Siempre que salga con la llave.
-- **D-13 Cuchillo perdido.** El esquema dice que Samantha acaba encerrada en la 207; el `.twee` («Perder cuchillo») la deja escapar al hall. Confirmar el esquema.
-- **D-14 Encuentro sin opciones.** Sin cuchillo y con el esquivar ya gastado, la única opción es fallar. ¿Se muestra un solo enlace («Intentar esquivar»), o el encuentro va directo a «Atrapada»?
-
-### Consulta y expediente
-- **D-15 Cicatriz al leer el expediente.**
-  - A. Solo si usó el cuchillo en el cap. 2 (esquema).
-  - B. También si ya hirió a Marta en el cap. 3.
-- **D-16 Cicatrices antiguas.** El `.twee` («Cicatriz») describe muchas cicatrices antiguas además de la reciente; el esquema dice «una cicatriz».
-  - A. Solo la reciente.
-  - B. Mantener las antiguas (canon y N8, ver C-11).
-- **D-17 Consulta tras leer el expediente completo.**
-  - A. Ya no disponible (`.twee`).
-  - B. Disponible, con texto corto.
-- **D-18 Contenido del expediente.** Ver C-12. El esquema (quejido de dolor; «es como los demás») difiere del `.twee` y de SAM-07 (no se queja, sonríe; «Ahora soy como los demás»). Lo cierra diseno-narrativo, pero el autor dice qué versión quiere.
-- **D-19 Estatua de Hartmann en el hall** (`.twee` Inicio, canon HAR-05 y H-08). El esquema no la menciona.
-  - A. Se mantiene en el pasaje de inicio del hall.
-  - B. Se quita; habría que corregir el canon (HAR-05 cita «cap3 Inicio»).
-
-### Salas
-- **D-20 Cafetería revisitada.** Si no cogió la hoja o no hizo cola, ¿puede hacerlo después?
-  - A. Sí: cada acción se ofrece hasta hacerla.
-  - B. Solo en la primera visita.
-- **D-21 Biblioteca revisitada.** ¿Se puede volver a explorar los pasillos?
-  - A. Sí, hasta coger el acertijo; después, no.
-  - B. Solo en la primera visita.
-- **D-22 Para qué sirve el dibujo.** En el cap. 3 no tiene uso.
-  - A. Solo ambientación.
-  - B. Cheshire reacciona si lo llevas (escalera, patio o 207).
-  - C. Cruza al cap. 4 dentro del código.
-- **D-23 Sándwich.** Si solo ayuda al chico, el sándwich se queda en el inventario. ¿Algún otro uso (comérselo, +1 de cordura)?
-  - A. No.
-  - B. Sí, con su coste o efecto.
-- **D-24 Habitación 207 tras el encierro.**
-  - A. Lineal, como el esquema: introspección → Cheshire abre → hall.
-  - B. Mini-hub del `.twee` (cama, escritorio, baño con +1 de cordura, ignorar a Cheshire).
-
-### Salida
-- **D-25 Contrato de salida al cap. 4 (palabra del epílogo).**
-  - A. Pocas dimensiones: Verdad (sí/no) × salida (puerta/patio) × cuchillo (lo tiene o no) = 8 palabras.
-  - B. Más dimensiones (Marta herida, reacción del chico, dibujo, cordura final): muchas más palabras.
-  - C. Código compuesto (dos palabras o palabra con sufijo).
-  - Depende de T-018.
+*Consecuencias:* el grafo del cap. 3 no cambia; solo cambia el pasaje de la clave, que lee la tabla. Cambian el `Final` del cap. 2 (implementacion, capítulo publicado; hay que regrabar los recorridos) y `shared/logic` (arquitectura). Alternativas descartadas por ahora: un código compuesto (dos palabras o sufijos), que se lee peor y contradice «una palabra similar», y guardar el estado en el navegador entre capítulos, que no funciona si se cambia de dispositivo y es una decisión de arquitectura.
 
 ## Estado que llega del cap. 2
 
@@ -156,7 +128,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
 |---|---|---|---|---|---|---|
 | C-01 | Cafetería y biblioteca en la planta 1, con su gente (cola, cajera, gente sin rostro; recepcionista, lectores) | esquema (y enlaces vacíos del `.twee`) | HOS-06 sigue en [PROPUESTO]; HOS-01 no las lista | T-016 | Cafetería, Cafetería Mesa, Cafetería Cola, Biblioteca, Biblioteca Pasillos | pendiente de canonizar |
 | C-02 | Aseos de la planta 1; puerta tras la escalera al patio; vitrina con candado de 4 cifras y llave «Puerta Principal» en recepción; arbustos y valla rota del patio | esquema (aseos y puerta del patio también en el `.twee`) | HOS-01 y HOS-04 no los incluyen | T-016 | Aseos, Escaleras, Recepción, Candado, Patio | pendiente de canonizar |
-| C-03 | Cordura: Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo); tope 4; por debajo de 1, Game Over | esquema | M-05 [PROPUESTO] usa otros nombres (Normal, Nerviosa, Ansiosa, Pánico) y deja el 0 sin decidir | T-017 | HUD (fragmento), todos los pasajes que restan cordura, Game Over | pendiente de canonizar |
+| C-03 | Cordura: Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo); tope 4; por debajo de 1, Game Over, pasaje común a todo el juego; resta solo el encierro de Marta, suman los aseos y el baño de la 207 | esquema y decisiones del autor (2026-11-08) | M-05 [PROPUESTO] usa otros nombres (Normal, Nerviosa, Ansiosa, Pánico) y deja el 0 sin decidir | T-017 | HUD (fragmento), todos los pasajes que restan cordura, Game Over | pendiente de canonizar |
 | C-04 | Escena de Game Over: Samantha con camisa de fuerza en un rincón de su habitación, tics; Hartmann tras la mirilla: «Lo siento, Sam…» | esquema | No existe en el canon; revisar C5: insinúa SAM-10 y MUJ-05 (la Samantha «actual» encerrada) | T-017 | Game Over | pendiente de canonizar |
 | C-05 | Inventario y sus objetos: cuchillo, dibujo, sándwich, acertijo, llave | esquema | No está en `mundo.md` ni en `decisiones.md`; `contexto-minimo.md` solo cita cordura y HUD | T-018 | HUD, Aseos, Cafetería Mesa, Cafetería Cola, Biblioteca Pasillos, Recepción, Marta, Escaleras, Patio | pendiente de canonizar |
 | C-06 | «Verdad»: hito al leer el expediente completo, que influye en el final de la historia | esquema | Mecánica nueva, sin canon (M-xx) | T-018 | Expediente, Expediente Cerrar, Epílogo (código) | pendiente de canonizar |
@@ -165,7 +137,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
 | C-09 | Figurantes con papel: cajera, recepcionista de la biblioteca, enfermeros del patio | esquema | Sin canon; el estilo prohíbe añadir personas que no estén en la ficha | T-019 | Cafetería Cola, Biblioteca, Patio | pendiente de canonizar |
 | C-10 | Samantha: siempre le gustó leer (Alicia, Los tres mosqueteros, Jekyll y Hyde, Drácula); se sonroja con el chico; no lleva dinero | esquema | Pasado de Samantha no canonizado; Alicia enlaza con CHE-04 y CHE-09 | T-020 | Biblioteca, Biblioteca Pasillos, Cafetería, Cafetería Cola | pendiente de canonizar |
 | C-11 | Heridas reflejadas: herir a la mujer (cap. 2) o a Marta (cap. 3) abre la misma herida o cicatriz en el antebrazo de Samantha; cicatrices antiguas (`.twee`) | esquema y `.twee` | H-12 abierto, sin pago; N8 (autolesión) | T-020 | Aseos, Marta Defensa, Expediente Cerrar | pendiente de canonizar |
-| C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06) y su versión (quejido de dolor, «es como los demás») | esquema y `.twee` | SAM-07, HAR-07 y MAR-06 son SPOILER-NO-REVELAR pero su fuente es este expediente; la versión del esquema difiere de SAM-07 | T-020 | Archivador, Expediente (páginas) | pendiente de canonizar |
+| C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06). La versión del texto ya no es conflicto: sigue la del `.twee` y SAM-07 (D-18) | `.twee` | SAM-07, HAR-07 y MAR-06 son SPOILER-NO-REVELAR pero su fuente es este expediente | T-020 | Archivador, Expediente (páginas) | pendiente de canonizar |
 | C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` sigue en [PROPUESTO] | T-018 | Clave (entrada), Epílogo (código) | pendiente de canonizar |
 
 (C-13 y C-14 se reservaron para la estatua y las cicatrices antiguas; se tratan como decisiones D-19 y D-16, y solo pasan a conflicto si la decisión exige cambiar el canon.)
@@ -190,17 +162,18 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
 
 - **Hecho:**
   - Rama `capitulo-3`.
-  - Esquema literal del autor en `diseno/cap3/esquema-autor.md`.
-  - T-002 en curso.
-  - Análisis inicial: esquema frente al `.twee`, el canon y el cap. 2.
+  - Esquema literal del autor.
+  - Análisis inicial.
   - Tabla de estado que llega del cap. 2.
-  - Registro de conflictos (C-01…C-12, C-15) con tareas T-016…T-020 para diseno-narrativo.
-  - T-021 para arquitectura (ruta del esquema).
+  - Registro de conflictos (C-01…C-12, C-15; tareas T-016…T-020).
+  - Primeras decisiones del autor (G-1…G-4, D-03…D-22, D-24).
+  - Propuesta para D-01.
+  - T-021 (ruta del esquema), T-022 (Game Over y HUD comunes) y T-023 (tabla común de códigos), las tres para arquitectura.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
-- **Decisiones pendientes:** D-01…D-25.
+- **Decisiones pendientes:** D-01 y D-02 (aprobar la propuesta), D-23, D-25 y los supuestos S-1…S-3.
 - **Conflictos abiertos:** todos, pendientes de canonizar (T-016…T-020).
 - **Por dónde seguir:**
-  1. El autor responde a las D-xx que no dependen del canon: D-01, D-02, D-05…D-17, D-20, D-21 y D-24.
-  2. Con eso se puede dibujar el grafo del hub, la consulta, Marta, la escalera, la recepción y la puerta.
-  3. Cafetería, biblioteca, patio, Game Over y epílogo quedan como DUDA hasta T-016…T-020.
-  4. Antes de subir nada: que arquitectura resuelva T-021, o que el autor diga dónde guardar el esquema.
+  1. Dibujar el grafo completo con hub único: clave → Inicio/Hall → puerta, recepción y candado, aseos, cafetería, biblioteca, escalera, consulta y expediente, Marta, 207 mini-hub, patio, epílogo y Game Over. Las zonas que dependen de T-016…T-020 quedan marcadas DUDA.
+  2. El autor revisa el grafo.
+  3. Esqueletos de ficha.
+  4. Sigue pendiente subir el trabajo: el autor elige A, B o C para la ruta del esquema (T-021).
