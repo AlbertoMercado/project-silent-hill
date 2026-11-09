@@ -1,12 +1,13 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-- P-13 **Justin: lo que falta** (abierto el 2026-11-09, T-019): (1) qué acontecimientos hacen que Samantha lo olvide (probablemente ligados a su recaída adolescente, SAM-11; se decide con su historia, T-020 o los fragmentos de M-11); (2) si fue paciente de Hartmann, porque uno de los expedientes de H-09 es el de un joven depresivo; (3) ~~el «gato enfurecido»~~ resuelto el 2026-11-09 (CHE-14, JUS-04). No se canoniza sin decisión del autor.
+- P-14 **La Verdad completa** (abierto el 2026-11-09, desde P-13). Canonizar con el autor la historia de Samantha que cuentan los ~6 fragmentos (M-11): entre otras cosas, la recaída adolescente (SAM-11), cómo murió Justin y por qué Samantha no lo acepta (JUS-05), y cuándo y cómo ingresó en el hospital. Se hace en una tarea propia de diseno-narrativo, antes de diseñar el capítulo que lleve el fragmento 2.
 - P-11 **Verdad mínima para el final «con la Verdad»** (abierto el 2026-11-09, T-018). Cuántos fragmentos de los ~6 (M-11) hacen falta. Se decide al diseñar el final, cuando se conozca el número exacto de fragmentos y de documentos por capítulo.
 
 ## Resueltos
+- P-13 **Justin: lo que faltaba** → **resuelto** (2026-11-09, autor): Samantha lo olvida porque su muerte provocó su ingreso y se niega a aceptarla (JUS-05); no fue paciente de Hartmann, su expediente existe solo en la mente de Samantha y es el más incompleto (JUS-06). Los detalles de su muerte quedan en P-14.
 - P-12 **Origen de Valerie y Derek** → **resuelto** (2026-11-09, autor): pacientes con los que Samantha ha coincidido en el hospital en la realidad (VAL-05, DER-04).
-- P-13 (punto 3) **El gato enfurecido** → **resuelto** (2026-11-09, autor): el estilo gótico de Samantha venía de *Alicia* (CHE-14), y eso inspiró el dibujo de Justin (JUS-04). Los puntos 1 y 2 siguen abiertos.
+- P-13 (punto 3) **El gato enfurecido** → **resuelto** (2026-11-09, autor): el estilo gótico de Samantha venía de *Alicia* (CHE-14), y eso inspiró el dibujo de Justin (JUS-04).
 - P-09 **Finales sin la Verdad con afinidad intermedia** → **resuelto** (2026-11-09, autor): sin la Verdad, la afinidad pesa poco; con recelosa u hostil, Cheshire ya ha cumplido su misión. Canon en M-09. Que cómplice siga la misma regla es una lectura [PROPUESTO].
 - P-10 **Cheshire, el cuchillo y las cicatrices** → **resuelto** (2026-11-09, autor): el daño es la única defensa que conoce la Cheshire adolescente; por eso da el cuchillo y usarlo sube la afinidad (CHE-13). La adolescencia gótica ayudó, pero no curó: hubo recaída (SAM-11). El detalle de esa historia queda para T-020.
 - P-08 **Afinidad con Cheshire: números y final** → **resuelto** (2026-11-09, autor):
