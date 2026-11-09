@@ -19,4 +19,5 @@
 6. Longitud: ±20% del original, salvo que la ficha diga otra cosa.
 
 ## Evitar
+- Excepción: el rótulo **GAME OVER** (M-10) es universal y no cuenta como anglicismo (decidido por el autor, 2026-11-09).
 Palabras comodín ("extraño" cada párrafo), explicar emociones en lugar de mostrarlas, anglicismos, adverbios en -mente encadenados, finales de párrafo con moraleja.

@@ -10,6 +10,6 @@
 
 **Lugares:** planta 1 (hall, recepción, sala de consultas, puerta principal cerrada), planta 2 (habitación 207), planta 3 (pasillos 301-310, otra "207"), patio.
 
-**Mecánicas:** libro de cuero sin título en cada "207" con las NORMAS DEL JUEGO; códigos de cierre de capítulo que Cheshire pide al empezar el siguiente; cordura 0-4 y HUD desde el capítulo 3; afinidad con Cheshire **oculta** al lector (solo se nota en cómo le trata Cheshire).
+**Mecánicas:** libro de cuero sin título en cada "207" con las NORMAS DEL JUEGO; códigos de cierre de capítulo que Cheshire pide al empezar el siguiente; cordura en el HUD desde el capítulo 3 (Tranquila 4, Incómoda 3, Nerviosa 2, Pánico 1; por debajo, GAME OVER); afinidad con Cheshire **oculta** al lector (solo se nota en cómo le trata Cheshire).
 
 **Tono y límites:** inquietud gradual, nada gratuito; no explicar el misterio; no añadir personajes ni objetos que no estén en la ficha del pasaje.
