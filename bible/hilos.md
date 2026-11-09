@@ -16,3 +16,4 @@ Registro para controlar N3/N4: lo que se ha sembrado y aún no se ha pagado. Est
 | H-11 | Cheshire sabe más de lo que dice; cierra capítulos pidiendo un código | cap1-3 | identidad: Sam adolescente (CHE-09, SAM-10, spoiler); cuándo se revela, por decidir | abierto |
 | H-12 | Heridas de Sam sin recuerdo (corte en el antebrazo derecho) | cap3 Aseos | por decidir | abierto |
 | H-13 | Sam se exaspera con los adolescentes (SAM-05) | cap1 | su adolescencia: no se entendía con los demás (spoiler); relación con Cheshire, versión adolescente | abierto |
+| H-14 | Afinidad con Cheshire (oculta, M-08): cómo trata Cheshire a Samantha según el tramo | cap2-3 | finales según afinidad y Verdad (M-09, spoiler) | abierto |

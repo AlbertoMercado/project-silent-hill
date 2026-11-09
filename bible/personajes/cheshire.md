@@ -16,3 +16,4 @@ Adolescente gótica; aparece y desaparece. No se sabe qué es.
 - CHE-08 [CANON] Entre capítulos aparece en una oscuridad y pide el código de cierre del capítulo anterior.
 - CHE-09 `[SPOILER-NO-REVELAR]` [CANON] Es la **versión adolescente de Samantha** (SAM-10). Lo siembran CHE-01 (ojos azules, pelo rubio teñido de negro: puntas descoloridas) y CHE-05 (no da su nombre real). No se revela al lector todavía.
 - CHE-10 `[SPOILER-NO-REVELAR]` [CANON] Es el **mecanismo de defensa** de la mente de Samantha (M-06): no la deja enfrentarse a la verdad porque la destruiría. Por eso responde con ambigüedad, preguntas y frases abiertas (CHE-06) (decidido por el autor, 2026-11-03).
+- CHE-11 [CANON] Su trato con Samantha depende de la **afinidad** (M-08), que el lector no ve: más hostil o más amigable según el tramo. El cambio se nota en el tono (CHE-06) y nunca se explica por qué le importa que Samantha le haga caso (CHE-10) (decidido por el autor, 2026-11-09).

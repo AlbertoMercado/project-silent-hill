@@ -1,7 +1,14 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-Ninguno (T-001 cerrada el 2026-11-03).
+- P-08 **Afinidad con Cheshire: números y final** (T-024, abierto el 2026-11-09). Falta decidir:
+  (1) cuánto valen ++, +, − y −− en la escala 0-100;
+  (2) con qué valor empiezan el capítulo siguiente recelosa y cómplice;
+  (3) si aliada pasa a ser ≥ 75 (hoy 75 es cómplice y la aliada perdería el tramo al cambiar de capítulo);
+  (4) cuánto vale cada decisión del cap. 2 y si «aceptar el plan y arrepentirse» suma 0 o resta;
+  (5) qué tramos cuentan como afinidad «alta» en los finales;
+  (6) N8: qué integra Samantha de Cheshire en el mejor final.
+  Canon ya escrito: `mundo.md` M-08 y M-09.
 
 ## Resueltos
 - P-03 **Tiempo verbal** → **resuelto** (2026-11-03, autor): presente en la narración; pasado solo en documentos y flashbacks. Canon en `estilo.md` EST-01. El pendiente original se quedaba corto: también estaban en pasado otros pasajes del cap. 3 y varios del cap. 2. Corrección de pasajes publicados: T-010 y T-011 en `pendientes.md` (raíz).

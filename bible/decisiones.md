@@ -8,3 +8,4 @@
 | encuentro | no, sí (ha visto a la mujer) | cap2 planta 3 | cap3 escaleras |
 | herida | no, sí (arañazo en la cara) | cap2 | cap3 aseos, cordura inicial |
 | cordura | 0-4 | cap3 | HUD |
+| afinidad_cheshire | tramo: hostil, recelosa, cómplice, aliada (dentro del capítulo, número 0-100) | cap2 (se calcula al empezar el cap3), cap3 en adelante | trato de Cheshire, finales (M-08, M-09) |
