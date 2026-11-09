@@ -35,3 +35,22 @@
   - **Escena:** Samantha en un rincón de su habitación, con camisa de fuerza, mirada perdida y pelo desordenado. Tiene pequeños tics en la cara, como un parpadeo incontrolado. Se describe la habitación (L207-01). Por la mirilla de la puerta la observa, desde el pasillo, el Dr. Samuel Hartmann; da un pequeño suspiro y se aleja diciendo «Lo siento, Sam…» (HAR-04). Termina con el rótulo **GAME OVER**, con el mismo formato que «FIN CAPÍTULO N».
   - *C5, AVISO aceptado por el autor:* la Samantha de la escena puede parecerse a la mujer de la planta 3. Al llegar a un final es natural que se desvele información, y los caps. 1-2 ya dan pistas suficientes. Aun así, **no se dice explícitamente** que son la misma (SAM-09, MUJ-04, M-07).
   - *N8:* la camisa de fuerza y los tics se cuentan con sobriedad, sin regodeo ni caricatura del trastorno. *N1:* Hartmann lo siente de verdad (HAR-09); no es el doctor malvado del tópico.
+
+## Verdad e inventario (T-018, decidido por el autor el 2026-11-09)
+- M-11 [CANON] **La Verdad** son unos **6 fragmentos** (número aproximado, según el autor) que cuentan la historia de Samantha. Aparecen dentro de la ficción como documentos: libro, diario o expediente, como el expediente del cap. 3 (Página 1-3), que es el **fragmento 1**.
+  - **Orden fijo:** el documento de verdad que Samantha encuentra muestra siempre **el siguiente fragmento que no ha leído**, sea cual sea el capítulo. Si en el cap. 3 no lee el expediente, o no lo lee entero, el primer documento del cap. 4 vuelve a mostrar el fragmento 1. Un fragmento cuenta como descubierto solo si se lee **completo**.
+  - **Totalmente oculta:** no hay marcador en ningún sitio. El lector solo sabe lo que ha leído.
+  - **Pesa en el final de la historia** (M-09). El porcentaje mínimo para el final «con la Verdad»: [DUDA P-11].
+  - *Porqué:* el autor quiere que la historia de Samantha se pueda reconstruir en orden, sin depender de qué documentos se encuentren, y que solo la narración guíe al lector (M-01).
+  - Consecuencia para el contrato de estado: entre capítulos basta con transmitir **cuántos fragmentos se han leído** (0-6).
+- M-12 [CANON] **Inventario** (desde el cap. 3). Se ve en el HUD y solo guarda objetos que Samantha recoge o no según sus decisiones. Algunos abren líneas nuevas en ciertos pasajes, que el diseño del capítulo indica. Regla general (G-4): un objeto se conserva salvo que el diseño diga que se pierde. Objetos del cap. 3:
+  - **Cuchillo:** llega del cap. 2 (CHE-07, CHE-13). Se pierde si Samantha lo usa por segunda vez contra Marta (D-13).
+  - **Dibujo de Cheshire con rasgos felinos:** cafetería. Sin uso en el cap. 3; cruza al cap. 4 (D-22).
+  - **Sándwich:** cafetería. Solo sirve para el deportista; no se come; no cruza (D-23).
+  - **Acertijo (trozo de papel):** biblioteca (M-13). No cruza.
+  - **Llave con la etiqueta «Puerta Principal»:** vitrina de la recepción. Se conserva tras un encierro (D-11).
+- M-13 [CANON] **Acertijo de la biblioteca.** Texto del autor (esquema del cap. 3):
+  > Un círculo estrecho, triste y decaído, por un puente caminaba. / Lo habían confundido con una letra y eso lo apenaba. / Al final del puente con el infinito se topó. / Parecía cansado y abatido, así que a ponerse en pie lo ayudó. / Verse erguidos, uno junto al otro, a ambos animó. / Así decidieron esperar, en aquel paraje otoñal, entre luces y campanas, la llegada de la Navidad.
+
+  La solución es **0812**: el 0 (confundido con la O) y el infinito puesto en pie (8) dan 08, y la espera otoñal de la Navidad da 12 (diciembre). Es la combinación del candado de la vitrina. **No tiene significado en la historia**: es un guiño personal del autor, fuera de la ficción. No se le busca pago (N4). *Eco permitido:* a Samantha le gustan los puzzles (SAM-07). *AVISO N3:* que la clave de la única llave de salida la pierda por casualidad una desconocida es información conveniente. Se resuelve con el motivo de la pelirroja (T-019).
+

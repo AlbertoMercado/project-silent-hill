@@ -1,7 +1,7 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-Ninguno.
+- P-11 **Verdad mínima para el final «con la Verdad»** (abierto el 2026-11-09, T-018). Cuántos fragmentos de los ~6 (M-11) hacen falta. Se decide al diseñar el final, cuando se conozca el número exacto de fragmentos y de documentos por capítulo.
 
 ## Resueltos
 - P-09 **Finales sin la Verdad con afinidad intermedia** → **resuelto** (2026-11-09, autor): sin la Verdad, la afinidad pesa poco; con recelosa u hostil, Cheshire ya ha cumplido su misión. Canon en M-09. Que cómplice siga la misma regla es una lectura [PROPUESTO].
