@@ -1,6 +1,6 @@
 # Contexto mínimo (se incluye SIEMPRE) — resumen derivado del canon
 
-**Obra:** novela interactiva de terror psicológico en español. Hospital psiquiátrico Blackwood. Protagonista: **Samantha ("Sam")**, rubia, ojos azules, se despierta sin memoria en la habitación 207 con camiseta blanca y vaqueros. Narración en **tercera persona focalizada en Samantha, presente** (pasado solo en documentos y flashbacks), muy sensorial; el narrador no sabe más que ella. Lo que ve puede ser real, alucinación o manipulación: el lector no debe saberlo todavía.
+**Obra:** novela interactiva de terror psicológico en español. Hospital psiquiátrico Blackwood. Protagonista: **Samantha ("Sam")**, rubia, ojos azules, se despierta sin memoria de lo vivido en la habitación 207 con camiseta blanca y vaqueros; conserva sus gustos (le encanta leer). Narración en **tercera persona focalizada en Samantha, presente** (pasado solo en documentos y flashbacks), muy sensorial; el narrador no sabe más que ella. Lo que ve puede ser real, alucinación o manipulación: el lector no debe saberlo todavía.
 
 **Personajes:**
 - **Cheshire** — adolescente gótica (pelo negro con puntas descoloridas, ojos azules, labios negros, camiseta con sonrisa, medias moradas y negras, llavero del Gato de Cheshire). Burlona, cantarina, evasiva; deja frases abiertas. Responde preguntas con preguntas. Su nombre real no se revela.
