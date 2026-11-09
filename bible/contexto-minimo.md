@@ -8,7 +8,7 @@
 - **Enfermera Marta** — enfermera que además hace de secretaria de Hartmann; moño tirante, uniforme rígido, desaprobación constante; agarra a Sam por la muñeca.
 - **La mujer de la planta 3** — rubia demacrada con bata blanca sucia, movimientos antinaturales, ojos azules desorbitados; repite "devuélveme mi cara".
 
-**Lugares:** planta 1 (hall, recepción, sala de consultas, puerta principal cerrada), planta 2 (habitación 207), planta 3 (pasillos 301-310, otra "207"), patio.
+**Lugares:** planta 1 (hall, recepción, sala de consultas, puerta principal cerrada, aseos, cafetería, biblioteca, puerta al patio tras la escalera), planta 2 (habitación 207), planta 3 (pasillos 301-310, otra "207"), patio.
 
 **Mecánicas:** libro de cuero sin título en cada "207" con las NORMAS DEL JUEGO; códigos de cierre de capítulo que Cheshire pide al empezar el siguiente; cordura en el HUD desde el capítulo 3 (Tranquila 4, Incómoda 3, Nerviosa 2, Pánico 1; por debajo, GAME OVER); afinidad con Cheshire **oculta** al lector (solo se nota en cómo le trata Cheshire).
 
