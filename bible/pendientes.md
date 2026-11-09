@@ -1,16 +1,18 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-- P-08 **Afinidad con Cheshire: números y final** (T-024, abierto el 2026-11-09). Falta decidir:
-  (1) cuánto valen ++, +, − y −− en la escala 0-100;
-  (2) con qué valor empiezan el capítulo siguiente recelosa y cómplice;
-  (3) si aliada pasa a ser ≥ 75 (hoy 75 es cómplice y la aliada perdería el tramo al cambiar de capítulo);
-  (4) cuánto vale cada decisión del cap. 2 y si «aceptar el plan y arrepentirse» suma 0 o resta;
-  (5) qué tramos cuentan como afinidad «alta» en los finales;
-  (6) N8: qué integra Samantha de Cheshire en el mejor final.
-  Canon ya escrito: `mundo.md` M-08 y M-09.
+- P-09 **Finales sin la Verdad con afinidad cómplice o recelosa** (abierto el 2026-11-09, desde P-08). El autor solo describió los tramos intermedios cuando hay Verdad. Opciones: el mismo final que la afinidad baja con matices en el texto; el mismo final que la alta con matices; o un final propio.
+- P-10 **Cheshire, el cuchillo y las cicatrices** (abierto el 2026-11-09, desde P-08; se resuelve en T-020). Con SAM-11 y CHE-12, Cheshire es la etapa en que Samantha dejó de hacerse daño. Sin embargo, en el cap. 2 le da un cuchillo, usarlo abre cicatrices en Samantha (H-12, D-15) y, en el cap. 3, defenderse con él sube la afinidad (D-26). Hay que decidir cómo se lee esto sin que Cheshire empuje al daño (N8). También falta qué pasó después de la adolescencia hasta la Samantha actual (MUJ-05).
 
 ## Resueltos
+- P-08 **Afinidad con Cheshire: números y final** → **resuelto** (2026-11-09, autor):
+  - pasos ±5 y ±10;
+  - entre capítulos, recelosa empieza en 40 y cómplice en 60;
+  - aliada es ≥ 75;
+  - valores del cap. 2 (arrepentirse −10 neto);
+  - en los finales, solo aliada cuenta como alta y solo hostil como baja (recelosa y cómplice dan matices);
+  - N8: Samantha integra la forma de expresarse sin hacerse daño (SAM-11, CHE-12, HAR-09).
+  Canon en `mundo.md` M-08 y M-09. Abre P-09 y P-10.
 - P-03 **Tiempo verbal** → **resuelto** (2026-11-03, autor): presente en la narración; pasado solo en documentos y flashbacks. Canon en `estilo.md` EST-01. El pendiente original se quedaba corto: también estaban en pasado otros pasajes del cap. 3 y varios del cap. 2. Corrección de pasajes publicados: T-010 y T-011 en `pendientes.md` (raíz).
 - P-02 **Marta** → **resuelto** (2026-11-03, autor): enfermera de profesión que hace de secretaria de Hartmann. Canon en `personajes/marta.md` MAR-05/MAR-06. Sin pasajes que corregir.
 - (Narrador, derivado de P-03) → **resuelto** (2026-11-03, autor): tercera persona focalizada en Samantha, no omnisciente pleno. `estilo.md` EST-01.
