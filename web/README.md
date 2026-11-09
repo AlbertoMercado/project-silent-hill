@@ -16,6 +16,7 @@ them.
 | `art-bible.json` | The description of every character and place, each line quoted from the chapter text, which passages each image is for, and the exact prompt of each image. The build checks the quotes are still in the text, so a rewrite flags the images that may no longer match. Your concept art in `Concept Art/` is the reference for Cheshire, Marta and Hartmann | Jorge |
 | `scenes/` | The images the site serves, 1600 px wide | Jorge |
 | `art-originals/` | The full-size images as generated, plus `game-ch3-test.json`: the game setup written for the chapter 3 test copy, kept until chapter 3 is finished | Jorge |
+| `3d/` | The 3D version: one World Labs world per room, the pictures they grow from, the characters' cut-outs, the home-screen icon (see `3d/README.md`) | Jorge |
 
 All the images are AI-generated (Google Gemini) from the art bible; the site
 says so on its "Acerca de" page.

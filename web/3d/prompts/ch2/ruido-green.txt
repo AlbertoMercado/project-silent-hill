@@ -1,0 +1,1 @@
+Edit the attached picture into a matte for compositing: keep the woman crouching on the floor, with her hair and her gown, EXACTLY as she is, same pose, same light, pixel for pixel. Replace EVERYTHING else (walls, floor, door, window, the small object on the floor, the frame) with a single flat pure green colour, #00FF00, with no shading.
