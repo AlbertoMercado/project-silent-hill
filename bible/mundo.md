@@ -2,7 +2,7 @@
 - M-01 [CANON] El lector no debe saber qué es real: las "alucinaciones" no se confirman ni se niegan.
 - M-02 [CANON] Las NORMAS DEL JUEGO (libro de cuero): leer con atención, no retroceder, el destino depende de las elecciones, no todo lo visto es real.
 - M-03 [CANON] Cheshire dice que toda decisión tendrá consecuencias (cierre del cap1).
-- M-04 [CANON] Los capítulos se enlazan con un **código** que Cheshire solicita al empezar el siguiente.
+- M-04 [CANON] Los capítulos se enlazan con un **código** que Cheshire solicita al empezar el siguiente. **Desde el cap. 3, el código es una cadena de palabras, una por capítulo, unidas por «_»** (ejemplo ilustrativo, no literal: `KNIFE_PRINCIPAL`; KNIFE resume el cap. 2 y PRINCIPAL el 3). Las palabras actuales del cap. 2 son el primer eslabón. Las palabras las elige el autor y se tienen que «leer» como resumen del capítulo (decidido por el autor, 2026-11-09, T-018). *Porqué:* una sola palabra por combinación de todo el recorrido daba cientos de palabras. Por capítulo son pocas, y no se pierde información de capítulos anteriores. Cómo se codifican los acumulados (afinidad, cordura) y cómo se valida el código: T-026 (arquitectura).
 - M-05 [CANON] **Cordura** (desde el cap. 3; decidido por el autor el 2026-11-08 y el 2026-11-09, T-017). Sustituye a la versión anterior (Normal, Nerviosa, Ansiosa, Pánico, con el 0 sin decidir).
   - **Niveles:** Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo). Nunca pasa de 4. Si baja de 1, **Game Over** (M-10); el 0 no tiene nombre ni se muestra.
   - **Se ve en el HUD.** Representa la vida del personaje.
@@ -39,6 +39,7 @@
 ## Verdad e inventario (T-018, decidido por el autor el 2026-11-09)
 - M-11 [CANON] **La Verdad** son unos **6 fragmentos** (número aproximado, según el autor) que cuentan la historia de Samantha. Aparecen dentro de la ficción como documentos: libro, diario o expediente, como el expediente del cap. 3 (Página 1-3), que es el **fragmento 1**.
   - **Orden fijo:** el documento de verdad que Samantha encuentra muestra siempre **el siguiente fragmento que no ha leído**, sea cual sea el capítulo. Si en el cap. 3 no lee el expediente, o no lo lee entero, el primer documento del cap. 4 vuelve a mostrar el fragmento 1. Un fragmento cuenta como descubierto solo si se lee **completo**.
+  - **Forma fija:** cada fragmento se escribe **una sola vez y con una sola forma**: el fragmento 1 es siempre el expediente de Hartmann. El capítulo coloca un «soporte de verdad» que adopta la forma del fragmento que toque; por ejemplo, páginas sueltas de un expediente dentro de otro lugar (decidido por el autor, 2026-11-09). *Porqué:* conserva la voz de cada documento (la de Hartmann es lo mejor del expediente) sin multiplicar versiones ni contradicciones.
   - **Totalmente oculta:** no hay marcador en ningún sitio. El lector solo sabe lo que ha leído.
   - **Pesa en el final de la historia** (M-09). El porcentaje mínimo para el final «con la Verdad»: [DUDA P-11].
   - *Porqué:* el autor quiere que la historia de Samantha se pueda reconstruir en orden, sin depender de qué documentos se encuentren, y que solo la narración guíe al lector (M-01).

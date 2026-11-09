@@ -1,6 +1,6 @@
 # Decisiones que viajan entre capítulos (borrador del contrato de estado) [PROPUESTO]
 
-*Motivo: T-004 ya está hecha. Se confirma cuando se replantee cómo viajan las decisiones entre capítulos (T-026). Las dimensiones de la frontera 2→3 las aceptó el autor el 2026-11-09 (T-018).*
+*Motivo: T-004 ya está hecha. Se confirma cuando arquitectura diseñe el código encadenado (M-04, T-026). Las dimensiones de la frontera 2→3 las aceptó el autor el 2026-11-09 (T-018).*
 | Dimensión | Valores | Dónde nace | Dónde se usa |
 |---|---|---|---|
 | cuchillo | sin_ofrecer, rechazado, aceptado, utilizado, entregado (cap. 3: además, en el inventario o perdido) | cap2 planta 3 / consulta | cap3 aseos, Marta, afinidad inicial |
@@ -12,4 +12,4 @@
 | verdad | número de fragmentos leídos completos, 0-6 (M-11) | cap3 en adelante | documentos de verdad, finales |
 | dibujo | sí, no | cap3 cafetería | cap4 (D-22) |
 
-Frontera 3→4: qué cruza depende de T-026 (candidatas, según D-25: verdad, cuchillo, dibujo, afinidad, cordura; «salida» queda fuera porque ya está en la afinidad; «mujer», por decidir).
+Frontera 3→4: el código añade una palabra del cap. 3 al eslabón del cap. 2 (M-04). Qué codifica cada eslabón se decide con T-026 (candidatas, según D-25: verdad, cuchillo, dibujo, afinidad, cordura; «salida» queda fuera porque ya está en la afinidad; «mujer», por decidir).
