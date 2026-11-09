@@ -1,6 +1,8 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
+- P-12 **Origen de Valerie y Derek** (abierto el 2026-11-09, T-019). El autor duda entre dos ideas: (a) pacientes con los que Samantha coincidió en el hospital en la realidad, que su mente recrea, adultos; (b) antiguos compañeros que se metían con ella, y otro estudiante. Recomendación de diseno-narrativo: (a), porque explica por qué sus expedientes están en la mesa de Hartmann (H-09) y encaja con M-14.
+- P-13 **Justin: lo que falta** (abierto el 2026-11-09, T-019): (1) qué acontecimientos hacen que Samantha lo olvide (probablemente ligados a su recaída adolescente, SAM-11; se decide con su historia, T-020 o los fragmentos de M-11); (2) si fue paciente de Hartmann, porque uno de los expedientes de H-09 es el de un joven depresivo; (3) si el «gato enfurecido» de su dibujo tiene que ver con lo felino de Cheshire (CHE-03, CHE-05). No se canoniza sin decisión del autor.
 - P-11 **Verdad mínima para el final «con la Verdad»** (abierto el 2026-11-09, T-018). Cuántos fragmentos de los ~6 (M-11) hacen falta. Se decide al diseñar el final, cuando se conozca el número exacto de fragmentos y de documentos por capítulo.
 
 ## Resueltos

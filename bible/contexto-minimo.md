@@ -6,6 +6,7 @@
 - **Cheshire** — adolescente gótica (pelo negro con puntas descoloridas, ojos azules, labios negros, camiseta con sonrisa, medias moradas y negras, llavero del Gato de Cheshire). Burlona, cantarina, evasiva; deja frases abiertas. Responde preguntas con preguntas. Su nombre real no se revela.
 - **Dr. Samuel Hartmann** — 40-45 años, gafas rectangulares, bata impecable, tono sereno y paternal; escribe notas clínicas que Sam lee de reojo.
 - **Enfermera Marta** — enfermera que además hace de secretaria de Hartmann; moño tirante, uniforme rígido, desaprobación constante; agarra a Sam por la muñeca.
+- **Tres jóvenes del cap. 3** (sin nombre en el texto): el chico de la sudadera negra que dibuja (cafetería), la chica pelirroja del vestido (biblioteca) y el chico deportista (patio).
 - **La mujer de la planta 3** — rubia demacrada con bata blanca sucia, movimientos antinaturales, ojos azules desorbitados; repite "devuélveme mi cara".
 
 **Lugares:** planta 1 (hall, recepción, sala de consultas, puerta principal cerrada, aseos, cafetería, biblioteca, puerta al patio tras la escalera), planta 2 (habitación 207), planta 3 (pasillos 301-310, otra "207"), patio.

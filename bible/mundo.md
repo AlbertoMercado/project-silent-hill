@@ -55,3 +55,8 @@
 
   La solución es **0812**: el 0 (confundido con la O) y el infinito puesto en pie (8) dan 08, y la espera otoñal de la Navidad da 12 (diciembre). Es la combinación del candado de la vitrina. **No tiene significado en la historia**: es un guiño personal del autor, fuera de la ficción. No se le busca pago (N4). *Eco permitido:* a Samantha le gustan los puzzles (SAM-07). *AVISO N3:* que la clave de la única llave de salida la pierda por casualidad una desconocida es información conveniente. Se resuelve con el motivo de la pelirroja (T-019).
 
+## La gente del hospital (T-019, decidido por el autor el 2026-11-09)
+- M-14 [CANON] **La gente sin rostro.** En la cafetería, Samantha no consigue fijarse en el rostro de nadie. Las únicas excepciones son los tres jóvenes (JUS, VAL, DER) y los figurantes que le hablan directamente, como la cajera. *Porqué (autor):* refleja que, aunque todo parezca normal, no lo es. Juega con las NORMAS (M-02): «no todo lo que veas será real, ni todo lo real lo verás». No se explica (M-07).
+  - **Figurantes** (cajera, recepcionista de la biblioteca, lectores, pacientes cabizbajos y enfermeros del patio): forman parte del lugar (HOS-04, HOS-06). No tienen nombre, ni historia, ni papel fuera de su escena.
+  - `[SPOILER-NO-REVELAR]` En la mente de Samantha **todos los «pacientes» quieren salir del hospital** (VAL-02).
+
