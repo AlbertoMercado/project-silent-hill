@@ -1,10 +1,11 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-- P-09 **Finales sin la Verdad con afinidad cómplice o recelosa** (abierto el 2026-11-09, desde P-08). El autor solo describió los tramos intermedios cuando hay Verdad. Opciones: el mismo final que la afinidad baja con matices en el texto; el mismo final que la alta con matices; o un final propio.
-- P-10 **Cheshire, el cuchillo y las cicatrices** (abierto el 2026-11-09, desde P-08; se resuelve en T-020). Con SAM-11 y CHE-12, Cheshire es la etapa en que Samantha dejó de hacerse daño. Sin embargo, en el cap. 2 le da un cuchillo, usarlo abre cicatrices en Samantha (H-12, D-15) y, en el cap. 3, defenderse con él sube la afinidad (D-26). Hay que decidir cómo se lee esto sin que Cheshire empuje al daño (N8). También falta qué pasó después de la adolescencia hasta la Samantha actual (MUJ-05).
+Ninguno.
 
 ## Resueltos
+- P-09 **Finales sin la Verdad con afinidad intermedia** → **resuelto** (2026-11-09, autor): sin la Verdad, la afinidad pesa poco; con recelosa u hostil, Cheshire ya ha cumplido su misión. Canon en M-09. Que cómplice siga la misma regla es una lectura [PROPUESTO].
+- P-10 **Cheshire, el cuchillo y las cicatrices** → **resuelto** (2026-11-09, autor): el daño es la única defensa que conoce la Cheshire adolescente; por eso da el cuchillo y usarlo sube la afinidad (CHE-13). La adolescencia gótica ayudó, pero no curó: hubo recaída (SAM-11). El detalle de esa historia queda para T-020.
 - P-08 **Afinidad con Cheshire: números y final** → **resuelto** (2026-11-09, autor):
   - pasos ±5 y ±10;
   - entre capítulos, recelosa empieza en 40 y cómplice en 60;
