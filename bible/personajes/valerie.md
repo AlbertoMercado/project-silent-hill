@@ -10,4 +10,4 @@ Decidido por el autor el 2026-11-09 (T-019).
 - VAL-02 [CANON] **Está trabajando en el acertijo para salir del hospital**: en la mente de Samantha, todos los «pacientes» quieren salir del hospital (M-14). *Esto cierra el AVISO N3 de M-13:* la casualidad de que se le caiga el papel queda, pero el papel tiene un motivo para existir.
 - VAL-03 [CANON] Es un personaje **secundario**, para dar contenido. Tendrá su propia trama en un capítulo futuro. Corresponde al expediente de «una joven idílica que guarda un secreto que la atormenta» (H-09).
 - VAL-04 [CANON] Su nombre no aparece en el cap. 3 (el esquema no lo da).
-- VAL-05 [DUDA P-12] De dónde viene: (a) una paciente con la que Samantha coincidió en el hospital en la realidad, que su mente recrea (no es adolescente); (b) una antigua compañera de clase que se metía con ella.
+- VAL-05 `[SPOILER-NO-REVELAR]` [CANON] Es una **paciente con la que Samantha ha coincidido en el hospital en la realidad**, y su mente la recrea. No es adolescente. Por eso su expediente está en la mesa de Hartmann (H-09) (decidido por el autor, 2026-11-09, P-12).

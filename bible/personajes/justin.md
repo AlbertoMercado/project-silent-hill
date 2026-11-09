@@ -13,5 +13,6 @@ Adolescente con sudadera negra y capucha. Aparece en la cafetería del cap. 3, d
   - En clase sufría acoso. Samantha, que sabía muy bien lo que era que la trataran distinto, intervino un día en que el abusón de la clase se metía con él porque le gustaba dibujar.
   - Desde entonces Justin la rehuía, pero ella lo pillaba siempre observándola. Un día ella lo acorraló por sorpresa en la cafetería; por eso el encuentro del cap. 3 ocurre en una cafetería.
   - Él le enseñó sus dibujos, y uno era ella misma con rasgos felinos: el día que lo defendió parecía un gato enfurecido que arquea la espalda. Samantha se rio, y desde entonces se hicieron muy cercanos.
+  - **Por qué un gato** (P-13): Samantha ya vestía de gótica, con un estilo sacado de *Alicia* (CHE-14): medias negras y moradas como el gato de Cheshire y una camiseta con unos ojos y una sonrisa. Al verla plantar cara a los abusones con esa ropa, a Justin le vino a la cabeza «un gato enfurecido», y la dibujó con rasgos felinos.
 - JUS-05 `[SPOILER-NO-REVELAR]` [CANON] Samantha no lo recuerda por los acontecimientos que ocurrieron después. Cuáles fueron: [DUDA P-13]. Por eso le duele el «¿quién eres?» (JUS-01).
 - JUS-06 [DUDA P-13] Uno de los expedientes de la mesa de Hartmann es el de «un joven con conducta depresiva» (H-09). ¿Fue Justin paciente de Hartmann?
