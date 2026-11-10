@@ -321,7 +321,7 @@
   "habitacion-p3": {
     "world": "b4c32a86-4be6-4b4c-a819-d7aa7deac7bb",
     "model": "marble-1.1",
-    "picture": "../../stories/samantha/art-originals/habitacion-p3.jpg",
+    "picture": "../art-originals/habitacion-p3.jpg",
     "splats": "worlds/habitacion-p3-500k.spz",
     "collider": "worlds/habitacion-p3-collider.glb",
     "crop": [
