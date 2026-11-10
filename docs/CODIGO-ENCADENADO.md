@@ -1,0 +1,188 @@
+# Código encadenado entre capítulos (T-026)
+
+Propuesta de **arquitectura**, con prototipo en `shared/logic/` y prueba en `tools/test_codigo.py`. Parte del canon de `bible/mundo.md`:
+- M-04: una palabra por capítulo, unidas por «_».
+- M-05: cordura de 1 a 4.
+- M-08: afinidad con Cheshire; entre capítulos viaja el tramo.
+- M-11: la Verdad son fragmentos que se leen en orden.
+
+Las decisiones del autor de este documento son del 2026-11-10. Lo que dice cada eslabón (sus dimensiones) lo fija diseno-narrativo en `bible/decisiones.md` (T-033). Las palabras las elige el autor (T-032).
+
+## 1. Formato
+
+```
+Código para empezar el cap. 3:   P2                    KNIFE
+Código para empezar el cap. 4:   P2_P3_C_A             KNIFE_PRINCIPAL_2_GATO
+Código para empezar el cap. 5:   P2_P3_P4_C_A
+```
+
+- **Pn**: palabra del capítulo n. Resume solo las decisiones de ese capítulo y se busca en la tabla de ese capítulo. **No cambia nunca**: cada capítulo añade la suya.
+- **C**: cordura al terminar el capítulo anterior, en número (`1` a `4`, M-05). La cordura ya se ve en el HUD, así que el número no revela nada.
+- **A**: palabra del **tramo** de afinidad (hostil, recelosa, cómplice o aliada; M-08). Son 4 palabras para todo el juego. Es una palabra y no un número para que la afinidad siga siendo oculta (D-27).
+- **C y A se sustituyen en cada capítulo**: el capítulo N quita las dos del final y pone las suyas. Así, la cadena para empezar el capítulo N tiene N − 2 palabras de capítulo, más C y A desde el cap. 4.
+- Del cap. 2 al 3 **no viaja estado** (M-08: la afinidad se calcula desde 50 y la cordura sale de la herida, D-03). Por eso el código del cap. 3 es una sola palabra.
+
+*Decidido por el autor (2026-11-10):* dos eslabones de estado, uno de cordura (1-4) y otro de afinidad (palabra por tramo).
+
+## 2. Normalización y validación
+
+Lo hace `_frag/codigo/comprobar`:
+1. **Normalizar.** Se quitan **todos** los espacios (`(str-replaced: whitespace, "", …)`) y se pasa a mayúsculas (`(uppercase:)`). Así, ` knife _ Principal ` vale. Una palabra escrita con un espacio dentro (`MY WAY`) queda como `MYWAY`, que es otra palabra, y sale como error.
+2. **Partir.** Se usa `(split: "_", texto + "_")`. El «_» extra es necesario porque `(split:)` descarta el último trozo vacío: sin él, `KNIFE_` daría solo `KNIFE`. Con el truco, `KNIFE_` da dos eslabones (el segundo vacío), `_` da dos vacíos y `A__B` da tres.
+3. **Orden esperado.** Para el capítulo N es `cap2 … cap(N−1)`, y además `cordura` y `afinidad` si N ≥ 4.
+4. **Comprobar cada eslabón.** Cada uno se busca en su tabla, por posición: `$codigo_tablas's (tabla) contains eslabón`.
+5. **Resultado**, por orden de prioridad:
+
+| `$codigo's resultado` | cuándo | ejemplo (empezando el cap. 4) |
+|---|---|---|
+| `vacio` | no se ha escrito nada (o solo espacios) | `""` |
+| `incompleto` | faltan eslabones | `KNIFE` (código antiguo), `KNIFE_PRINCIPAL_2` |
+| `sobrante` | sobran eslabones | `KNIFE_PRINCIPAL_2_GATO_X`; en el cap. 3, el código del cap. 4 |
+| `erroneo` | el número cuadra, pero algún eslabón no está en su tabla | `KNIFE_PRINCIPAL_5_GATO` (posición 3) |
+| `valido` | todo está bien | `KNIFE_PRINCIPAL_2_GATO` |
+
+Si el número de eslabones no cuadra, se responde `incompleto` o `sobrante` antes de mirar las palabras: las posiciones están desalineadas y señalar «el eslabón 3 está mal» engañaría.
+
+*Decidido por el autor (2026-11-10):* un código con eslabones de más **es un error**, aunque su principio sea válido.
+
+## 3. Tablas (datos, separados de la lógica)
+
+Todas están en `shared/logic/codigo_datos.twee` y se cargan bajo demanda en `$codigo_tablas` con `_frag/codigo/cargar_tablas`. No llevan `[startup]`, para no añadir variables a los capítulos que no las usan.
+
+| pasaje | contenido |
+|---|---|
+| `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (palabra → tramo); `tramo_inicio` (tramo → 25/40/60/75, M-08); `limites` (afinidad inicial 50, cortes de los tramos, Verdad máxima 6) |
+| `_datos/codigo/cap2` | primer eslabón: las 20 palabras que hoy escribe el Final del cap. 2 → datamap con `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (T-023). También `afinidad_cap2` (lo que suma o resta cada valor, M-08) y `cordura_cap2` (herida → cordura inicial, D-03) |
+| `_datos/codigo/cap3` | **de relleno** (`RELLENO-3-01`…`12`). Las dimensiones son provisionales: `fragmentos` 0-1, `cuchillo` (inventario, perdido, nunca) y `dibujo` (sí, no), tomadas de D-25 y T-027 |
+| `_datos/codigo/capN` | uno por capítulo; `cargar_tablas` los encuentra por su nombre |
+
+**Reglas de una tabla de capítulo:**
+- Las palabras van en mayúsculas, sin «_» ni espacios y sin ser solo un número. El guion vale (MY-WAY).
+- Cada fila es un datamap con las **mismas claves**.
+- Cada combinación de decisiones tiene **una sola palabra**. Si tuviera dos, `generar` no sabría cuál elegir y dejaría el código vacío.
+- Cada fila lleva `fragmentos`: cuántos fragmentos de la Verdad completos se leyeron en ese capítulo.
+
+`tools/test_codigo.py --estatico` comprueba todo esto y además que las palabras del Final del cap. 2 estén en la tabla.
+
+## 4. Acumulados
+
+| dato | de dónde sale | dónde queda tras `_frag/codigo/aplicar` |
+|---|---|---|
+| decisiones de cada capítulo anterior | la fila de cada palabra | `$estado's heredado's capN` (datamap) |
+| **Verdad** (M-11) | suma de `fragmentos` de todos los eslabones, acotada a 0-6 | `$estado's verdad` |
+| **Afinidad** al empezar el cap. 3 | 50 + lo que suman el cuchillo y la actitud de Cheshire en la planta 1 (M-08), acotada a 0-100: entre 35 y 65 | `$estado's afinidad` |
+| Afinidad al empezar el cap. 4 o siguientes | eslabón A → tramo → 25, 40, 60 o 75 | `$estado's afinidad` |
+| **Cordura** al empezar el cap. 3 | herida en el cap. 2 → 3; si no, 4 (D-03) | `$estado's cordura` |
+| Cordura al empezar el cap. 4 o siguientes | eslabón C | `$estado's cordura` |
+
+Al terminar un capítulo, `_frag/codigo/generar` hace el camino inverso:
+- Busca la palabra cuyas decisiones coinciden con las del capítulo. Harlowe compara datamaps por su contenido con `is`, sin importar el orden de las claves.
+- Calcula el tramo con los cortes de M-08: hostil ≤ 25 < recelosa ≤ 50 < cómplice < 75 ≤ aliada.
+- Monta la cadena: eslabones recibidos + palabra nueva + cordura + palabra del tramo.
+
+### Comparación de alternativas para afinidad y cordura
+
+| opción | palabras | código | problema |
+|---|---|---|---|
+| **A. Dos eslabones: cordura en número y palabra de tramo** (elegida) | 4 de tramo (la cordura son números) | P2_P3_2_GATO | un eslabón más que B. Ninguno más |
+| B. Un eslabón de estado (16 palabras: tramo × cordura) | 16 | P2_P3_LUNA | 16 palabras que inventar y que «se lean»; la cordura no se reconoce a simple vista |
+| C. Afinidad en número exacto (0-100) | 0 | P2_P3_2_63 | contradice M-08 (viaja el tramo) y D-27 (la afinidad es oculta) |
+| D. Meterlas en la palabra de cada capítulo | ×16 cada tabla | P2_P3 | cientos de palabras: justo lo que M-04 quería evitar |
+| E. Deducirlas de las decisiones de cada eslabón | 0 | P2_P3 | no se puede. La cordura y la afinidad dependen del **orden** en que pasan las cosas (se acotan en cada paso, y el baño de la 207 suma en cada visita), y la afinidad se reinicia al tramo en cada frontera. Haría falta guardar todo el recorrido |
+
+## 5. Cómo lo usa un capítulo (contrato)
+
+Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fragmentos leen las variables temporales del pasaje que los muestra (un `(display:)` puede leerlas, pero **no escribirlas**), y devuelven el resultado en variables globales.
+
+```
+:: Recapitulación                     <- pide el código (el texto de Cheshire es del capítulo)
+(input: bind $codigo_capitulo_anterior)
+(link: "Inicio")[
+(set:_capitulo to 3)
+(set:_entrada to $codigo_capitulo_anterior)
+(display:"_frag/codigo/comprobar")
+(go-to:"Comprobación del código")
+]
+
+:: Comprobación del código            <- elige la reacción según $codigo's resultado
+<!-- lee: $codigo | escribe: — -->
+(display:"Código " + $codigo's resultado)
+(if:$codigo's resultado is "valido")[
+(link:"Comenzar capítulo 3")[(display:"_frag/codigo/aplicar")(go-to:"Inicio")]
+]
+(else:)[
+[[Introducir el código de nuevo|Recapitulación]]
+]
+
+:: Final                              <- al terminar el capítulo N (N >= 3)
+(set:_capitulo to 3)
+(set:_decisiones to (dm:"fragmentos", 1, "cuchillo", "inventario", "dibujo", "si"))
+(display:"_frag/codigo/generar")
+<h3>(verbatim-print:$codigo_final)</h3>
+```
+
+- **Enseñar el código con `(verbatim-print:)`, nunca con `(print:)` ni con `$codigo_final` suelto en el texto.** Harlowe toma `_PRINCIPAL` por una variable temporal y rompe la pantalla. Lo he comprobado en el navegador.
+- **Un código no válido no cambia `$estado`.** Solo cambia `$codigo`:
+  - `resultado`;
+  - `erroneos`: posiciones (1 = cap. 2) de los eslabones que no están en su tabla, solo cuando el resultado es `erroneo`;
+  - `orden`: qué tabla tocaba en cada posición (`cap3`, `cordura`, `afinidad`…);
+  - `intentos`: cuántos códigos no válidos se han introducido. Se acumula durante la partida y Cheshire puede reaccionar distinto la segunda vez;
+  - `sin_estado`: si el código empieza por UNKNOWN.
+- *Decidido por el autor (2026-11-10):* con un código erróneo, incompleto o sobrante **solo se puede reintentar**. No hay forma de empezar sin código ni de aprovechar la parte válida.
+- **Lo que dice Cheshire no es de arquitectura.** Hacen falta pasajes de reacción para `vacio`, `incompleto`, `sobrante` y `erroneo` (que puede usar `erroneos` y `orden` para señalar qué capítulo falla), y para UNKNOWN. Pendiente para diseno-capitulos (T-034).
+
+## 6. Compatibilidad con los códigos antiguos
+
+- El código antiguo del cap. 2 (una palabra) **es** el código completo para el cap. 3 en el formato nuevo. No hace falta tratarlo aparte.
+- Las 20 palabras están en `_datos/codigo/cap2` con los supuestos de `diseno/cap3/diseno.md`, «Estado que llega del cap. 2»:
+  - Lo que esa tabla marca con `?` (o «sin elección») se guarda como `desconocido` y cuenta 0 en la afinidad. Una herida desconocida deja la cordura en 4 (DUDA, T-034).
+  - CHANGE, CRAZY y NO-ESCAPE llevan el cuchillo «aceptado», como dice T-014.
+  - KNIFE implica que vio a la mujer (D-03).
+- **UNKNOWN** es un código antiguo válido sin estado (D-02): todo `desconocido`, afinidad 50, cordura 4 y `sin_estado` true.
+- En el cap. 4, una palabra antigua sola da `incompleto`.
+- Cuando T-023 dé palabras nuevas por combinación completa, entrarán en la misma tabla **junto a** las antiguas. Ningún código que ya tenga alguien deja de valer.
+
+## 7. Comprobado en Harlowe 3.3.9
+
+Verificado en `tools/storyformats/harlowe-3.3.9/format.js` y en el navegador: `(split:)`, `(str-replaced:)` con `whitespace`, `(uppercase:)`, `(joined:)`, `(subarray:)`, `(find:)` con `where`, `(folded:)`, `(dm-names:)`, `(dm-values:)`, `contains` en un datamap, `is` entre datamaps, `(min:)`, `(max:)`, `(range:)`, `(verbatim-print:)`, y `'s last` y `'s 2ndlast` en arrays.
+
+Comportamientos que obligan a hacer las cosas de cierta manera:
+- `(split:)` descarta el último trozo vacío (punto 2).
+- `(print:)` interpreta el «_» del texto como una variable temporal (punto 5).
+- Las variables temporales de un pasaje mostrado con `(display:)` no vuelven al pasaje que lo muestra (punto 5).
+- `(range: 1, 0)` devuelve `(0, 1)`, no una lista vacía: los bucles no la usan con un límite que pueda ser 0.
+- `'s 1stto2ndlast` falla con cadenas de un carácter.
+- Con muchos casos en un mismo pasaje, Harlowe tarda de forma cuadrática. No afecta al juego, porque cada capítulo llama una sola vez, pero el test va por lotes.
+
+## 8. Prueba
+
+`python3 tools/test_codigo.py` compila `shared/logic` + `tests/codigo/` + los casos con Tweego y los ejecuta en Chromium. Comprueba:
+- Las 20 palabras antiguas en el cap. 3, con la afinidad y la cordura esperadas.
+- La normalización (minúsculas, espacios).
+- Códigos vacíos, incompletos, con eslabones de más y erróneos en cada posición (cap. 2, cap. 3, cordura, afinidad, eslabón vacío, orden cambiado).
+- Cadenas de dos capítulos (cap. 5, con la tabla de relleno `tests/codigo/cap4_relleno.twee`).
+- El contador de intentos.
+- La ida y vuelta: generar el código del cap. 3 con cada palabra, cada borde de tramo y las 4 corduras, y volver a leerlo en el cap. 4 con el mismo estado.
+- Que unas decisiones que no están en la tabla dan un código vacío.
+- La generación en el cap. 2.
+
+Va en el trabajo `codigo` de la CI. La parte sin navegador (`--estatico`) va en `tools/comprobar_flujo.sh`.
+
+## 9. Descartado
+
+- **Opciones B, C, D y E** del punto 4.
+- **Aceptar el principio válido de un código con eslabones de más:** el autor prefiere tratarlo como error.
+- **Empezar sin código o con la parte válida** tras un error: el autor prefiere solo reintentar.
+- **Guardar el estado en el navegador** entre capítulos: no funciona al cambiar de dispositivo (ya descartado en D-01).
+- **Una suma de control** contra códigos inventados: un jugador puede escribir a mano una palabra de tramo distinta. Se acepta, como hoy con las palabras del cap. 2. Una suma de control haría ilegible el código, que tiene que «leerse» (M-04).
+- **Separar con «-»:** las palabras antiguas ya lo usan (MY-WAY, NO-ESCAPE).
+
+## 10. Pendientes que salen de aquí
+
+En `pendientes.md`:
+- **T-023:** cambia de alcance.
+- **T-032 (autor):** las palabras.
+- **T-033 (diseno-narrativo):** qué codifica cada eslabón y las DUDAS.
+- **T-034 (diseno-capitulos):** las reacciones de Cheshire y los supuestos `desconocido`.
+- **T-035 (implementacion):** el Final del cap. 2 cuando T-023 tenga palabras nuevas.
+- **T-005:** cómo enganchar el código al migrar el cap. 3.

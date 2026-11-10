@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Linter minimo para proyectos Twee3 + Harlowe.
 Uso: python lint_twee.py "Capitulo N/fuente" shared/logic   (carpetas o ficheros .twee; se tratan como UN proyecto)
-Comprueba: enlaces rotos, pasajes vacios, pasajes inalcanzables,
+Comprueba: enlaces rotos, pasajes vacios, pasajes inalcanzables (los de etiqueta «biblioteca» cuentan como raíz),
 variables leidas y nunca escritas / escritas y nunca leidas, nombres duplicados.
 """
 import re, sys, json
@@ -90,7 +90,9 @@ def main(paths):
         for n, p in passages.items():
             if not p['text'] and n not in special: print(' ', n)
         print('\n[Pasajes inalcanzables]')
-        seen, stack = set(), [start] + [n for n in special]
+        # Pasajes de biblioteca (shared/logic, etiqueta «biblioteca»): se compilan en todos los capítulos aunque uno no los use
+        biblioteca = [n for n, p in passages.items() if 'biblioteca' in p['tags']]
+        seen, stack = set(), [start] + [n for n in special] + biblioteca
         while stack:
             n = stack.pop()
             if n in seen or n not in passages: continue
@@ -111,7 +113,7 @@ def main(paths):
             only_set_here = reads[v] <= sets[v]
             if v not in sets:
                 print(f'  LEIDA y NUNCA escrita: ${v}  en {sorted(reads[v])}')
-            elif only_set_here and v not in ('codigo_final',):
+            elif only_set_here and v not in ('codigo_final', 'codigo_cadena'):  # codigo_cadena: vuelta de _frag/codigo/generar_estado
                 print(f'  ESCRITA y NUNCA leida: ${v}  en {sorted(sets[v])}')
         print('\n[Variables con posible typo (nombres casi iguales)]')
         names = sorted(set(sets) | set(reads))

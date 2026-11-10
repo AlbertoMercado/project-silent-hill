@@ -9,6 +9,7 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | Compilación | Tweego compila con Harlowe 3.3.9 | `tools/build.sh N` |
 | Flujo por roles | Fichas, pendientes, diseño de capítulo vs. enlaces, pasaje vs. ficha, revisión mecánica de texto (markup roto) | `tools/comprobar_flujo.sh` (trabajo `flujo` de la CI) |
 | **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
+| Código encadenado | Lógica y tablas de `shared/logic/codigo*.twee`: códigos válidos, erróneos, incompletos, con eslabones de más, antiguos del cap. 2, normalización e ida y vuelta (ver `docs/CODIGO-ENCADENADO.md`) | `tools/test_codigo.py` (trabajo `codigo` de la CI; `--estatico`, sin navegador, va en `comprobar_flujo.sh`) |
 
 El capítulo 3 vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee`) y no tiene build ni tests hasta que se migre a `fuente/` (T-005).
 

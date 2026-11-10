@@ -1,0 +1,63 @@
+:: _datos/codigo/comun [biblioteca datos]
+<!-- Datos del código encadenado comunes a todo el juego (docs/CODIGO-ENCADENADO.md, T-026). Solo datos; la lógica está en codigo.twee.
+     Las palabras RELLENO-* son provisionales: las elige el autor (T-032). -->{
+(set:$codigo_tablas's cordura to (dm:"1", 1, "2", 2, "3", 3, "4", 4))
+(set:$codigo_tablas's afinidad to (dm:
+"RELLENO-HOSTIL", "hostil",
+"RELLENO-RECELOSA", "recelosa",
+"RELLENO-COMPLICE", "complice",
+"RELLENO-ALIADA", "aliada"))
+(set:$codigo_tablas's tramo_inicio to (dm:"hostil", 25, "recelosa", 40, "complice", 60, "aliada", 75))
+(set:$codigo_tablas's limites to (dm:"afinidad_inicial", 50, "hostil_max", 25, "recelosa_max", 50, "aliada_min", 75, "verdad_max", 6))
+}
+
+:: _datos/codigo/cap2 [biblioteca datos]
+<!-- Primer eslabón: palabra del cap. 2 -> decisiones del cap. 2 (T-023). Son las palabras que hoy escribe el Final del cap. 2,
+     con los supuestos de diseno/cap3/diseno.md, «Estado que llega del cap. 2». «desconocido» = el código no lo transmite (DUDA, T-034).
+     CHANGE, CRAZY y NO-ESCAPE: cuchillo «aceptado», como en T-014. KNIFE implica haber visto a la mujer (D-03).
+     UNKNOWN: código antiguo válido sin estado (D-02). -->{
+(set:$codigo_tablas's cap2 to (dm:
+"SPEED", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
+"IGNORE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "ignorada", "fragmentos", 0),
+"ANGRY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "enfadada", "fragmentos", 0),
+"HELP", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "plan", "fragmentos", 0),
+"SCARE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "desconocido", "fragmentos", 0),
+"BLOOD", (dm:"encuentro", "si", "herida", "si", "cuchillo", "sin_ofrecer", "cheshire", "desconocido", "fragmentos", 0),
+"REJECT", (dm:"encuentro", "si", "herida", "si", "cuchillo", "rechazado", "cheshire", "desconocido", "fragmentos", 0),
+"FEAR", (dm:"encuentro", "si", "herida", "no", "cuchillo", "rechazado", "cheshire", "desconocido", "fragmentos", 0),
+"MY-WAY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "ignorada", "fragmentos", 0),
+"MAD", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "enfadada", "fragmentos", 0),
+"OUR-WAY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "plan", "fragmentos", 0),
+"NOTHING", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "desconocido", "fragmentos", 0),
+"HIDDEN", (dm:"encuentro", "si", "herida", "no", "cuchillo", "aceptado", "cheshire", "desconocido", "fragmentos", 0),
+"CHANGE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "ignorada", "fragmentos", 0),
+"CRAZY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "enfadada", "fragmentos", 0),
+"NO-ESCAPE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "plan", "fragmentos", 0),
+"GRATEFUL", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "desconocido", "fragmentos", 0),
+"KNIFE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "utilizado", "cheshire", "desconocido", "fragmentos", 0),
+"HOPE", (dm:"encuentro", "desconocido", "herida", "no", "cuchillo", "entregado", "cheshire", "desconocido", "fragmentos", 0),
+"UNKNOWN", (dm:"encuentro", "desconocido", "herida", "desconocido", "cuchillo", "desconocido", "cheshire", "desconocido", "fragmentos", 0)))
+(set:$codigo_tablas's afinidad_cap2 to (dm:
+"cuchillo", (dm:"sin_ofrecer", 0, "rechazado", -5, "aceptado", 5, "utilizado", 5, "entregado", -5, "desconocido", 0),
+"cheshire", (dm:"sin_encuentro", 0, "ignorada", -5, "enfadada", -10, "plan", 10, "desconocido", 0)))
+(set:$codigo_tablas's cordura_cap2 to (dm:"no", 4, "si", 3, "desconocido", 4))
+}
+
+:: _datos/codigo/cap3 [biblioteca datos]
+<!-- Segundo eslabón: palabra del cap. 3 -> decisiones del cap. 3. TODO DE RELLENO: las dimensiones las fija diseno-narrativo
+     en bible/decisiones.md (T-033) y las palabras las elige el autor (T-032). Dimensiones provisionales, tomadas de D-25 y T-027:
+     fragmentos (0-1, Verdad, M-11), cuchillo (inventario, perdido, nunca), dibujo (si, no). -->{
+(set:$codigo_tablas's cap3 to (dm:
+"RELLENO-3-01", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
+"RELLENO-3-02", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),
+"RELLENO-3-03", (dm:"fragmentos", 0, "cuchillo", "inventario", "dibujo", "no"),
+"RELLENO-3-04", (dm:"fragmentos", 0, "cuchillo", "inventario", "dibujo", "si"),
+"RELLENO-3-05", (dm:"fragmentos", 0, "cuchillo", "perdido", "dibujo", "no"),
+"RELLENO-3-06", (dm:"fragmentos", 0, "cuchillo", "perdido", "dibujo", "si"),
+"RELLENO-3-07", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "no"),
+"RELLENO-3-08", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "si"),
+"RELLENO-3-09", (dm:"fragmentos", 1, "cuchillo", "inventario", "dibujo", "no"),
+"RELLENO-3-10", (dm:"fragmentos", 1, "cuchillo", "inventario", "dibujo", "si"),
+"RELLENO-3-11", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
+"RELLENO-3-12", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
+}

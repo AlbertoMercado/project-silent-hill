@@ -17,6 +17,7 @@ for t in comprobar_ficha comprobar_rol comprobar_grafo comprobar_pasaje pendient
 done
 
 # 2. Datos del repositorio
+ejecutar python3 tools/test_codigo.py --estatico   # tablas del código encadenado (la prueba con navegador es el trabajo «codigo» de la CI)
 ejecutar python3 tools/pendientes.py --comprobar
 ejecutar python3 tools/comprobar_ficha.py diseno
 if [ -n "${BASE:-}" ] && ! [[ "$BASE" =~ ^0+$ ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
