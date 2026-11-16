@@ -45,7 +45,7 @@ decisión pendiente que resuelve.
 - **D-07 La escalera está disponible desde el principio hasta la primera visita.** Lo único que cambia es si Cheshire está allí haciendo señas, solo en Inicio y con los códigos de ayuda. Si Samantha elige otra cosa, Cheshire ya no estará; la escalera sigue disponible, ahora con el susto.
 - **D-08 Al visitar la escalera se habilita el patio y la escalera desaparece del menú:** la opción pasa a ser «Salir al patio».
 - **D-09 El final de la escalera es el mismo con o sin Cheshire esperando** (revela el patio y, si lleva el acertijo, se puede preguntar por él). El susto solo ocurre si Cheshire no esperaba.
-- **D-10 Se puede preguntar a Cheshire por el acertijo en la escalera y en la 207,** cuando Cheshire abre la puerta. En el patio no: no hay vuelta atrás.
+- **D-10 Se puede preguntar a Cheshire por el acertijo en la escalera y en la 207,** cuando Cheshire abre la puerta, pero **una sola vez**: después de preguntar en un sitio, la opción ya no aparece en el otro (autor, 2026-11-16). En el patio no: no hay vuelta atrás.
 
 ### Marta
 - **D-11 Si Marta encierra a Samantha, ella conserva la llave** (G-4).
@@ -76,7 +76,7 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 |---|---|---|---|---|
 | Inicio | acercarse a Cheshire cuando hace señas tras la escalera | ++ | +10 | le hace caso nada más verla |
 | Inicio | elegir otro destino | 0 | 0 | no es rechazarla |
-| Escalera | preguntarle por el acertijo | + | +5 | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
+| Escalera o 207 (D-10) | preguntarle por el acertijo (una sola vez) | + | +5 | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
 | 207 tras el encierro | ignorar a Cheshire | −− | −10 | Cheshire llama, se va y deja la puerta abierta: no hay diálogo ni reproche |
 | 207 tras el encierro | acercarse a la puerta | ++ | +10 | |
 | 207 tras el encierro, si se acercó a la puerta | Cheshire le reprocha que no fuera al patio que ya le enseñó (solo si la escalera ya reveló el patio) | −− | −10 | automático: es la consecuencia de no haberle hecho caso antes. Se suma al ++ de acercarse (neto 0) |
@@ -94,10 +94,10 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 3. **Segundo intento con el cuchillo:** también ++. *Descartado:* +, 0 o −.
 4. **Deportista (−−) frente a ir directa (++):** la diferencia de 20 puntos es **intencionada**. El patio es la última decisión antes de salir.
 5. **Defenderse con el cuchillo ++:** confirmado por el canon (CHE-13; P-10 resuelto).
-- **El acertijo solo suma en la escalera.** D-10 permite preguntar también en la 207, pero esa pregunta no suma, porque la tabla del autor solo la lista en la escalera.
+- **El acertijo suma +5 donde se pregunte** (escalera o 207), y solo se puede preguntar una vez (D-10; autor, 2026-11-16).
 
 **Rango del cap. 3 con esta tabla** (antes de acotar a 0-100):
-- **Máximo, +50.** Se acerca a Cheshire en Inicio (+10) y le pregunta por el acertijo en la escalera (+5). Hiere a Marta con el cuchillo (+10) y lee el expediente completo (−5), que hace falta para el segundo encuentro. En ese segundo encuentro vuelve a usar el cuchillo (+10), lo pierde y acaba en la 207. Se acerca a la puerta (+10, con reproche −10). En el patio va directa con Cheshire (+10) y sale por el patio (+10). Otro orden (pasar antes por la 207, sin reproche, y después por la escalera) da también +50.
+- **Máximo, +50.** Se acerca a Cheshire en Inicio (+10) y le pregunta por el acertijo en la escalera o en la 207 (+5, una sola vez). Hiere a Marta con el cuchillo (+10) y lee el expediente completo (−5), que hace falta para el segundo encuentro. En ese segundo encuentro vuelve a usar el cuchillo (+10), lo pierde y acaba en la 207. Se acerca a la puerta (+10, con reproche −10). En el patio va directa con Cheshire (+10) y sale por el patio (+10). Otro orden (pasar antes por la 207, sin reproche, y después por la escalera) da también +50.
 - **Mínimo, −25.** Lee el expediente completo (−5). Agota el esquive y la encierran. Ignora a Cheshire en la 207 (−10). Sale por la puerta principal (−10).
 - Con la entrada del cap. 2 (35-65, M-08), el cap. 3 termina entre 10 y 100, y se acota con `(max:)`.
 - **Distinto de M-08**, cuyo *porqué* dice «entre −45 y +55»: pendiente para diseno-narrativo (T-042). No cambia ninguna regla ni ningún valor de paso.
