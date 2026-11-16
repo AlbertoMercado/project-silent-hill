@@ -52,6 +52,11 @@ decisión pendiente que resuelve.
 - **D-12 La recepción solo se puede visitar mientras no se tenga la llave.** Marta aparece al salir de la recepción con la llave recién cogida, y solo puede ocurrir una vez.
 - **D-13 Segundo intento con el cuchillo:** Marta se lo quita y la encierra en la 207. Manda el esquema sobre el `.twee`.
 - **D-14 Sin cuchillo y con el esquive gastado se muestra igualmente «Esquivar a Marta», que falla.**
+- **D-28 Por qué Marta no está en la recepción (T-028; N2; HOS-09).** El motivo **no se canoniza**: el texto muestra **que** se va, nunca **adónde** ni **por qué**.
+  - **Se va en Inicio:** tras increpar a Samantha, Marta se aleja por uno de los pasillos y desaparece (base: el `.twee`). Como Inicio es siempre lo primero, la recepción está vacía en todas las visitas sin la llave. El mostrador aparece desatendido, y nadie más lo ocupa.
+  - **Vuelve por el ruido (autor, 2026-11-16):** abrir la vitrina hace ruido (el cristal, el candado). Al salir de la recepción con la llave, Samantha oye pasos que se acercan, y Marta vuelve a su puesto y la sorprende (D-12). *Porqué:* la vuelta tiene una causa visible y no es una coincidencia (N3). *Descartado:* que vuelva sin más y que haya avisos en visitas anteriores.
+  - **Contradicción del `.twee` que no se recupera:** en «Puerta Principal», «las enfermeras en recepción hojeaban papeles». Desde la puerta, la recepción está **vacía**: solo se ve el destello de la llave detrás del mostrador (HOS-09).
+- **D-29 Herida reflejada al herir a Marta (M-15, SAM-13).** Cuando Samantha hiere a Marta con el cuchillo, se le abre en el antebrazo derecho una herida **idéntica y fresca** a la que le ha hecho. Nunca se explica (M-07). Con «perdido» (D-13), el segundo intento no hiere a Marta: no hay segunda herida. La cicatriz al leer el expediente sigue D-15 y SAM-14 (V-4).
 
 ### Consulta y expediente
 - **D-15 (rol; el autor aceptó las dos opciones) Hay cicatriz reciente al leer el expediente si usó el cuchillo en el cap. 2 o si hirió a Marta en el cap. 3.** *Porqué:* la cicatriz que aparece al herir a Marta no puede desaparecer al mirarse los brazos después.
@@ -85,6 +90,7 @@ Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen comple
 - **V-6 Recuperar el fragmento si se salta.** Dentro del cap. 3 no hay límite: la consulta solo se cierra tras leerlo completo, así que se puede reintentar hasta salir del capítulo. Si sale sin leerlo, el primer soporte del cap. 4 muestra el fragmento 1 (M-11). Asegurar que hay soportes de sobra a partir del cap. 4 es T-038, que tiene que contar con que se llega al cap. 4 con 0 o con 1 fragmento.
 
 ### Salas
+- **D-30 Espejo de los aseos (T-028; HOS-07).** Es un espejo **normal**: no está rajado, empañado de forma rara ni deformado, y no muestra ninguna anomalía. Solo refleja lo que diga la ficha: el arañazo de la cara si llegó herida del cap. 2, y su cara cansada. *Porqué:* es el tercer espejo de la obra, y repetir el recurso del espejo roto (H-05) lo acercaría a «el espejo que dice la verdad». **No se recupera del `.twee`:** «Aseos - Herida» lo pinta «rajado en una esquina».
 - **D-20 Cafetería:** revisitable siempre; «Acercarse a la mesa» (y coger la hoja) y «Hacer cola» siguen disponibles hasta hacerlas. Las visitas siguientes tienen texto corto.
 - **D-21 Biblioteca:** revisitable siempre; «Explorar los pasillos» está disponible hasta obtener el acertijo. Después, solo la descripción y la recepcionista mirando mal a Samantha.
 - **D-22 El dibujo no tiene uso en el cap. 3; es para el futuro,** así que su posesión tiene que llegar al cap. 4 (D-25).
@@ -308,6 +314,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
 - **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
+- **T-028:** D-28 (Marta fuera de la recepción y vuelta por el ruido), D-29 (herida reflejada) y D-30 (espejo normal).
 - **T-027:** D-01 y D-02 pasadas al código encadenado; Verdad en el cap. 3 (V-1…V-6).
 - **D-26 revisada (T-025):** valores de M-08 en la tabla; reproche de la 207 automático, solo si se acerca a la puerta; segundo uso del cuchillo ++; salto del deportista intencionado. Rango del cap. 3: de −25 a +50.
 - **Decisiones pendientes:** ninguna de afinidad (calibrada en T-024 y T-025).
