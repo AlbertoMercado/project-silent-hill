@@ -17,7 +17,7 @@ Para empezar el cap. N:   P2_P3_…_P(N−1)_C_A
 
 ## Reglas de lectura [CANON]
 
-1. **Verdad** = suma de `fragmentos` de todas las palabras de capítulo, acotada al número total de fragmentos (unos 6, M-11). *Porqué:* los fragmentos se leen en orden fijo, así que saber cuántos se han leído dice cuáles.
+1. **Verdad** = suma de `fragmentos` de todas las palabras de capítulo, acotada al número total de fragmentos (6, M-11). Los finales con la Verdad exigen los 6 (P-11, P-002). *Porqué:* los fragmentos se leen en orden fijo, así que saber cuántos se han leído dice cuáles.
 2. **Afinidad.** Al empezar el cap. 3 se calcula desde 50 con el cuchillo y la actitud de Cheshire del cap. 2 (M-08). Desde el cap. 4 sale **solo de A** (25, 40, 60 o 75). Las decisiones de los eslabones anteriores **no se vuelven a contar**, porque ya están dentro del tramo.
 3. **Cordura.** Al empezar el cap. 3 sale de la herida del cap. 2 (D-03). Desde el cap. 4, de C.
 4. **Si dos eslabones se contradicen** (por ejemplo, un código escrito a mano), **manda el último que transmite el dato.** No hay suma de control (`docs/CODIGO-ENCADENADO.md` §9).
@@ -69,4 +69,5 @@ Afinidad inicial del cap. 3 (M-08), en valores netos: cuchillo aceptado o utiliz
 |---|---|---|---|
 | cordura | 1-4 (Tranquila, Incómoda, Nerviosa, Pánico); por debajo de 1, Game Over (M-05, M-10) | cap. 3 | HUD, Game Over; cruza en C |
 | afinidad | 0-100 (M-08) | se calcula al empezar el cap. 3 | trato de Cheshire, finales (M-09); cruza en A |
-| verdad | fragmentos leídos completos, 0-6 (M-11) | cap. 3 en adelante | documentos de verdad, finales; cruza en `fragmentos` de cada palabra |
+| verdad | fragmentos leídos completos, 0-6 (M-11); 6 = Verdad completa | cap. 3 en adelante | documentos de verdad, finales; cruza en `fragmentos` de cada palabra |
+| verdad admitida | sí, no | la última sesión con Hartmann, solo con verdad = 6 (M-09) | con «sí», confrontación y finales con la Verdad; con «no», finales sin la Verdad. No cruza: nace y se usa en el capítulo final |
