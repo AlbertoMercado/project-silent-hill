@@ -29,7 +29,7 @@ decisión pendiente que resuelve.
 
 ### Estado de entrada
 - **D-03 Cordura inicial: 4. Baja solo si Samantha llegó herida del cap. 2** (códigos BLOOD y REJECT), y baja a 3, un nivel (S-1, confirmado).
-- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: códigos HELP, OUR-WAY y NO-ESCAPE (más lo que resuelva D-01).
+- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: `cheshire` = plan en el eslabón del cap. 2 (hoy, los códigos HELP, OUR-WAY y NO-ESCAPE; mañana, también las palabras nuevas de T-023 con plan). Con `desconocido`, lo decide T-034 (ver D-25).
 - **KNIFE implica que vio a la mujer.** *Porqué:* en el cap. 2 el cuchillo solo se usa contra ella.
 
 ### Cordura y Game Over
@@ -59,6 +59,30 @@ decisión pendiente que resuelve.
 - **D-17 La consulta se cierra tras leer el expediente completo.**
 - **D-18 El texto del expediente sigue la versión del `.twee` y de SAM-07** (G-3); el esquema solo lo resumía.
 - **D-19 La estatua de Hartmann se mantiene en Inicio** (HAR-05, H-08).
+
+### Verdad en el cap. 3 (T-027)
+Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen completos), SAM-14 y P-11.
+
+- **V-1 Soporte de verdad.** El cap. 3 tiene **uno**: el expediente del archivador de la consulta. Muestra el **siguiente fragmento sin leer** (M-11). En el cap. 3 es siempre el **fragmento 1**, porque todo el que entra llega con 0: todas las palabras del cap. 2 llevan `fragmentos` 0, también UNKNOWN. Por eso no hace falta ninguna variante con otro fragmento. Su texto es Página 1-3 (D-18; T-029). Se escribe una sola vez y lo reutilizará el capítulo que vuelva a mostrar el fragmento 1 (T-043).
+- **V-2 Qué es «completo».** (rol) Llegar a la última página en una misma lectura. Si cierra antes, se ve «Expediente Incompleto», la consulta sigue abierta y, al volver a abrir el expediente, empieza en la página 1. *Porqué:* «Expediente Completo» sigue inmediatamente a la última página, y así no hay que recordar en qué página se quedó. *Descartado:* acumular páginas entre lecturas, que añade estado y deja «Expediente Completo» sin la lectura que lo provoca.
+- **V-3 Qué cuelga de leer completo un fragmento** (vale para el soporte, sea cual sea el fragmento):
+  - `$estado's verdad` +1, que da `fragmentos` = 1 en el eslabón (D-25);
+  - la consulta se cierra (D-17);
+  - Marta aparece en la consulta (segundo encuentro posible, D-25);
+  - afinidad −5 (D-26).
+
+  Leer a medias no cambia nada: ni Verdad, ni consulta, ni Marta, ni afinidad.
+- **V-4 Qué reacciona al contenido del fragmento 1** (va **con el fragmento 1**, no con «cualquier fragmento completo»):
+  - Samantha se mira los brazos buscando una prueba de lo que acaba de leer (el corte de los 8 años);
+  - cicatriz reciente (D-15) y cicatrices antiguas (SAM-14) si usó el cuchillo en el cap. 2 o hirió a Marta en el cap. 3. Si no, piel limpia y la duda «¿Estaba el doctor mintiendo?».
+
+  Si un capítulo posterior muestra el fragmento 1 a quien no lo leyó aquí, esta reacción va con él (anotado en T-038).
+- **V-5 Sin adelantos.** Ningún texto del cap. 3 fuera de Página 1-3 puede adelantar SAM-07, HAR-07 ni MAR-06 (M-11). Zonas que vigilar en sus fichas:
+  - el archivador antes de abrirlo;
+  - «Expediente Incompleto», que no resume páginas no leídas;
+  - la herida del antebrazo en los aseos (M-15), que no puede apuntar al corte de la infancia;
+  - las frases de Marta, que no pueden dejar ver que conoce a Samantha desde niña (MAR-06).
+- **V-6 Recuperar el fragmento si se salta.** Dentro del cap. 3 no hay límite: la consulta solo se cierra tras leerlo completo, así que se puede reintentar hasta salir del capítulo. Si sale sin leerlo, el primer soporte del cap. 4 muestra el fragmento 1 (M-11). Asegurar que hay soportes de sobra a partir del cap. 4 es T-038, que tiene que contar con que se llega al cap. 4 con 0 o con 1 fragmento.
 
 ### Salas
 - **D-20 Cafetería:** revisitable siempre; «Acercarse a la mesa» (y coger la hoja) y «Hacer cola» siguen disponibles hasta hacerlas. Las visitas siguientes tienen texto corto.
@@ -104,7 +128,11 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 
 ## Decisiones pendientes
 
-- **D-01 y D-02: propuesta aprobada por el autor (2026-11-08).** Paso de estado con una tabla común por frontera (ver abajo). La ejecuta arquitectura (T-023); el cambio del `Final` del cap. 2 será después una tarea de implementacion. Hasta entonces, el diseño del cap. 3 lee el estado con los supuestos de la tabla «Estado que llega del cap. 2». UNKNOWN deja de existir para los códigos nuevos y queda como código antiguo válido sin estado.
+- **D-01 (decidida; pasada al código encadenado en T-027).** El cap. 3 lee su código de entrada con el mecanismo común de `shared/logic` (`_frag/codigo/comprobar` y `_frag/codigo/aplicar`, `docs/CODIGO-ENCADENADO.md` §5; hecho en T-026). Para empezar el cap. 3, el código es **una sola palabra**: el eslabón del cap. 2 (`bible/decisiones.md`). Del cap. 2 al 3 no viajan cordura ni afinidad: el cap. 3 las calcula al empezar (D-03; M-08).
+  - **Qué lee el cap. 3 del eslabón:** `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (siempre 0), de `_datos/codigo/cap2`. Las 20 palabras antiguas valen, con los supuestos de la tabla «Estado que llega del cap. 2». Las palabras nuevas por combinación completa llegan con T-023, T-032 y T-035, en la misma tabla y junto a las antiguas.
+  - **Qué cambia en el capítulo:** solo los pasajes de la clave. «Comprobación Código Capítulo 2» y «Configuración Variables Finales» del `.twee` se sustituyen por el contrato de §5 (T-005). El resto del diseño lee `$estado` y `$estado's heredado's cap2`, nunca el texto del código.
+  - **Salida:** D-25.
+- **D-02 (decidida; T-027).** UNKNOWN es un **código antiguo válido sin estado**: todas sus dimensiones son `desconocido`, la afinidad empieza en 50 y la cordura en 4, con `$codigo's sin_estado` a `true` (`docs/CODIGO-ENCADENADO.md` §6). Ningún código nuevo genera UNKNOWN, porque la tabla del cap. 2 cubrirá todas las combinaciones. Pendiente en T-034: qué le dice Cheshire y qué ve el cap. 3 con cada dimensión `desconocido` (lista en D-25).
 - **D-23 (decidida):** el sándwich solo sirve para el deportista. No se puede comer.
 - **D-25 (decidida, T-037):** el código de salida al cap. 4 sigue el contrato de `bible/decisiones.md` (T-033). Detalle, combinaciones alcanzables y casos `desconocido` en «D-25 Código de salida al cap. 4», más abajo.
 
@@ -280,6 +308,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
 - **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
+- **T-027:** D-01 y D-02 pasadas al código encadenado; Verdad en el cap. 3 (V-1…V-6).
 - **D-26 revisada (T-025):** valores de M-08 en la tabla; reproche de la 207 automático, solo si se acerca a la puerta; segundo uso del cuchillo ++; salto del deportista intencionado. Rango del cap. 3: de −25 a +50.
 - **Decisiones pendientes:** ninguna de afinidad (calibrada en T-024 y T-025).
 - **Conflictos abiertos:** todos, pendientes de canonizar (T-016…T-020 y T-024).
