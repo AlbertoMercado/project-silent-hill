@@ -91,9 +91,84 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 
 - **D-01 y D-02: propuesta aprobada por el autor (2026-11-08).** Paso de estado con una tabla común por frontera (ver abajo). La ejecuta arquitectura (T-023); el cambio del `Final` del cap. 2 será después una tarea de implementacion. Hasta entonces, el diseño del cap. 3 lee el estado con los supuestos de la tabla «Estado que llega del cap. 2». UNKNOWN deja de existir para los códigos nuevos y queda como código antiguo válido sin estado.
 - **D-23 (decidida):** el sándwich solo sirve para el deportista. No se puede comer.
-- **D-25 Palabra de salida al cap. 4.** Usará el mecanismo de D-01. Debe transmitir al menos: Verdad (expediente completo), salida (puerta o patio), cuchillo (lo tiene, lo perdió, nunca lo tuvo), dibujo (D-22), cordura final y afinidad con Cheshire (D-26). El sándwich y el acertijo **no** cruzan (D-23). La lista definitiva depende de T-018.
+- **D-25 (decidida, T-037):** el código de salida al cap. 4 sigue el contrato de `bible/decisiones.md` (T-033). Detalle, combinaciones alcanzables y casos `desconocido` en «D-25 Código de salida al cap. 4», más abajo.
+
+### D-25 Código de salida al cap. 4 (T-037)
+
+**Contrato** (`bible/decisiones.md`, «Eslabón del cap. 3», canon desde T-033). El código que enseña el epílogo es `P2_P3_C_A` (M-04, `docs/CODIGO-ENCADENADO.md` §1):
+- **P2:** la palabra con la que se entró al cap. 3, tal cual.
+- **P3, palabra del cap. 3:** una por combinación de tres dimensiones, con su estado **al terminar** el capítulo:
+
+| dimensión | valores | cuándo vale cada uno en el cap. 3 |
+|---|---|---|
+| fragmentos | 0, 1 | 1 si leyó el expediente **completo** (fragmento 1, M-11; D-17). Leerlo a medias da 0 |
+| cuchillo | nunca, guardado, usado, perdido | **nunca:** no lo tenía al empezar (el cap. 3 no da ningún cuchillo). **guardado:** lo tiene y no lo ha usado contra Marta. **usado:** hirió a Marta una vez (M-15: herida reflejada) y lo conserva. **perdido:** hirió a Marta y en el segundo intento Marta se lo quitó (D-13) |
+| dibujo | si, no | si cogió la hoja de la mesa de la cafetería (JUS-01, D-22). No se pierde en el capítulo (G-4) |
+
+- **C** (cordura final, 1-4) y **A** (palabra del tramo de afinidad) van **fuera** de P3, como eslabones de estado.
+
+**Qué se quita de la versión anterior de D-25 y porqué:**
+- **«salida» (puerta o patio):** no entra en P3. *Porqué:* ya cuenta en la afinidad (D-26: patio ++, puerta −−), que viaja en A; duplicarla doblaría las palabras sin que ningún capítulo la lea. Si un capítulo futuro la necesita, se añade con `desconocido` para las palabras anteriores (`bible/decisiones.md`).
+- **«cordura final» y «afinidad» dentro de la palabra:** viajan en C y A, que cada capítulo sustituye (opción A de `docs/CODIGO-ENCADENADO.md` §4). Meterlas en P3 multiplicaría la tabla por 16 (opción D, descartada).
+- **El cuchillo con 3 valores (lo tiene, lo perdió, nunca lo tuvo):** pasa a 4. *Porqué:* herir a Marta deja una herida permanente en el antebrazo de Samantha (M-15, SAM-13), y «lo tiene» no distingue si la hirió. «perdido» ya implica la herida.
+- **«Usará el mecanismo de D-01» (una palabra por frontera) y «depende de T-018»:** superado. Desde T-018 y T-026 el código es una cadena (M-04) y la palabra del cap. 3 lleva solo las decisiones de este capítulo.
+- Siguen sin cruzar el sándwich, el acertijo y la llave (D-23, M-12), y tampoco la mujer, los encierros, el susto, los aseos, el deportista ni Cheshire en la 207 o en el patio (`bible/decisiones.md`, «No entran»).
+
+#### Combinaciones alcanzables
+
+**Fuente.** El `.twee` de `Capitulo 3/deployment/` **no basta** para decidirlo: `Recepcion`, `Cafeteria`, `Biblioteca` y `Patio` están vacíos; no hay llave ni epílogo (el capítulo no termina); Marta solo aparece desde `Cerrar`, tras el expediente completo, y `$marta_herida` y `$atrapada` nunca pasan a `true`. Con ese grafo solo se llegaría a 5 combinaciones y ninguna termina. El recuento se hace contra las **decisiones del diseño** (G-1: el `.twee` se reescribe), que son las que mandan:
+- Marta solo aparece en **dos** momentos: al salir de la recepción con la llave recién cogida (D-12, una sola vez) y al cerrar el expediente leído completo (esquema; D-17 cierra la consulta, así que también una sola vez). El esquema no tiene ningún otro encuentro.
+- El primer uso del cuchillo hiere a Marta; el segundo lo pierde (D-13). Esquivar funciona una vez; el segundo esquive falla y acaba en la 207 (D-14), sin tocar el cuchillo.
+- La recepción (con la llave), la consulta (tras volver de aseos, cafetería o biblioteca) y la cafetería se pueden visitar en cualquier orden antes de salir. Solo el patio corta el capítulo (no hay vuelta atrás); la puerta principal con la llave, también.
+
+**Respuesta a la pregunta de T-037:** sí. «perdido» exige **dos** encuentros con Marta con el cuchillo en la mano, y el único segundo encuentro posible es el del expediente completo (o el de la recepción, si el primero fue el del expediente). Por tanto **«perdido» exige `fragmentos` = 1** (y, además, haber cogido la llave, que no es dimensión).
+
+| # | fragmentos | cuchillo | dibujo | alcanzable | camino o motivo |
+|---|---|---|---|---|---|
+| 1 | 0 | nunca | no | sí | Llega sin cuchillo (cap. 2: sin_ofrecer, rechazado o entregado); no termina el expediente; no coge la hoja |
+| 2 | 0 | nunca | si | sí | Como 1, y coge la hoja en la cafetería |
+| 3 | 0 | guardado | no | sí | Llega con cuchillo (aceptado o utilizado); sale por el patio sin la llave, o esquiva a Marta en la recepción; no termina el expediente |
+| 4 | 0 | guardado | si | sí | Como 3, y coge la hoja |
+| 5 | 0 | usado | no | sí | Llega con cuchillo; hiere a Marta al salir de la recepción (D-12); no termina el expediente |
+| 6 | 0 | usado | si | sí | Como 5, y coge la hoja |
+| 7 | 0 | perdido | no | **no** | Sin expediente completo solo hay un encuentro con Marta (D-12), y perderlo exige el segundo uso (D-13) |
+| 8 | 0 | perdido | si | **no** | Mismo motivo que 7 |
+| 9 | 1 | nunca | no | sí | Llega sin cuchillo; lee el expediente completo; ante Marta esquiva o la atrapa (D-14) |
+| 10 | 1 | nunca | si | sí | Como 9, y coge la hoja |
+| 11 | 1 | guardado | no | sí | Llega con cuchillo; lee el expediente completo; en cada encuentro esquiva o se deja atrapar, nunca usa el cuchillo |
+| 12 | 1 | guardado | si | sí | Como 11, y coge la hoja |
+| 13 | 1 | usado | no | sí | Llega con cuchillo; hiere a Marta en uno de los encuentros (recepción o expediente) y no lo vuelve a usar |
+| 14 | 1 | usado | si | sí | Como 13, y coge la hoja |
+| 15 | 1 | perdido | no | sí | Llega con cuchillo; coge la llave y lee el expediente completo; hiere a Marta en el primer encuentro y vuelve a sacarlo en el segundo, en cualquier orden |
+| 16 | 1 | perdido | si | sí | Como 15, y coge la hoja |
+
+**Total: 14 combinaciones alcanzables** (16 nominales menos 2). Es el número de palabras del cap. 3 que pide T-032 y el número de filas de `_datos/codigo/cap3` que ajusta T-036.
+
+*Condiciones de las que depende el recuento* (si el diseño cambia alguna, hay que recontar): solo dos encuentros con Marta (D-12, D-17); el cap. 3 no da ningún cuchillo nuevo; el dibujo no se pierde (G-4); la cafetería sigue disponible hasta el final (D-20). Cuando el capítulo esté en `fuente/` (T-005), los recorridos deben confirmar las 14 (T-041).
+
+#### Puntos del cap. 3 que leen el cap. 2: caso `desconocido`
+
+Un código antiguo puede no transmitir una dimensión (`desconocido`, `_datos/codigo/cap2`; `docs/CODIGO-ENCADENADO.md` §6). Regla del contrato (`bible/decisiones.md`, lectura 5): no se inventan decisiones que el jugador no tomó; `desconocido` cuenta **0 en la afinidad** y una herida desconocida deja la **cordura en 4**. El resto de reacciones las decide **T-034** (2); aquí solo se anota qué depende de ello. No cambia el número de combinaciones: cada caso acaba en uno de los valores ya contados.
+
+| punto del cap. 3 | dimensión del cap. 2 | códigos con `desconocido` | qué está decidido | qué depende de T-034 |
+|---|---|---|---|---|
+| Afinidad inicial (M-08) | cuchillo, cheshire | cuchillo: UNKNOWN. cheshire: SCARE, BLOOD, REJECT, FEAR, NOTHING, HIDDEN, GRATEFUL, KNIFE, HOPE, UNKNOWN | cuenta 0 | — |
+| Cordura inicial (D-03) | herida | UNKNOWN | cordura 4 | — |
+| Inventario inicial: ¿lleva el cuchillo? (M-12) | cuchillo | UNKNOWN | — | **DUDA** si empieza con o sin cuchillo. Decide si su eslabón puede ser «nunca» o «guardado/usado/perdido» |
+| Inicio: Cheshire espera tras la escalera; diálogo del plan fallido en la escalera (D-07, D-09) | cheshire (plan) | los diez de la fila de afinidad | — | si `desconocido` se trata como «sin plan» (Cheshire no espera; susto) o de otra forma |
+| Aseos: arañazo en la cara | herida | UNKNOWN | — | qué ve en el espejo |
+| Aseos: herida en el antebrazo y sangre en el filo | cuchillo (utilizado) | UNKNOWN; **HOPE**: `entregado` no dice si lo usó antes de entregarlo (`Capitulo 2/fuente/planta1_consulta.twee` pasa de «utilizado» a «entregado») | — | si hay herida reflejada (M-15) con UNKNOWN y HOPE |
+| Expediente: cicatriz reciente (D-15) | cuchillo (utilizado) | UNKNOWN; HOPE, como en los aseos | — | ídem; tiene que coincidir con los aseos (D-15) |
+| Escalera, sin Cheshire: recuerdo de la mujer o inquietud | encuentro | HOPE, UNKNOWN | — | qué variante se narra |
+| Salida por la puerta: figura en la escalera | encuentro | HOPE, UNKNOWN | — | si se ve la figura |
+| Salida por el patio: figura en la ventana | encuentro | HOPE, UNKNOWN | — | si se ve la figura |
+| Código de entrada: reacción a UNKNOWN | todas (`sin_estado`) | UNKNOWN | código válido sin estado (D-02) | reacción de Cheshire (T-034 (1)) |
+
+*Sugerencia del rol para T-034 (no decidida):* con la regla «no se inventan decisiones», tratar cada `desconocido` como «no ocurrió» (sin cuchillo, sin plan, sin herida, sin encuentro), salvo que el autor prefiera otra cosa para HOPE, cuyo jugador sí pudo usar el cuchillo.
 
 ### Propuesta para D-01 (y D-02, D-25), aprobada por el autor el 2026-11-08: una palabra por recorrido, sacada de una tabla común
+> **Superada en parte (T-037).** Desde T-018 y T-026 el código es una cadena (M-04): esta propuesta sigue valiendo para el **primer eslabón** (frontera 2→3). Para la salida al cap. 4 manda «D-25 Código de salida al cap. 4» y `bible/decisiones.md`.
+
 **Problema.** El código del cap. 2 es una palabra elegida por una cadena de condiciones con prioridad. Solo transmite la primera dimensión que encaja. El cap. 3 reconstruye el estado con otra tabla escrita a mano, y las dos pueden desalinearse (el caso de KNIFE).
 
 **Propuesta.**
@@ -156,7 +231,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
 | C-10 | Samantha: siempre le gustó leer (Alicia, Los tres mosqueteros, Jekyll y Hyde, Drácula); se sonroja con el chico; no lleva dinero | esquema | Pasado de Samantha no canonizado; Alicia enlaza con CHE-04 y CHE-09 | T-020 | Biblioteca, Biblioteca Pasillos, Cafetería, Cafetería Cola | pendiente de canonizar |
 | C-11 | Heridas reflejadas: herir a la mujer (cap. 2) o a Marta (cap. 3) abre la misma herida o cicatriz en el antebrazo de Samantha; cicatrices antiguas (`.twee`) | esquema y `.twee` | H-12 abierto, sin pago; N8 (autolesión) | T-020 | Aseos, Marta Defensa, Expediente Cerrar | pendiente de canonizar |
 | C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06). La versión del texto ya no es conflicto: sigue la del `.twee` y SAM-07 (D-18) | `.twee` | SAM-07, HAR-07 y MAR-06 son SPOILER-NO-REVELAR pero su fuente es este expediente | T-020 | Archivador, Expediente (páginas) | pendiente de canonizar |
-| C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` sigue en [PROPUESTO] | T-018 | Clave (entrada), Epílogo (código) | pendiente de canonizar |
+| C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` estaba en [PROPUESTO]; canonizado en T-033 y aplicado en D-25 (T-037). Quedan abiertas las reacciones a `desconocido` (T-034) | T-018, T-033 | Clave (entrada), Epílogo (código) | canonizado |
 | C-16 | Afinidad con Cheshire: mecánica nueva que sube al hacerle caso y baja al llevarle la contraria, discutir o rechazar su ayuda; clave para el final; se cuenta desde el cap. 2 (cuchillo aceptado o rechazado, plan de distracción aceptado o arrepentimiento) | añadido del autor al esquema (2026-11-08) | Sin canon; relación con CHE-10 y M-06 (spoiler: Cheshire es el mecanismo de defensa) | T-024 | Inicio/Hall, Escalera, 207 Cheshire, Marta, Patio y sus ramas, salidas, Epílogo (código) | pendiente de canonizar |
 
 (C-13 y C-14 se reservaron para la estatua y las cicatrices antiguas; se tratan como decisiones D-19 y D-16, y solo pasan a conflicto si la decisión exige cambiar el canon.)
@@ -189,7 +264,8 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Tareas de arquitectura T-021, T-022 y T-023 (esta, aprobada).
   - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
-- **Decisiones pendientes:** D-25 (depende de T-018 y T-023); calibrar la afinidad: escala, cuánto vale cada paso de D-26, valor inicial y cómo cuenta el cap. 2 (T-024).
+- **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
+- **Decisiones pendientes:** calibrar la afinidad: escala, cuánto vale cada paso de D-26, valor inicial y cómo cuenta el cap. 2 (T-024).
 - **Conflictos abiertos:** todos, pendientes de canonizar (T-016…T-020 y T-024).
 - **Ubicación provisional del esquema:** `diseno/cap3/fichas/_esquema-autor.md` **no es una ficha**. Está ahí porque las comprobaciones aún no admiten `diseno/cap3/esquema-autor.md` (T-021). Cuando arquitectura cierre T-021: `git mv diseno/cap3/fichas/_esquema-autor.md diseno/cap3/esquema-autor.md`, quitar el aviso de su cabecera y actualizar las referencias (cabecera de este fichero, T-002, T-016 y T-021 en `pendientes.md`).
 - **Por dónde seguir:**
