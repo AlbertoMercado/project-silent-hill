@@ -70,22 +70,37 @@ decisión pendiente que resuelve.
 Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 - **D-27 Es un dato oculto.** El lector nunca sabe cuánta afinidad tiene: no sale en el HUD. Se nota en cómo trata Cheshire a Samantha (más hostil o más amigable) en capítulos futuros, y como dato es clave para llegar a un final concreto de la historia.
 - **Regla:** sube al hacer caso a Cheshire; baja al llevarle la contraria, discutir con ella o no aceptar su ayuda.
-- **D-26 Qué la mueve en el cap. 3.** ++ sube, + sube poco, − baja poco, −− baja, 0 sin efecto. Cuánto vale cada paso se calibra en T-024.
+- **D-26 Qué la mueve en el cap. 3.** Pasos de M-08: ++ = +10, + = +5, − = −5, −− = −10, 0 sin efecto. Revisada con el autor el 2026-11-16 (T-025).
 
-| dónde | decisión | afinidad | porqué (autor) |
-|---|---|---|---|
-| Inicio | acercarse a Cheshire cuando hace señas tras la escalera | ++ | le hace caso nada más verla |
-| Inicio | elegir otro destino | 0 | no es rechazarla |
-| Escalera | preguntarle por el acertijo | + | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
-| 207 tras el encierro | ignorar a Cheshire | −− | |
-| 207 tras el encierro | acercarse a la puerta | ++ | |
-| 207 tras el encierro | Cheshire le reprocha que no fuera al patio que ya le enseñó | −− | |
-| Marta | defenderse con el cuchillo | ++ | |
-| Patio | ayudar al deportista (de cualquier forma; acaba en reproche) | −− | |
-| Patio | ir directa con Cheshire | ++ | |
-| Salida | por el patio, por donde indicó Cheshire | ++ | |
-| Salida | por la puerta principal | −− | |
-| Consulta | leer el expediente completo | − | Samantha se da cuenta de que Cheshire no le cuenta todo |
+| dónde | decisión | afinidad | valor | porqué (autor) |
+|---|---|---|---|---|
+| Inicio | acercarse a Cheshire cuando hace señas tras la escalera | ++ | +10 | le hace caso nada más verla |
+| Inicio | elegir otro destino | 0 | 0 | no es rechazarla |
+| Escalera | preguntarle por el acertijo | + | +5 | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
+| 207 tras el encierro | ignorar a Cheshire | −− | −10 | Cheshire llama, se va y deja la puerta abierta: no hay diálogo ni reproche |
+| 207 tras el encierro | acercarse a la puerta | ++ | +10 | |
+| 207 tras el encierro, si se acercó a la puerta | Cheshire le reprocha que no fuera al patio que ya le enseñó (solo si la escalera ya reveló el patio) | −− | −10 | automático: es la consecuencia de no haberle hecho caso antes. Se suma al ++ de acercarse (neto 0) |
+| Marta, primer uso del cuchillo | defenderse con el cuchillo (hiere a Marta) | ++ | +10 | CHE-13 |
+| Marta, segundo uso del cuchillo | defenderse otra vez (falla: lo pierde y acaba en la 207, D-13) | ++ | +10 | CHE-13 premia el acto de defenderse, no el resultado |
+| Patio | ayudar al deportista (de cualquier forma; acaba en reproche) | −− | −10 | ayudar a otros es lo que Cheshire le reprocha |
+| Patio | ir directa con Cheshire | ++ | +10 | |
+| Salida | por el patio, por donde indicó Cheshire | ++ | +10 | |
+| Salida | por la puerta principal | −− | −10 | |
+| Consulta | leer el expediente completo | − | −5 | Samantha se da cuenta de que Cheshire no le cuenta todo |
+
+**Decisiones de T-025 (autor, 2026-11-16):**
+1. **Reproche en la 207 (N6):** se mantiene **automático** (−−). No es una elección, sino el coste de una decisión anterior: haber visto el patio y no haber ido. Ocurre **solo si Samantha se acerca a la puerta**, porque forma parte del diálogo; si la ignora, Cheshire no se asoma. *Descartado:* narrarlo sin que sume (el autor quiere que pese) y convertirlo en una decisión nueva.
+2. **207, acercarse + reproche:** sí se suman, con un neto de 0. Con el patio ya revelado, acercarse vale 0 e ignorar −10; sin el patio revelado, acercarse +10 (Cheshire se burla, pero no reprocha) e ignorar −10.
+3. **Segundo intento con el cuchillo:** también ++. *Descartado:* +, 0 o −.
+4. **Deportista (−−) frente a ir directa (++):** la diferencia de 20 puntos es **intencionada**. El patio es la última decisión antes de salir.
+5. **Defenderse con el cuchillo ++:** confirmado por el canon (CHE-13; P-10 resuelto).
+- **El acertijo solo suma en la escalera.** D-10 permite preguntar también en la 207, pero esa pregunta no suma, porque la tabla del autor solo la lista en la escalera.
+
+**Rango del cap. 3 con esta tabla** (antes de acotar a 0-100):
+- **Máximo, +50.** Se acerca a Cheshire en Inicio (+10) y le pregunta por el acertijo en la escalera (+5). Hiere a Marta con el cuchillo (+10) y lee el expediente completo (−5), que hace falta para el segundo encuentro. En ese segundo encuentro vuelve a usar el cuchillo (+10), lo pierde y acaba en la 207. Se acerca a la puerta (+10, con reproche −10). En el patio va directa con Cheshire (+10) y sale por el patio (+10). Otro orden (pasar antes por la 207, sin reproche, y después por la escalera) da también +50.
+- **Mínimo, −25.** Lee el expediente completo (−5). Agota el esquive y la encierran. Ignora a Cheshire en la 207 (−10). Sale por la puerta principal (−10).
+- Con la entrada del cap. 2 (35-65, M-08), el cap. 3 termina entre 10 y 100, y se acota con `(max:)`.
+- **Distinto de M-08**, cuyo *porqué* dice «entre −45 y +55»: pendiente para diseno-narrativo (T-042). No cambia ninguna regla ni ningún valor de paso.
 
 ## Decisiones pendientes
 
@@ -265,7 +280,8 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
 - **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
-- **Decisiones pendientes:** calibrar la afinidad: escala, cuánto vale cada paso de D-26, valor inicial y cómo cuenta el cap. 2 (T-024).
+- **D-26 revisada (T-025):** valores de M-08 en la tabla; reproche de la 207 automático, solo si se acerca a la puerta; segundo uso del cuchillo ++; salto del deportista intencionado. Rango del cap. 3: de −25 a +50.
+- **Decisiones pendientes:** ninguna de afinidad (calibrada en T-024 y T-025).
 - **Conflictos abiertos:** todos, pendientes de canonizar (T-016…T-020 y T-024).
 - **Ubicación provisional del esquema:** `diseno/cap3/fichas/_esquema-autor.md` **no es una ficha**. Está ahí porque las comprobaciones aún no admiten `diseno/cap3/esquema-autor.md` (T-021). Cuando arquitectura cierre T-021: `git mv diseno/cap3/fichas/_esquema-autor.md diseno/cap3/esquema-autor.md`, quitar el aviso de su cabecera y actualizar las referencias (cabecera de este fichero, T-002, T-016 y T-021 en `pendientes.md`).
 - **Por dónde seguir:**
