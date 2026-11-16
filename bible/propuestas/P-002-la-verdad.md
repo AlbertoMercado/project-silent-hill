@@ -275,6 +275,8 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
   - (c) La sesión no repite los fragmentos: es Samantha **admitiendo que son ciertos**. El autor prefiere eso a dejarlo todo sin explicar. *Nota de editor:* no es *deus ex machina*, porque todo está sembrado en los fragmentos y lo elige el jugador (N3). El riesgo es de exposición (N1/N7), y la regla para la ficha es que **en la última sesión no aparece ningún hecho nuevo**. El «gracias…» sigue reservado para la confrontación (P4). Que admitir sea pronunciar el nombre de Justin queda como idea para el diseño, sin canonizar.
   - (d) Con 0-5 fragmentos, la última sesión ocurre igual: no puede admitir lo que no sabe y va a los finales sin la Verdad.
 
+- **Adenda tras la integración (autor, 2026-11-16) · la última pregunta de la sesión:** Hartmann pregunta «Lo estás haciendo bien, Sam. Una última cosa… ¿quién es Cheshire?». Si Samantha admite la Verdad, cierra los ojos, se aclara la garganta y dice «Una imaginación… la única forma que tenía de guardarlo en un lugar apartado de mi cabeza». La frase del autor se acortó para no gastar la revelación de H-16 («nunca quise olvidarlo») antes de la confrontación; el autor eligió la opción A frente a cambiar el reproche (B) o dejar las dos frases (C). Si la niega o no tiene los 6 fragmentos: «No lo sé… una chica que me ayuda a su manera, al menos…». Integrada en M-09.
+
 **Veredicto del autor (2026-11-16): ACEPTADA CON CAMBIOS.** El BLOQUEA C3 queda levantado (P1). Los 7 puntos y todos los AVISO quedan respondidos o aceptados por escrito arriba. El cuerpo de la propuesta y la lista «Cambios en la Biblia» se han ajustado a estas decisiones.
 
 ## Cambios en la Biblia (integrados en A3, 2026-11-16)
