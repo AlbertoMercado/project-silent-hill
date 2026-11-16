@@ -29,8 +29,30 @@ decisión pendiente que resuelve.
 
 ### Estado de entrada
 - **D-03 Cordura inicial: 4. Baja solo si Samantha llegó herida del cap. 2** (códigos BLOOD y REJECT), y baja a 3, un nivel (S-1, confirmado).
-- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: `cheshire` = plan en el eslabón del cap. 2 (hoy, los códigos HELP, OUR-WAY y NO-ESCAPE; mañana, también las palabras nuevas de T-023 con plan). Con `desconocido`, lo decide T-034 (ver D-25).
+- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: `cheshire` = plan en el eslabón del cap. 2 (hoy, los códigos HELP, OUR-WAY y NO-ESCAPE; mañana, también las palabras nuevas de T-023 con plan). Con `desconocido`, no espera (D-33).
 - **KNIFE implica que vio a la mujer.** *Porqué:* en el cap. 2 el cuchillo solo se usa contra ella.
+
+### Código de entrada (T-034)
+- **D-32 Reacciones de Cheshire al código** (`docs/CODIGO-ENCADENADO.md` §2 y §5; CHE-08, CHE-06). La escena es la ruptura de la cuarta pared del esquema: Cheshire, en la oscuridad, pide «la clave». Con un código válido sonríe y deja pasar. Con uno que no lo es muestra enfado e irritación y se queda esperando otro. **Después de un error solo se puede reintentar** (autor, 2026-11-10).
+  - **Pasajes** (nombres definitivos en las fichas): `Recapitulación` pide el código, con el texto del `.twee` como base, y una reacción por resultado, que elige `Comprobación del código` con `$codigo's resultado` (§5). Las variantes van con `(if:)` dentro de la misma reacción (regla 7).
+  - **Resultados posibles en el cap. 3.** El código esperado es un solo eslabón, el del cap. 2:
+
+| `$codigo's resultado` | cuándo, en el cap. 3 | qué tiene que transmitir Cheshire | sale a |
+|---|---|---|---|
+| `vacio` | no ha escrito nada | impaciencia: no le ha dicho nada; vuelve a pedirlo | reintentar |
+| `sobrante` | más de una palabra (p. ej., un código del cap. 4 o un «_» de más) | le trae más de lo que pide: solo quiere **una** palabra, la del final del capítulo anterior. Sin tecnicismos («eslabón», «posición») | reintentar |
+| `erroneo` | una palabra que no está en la tabla del cap. 2 | no conoce esa palabra; irritación (base: «Código Erróneo» del `.twee`) | reintentar |
+| `incompleto` | **no puede darse** en el cap. 3: una sola palabra esperada, y cero es `vacio` | — | — |
+| `valido`, con `sin_estado` falso | una palabra del cap. 2 | sonríe y deja pasar (base: «Código Válido» del `.twee`) | «Comenzar capítulo 3»: `_frag/codigo/aplicar` y luego `Inicio` |
+| `valido`, con `sin_estado` cierto | UNKNOWN (D-02) | desconcierto: no consigue leer su camino (base: «Código Desconocido» del `.twee`), pero **la deja pasar** con una sonrisa inquietante. Se quita del `.twee` «vuelve a verme», que impedía continuar | igual que el válido |
+
+  - **Intentos** (autor, 2026-11-16). `$codigo's intentos` cuenta todos los no válidos, también el vacío, y se acumula durante la partida. Las tres reacciones de error (`vacio`, `sobrante` y `erroneo`) suben de tono igual:
+    - **Fallo 1:** irritación leve, como el `.twee`.
+    - **Fallo 2:** más enfado.
+    - **Fallo 3 o más:** sigue enfadada, pero **dice dónde está el código**: la palabra que apareció al final del capítulo anterior. *Porqué:* como solo se puede reintentar, nadie debe quedarse atascado.
+    - *Descartados:* dos niveles sin pista y una reacción única.
+  - **Lo que no se usa en el cap. 3:** `$codigo's erroneos` y `orden` solo informan cuando hay varios eslabones (cap. 4 y siguientes: el capítulo que falla, la cordura o la afinidad). En el cap. 3 el único eslabón posible es el del cap. 2.
+  - **Desde el cap. 4** aparecen `incompleto` (por ejemplo, un código antiguo del cap. 2 solo) y `erroneo` con posición. Cada capítulo lo diseña; si las reacciones deben ser comunes para no copiarlas, lo decide arquitectura (T-044).
 
 ### Cordura y Game Over
 - **Niveles:** Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo). Nunca pasa de 4. Canon en T-017.
@@ -148,7 +170,7 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
   - **Qué lee el cap. 3 del eslabón:** `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (siempre 0), de `_datos/codigo/cap2`. Las 20 palabras antiguas valen, con los supuestos de la tabla «Estado que llega del cap. 2». Las palabras nuevas por combinación completa llegan con T-023, T-032 y T-035, en la misma tabla y junto a las antiguas.
   - **Qué cambia en el capítulo:** solo los pasajes de la clave. «Comprobación Código Capítulo 2» y «Configuración Variables Finales» del `.twee` se sustituyen por el contrato de §5 (T-005). El resto del diseño lee `$estado` y `$estado's heredado's cap2`, nunca el texto del código.
   - **Salida:** D-25.
-- **D-02 (decidida; T-027).** UNKNOWN es un **código antiguo válido sin estado**: todas sus dimensiones son `desconocido`, la afinidad empieza en 50 y la cordura en 4, con `$codigo's sin_estado` a `true` (`docs/CODIGO-ENCADENADO.md` §6). Ningún código nuevo genera UNKNOWN, porque la tabla del cap. 2 cubrirá todas las combinaciones. Pendiente en T-034: qué le dice Cheshire y qué ve el cap. 3 con cada dimensión `desconocido` (lista en D-25).
+- **D-02 (decidida; T-027).** UNKNOWN es un **código antiguo válido sin estado**: todas sus dimensiones son `desconocido`, la afinidad empieza en 50 y la cordura en 4, con `$codigo's sin_estado` a `true` (`docs/CODIGO-ENCADENADO.md` §6). Ningún código nuevo genera UNKNOWN, porque la tabla del cap. 2 cubrirá todas las combinaciones. Reacción de Cheshire: D-32; qué ve el cap. 3 con cada dimensión `desconocido`: D-33 (en D-25).
 - **D-23 (decidida):** el sándwich solo sirve para el deportista. No se puede comer.
 - **D-25 (decidida, T-037):** el código de salida al cap. 4 sigue el contrato de `bible/decisiones.md` (T-033). Detalle, combinaciones alcanzables y casos `desconocido` en «D-25 Código de salida al cap. 4», más abajo.
 
@@ -207,23 +229,23 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 
 #### Puntos del cap. 3 que leen el cap. 2: caso `desconocido`
 
-Un código antiguo puede no transmitir una dimensión (`desconocido`, `_datos/codigo/cap2`; `docs/CODIGO-ENCADENADO.md` §6). Regla del contrato (`bible/decisiones.md`, lectura 5): no se inventan decisiones que el jugador no tomó; `desconocido` cuenta **0 en la afinidad** y una herida desconocida deja la **cordura en 4**. El resto de reacciones las decide **T-034** (2); aquí solo se anota qué depende de ello. No cambia el número de combinaciones: cada caso acaba en uno de los valores ya contados.
+Un código antiguo puede no transmitir una dimensión (`desconocido`, `_datos/codigo/cap2`; `docs/CODIGO-ENCADENADO.md` §6). Regla del contrato (`bible/decisiones.md`, lectura 5): no se inventan decisiones que el jugador no tomó. **D-33 (autor, 2026-11-16, T-034): en el cap. 3, `desconocido` se lee siempre como «no ocurrió»**, también el uso del cuchillo en HOPE. No cambia el número de combinaciones: cada caso acaba en uno de los valores ya contados.
 
-| punto del cap. 3 | dimensión del cap. 2 | códigos con `desconocido` | qué está decidido | qué depende de T-034 |
-|---|---|---|---|---|
-| Afinidad inicial (M-08) | cuchillo, cheshire | cuchillo: UNKNOWN. cheshire: SCARE, BLOOD, REJECT, FEAR, NOTHING, HIDDEN, GRATEFUL, KNIFE, HOPE, UNKNOWN | cuenta 0 | — |
-| Cordura inicial (D-03) | herida | UNKNOWN | cordura 4 | — |
-| Inventario inicial: ¿lleva el cuchillo? (M-12) | cuchillo | UNKNOWN | — | **DUDA** si empieza con o sin cuchillo. Decide si su eslabón puede ser «nunca» o «guardado/usado/perdido» |
-| Inicio: Cheshire espera tras la escalera; diálogo del plan fallido en la escalera (D-07, D-09) | cheshire (plan) | los diez de la fila de afinidad | — | si `desconocido` se trata como «sin plan» (Cheshire no espera; susto) o de otra forma |
-| Aseos: arañazo en la cara | herida | UNKNOWN | — | qué ve en el espejo |
-| Aseos: herida en el antebrazo y sangre en el filo | cuchillo (utilizado) | UNKNOWN; **HOPE**: `entregado` no dice si lo usó antes de entregarlo (`Capitulo 2/fuente/planta1_consulta.twee` pasa de «utilizado» a «entregado») | — | si hay herida reflejada (M-15) con UNKNOWN y HOPE |
-| Expediente: cicatriz reciente (D-15) | cuchillo (utilizado) | UNKNOWN; HOPE, como en los aseos | — | ídem; tiene que coincidir con los aseos (D-15) |
-| Escalera, sin Cheshire: recuerdo de la mujer o inquietud | encuentro | HOPE, UNKNOWN | — | qué variante se narra |
-| Salida por la puerta: figura en la escalera | encuentro | HOPE, UNKNOWN | — | si se ve la figura |
-| Salida por el patio: figura en la ventana | encuentro | HOPE, UNKNOWN | — | si se ve la figura |
-| Código de entrada: reacción a UNKNOWN | todas (`sin_estado`) | UNKNOWN | código válido sin estado (D-02) | reacción de Cheshire (T-034 (1)) |
+| punto del cap. 3 | dimensión del cap. 2 | códigos con `desconocido` | qué ve el cap. 3 |
+|---|---|---|---|
+| Afinidad inicial (M-08) | cuchillo, cheshire | cuchillo: UNKNOWN. cheshire: SCARE, BLOOD, REJECT, FEAR, NOTHING, HIDDEN, GRATEFUL, KNIFE, HOPE, UNKNOWN | cuenta 0 (contrato) |
+| Cordura inicial (D-03) | herida | UNKNOWN | cordura 4 (contrato) |
+| Inventario inicial (M-12) | cuchillo | UNKNOWN | **sin cuchillo**: su eslabón del cap. 3 lleva el cuchillo como «nunca». Solo empiezan con cuchillo `aceptado` y `utilizado`; HOPE (`entregado`) no lo tiene |
+| Inicio: Cheshire espera tras la escalera; diálogo del plan fallido (D-07, D-09) | cheshire (plan) | los diez de la fila de afinidad | **sin plan**: Cheshire no espera; en la escalera, el susto |
+| Aseos: arañazo en la cara | herida | UNKNOWN | **sin herida**: no hay arañazo |
+| Aseos: herida en el antebrazo y sangre en el filo | cuchillo (utilizado) | UNKNOWN; HOPE (`entregado` no dice si lo usó antes) | **no lo usó**: ni herida ni sangre |
+| Expediente: cicatriz reciente y antiguas (D-15, SAM-14) | cuchillo (utilizado) | UNKNOWN; HOPE | **no lo usó**: piel limpia, salvo que hiera a Marta en el cap. 3. Coincide con los aseos (D-15) |
+| Escalera sin Cheshire: recuerdo de la mujer o inquietud | encuentro | HOPE, UNKNOWN | **no la vio**: inquietud ante la oscuridad |
+| Salida por la puerta: figura en la escalera | encuentro | HOPE, UNKNOWN | **no la vio**: sin figura |
+| Salida por el patio: figura en la ventana | encuentro | HOPE, UNKNOWN | **no la vio**: sin figura |
+| Código de entrada: reacción a UNKNOWN | todas (`sin_estado`) | UNKNOWN | D-32 |
 
-*Sugerencia del rol para T-034 (no decidida):* con la regla «no se inventan decisiones», tratar cada `desconocido` como «no ocurrió» (sin cuchillo, sin plan, sin herida, sin encuentro), salvo que el autor prefiera otra cosa para HOPE, cuyo jugador sí pudo usar el cuchillo.
+*Para la implementación:* el capítulo compara cada dimensión con su valor positivo (`is "si"`, `is "plan"`, `is in (a:"aceptado","utilizado")`, `is "utilizado"`), nunca con el negativo. Así, `desconocido` cae solo en «no ocurrió». *Descartado:* una variante neutra propia para «no se sabe», que añade textos sin decisiones detrás.
 
 ### Propuesta para D-01 (y D-02, D-25), aprobada por el autor el 2026-11-08: una palabra por recorrido, sacada de una tabla común
 > **Superada en parte (T-037).** Desde T-018 y T-026 el código es una cadena (M-04): esta propuesta sigue valiendo para el **primer eslabón** (frontera 2→3). Para la salida al cap. 4 manda «D-25 Código de salida al cap. 4» y `bible/decisiones.md`.
@@ -324,6 +346,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
 - **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
+- **T-034:** D-32 (reacciones de Cheshire al código, con tres niveles según los intentos) y D-33 (`desconocido` = «no ocurrió»).
 - **T-030:** D-31 (los tres expedientes; el de Justin, el más incompleto, sin la línea de autolesión ni «trazos torpes»).
 - **T-028:** D-28 (Marta fuera de la recepción y vuelta por el ruido), D-29 (herida reflejada) y D-30 (espejo normal).
 - **T-027:** D-01 y D-02 pasadas al código encadenado; Verdad en el cap. 3 (V-1…V-6).
