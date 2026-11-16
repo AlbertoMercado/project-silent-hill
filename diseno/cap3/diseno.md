@@ -63,6 +63,16 @@ decisión pendiente que resuelve.
 - **D-16 Se mantienen las cicatrices antiguas** del `.twee` (canon en C-11, T-020).
 - **D-17 La consulta se cierra tras leer el expediente completo.**
 - **D-18 El texto del expediente sigue la versión del `.twee` y de SAM-07** (G-3); el esquema solo lo resumía.
+- **D-31 Los tres expedientes de la mesa (T-030; H-09, JUS-06).** Son los de los tres jóvenes que Samantha ve en persona (Valerie, Derek y Justin). Ningún nombre aparece en el cap. 3: el de Derek está tachado (`.twee`), y Justin no se nombra (JUS-02). El del joven con conducta depresiva tiene que parecer **claramente el más incompleto**. *Porqué (spoiler, no se explica nunca en el cap. 3):* Justin no fue paciente de Hartmann; él solo dedujo su perfil por lo que le contaba Samantha (JUS-06). El texto no lo dice ni lo insinúa.
+  - **Forma** (rol; la redacción la concreta):
+    - **Una sola hoja**, frente a las varias de los otros dos.
+    - **Sin los datos que los otros sí tienen:** sin fecha de ingreso, sin registro de sesiones, sin tratamiento y sin firma.
+    - **Notas sueltas** a mano, frases sin terminar e interrogantes, en vez de un informe redactado.
+    - Samantha puede **notar** que es más pobre que los otros, pero no saca ninguna conclusión.
+  - **Contenido:** solo **impresiones**, sin diagnóstico firme: adolescente introvertido, con dificultades para relacionarse y con conducta depresiva (esquema).
+  - **Se quita del `.twee` (autor, 2026-11-16):** «Expresión de la autodestrucción mediante ilustraciones…» y «Riesgo elevado de conducta autolesiva». *Porqué:* adelantarían cómo murió (JUS-05) y contradirían que el daño lo aprendió de Samantha.
+  - **Dibujos en los márgenes:** figuras de cuerpos caídos (autorretratos, JUS-04; también los «paisajes derruidos» del `.twee`). **Sin calificar el trazo** (autor, 2026-11-16): se quita «trazos torpes». No se insinúa que sean de la misma mano que el dibujo de la cafetería; el lector puede atar cabos, pero el texto no lo empuja. No se dice de quién son.
+  - Los expedientes de Valerie y Derek siguen el `.twee` (G-3). Sus tramas son H-09, abierto.
 - **D-19 La estatua de Hartmann se mantiene en Inicio** (HAR-05, H-08).
 
 ### Verdad en el cap. 3 (T-027)
@@ -314,6 +324,7 @@ Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
   - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
 - **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
 - **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
+- **T-030:** D-31 (los tres expedientes; el de Justin, el más incompleto, sin la línea de autolesión ni «trazos torpes»).
 - **T-028:** D-28 (Marta fuera de la recepción y vuelta por el ruido), D-29 (herida reflejada) y D-30 (espejo normal).
 - **T-027:** D-01 y D-02 pasadas al código encadenado; Verdad en el cap. 3 (V-1…V-6).
 - **D-26 revisada (T-025):** valores de M-08 en la tabla; reproche de la 207 automático, solo si se acerca a la puerta; segundo uso del cuchillo ++; salto del deportista intencionado. Rango del cap. 3: de −25 a +50.
