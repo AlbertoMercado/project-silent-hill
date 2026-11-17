@@ -1,0 +1,87 @@
+# La Verdad: dónde vive el texto y cómo se lee (T-043)
+
+Decisión de **arquitectura**, aprobada por el autor el 2026-11-17 (opción A). Parte del canon de `bible/mundo.md`, M-11:
+- 6 fragmentos, en **orden fijo**: el soporte de verdad de cualquier capítulo muestra **el siguiente que no se ha leído**.
+- **Forma fija:** cada fragmento se escribe **una sola vez**. Si un capítulo posterior vuelve a mostrar el fragmento 1, es el mismo texto.
+- Un fragmento cuenta solo si se lee **completo**.
+
+Y de `diseno/cap3/diseno.md`, «Verdad en el cap. 3» (V-1 a V-6).
+
+## 1. Dónde vive cada cosa
+
+| qué | dónde | quién lo escribe |
+|---|---|---|
+| Texto de cada página de un fragmento | `shared/verdad/fragmento-N.twee`, pasajes `_frag/verdad/N/pagina/1`, `/2`… | **implementacion**, desde la ficha aprobada |
+| Reacción que va **con** un fragmento (por ejemplo, V-4 con el fragmento 1: los brazos y las cicatrices) | el mismo fichero, pasaje `_frag/verdad/N/reaccion` (opcional; con sus variantes `(if:)` según `$estado`) | **implementacion** |
+| Fichas de esas páginas y reacciones | `diseno/verdad/fragmento-N-pagina-P.md` y `diseno/verdad/fragmento-N-reaccion.md`, con `capitulo: verdad` e `id: verdad/N/pagina/P` | diseno-capitulos (esqueleto), preparacion-pasaje, generacion-pasaje, implementacion; como cualquier ficha |
+| Lector común (abrir, paginar, «completo», sumar la Verdad, mostrar la reacción) | `shared/logic/verdad.twee` | **arquitectura** |
+| El **soporte** de cada capítulo (dónde está el documento, qué se ve antes y después, lo que cuelga de leerlo completo: V-3) | `Capitulo N/fuente/` | **implementacion** |
+
+*Porqué:* un fragmento no pertenece a ningún capítulo. Si viviera en el capítulo donde aparece por primera vez, el cap. 4 dependería de la carpeta del cap. 3 (opción B, descartada). Una copia por capítulo va contra la regla 7 y M-11 (opción C, descartada).
+
+**Build:** `tools/build.sh N` incluye `shared/verdad/` solo desde el cap. 3. Así el texto de los fragmentos no está en el HTML de los capítulos 1 y 2, que cualquiera puede leer con «ver código fuente». En el HTML del cap. 3 y siguientes están **todos** los fragmentos escritos, aunque el capítulo solo muestre el siguiente. Es un spoiler para quien lea el HTML, como ya pasa con las tablas del código encadenado.
+
+## 2. Contrato del lector (`shared/logic/verdad.twee`)
+
+Estado: `$estado's verdad` (fragmentos leídos completos, 0-6; no existe hasta que el código de entrada o la primera lectura la escriben) y `$lectura`, la lectura en curso:
+
+| clave | qué es |
+|---|---|
+| `fragmento` | el que se está leyendo: `$estado's verdad + 1` al abrir |
+| `pagina`, `paginas` | página actual y total. El total se cuenta con los pasajes `_frag/verdad/N/pagina/…` que existan; no hay tabla aparte |
+| `completo` | se ha llegado a la última página **en esta lectura** (V-2). Retroceder no lo quita; cerrar y volver a abrir empieza otra lectura desde la página 1 |
+| `contado` | la Verdad ya se ha sumado por esta lectura |
+
+| fragmento | dónde se muestra | qué hace |
+|---|---|---|
+| `_frag/verdad/enlace_abrir` | en el soporte | Con `_texto`, `_destino` y `_sin_fragmento` definidos antes: si existe el siguiente fragmento, pinta el enlace `_texto`. El enlace abre la lectura y va a `_destino`. Si no queda fragmento (los 6 leídos o el siguiente sin escribir), pinta `_sin_fragmento`, que puede ser `""` |
+| `_frag/verdad/pagina` | en el pasaje de lectura del capítulo | la página actual |
+| `_frag/verdad/navegacion` | en el pasaje de lectura | «← Anterior» y «Siguiente →», que vuelven al mismo pasaje. El envoltorio (por ejemplo `<div class="nav-libro">`) y el enlace de cerrar son del capítulo |
+| `_frag/verdad/completar` | al cerrar (en el enlace o al principio del pasaje de cierre) | si la lectura fue completa, `$estado's verdad` + 1, acotado a 6, **una vez por lectura**. Se puede mostrar sin `(link:)` porque lleva la guarda `contado` (regla 4) |
+| `_frag/verdad/reaccion` | en el pasaje de cierre, si el capítulo quiere | la reacción del fragmento leído, si existe y la lectura fue completa |
+
+Lo que cuelga de leer completo **en cada capítulo** (en el cap. 3: cerrar la consulta, que aparezca Marta, afinidad −5; V-3) lo decide el capítulo con `$lectura's completo`, no el lector.
+
+Ejemplo de soporte en un capítulo:
+
+```
+{
+(set:_texto to "Abrir el expediente")
+(set:_destino to "Expediente")
+(set:_sin_fragmento to "")
+}(display:"_frag/verdad/enlace_abrir")
+
+:: Expediente
+(display:"_frag/verdad/pagina")
+<div class="nav-libro">(display:"_frag/verdad/navegacion")</div>
+[[Cerrar expediente|Cerrar]]
+
+:: Cerrar
+(display:"_frag/verdad/completar")
+(if:$lectura's completo)[ …Expediente Completo… (display:"_frag/verdad/reaccion") ]
+(else:)[ …Expediente Incompleto… ]
+```
+
+## 3. Comprobado en Harlowe 3.3.9
+
+- `(passages: where its name contains _prefijo)` cuenta las páginas. `starts with` **no existe** en 3.3.9. `contains` sobre el prefijo completo (`_frag/verdad/1/pagina/`) no se confunde con el fragmento 11, que no hay.
+- `(goto:(passage:)'s name)` dentro de un enlace de un pasaje mostrado con `(display:)` vuelve al pasaje **visitado**, no al mostrado.
+- Las variables temporales que crea un pasaje mostrado **no** vuelven al que lo muestra. Por eso las salidas del lector van en `$lectura` y los parámetros de entrada en temporales de quien lo muestra, como en el código encadenado. Leer una temporal no definida es un error: `_sin_fragmento` es obligatoria.
+
+## 4. Prueba
+
+`python3 tools/test_verdad.py` compila `shared/logic` + `tests/verdad/` (arnés y fragmentos de prueba) y lo juega en Chromium. Comprueba:
+- el siguiente fragmento sin leer;
+- la paginación;
+- que leer a medias no cuenta;
+- que llegar a la última página y retroceder sí cuenta;
+- que la Verdad suma una sola vez;
+- la reacción;
+- qué pasa cuando no queda fragmento.
+
+Va en el trabajo `codigo` de la CI.
+
+## 5. Lo que sigue
+
+- **T-005 / T-029 (implementacion):** Página 1-3 del `deployment` pasa a `shared/verdad/fragmento-1.twee` (`_frag/verdad/1/pagina/1…3`), con las erratas de T-029, desde sus fichas en `diseno/verdad/`. El expediente del cap. 3 usa el lector.
+- **diseno-capitulos:** esqueletos de ficha del fragmento 1 en `diseno/verdad/`: tres páginas y la reacción V-4.

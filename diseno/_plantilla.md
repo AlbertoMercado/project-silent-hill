@@ -1,8 +1,8 @@
 ---
 id: capN/lugar/evento          # mismo nombre que el pasaje en Twee
-capitulo: N
+capitulo: N                    # o «verdad» para un fragmento de la Verdad (diseno/verdad/, docs/VERDAD.md)
 estado: esqueleto              # esqueleto | preparada | enriquecida | aprobada | implementada | verificada
-pasaje:                        # nombre exacto del pasaje en Capitulo N/fuente/ (obligatorio desde «implementada»)
+pasaje:                        # nombre exacto del pasaje en Capitulo N/fuente/ o shared/verdad/ (obligatorio desde «implementada»)
 aprobacion:                    # fecha AAAA-MM-DD en que el AUTOR aprobó la narración enriquecida (lo rellena el autor)
 tipo: escena | fragmento | hub | datos
 personajes: [samantha, cheshire]   # ids de bible/personajes/*.md

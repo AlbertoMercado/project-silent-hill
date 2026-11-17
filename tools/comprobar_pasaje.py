@@ -6,7 +6,8 @@ Uso:
   python3 tools/comprobar_pasaje.py diseno/cap3/fichas/hall.md   # una ficha
 
 Solo se comprueban las fichas en estado `implementada` o `verificada` (las demás se saltan).
-Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en `Capitulo N/fuente/`.
+Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en `Capitulo N/fuente/`, o en
+`shared/verdad/` si la ficha es de un fragmento de la Verdad (`capitulo: verdad`, `diseno/verdad/`, docs/VERDAD.md).
 Se comparan el texto y el markup completos, línea a línea. No cuentan: los comentarios `<!-- ... -->`
 (cabecera «lee/escribe», marca final), los espacios al final de línea ni las líneas vacías del
 principio y del final. Sí cuentan las palabras, las líneas vacías interiores y los saltos de párrafo.
@@ -60,8 +61,17 @@ def comparar(ficha_texto, pasajes):
            (['      …'] if len(diff) > 14 else [])
 
 
+def carpeta_de(capitulo, raiz=ROOT):
+    """Dónde vive el pasaje de una ficha: `Capitulo N/fuente/` o, para `capitulo: verdad`, `shared/verdad/`."""
+    if capitulo == 'verdad':
+        return os.path.join(raiz, 'shared', 'verdad')
+    return os.path.join(raiz, f'Capitulo {capitulo}', 'fuente') if capitulo.isdigit() else None
+
+
 def pasajes_del_capitulo(n, raiz=ROOT):
-    carpeta = os.path.join(raiz, f'Capitulo {n}', 'fuente')
+    carpeta = carpeta_de(str(n), raiz)
+    if carpeta is None:
+        return None
     if not os.path.isdir(carpeta):
         return None
     return lt.collect([carpeta])[0]
@@ -82,8 +92,9 @@ def main():
         comprobadas += 1
         cap = meta.get('capitulo', '')
         if cap not in cache:
-            cache[cap] = pasajes_del_capitulo(cap) if cap.isdigit() else None
-        errores = ['no se encuentra Capitulo %s/fuente/' % cap] if cache[cap] is None else comparar(texto, cache[cap])
+            cache[cap] = pasajes_del_capitulo(cap)
+        sitio = 'shared/verdad/' if cap == 'verdad' else 'Capitulo %s/fuente/' % cap
+        errores = ['no se encuentra ' + sitio] if cache[cap] is None else comparar(texto, cache[cap])
         if errores:
             total += 1
             print(f'ERROR {f}')

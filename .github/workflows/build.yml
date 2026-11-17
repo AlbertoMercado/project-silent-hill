@@ -39,6 +39,8 @@ jobs:
           playwright install --with-deps chromium
       - name: Probar el código encadenado
         run: python3 tools/test_codigo.py
+      - name: Probar el lector de la Verdad
+        run: python3 tools/test_verdad.py
   flujo:
     # Flujo de trabajo por roles (docs/ROLES.md): fichas, pendientes, diseño de capítulos, pasajes y revisión de texto
     runs-on: ubuntu-latest

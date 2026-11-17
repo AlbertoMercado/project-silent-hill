@@ -22,6 +22,8 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | `diseno/capN/diseno.md` | estructura y grafo del capítulo | **Diseño de capítulos** |
 | `diseno/capN/esquema-autor.md` | esquema literal del autor para el capítulo (no es una ficha) | **Diseño de capítulos** |
 | `diseno/capN/fichas/` | una ficha por pasaje (esqueleto → completa) | Diseño de capítulos (esqueleto), Preparación (ficha y `narración`), Generación (`narración enriquecida`). Cada uno solo toca su campo |
+| `diseno/verdad/` | fichas de los fragmentos de la Verdad, una por página o reacción (`capitulo: verdad`; no pertenecen a ningún capítulo, `docs/VERDAD.md`) | los mismos roles y pasos que `diseno/capN/fichas/` |
+| `shared/verdad/` | texto de los fragmentos de la Verdad (`_frag/verdad/N/…`), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el lector, `shared/logic/verdad.twee`) |
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
 | `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |

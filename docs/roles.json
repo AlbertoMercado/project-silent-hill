@@ -12,18 +12,18 @@
       "bible/**"
     ],
     "diseno-capitulos": [
-      "diseno/cap*/diseno.md", "diseno/cap*/esquema-autor.md", "diseno/cap*/fichas/**"
+      "diseno/cap*/diseno.md", "diseno/cap*/esquema-autor.md", "diseno/cap*/fichas/**", "diseno/verdad/**"
     ],
     "preparacion-pasaje": [
-      "diseno/cap*/fichas/**"
+      "diseno/cap*/fichas/**", "diseno/verdad/**"
     ],
     "generacion-pasaje": [
-      "diseno/cap*/fichas/**"
+      "diseno/cap*/fichas/**", "diseno/verdad/**"
     ],
     "implementacion": [
-      "Capitulo */fuente/**", "Capitulo 3/deployment/**", "Capitulo */build/**",
+      "Capitulo */fuente/**", "Capitulo 3/deployment/**", "Capitulo */build/**", "shared/verdad/**",
       "tests/dorado/**", "tests/semillas/**",
-      "diseno/cap*/fichas/**"
+      "diseno/cap*/fichas/**", "diseno/verdad/**"
     ]
   }
 }

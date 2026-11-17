@@ -41,6 +41,9 @@ caso('verificada también se comprueba', cp.comparar(ficha('verificada'), pasaje
 caso('ficha aún no implementada: se salta', cp.comparar(ficha('aprobada'), pasajes('otro texto')), True)
 caso('sin narración enriquecida', cp.comparar(ficha(narracion_enriquecida=''), pasajes(TEXTO)), False, 'Narración enriquecida')
 caso('sin cabecera', cp.comparar('## Narración\nx', pasajes(TEXTO)), False, 'cabecera')
+caso('capitulo: verdad -> shared/verdad/ (T-043)', [] if cp.carpeta_de('verdad', '/r') == os.path.join('/r', 'shared', 'verdad') else [cp.carpeta_de('verdad', '/r')], True)
+caso('capitulo: 3 -> Capitulo 3/fuente/', [] if cp.carpeta_de('3', '/r') == os.path.join('/r', 'Capitulo 3', 'fuente') else [cp.carpeta_de('3', '/r')], True)
+caso('capitulo desconocido -> sin carpeta', [] if cp.carpeta_de('x', '/r') is None else [cp.carpeta_de('x', '/r')], True)
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
 sys.exit(1 if fallos else 0)
