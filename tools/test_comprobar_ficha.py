@@ -5,6 +5,7 @@ Uso: python3 tools/test_comprobar_ficha.py     (código de salida 0 = todo bien)
 """
 import os
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comprobar_ficha as cf  # noqa: E402
@@ -81,7 +82,15 @@ def main():
         bien = (not errores) if debe_pasar else (bool(errores) and any(fragmento.lower() in e.lower() for e in errores))
         print(('ok    ' if bien else 'FALLA ') + nombre + ('' if bien else f'  -> {errores}'))
         fallos += 0 if bien else 1
-    print(f'\n{len(CASOS) - fallos}/{len(CASOS)} casos correctos')
+    # Al recorrer una carpeta, diseno.md y esquema-autor.md no son fichas (T-021)
+    with tempfile.TemporaryDirectory() as d:
+        for nombre in ('diseno.md', 'esquema-autor.md', 'hall.md', '_notas.md'):
+            open(os.path.join(d, nombre), 'w').write('sin cabecera\n')
+        recogidas = sorted(os.path.basename(f) for f in cf.recoger([d], False))
+        bien = recogidas == ['hall.md']
+        print(('ok    ' if bien else 'FALLA ') + 'carpeta: se saltan diseno.md, esquema-autor.md y _*' + ('' if bien else f'  -> {recogidas}'))
+        fallos += 0 if bien else 1
+    print(f'\n{len(CASOS) + 1 - fallos}/{len(CASOS) + 1} casos correctos')
     return 1 if fallos else 0
 
 

@@ -20,6 +20,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 |---|---|---|
 | `bible/` (menos lo indicado abajo) | canon: personajes, lugares, estilo, mundo, cronología, hilos, resúmenes de capítulo, `pendientes.md` de dudas de canon (P-xx), propuestas | **Diseño narrativo** |
 | `diseno/capN/diseno.md` | estructura y grafo del capítulo | **Diseño de capítulos** |
+| `diseno/capN/esquema-autor.md` | esquema literal del autor para el capítulo (no es una ficha) | **Diseño de capítulos** |
 | `diseno/capN/fichas/` | una ficha por pasaje (esqueleto → completa) | Diseño de capítulos (esqueleto), Preparación (ficha y `narración`), Generación (`narración enriquecida`). Cada uno solo toca su campo |
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
 | `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |

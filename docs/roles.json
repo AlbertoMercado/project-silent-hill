@@ -12,7 +12,7 @@
       "bible/**"
     ],
     "diseno-capitulos": [
-      "diseno/cap*/diseno.md", "diseno/cap*/fichas/**"
+      "diseno/cap*/diseno.md", "diseno/cap*/esquema-autor.md", "diseno/cap*/fichas/**"
     ],
     "preparacion-pasaje": [
       "diseno/cap*/fichas/**"
