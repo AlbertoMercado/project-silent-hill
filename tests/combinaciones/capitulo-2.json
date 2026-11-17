@@ -1,0 +1,30 @@
+{
+ "_comentario": "Combinaciones de decisiones que el cap. 2 alcanza al terminar y palabra que escribe su Final. Origen: 3100 paseos aleatorios (tools/contar_combinaciones.py) y análisis del grafo de fuente/ (T-023, 2026-11-17). Lo usa tools/test_codigo.py para comprobar _datos/codigo/cap2.",
+ "dimensiones": [
+  "encuentro",
+  "herida",
+  "cuchillo",
+  "cheshire"
+ ],
+ "combinaciones": {
+  "no|no|aceptado|enfadada": "CRAZY",
+  "no|no|aceptado|ignorada": "CHANGE",
+  "no|no|aceptado|plan": "NO-ESCAPE",
+  "no|no|aceptado|sin_encuentro": "GRATEFUL",
+  "no|no|rechazado|enfadada": "MAD",
+  "no|no|rechazado|ignorada": "MY-WAY",
+  "no|no|rechazado|plan": "OUR-WAY",
+  "no|no|rechazado|sin_encuentro": "NOTHING",
+  "no|no|sin_ofrecer|enfadada": "ANGRY",
+  "no|no|sin_ofrecer|ignorada": "IGNORE",
+  "no|no|sin_ofrecer|plan": "HELP",
+  "no|no|sin_ofrecer|sin_encuentro": "SPEED",
+  "si|no|aceptado|sin_encuentro": "HIDDEN",
+  "si|no|entregado|sin_encuentro": "HOPE",
+  "si|no|rechazado|sin_encuentro": "FEAR",
+  "si|no|sin_ofrecer|sin_encuentro": "SCARE",
+  "si|no|utilizado|sin_encuentro": "KNIFE",
+  "si|si|rechazado|sin_encuentro": "REJECT",
+  "si|si|sin_ofrecer|sin_encuentro": "BLOOD"
+ }
+}

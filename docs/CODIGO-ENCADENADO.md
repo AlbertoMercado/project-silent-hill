@@ -52,7 +52,7 @@ Todas están en `shared/logic/codigo_datos.twee` y se cargan bajo demanda en `$c
 | pasaje | contenido |
 |---|---|
 | `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (palabra → tramo); `tramo_inicio` (tramo → 25/40/60/75, M-08); `limites` (afinidad inicial 50, cortes de los tramos, Verdad máxima 6) |
-| `_datos/codigo/cap2` | primer eslabón: las 20 palabras que hoy escribe el Final del cap. 2 → datamap con `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (T-023). También `afinidad_cap2` (lo que suma o resta cada valor, M-08) y `cordura_cap2` (herida → cordura inicial, D-03) |
+| `_datos/codigo/cap2` | primer eslabón: las 20 palabras que escribe el Final del cap. 2 → datamap con `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (T-023): 19 cubren una a una las combinaciones alcanzables (§6) y UNKNOWN no transmite nada. También `afinidad_cap2` (lo que suma o resta cada valor, M-08) y `cordura_cap2` (herida → cordura inicial, D-03) |
 | `_datos/codigo/cap3` | **de relleno** (`RELLENO-3-01`…`12`). Las dimensiones son provisionales: `fragmentos` 0-1, `cuchillo` (inventario, perdido, nunca) y `dibujo` (sí, no), tomadas de D-25 y T-027 |
 | `_datos/codigo/capN` | uno por capítulo; `cargar_tablas` los encuentra por su nombre |
 
@@ -134,13 +134,14 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
 ## 6. Compatibilidad con los códigos antiguos
 
 - El código antiguo del cap. 2 (una palabra) **es** el código completo para el cap. 3 en el formato nuevo. No hace falta tratarlo aparte.
-- Las 20 palabras están en `_datos/codigo/cap2` con los supuestos de `diseno/cap3/diseno.md`, «Estado que llega del cap. 2»:
-  - Lo que esa tabla marca con `?` (o «sin elección») se guarda como `desconocido` y cuenta 0 en la afinidad. Una herida desconocida deja la cordura en 4 (DUDA, T-034).
-  - CHANGE, CRAZY y NO-ESCAPE llevan el cuchillo «aceptado», como dice T-014.
-  - KNIFE implica que vio a la mujer (D-03).
-- **UNKNOWN** es un código antiguo válido sin estado (D-02): todo `desconocido`, afinidad 50, cordura 4 y `sin_estado` true.
+- **Combinaciones alcanzables (T-023, 2026-11-17).** El cap. 2 alcanza 19 combinaciones de `encuentro` × `herida` × `cuchillo` × `cheshire`, y el Final escribe una palabra distinta para cada una. No hacen falta palabras nuevas: las 19 palabras que se pueden generar **ya son** una por combinación completa. Se contó con 3100 paseos aleatorios (`tools/contar_combinaciones.py 2`) y se confirmó en el grafo de `fuente/`:
+  - Tras ver a la mujer, Samantha huye y en la planta 1 solo puede ir a la consulta: no se encuentra con Cheshire (`cheshire` = `sin_encuentro`).
+  - «utilizado», «entregado» y la herida solo pueden darse tras ver a la mujer; con el cuchillo lo usa y sin él la hiere (excluyentes).
+  - Pasar por la puerta de la consulta obliga a elegir: ignorar a Cheshire o aceptar su plan (y arrepentirse = `enfadada`). No existe «sin elección».
+  - La lista está en `tests/combinaciones/capitulo-2.json`, y `tools/test_codigo.py --estatico` comprueba que la tabla coincide con ella y que solo UNKNOWN lleva `desconocido`.
+- Por eso la tabla lleva los **valores reales**, no los supuestos de la primera versión de `diseno/cap3/diseno.md`, «Estado que llega del cap. 2» (que marcaba con `?` la actitud de Cheshire tras ver a la mujer y el encuentro de HOPE, y «sin elección» en NOTHING y GRATEFUL). En la afinidad y la cordura de entrada al cap. 3 no cambia nada (`desconocido` y `sin_encuentro` cuentan 0 los dos); sí cambia que HOPE vio a la mujer.
+- **UNKNOWN** es un código antiguo válido sin estado (D-02): todo `desconocido`, afinidad 50, cordura 4 y `sin_estado` true. Es la única palabra con `desconocido`, y ningún recorrido la genera.
 - En el cap. 4, una palabra antigua sola da `incompleto`.
-- Cuando T-023 dé palabras nuevas por combinación completa, entrarán en la misma tabla **junto a** las antiguas. Ningún código que ya tenga alguien deja de valer.
 
 ## 7. Comprobado en Harlowe 3.3.9
 
@@ -180,9 +181,9 @@ Va en el trabajo `codigo` de la CI. La parte sin navegador (`--estatico`) va en 
 ## 10. Pendientes que salen de aquí
 
 En `pendientes.md`:
-- **T-023:** cambia de alcance.
+- **T-023:** cambia de alcance. Hecha (2026-11-17): no hacen falta palabras nuevas del cap. 2 (§6).
 - **T-032 (autor):** las palabras.
 - **T-033 (diseno-narrativo):** qué codifica cada eslabón y las DUDAS.
 - **T-034 (diseno-capitulos):** las reacciones de Cheshire y los supuestos `desconocido`.
-- **T-035 (implementacion):** el Final del cap. 2 cuando T-023 tenga palabras nuevas.
+- **T-035 (implementacion):** el Final del cap. 2 con `_frag/codigo/generar` (las palabras no cambian).
 - **T-005:** cómo enganchar el código al migrar el cap. 3.

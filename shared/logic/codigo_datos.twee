@@ -12,30 +12,31 @@
 }
 
 :: _datos/codigo/cap2 [biblioteca datos]
-<!-- Primer eslabón: palabra del cap. 2 -> decisiones del cap. 2 (T-023). Son las palabras que hoy escribe el Final del cap. 2,
-     con los supuestos de diseno/cap3/diseno.md, «Estado que llega del cap. 2». «desconocido» = el código no lo transmite (DUDA, T-034).
-     CHANGE, CRAZY y NO-ESCAPE: cuchillo «aceptado», como en T-014. KNIFE implica haber visto a la mujer (D-03).
-     UNKNOWN: código antiguo válido sin estado (D-02). -->{
+<!-- Primer eslabón: palabra del cap. 2 -> decisiones del cap. 2 (T-023). Son las palabras que escribe el Final del cap. 2.
+     Las 19 que se pueden generar cubren, una a una, las 19 combinaciones alcanzables de encuentro × herida × cuchillo × cheshire
+     (tests/combinaciones/capitulo-2.json, tools/contar_combinaciones.py), con sus valores reales: tras ver a la mujer no hay
+     encuentro con Cheshire (sin_encuentro) y «entregado» exige haberla visto. UNKNOWN: código antiguo válido sin estado (D-02),
+     el único con «desconocido». -->{
 (set:$codigo_tablas's cap2 to (dm:
 "SPEED", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
 "IGNORE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "ignorada", "fragmentos", 0),
 "ANGRY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "enfadada", "fragmentos", 0),
 "HELP", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "plan", "fragmentos", 0),
-"SCARE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "desconocido", "fragmentos", 0),
-"BLOOD", (dm:"encuentro", "si", "herida", "si", "cuchillo", "sin_ofrecer", "cheshire", "desconocido", "fragmentos", 0),
-"REJECT", (dm:"encuentro", "si", "herida", "si", "cuchillo", "rechazado", "cheshire", "desconocido", "fragmentos", 0),
-"FEAR", (dm:"encuentro", "si", "herida", "no", "cuchillo", "rechazado", "cheshire", "desconocido", "fragmentos", 0),
+"SCARE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
+"BLOOD", (dm:"encuentro", "si", "herida", "si", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
+"REJECT", (dm:"encuentro", "si", "herida", "si", "cuchillo", "rechazado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"FEAR", (dm:"encuentro", "si", "herida", "no", "cuchillo", "rechazado", "cheshire", "sin_encuentro", "fragmentos", 0),
 "MY-WAY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "ignorada", "fragmentos", 0),
 "MAD", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "enfadada", "fragmentos", 0),
 "OUR-WAY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "plan", "fragmentos", 0),
-"NOTHING", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "desconocido", "fragmentos", 0),
-"HIDDEN", (dm:"encuentro", "si", "herida", "no", "cuchillo", "aceptado", "cheshire", "desconocido", "fragmentos", 0),
+"NOTHING", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"HIDDEN", (dm:"encuentro", "si", "herida", "no", "cuchillo", "aceptado", "cheshire", "sin_encuentro", "fragmentos", 0),
 "CHANGE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "ignorada", "fragmentos", 0),
 "CRAZY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "enfadada", "fragmentos", 0),
 "NO-ESCAPE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "plan", "fragmentos", 0),
-"GRATEFUL", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "desconocido", "fragmentos", 0),
-"KNIFE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "utilizado", "cheshire", "desconocido", "fragmentos", 0),
-"HOPE", (dm:"encuentro", "desconocido", "herida", "no", "cuchillo", "entregado", "cheshire", "desconocido", "fragmentos", 0),
+"GRATEFUL", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"KNIFE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "utilizado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"HOPE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "entregado", "cheshire", "sin_encuentro", "fragmentos", 0),
 "UNKNOWN", (dm:"encuentro", "desconocido", "herida", "desconocido", "cuchillo", "desconocido", "cheshire", "desconocido", "fragmentos", 0)))
 (set:$codigo_tablas's afinidad_cap2 to (dm:
 "cuchillo", (dm:"sin_ofrecer", 0, "rechazado", -5, "aceptado", 5, "utilizado", 5, "entregado", -5, "desconocido", 0),

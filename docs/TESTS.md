@@ -10,6 +10,7 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | Flujo por roles | Fichas, pendientes, diseño de capítulo vs. enlaces, pasaje vs. ficha, revisión mecánica de texto (markup roto) | `tools/comprobar_flujo.sh` (trabajo `flujo` de la CI) |
 | **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
 | Código encadenado | Lógica y tablas de `shared/logic/codigo*.twee`: códigos válidos, erróneos, incompletos, con eslabones de más, antiguos del cap. 2, normalización e ida y vuelta (ver `docs/CODIGO-ENCADENADO.md`) | `tools/test_codigo.py` (trabajo `codigo` de la CI; `--estatico`, sin navegador, va en `comprobar_flujo.sh`) |
+| Combinaciones alcanzables | Qué combinaciones de decisiones alcanza un capítulo al terminar y qué palabra escribe para cada una; avisa si aparece una nueva (cota inferior: paseos aleatorios). Guarda la lista en `tests/combinaciones/`, que usa `test_codigo.py --estatico` | `tools/contar_combinaciones.py N [--paseos 3000] [--guardar]` (a mano; lento, fuera de la CI) |
 
 El capítulo 3 vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee`) y no tiene build ni tests hasta que se migre a `fuente/` (T-005).
 

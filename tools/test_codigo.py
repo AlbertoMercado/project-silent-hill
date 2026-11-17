@@ -9,6 +9,7 @@ Además revisa las tablas de shared/logic/codigo_datos.twee sin navegador.
 Uso: python3 tools/test_codigo.py          (código de salida 0 = todo bien)
      python3 tools/test_codigo.py --estatico   (solo las comprobaciones sin navegador ni Tweego)
 """
+import json
 import os
 import re
 import subprocess
@@ -58,6 +59,29 @@ def palabras_final_cap2():
     return set(re.findall(r'"([A-Z][A-Z-]+)"', open(FINAL_CAP2, encoding='utf-8').read()))
 
 
+def decisiones(texto_dm):
+    """'"a", "x", "b", 0' -> {'a': 'x', 'b': '0'}"""
+    trozos = [x.strip().strip('"') for x in texto_dm.split(',')]
+    return dict(zip(trozos[::2], trozos[1::2]))
+
+
+def combinaciones_alcanzables(t):
+    """Cada combinación que alcanza el capítulo (tests/combinaciones/, tools/contar_combinaciones.py) tiene en su
+    tabla una palabra con exactamente esas decisiones, y la tabla no tiene palabras que no salgan de ninguna (T-023)."""
+    for n in (2,):
+        ruta = os.path.join(RAIZ, 'tests', 'combinaciones', f'capitulo-{n}.json')
+        datos = json.load(open(ruta, encoding='utf-8'))
+        tabla = {p: decisiones(d) for p, d in t.get(f'cap{n}', {}).items()}
+        for clave, palabra in datos['combinaciones'].items():
+            esperado = dict(zip(datos['dimensiones'], clave.split('|')))
+            real = {k: v for k, v in tabla.get(palabra, {}).items() if k in esperado}
+            comprobar(f'cap{n}: {palabra} = {clave}', real == esperado, real)
+        sobran = set(tabla) - set(datos['combinaciones'].values()) - {'UNKNOWN'}
+        comprobar(f'cap{n}: toda palabra de la tabla (menos UNKNOWN) sale de una combinación alcanzable', not sobran, sobran)
+        desconocidas = sorted(p for p, d in tabla.items() if p != 'UNKNOWN' and 'desconocido' in d.values())
+        comprobar(f'cap{n}: solo UNKNOWN lleva «desconocido»', not desconocidas, desconocidas)
+
+
 def estaticas():
     t = tablas()
     comprobar('hay tablas cap2, cap3 y afinidad', {'cap2', 'cap3', 'afinidad'} <= set(t), sorted(t))
@@ -77,6 +101,7 @@ def estaticas():
     comprobar('el Final del cap. 2 tiene palabras', len(finales) >= 19, finales)
     falta = finales - set(t.get('cap2', {}))
     comprobar('compatibilidad: toda palabra que hoy da el Final del cap. 2 está en la tabla', not falta, falta)
+    combinaciones_alcanzables(t)
     for f in (DATOS, LOGICA):
         texto = open(f, encoding='utf-8').read()
         for nombre, cuerpo in re.findall(r'^:: (\S+) \[[^\]]*\]\n(.*?)(?=^:: |\Z)', texto, re.M | re.S):
