@@ -45,20 +45,23 @@
 }
 
 :: _datos/codigo/cap3 [biblioteca datos]
-<!-- Segundo eslabón: palabra del cap. 3 -> decisiones del cap. 3. TODO DE RELLENO: las dimensiones las fija diseno-narrativo
-     en bible/decisiones.md (T-033) y las palabras las elige el autor (T-032). Dimensiones provisionales, tomadas de D-25 y T-027:
-     fragmentos (0-1, Verdad, M-11), cuchillo (inventario, perdido, nunca), dibujo (si, no). -->{
+<!-- Segundo eslabón: palabra del cap. 3 -> decisiones del cap. 3. Dimensiones de bible/decisiones.md, «Eslabón del cap. 3» (T-033):
+     fragmentos (0-1, Verdad, M-11), cuchillo al terminar el capítulo (nunca, guardado, usado, perdido; M-15) y dibujo (si, no).
+     Una palabra por cada una de las 14 combinaciones alcanzables (diseno/cap3/diseno.md, D-25; tests/combinaciones/capitulo-3.json):
+     «perdido» exige fragmentos 1. Las palabras son DE RELLENO hasta que el autor elija las suyas (T-032). -->{
 (set:$codigo_tablas's cap3 to (dm:
 "RELLENO-3-01", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
 "RELLENO-3-02", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),
-"RELLENO-3-03", (dm:"fragmentos", 0, "cuchillo", "inventario", "dibujo", "no"),
-"RELLENO-3-04", (dm:"fragmentos", 0, "cuchillo", "inventario", "dibujo", "si"),
-"RELLENO-3-05", (dm:"fragmentos", 0, "cuchillo", "perdido", "dibujo", "no"),
-"RELLENO-3-06", (dm:"fragmentos", 0, "cuchillo", "perdido", "dibujo", "si"),
+"RELLENO-3-03", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "no"),
+"RELLENO-3-04", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "si"),
+"RELLENO-3-05", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "no"),
+"RELLENO-3-06", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "si"),
 "RELLENO-3-07", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "no"),
 "RELLENO-3-08", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "si"),
-"RELLENO-3-09", (dm:"fragmentos", 1, "cuchillo", "inventario", "dibujo", "no"),
-"RELLENO-3-10", (dm:"fragmentos", 1, "cuchillo", "inventario", "dibujo", "si"),
-"RELLENO-3-11", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
-"RELLENO-3-12", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
+"RELLENO-3-09", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "no"),
+"RELLENO-3-10", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "si"),
+"RELLENO-3-11", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "no"),
+"RELLENO-3-12", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "si"),
+"RELLENO-3-13", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
+"RELLENO-3-14", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
 }

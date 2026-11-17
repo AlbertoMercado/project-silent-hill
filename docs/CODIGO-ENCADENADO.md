@@ -22,6 +22,8 @@ Código para empezar el cap. 5:   P2_P3_P4_C_A
 - **C y A se sustituyen en cada capítulo**: el capítulo N quita las dos del final y pone las suyas. Así, la cadena para empezar el capítulo N tiene N − 2 palabras de capítulo, más C y A desde el cap. 4.
 - Del cap. 2 al 3 **no viaja estado** (M-08: la afinidad se calcula desde 50 y la cordura sale de la herida, D-03). Por eso el código del cap. 3 es una sola palabra.
 
+- **Si dos eslabones se contradicen, manda el último que transmite el dato** (`bible/decisiones.md`, regla 4). Puede pasar con un código escrito a mano, porque no hay suma de control (§9). Ejemplo: el cap. 2 dice `cuchillo` = `rechazado` y el cap. 3 dice `cuchillo` = `usado` (no se puede usar un cuchillo que no se tiene). Lo que se lea del cuchillo desde el cap. 4 sale del eslabón del cap. 3; el del cap. 2 solo lo lee el cap. 3, que no tiene otro. Quien lea una dimensión que esté en varios eslabones la busca **del último hacia atrás** en `$estado's heredado` y se queda con el primero que no sea `desconocido`. Hoy ningún pasaje lo necesita: el cap. 3 solo lee el cap. 2 y nadie lee todavía el cap. 3.
+
 *Decidido por el autor (2026-11-10):* dos eslabones de estado, uno de cordura (1-4) y otro de afinidad (palabra por tramo).
 
 ## 2. Normalización y validación
@@ -53,7 +55,7 @@ Todas están en `shared/logic/codigo_datos.twee` y se cargan bajo demanda en `$c
 |---|---|
 | `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (palabra → tramo); `tramo_inicio` (tramo → 25/40/60/75, M-08); `limites` (afinidad inicial 50, cortes de los tramos, Verdad máxima 6) |
 | `_datos/codigo/cap2` | primer eslabón: las 20 palabras que escribe el Final del cap. 2 → datamap con `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (T-023): 19 cubren una a una las combinaciones alcanzables (§6) y UNKNOWN no transmite nada. También `afinidad_cap2` (lo que suma o resta cada valor, M-08) y `cordura_cap2` (herida → cordura inicial, D-03) |
-| `_datos/codigo/cap3` | **de relleno** (`RELLENO-3-01`…`12`). Las dimensiones son provisionales: `fragmentos` 0-1, `cuchillo` (inventario, perdido, nunca) y `dibujo` (sí, no), tomadas de D-25 y T-027 |
+| `_datos/codigo/cap3` | segundo eslabón, con las dimensiones de `bible/decisiones.md` (T-033): `fragmentos` 0-1, `cuchillo` al terminar (nunca, guardado, usado, perdido) y `dibujo` (sí, no). Una palabra por cada una de las **14 combinaciones alcanzables** de D-25 (`tests/combinaciones/capitulo-3.json`; «perdido» exige `fragmentos` 1). Las palabras son **de relleno** (`RELLENO-3-01`…`14`) hasta T-032 (T-036) |
 | `_datos/codigo/capN` | uno por capítulo; `cargar_tablas` los encuentra por su nombre |
 
 **Reglas de una tabla de capítulo:**

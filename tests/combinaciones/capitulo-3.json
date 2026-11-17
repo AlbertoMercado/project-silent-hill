@@ -1,0 +1,24 @@
+{
+ "_comentario": "Combinaciones del eslabón del cap. 3 y su palabra (de RELLENO hasta T-032). Origen: el diseño (diseno/cap3/diseno.md, D-25: 14 de 16; «perdido» exige fragmentos 1), no los recorridos: el cap. 3 aún no está en fuente/. Se confirma con tools/contar_combinaciones.py 3 en T-041. Lo usa tools/test_codigo.py para comprobar _datos/codigo/cap3.",
+ "dimensiones": [
+  "fragmentos",
+  "cuchillo",
+  "dibujo"
+ ],
+ "combinaciones": {
+  "0|guardado|no": "RELLENO-3-03",
+  "0|guardado|si": "RELLENO-3-04",
+  "0|nunca|no": "RELLENO-3-01",
+  "0|nunca|si": "RELLENO-3-02",
+  "0|usado|no": "RELLENO-3-05",
+  "0|usado|si": "RELLENO-3-06",
+  "1|guardado|no": "RELLENO-3-09",
+  "1|guardado|si": "RELLENO-3-10",
+  "1|nunca|no": "RELLENO-3-07",
+  "1|nunca|si": "RELLENO-3-08",
+  "1|perdido|no": "RELLENO-3-13",
+  "1|perdido|si": "RELLENO-3-14",
+  "1|usado|no": "RELLENO-3-11",
+  "1|usado|si": "RELLENO-3-12"
+ }
+}

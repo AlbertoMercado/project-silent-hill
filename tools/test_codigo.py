@@ -68,9 +68,12 @@ def decisiones(texto_dm):
 def combinaciones_alcanzables(t):
     """Cada combinación que alcanza el capítulo (tests/combinaciones/, tools/contar_combinaciones.py) tiene en su
     tabla una palabra con exactamente esas decisiones, y la tabla no tiene palabras que no salgan de ninguna (T-023)."""
-    for n in (2,):
-        ruta = os.path.join(RAIZ, 'tests', 'combinaciones', f'capitulo-{n}.json')
-        datos = json.load(open(ruta, encoding='utf-8'))
+    carpeta = os.path.join(RAIZ, 'tests', 'combinaciones')
+    ficheros = sorted(f for f in os.listdir(carpeta) if re.fullmatch(r'capitulo-\d+\.json', f))
+    comprobar('hay combinaciones alcanzables de los caps. 2 y 3', {'capitulo-2.json', 'capitulo-3.json'} <= set(ficheros), ficheros)
+    for f in ficheros:
+        n = int(re.search(r'\d+', f).group())
+        datos = json.load(open(os.path.join(carpeta, f), encoding='utf-8'))
         tabla = {p: decisiones(d) for p, d in t.get(f'cap{n}', {}).items()}
         for clave, palabra in datos['combinaciones'].items():
             esperado = dict(zip(datos['dimensiones'], clave.split('|')))
