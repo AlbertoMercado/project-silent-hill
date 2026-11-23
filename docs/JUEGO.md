@@ -1,0 +1,63 @@
+# HUD, cordura y Game Over comunes (T-022)
+
+Piezas de juego comunes a todos los capítulos desde el 3. Las decide **arquitectura** a partir de:
+- `diseno/cap3/diseno.md`, D-04 y D-05: el Game Over es común a todo el juego; en el pasaje donde la cordura baja de 1 el texto se ve entero, pero cualquier enlace lleva al Game Over.
+- El canon de `bible/mundo.md`:
+  - M-05: niveles de cordura y tope 4.
+  - M-08: la afinidad no sale en el HUD.
+  - M-10: el Game Over es un final, no continúa ni da palabra clave, y su rótulo es «GAME OVER».
+  - M-12: el inventario se ve en el HUD.
+
+*Decidido por el autor (2026-11-17):* tras el Game Over se vuelve a jugar **desde el principio del capítulo, pidiendo la clave**. El texto común a varios capítulos que no es de la Verdad vive en `shared/comun/`, con sus fichas en `diseno/comun/`.
+
+## 1. Dónde vive cada cosa
+
+| qué | dónde | quién lo escribe |
+|---|---|---|
+| HUD, cambio de cordura, desvío al Game Over, enlace de reinicio y CSS del HUD | `shared/juego/` (`juego.twee`, `hud.css`) | **arquitectura** |
+| Pasaje `Game Over`: escena de M-10, rótulo y `(display:"_frag/juego/reiniciar")` al final | `shared/comun/game_over.twee` | **implementacion**, desde su ficha aprobada |
+| Ficha del Game Over | `diseno/comun/game-over.md` (`capitulo: comun`) | diseno-capitulos (esqueleto), preparacion-pasaje, generacion-pasaje, implementacion |
+| Qué decisiones mueven la cordura | el diseño de cada capítulo (en el cap. 3, D-03 y M-05) | diseno-capitulos |
+
+`tools/build.sh N` incluye `shared/juego/`, `shared/comun/` y `shared/verdad/` (las que existan) **solo desde el cap. 3**. Los HTML de los caps. 1 y 2 no cambian.
+
+## 2. Contrato
+
+**Estado** (en `$estado`, regla 5):
+- `cordura`: número de **0 a 4**. 4 Tranquila, 3 Incómoda, 2 Nerviosa, 1 Pánico (M-05). El **0** es el Game Over pendiente: no tiene nombre ni se muestra.
+- `inventario`: lista de **nombres** de objeto tal como se ven en el HUD (por ejemplo `(a:"Cuchillo")`), en el orden en que se recogen. No son enlaces (regla 6). Si no existe, el inventario sale vacío.
+
+| pieza | cómo se usa | qué hace |
+|---|---|---|
+| `HUD` (`[header]`) | nada: sale sola | Si `$estado` tiene `cordura` y el pasaje **no** lleva la etiqueta `no-hud`, pinta la barra fija `#hud`: cordura con su nombre y color (verde, amarillo, naranja, rojo) e inventario. **Nunca** la afinidad (M-08). Los caps. 1 y 2 no tienen `cordura` y no la ven |
+| `_frag/cordura/cambiar` | `(set:_delta to -1)` y `(display:"_frag/cordura/cambiar")`, **dentro de un `(link:)` o con guarda de primera vez** (regla 4) | suma `_delta` y acota de 0 a 4 |
+| `Desvio Game Over` (`[footer]`) y `Desvio Game Over JS` (`[script]`) | nada: actúan solos | Con cordura 0, el pasaje se ve entero (D-05) y **cualquier** enlace (`[[ ]]`, `(link-goto:)`, `(link:)`) lleva a `Game Over`. Lo que hiciera el enlace (por ejemplo un `(set:)`) **no** se ejecuta. No actúa en el propio `Game Over` |
+| `_frag/juego/reiniciar` | al final del pasaje `Game Over` | enlace «Volver a empezar el capítulo»: `(restart:)` recarga la página y vuelve a la primera pantalla del capítulo, que pide la clave. No queda estado |
+
+El pasaje `Game Over` lleva la etiqueta `no-hud`. El espacio que deja la barra fija lo da el CSS de las etiquetas de escena de cada capítulo (en el `deployment` del cap. 3, `padding-top` en `escena-sin-titulo`).
+
+## 3. Por qué un script para D-05
+
+Harlowe 3.3.9 no tiene una forma de cambiar el destino de todos los enlaces de un pasaje. Las alternativas probadas o estudiadas:
+- `(click: ?Link)[(goto:)]`: se probó y el enlace original gana.
+- `(enchant:)`: solo cambia el aspecto, no el destino.
+- Escribir cada enlace del capítulo como `(link-goto:"…", (cond: cordura < 1, "Game Over", "Destino"))`: el lint y `comprobar_grafo.py` dejarían de ver los enlaces, y todos los pasajes en los que puede bajar la cordura lo tendrían que repetir.
+
+El pie pinta un enlace oculto de Harlowe a `Game Over` solo cuando hace falta. El script, en fase de captura, cambia cualquier otro clic por un clic en ese enlace. La navegación la sigue haciendo Harlowe y los enlaces del capítulo quedan como `[[ ]]` normales. El icono de deshacer (`tw-icon`) no es un enlace y sigue funcionando: deshace la última decisión, la que bajó la cordura.
+
+## 4. Prueba
+
+`python3 tools/test_juego.py` compila `shared/juego` + `tests/juego/` (arnés con un `Game Over` de prueba) y lo juega en Chromium. Comprueba:
+- los cuatro niveles con su nombre y su color, y que el HUD no enseña la afinidad;
+- la etiqueta `no-hud`;
+- el tope de 4;
+- con cordura 0, el texto completo, que los tres tipos de enlace llevan a `Game Over` y que el HUD no enseña nivel;
+- el reinicio.
+
+Va en el trabajo `codigo` de la CI.
+
+## 5. Lo que sigue
+
+- **diseno-capitulos:** esqueleto de `diseno/comun/game-over.md` (M-10).
+- **implementacion:** el pasaje `Game Over` en `shared/comun/game_over.twee`, con su ficha aprobada.
+- **T-005:** el cap. 3 usa estas piezas. Sus `$cordura`, `$cordura_maxima`, `$mostrar_hud`, `$inventario` y el pasaje `HUD` del `deployment` pasan a `$estado's cordura`, `$estado's inventario` y la etiqueta `no-hud`.

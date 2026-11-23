@@ -41,6 +41,8 @@ jobs:
         run: python3 tools/test_codigo.py
       - name: Probar el lector de la Verdad
         run: python3 tools/test_verdad.py
+      - name: Probar el HUD, la cordura y el Game Over
+        run: python3 tools/test_juego.py
   flujo:
     # Flujo de trabajo por roles (docs/ROLES.md): fichas, pendientes, diseño de capítulos, pasajes y revisión de texto
     runs-on: ubuntu-latest

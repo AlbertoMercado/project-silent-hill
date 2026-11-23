@@ -7,7 +7,8 @@ Uso:
 
 Solo se comprueban las fichas en estado `implementada` o `verificada` (las demás se saltan).
 Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en `Capitulo N/fuente/`, o en
-`shared/verdad/` si la ficha es de un fragmento de la Verdad (`capitulo: verdad`, `diseno/verdad/`, docs/VERDAD.md).
+`shared/verdad/` si la ficha es de un fragmento de la Verdad (`capitulo: verdad`, `diseno/verdad/`, docs/VERDAD.md), o en
+`shared/comun/` si es texto común (`capitulo: comun`, `diseno/comun/`, docs/JUEGO.md).
 Se comparan el texto y el markup completos, línea a línea. No cuentan: los comentarios `<!-- ... -->`
 (cabecera «lee/escribe», marca final), los espacios al final de línea ni las líneas vacías del
 principio y del final. Sí cuentan las palabras, las líneas vacías interiores y los saltos de párrafo.
@@ -63,8 +64,8 @@ def comparar(ficha_texto, pasajes):
 
 def carpeta_de(capitulo, raiz=ROOT):
     """Dónde vive el pasaje de una ficha: `Capitulo N/fuente/` o, para `capitulo: verdad`, `shared/verdad/`."""
-    if capitulo == 'verdad':
-        return os.path.join(raiz, 'shared', 'verdad')
+    if capitulo in ('verdad', 'comun'):
+        return os.path.join(raiz, 'shared', capitulo)
     return os.path.join(raiz, f'Capitulo {capitulo}', 'fuente') if capitulo.isdigit() else None
 
 
@@ -93,7 +94,7 @@ def main():
         cap = meta.get('capitulo', '')
         if cap not in cache:
             cache[cap] = pasajes_del_capitulo(cap)
-        sitio = 'shared/verdad/' if cap == 'verdad' else 'Capitulo %s/fuente/' % cap
+        sitio = f'shared/{cap}/' if cap in ('verdad', 'comun') else 'Capitulo %s/fuente/' % cap
         errores = ['no se encuentra ' + sitio] if cache[cap] is None else comparar(texto, cache[cap])
         if errores:
             total += 1

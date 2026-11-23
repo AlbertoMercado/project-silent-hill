@@ -24,6 +24,8 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | `diseno/capN/fichas/` | una ficha por pasaje (esqueleto → completa) | Diseño de capítulos (esqueleto), Preparación (ficha y `narración`), Generación (`narración enriquecida`). Cada uno solo toca su campo |
 | `diseno/verdad/` | fichas de los fragmentos de la Verdad, una por página o reacción (`capitulo: verdad`; no pertenecen a ningún capítulo, `docs/VERDAD.md`) | los mismos roles y pasos que `diseno/capN/fichas/` |
 | `shared/verdad/` | texto de los fragmentos de la Verdad (`_frag/verdad/N/…`), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el lector, `shared/logic/verdad.twee`) |
+| `diseno/comun/` | fichas del texto narrativo común a varios capítulos que no es de la Verdad, por ejemplo el Game Over (`capitulo: comun`, `docs/JUEGO.md`) | los mismos roles y pasos que `diseno/capN/fichas/` |
+| `shared/comun/` | ese texto común (pasaje `Game Over`…), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el HUD, la cordura y el desvío de `shared/juego/`) |
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
 | `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |

@@ -1,0 +1,75 @@
+:: HUD [header]
+<!-- lee: $estado's cordura, etiquetas del pasaje | escribe: —
+     HUD común desde el cap. 3 (T-022, docs/JUEGO.md): cordura (M-05) e inventario (M-12). Nunca la afinidad (M-08).
+     Sale si $estado tiene cordura y el pasaje no lleva la etiqueta no-hud. -->{
+(set:_hud to false)
+(if:$estado is a datamap)[
+(set:_hud to $estado contains "cordura" and not ((passage:)'s tags contains "no-hud"))
+]
+(if:_hud)[
+(display:"_frag/juego/hud")
+]
+}
+
+:: _frag/juego/hud [biblioteca fragmento]
+<!-- lee: $estado's cordura, $estado's inventario | escribe: —
+     Niveles de M-05. Con cordura 0 (Game Over pendiente, D-05) no se muestra el nivel: el 0 no tiene nombre.
+     $estado's inventario: lista de nombres de objeto, en el orden en que se recogen. -->{
+(set:_niveles to (dm:4, (dm:"nombre", "Tranquila", "color", "green"), 3, (dm:"nombre", "Incómoda", "color", "yellow"), 2, (dm:"nombre", "Nerviosa", "color", "orange"), 1, (dm:"nombre", "Pánico", "color", "red")))
+(set:_inventario to (a:))
+(if:$estado contains "inventario")[
+(set:_inventario to $estado's inventario)
+]
+}<div id="hud">
+  <div class="hud-row">
+    {(if:_niveles contains $estado's cordura)[<span>Cordura: (text-colour:_niveles's ($estado's cordura)'s color)[''(print:_niveles's ($estado's cordura)'s nombre)'']</span>]}
+    <span>Inventario: {(for:each _o, ..._inventario)[(print:_o) <br>]}</span>
+  </div>
+</div>
+
+:: _frag/cordura/cambiar [biblioteca fragmento]
+<!-- lee: _delta (temporal de quien lo muestra), $estado's cordura | escribe: $estado's cordura
+     Suma _delta a la cordura, acotada de 0 a 4 (M-05). Se muestra dentro de un (link:) o con guarda de primera vez (regla 4).
+     0 = Game Over pendiente: el siguiente enlace que elija lleva a Game Over (D-05, Desvio Game Over). -->{
+(set:$estado's cordura to (min:4, (max:0, $estado's cordura + _delta)))
+}
+
+:: Desvio Game Over [footer]
+<!-- lee: $estado's cordura, nombre del pasaje | escribe: —
+     D-05: con cordura < 1 el pasaje se muestra entero, pero cualquier enlace lleva a Game Over. Este pie pinta un
+     enlace oculto a Game Over; el script «Desvio Game Over JS» redirige a él cualquier clic en otro enlace. -->{
+(set:_desviar to false)
+(if:$estado is a datamap)[
+(set:_desviar to $estado contains "cordura")
+]
+(if:_desviar)[
+(set:_desviar to $estado's cordura < 1 and (passage:)'s name is not "Game Over")
+]
+(if:_desviar)[
+<span class="desvio-game-over" hidden>(link-goto:"game-over", "Game Over")</span>
+]
+}
+
+:: Desvio Game Over JS [script]
+/* D-05 (T-022, docs/JUEGO.md): si el pasaje actual tiene el enlace oculto de «Desvio Game Over», cualquier clic en
+   otro enlace se cambia por un clic en él. Se escucha en fase de captura para adelantarse a Harlowe. */
+document.addEventListener('click', function (e) {
+  var enlace = e.target.closest && e.target.closest('tw-link');
+  if (!enlace || enlace.closest('.desvio-game-over')) return;
+  var pasajes = document.querySelectorAll('tw-passage');
+  var actual = pasajes[pasajes.length - 1];
+  var desvio = actual && actual.querySelector('.desvio-game-over tw-link');
+  if (!desvio) return;
+  e.stopPropagation();
+  e.preventDefault();
+  desvio.click();
+}, true);
+
+:: _frag/juego/reiniciar [biblioteca fragmento]
+<!-- lee: — | escribe: — (reinicia la historia)
+     Enlace del Game Over (M-10): vuelve a empezar el capítulo desde su primera pantalla, que pide la clave de entrada
+     (decidido por el autor, 2026-11-17). (restart:) recarga la página: no queda nada del estado. -->{
+(link:"Volver a empezar el capítulo")[
+(restart:)
+]
+}

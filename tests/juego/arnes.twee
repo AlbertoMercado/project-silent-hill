@@ -1,0 +1,54 @@
+:: StoryTitle
+Pruebas del HUD, la cordura y el Game Over
+
+
+:: StoryData
+{
+  "ifid": "5E7C0D1A-26C0-4D1E-9A26-C0D1E0000022",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Inicio"
+}
+
+
+:: Estado inicial [startup]
+<!-- Arnés de tools/test_juego.py (T-022). La afinidad está en $estado para comprobar que el HUD no la enseña. -->{
+(set:$estado to (dm:"cordura", 4, "afinidad", 63, "inventario", (a:"Cuchillo", "Dibujo")))
+}
+
+
+:: Inicio
+<!-- lee: $estado's cordura | escribe: $estado's cordura (en los enlaces) -->INICIO-TEXTO-COMPLETO
+{(set:_c to (str:$estado's cordura))}#CORDURA;(print:_c)
+(link:"Bajar")[{
+(set:_delta to -1)
+(display:"_frag/cordura/cambiar")
+(goto:"Inicio")
+}]
+(link:"Subir")[{
+(set:_delta to 1)
+(display:"_frag/cordura/cambiar")
+(goto:"Inicio")
+}]
+[[Sin HUD]]
+(link-goto:"Otra", "Otra")
+
+
+:: Sin HUD [no-hud]
+<!-- lee: — | escribe: — -->SIN-HUD
+[[Volver|Inicio]]
+
+
+:: Otra
+<!-- lee: — | escribe: — -->OTRA
+[[Volver|Inicio]]
+
+
+:: Game Over [no-hud]
+<!-- lee: — | escribe: — (de prueba: el de verdad lo escribe implementacion en shared/comun/) -->GAME-OVER-PRUEBA
+(display:"_frag/juego/reiniciar")
+
+
+:: Estilo de prueba [stylesheet]
+/* Como el padding-top de las etiquetas de escena del capítulo: el HUD es una barra fija que taparía los enlaces. */
+tw-passage { padding-top: 8em; }
