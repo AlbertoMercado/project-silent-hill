@@ -26,14 +26,7 @@ _S = lambda v: 'the string "%s"' % v
 # Se aplican al dorado (y a cualquier pantalla) al normalizar; una combinación que no está en la
 # tabla se marca como NO MIGRABLE y hace fallar el test. Se quitan al regrabar el dorado.
 MIGRACIONES_VARIABLES = [
-    # T-004: cuchillo como enum en $estado's cuchillo (cuchillo, utilizado, aceptar, rechazar)
-    (("cuchillo", "cuchillo_utilizado", "aceptar_cuchillo", "rechazar_cuchillo"), "estado.cuchillo", {
-        (_B(0), _B(0), _B(0), _B(0)): _S("sin_ofrecer"),
-        (_B(0), _B(0), _B(0), _B(1)): _S("rechazado"),
-        (_B(1), _B(0), _B(1), _B(0)): _S("aceptado"),
-        (_B(1), _B(1), _B(1), _B(0)): _S("utilizado"),
-        (_B(0), _B(1), _B(1), _B(0)): _S("entregado"),
-    }),
+    # vacía: la de T-004 (cuchillo del cap. 2 como enum) se quitó al regrabar el dorado en T-013
 ]
 MAX_PANTALLAS = 5000
 PASEOS = 40          # paseos aleatorios con semilla (cubren combinaciones de estado)

@@ -50,7 +50,7 @@ Un refactor que solo cambia **cómo se guarda** el estado no regraba el dorado: 
 - `MIGRACIONES_VARIABLES`: varias variables antiguas → una nueva, con una tabla que da el valor nuevo para **cada** combinación de valores antiguos. Si aparece una combinación que no está en la tabla, la variable vale `NO MIGRABLE: …` y el test falla.
 - `DATAMAPS_ESTADO`: datamaps de estado agrupado (`$estado`) cuyas claves se leen como variables (`estado.cuchillo`) en lugar de su resumen.
 
-Cuando el autor lo aprueba, se regraba el dorado con `--actualizar` y se quita la migración (p. ej. T-013).
+Cuando el autor lo aprueba, se regraba el dorado con `--actualizar` y se quita la migración (hecho con el cuchillo del cap. 2 en T-013: antes de grabar se comprobó que el texto, los enlaces, el grafo y los paseos eran idénticos y que solo cambiaban las variables migradas).
 
 ## Qué no cubre
 - Combinaciones de estado oculto que ni el grafo ni las semillas elegidas lleguen a recorrer (se cubre mucho, no todo: es muestreo). Si añades una rama nueva, vuelve a ejecutar `--seleccionar`.

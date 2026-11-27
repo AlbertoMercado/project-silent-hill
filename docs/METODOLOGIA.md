@@ -15,7 +15,7 @@ ficha (`diseno/capN/fichas`) → paquete de contexto (`tools/contexto.py`) → I
 | 0b Lector `web/` sobre `fuente/` | ✅ la web lee `fuente/` y `shared/` directamente, sin copias intermedias. El cap. 3 vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee`, sin build ni tests) hasta T-005 |
 | 0c Tests de recorridos (navegador, dorado y semillas) en la CI | ✅ ver `docs/TESTS.md`; solo se prueban los capítulos modificados |
 | 0d Despliegue a Netlify (sitio único, vista previa automática, producción manual) | ✅ ver `docs/DESPLIEGUE.md` |
-| 1 Estado agrupado (enums/datamap) en caps 1-2 | en curso: renombrado `rutas_diponiles_*` → `rutas_disponibles_*`; cuchillo del cap. 2 como enum en `$estado's cuchillo` (T-004); pendientes los menús con arrays de enlaces |
+| 1 Estado agrupado (enums/datamap) en caps 1-2 | en curso: renombrado `rutas_diponiles_*` → `rutas_disponibles_*`; cuchillo del cap. 2 como enum en `$estado's cuchillo` (T-004; dorado regrabado y migración quitada en T-013); pendientes los menús con arrays de enlaces |
 | 2 Códigos entre capítulos por serialización del estado | pendiente |
 | 3 Biblia completa (primera pasada hecha, sin confirmar) | en curso |
 | 4 CI en GitHub | ✅ ejecutada (build, lint, recorridos) |
