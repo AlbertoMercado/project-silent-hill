@@ -1,11 +1,6 @@
 # Esquema del capítulo 3 (texto literal del autor)
 
-> **NO ES UNA FICHA.** Ubicación PROVISIONAL: el autor pidió `diseno/cap3/esquema-autor.md`, pero las
-> comprobaciones (`comprobar_ficha.py`, `comprobar_rol.py`) aún no admiten esa ruta (T-021, arquitectura).
-> Por decisión del autor (2026-11-08) vive aquí con prefijo `_` hasta que se cierre T-021; entonces se
-> mueve con `git mv` a `diseno/cap3/esquema-autor.md`.
-
-> Guardado sin cambios el 2026-11-08 al empezar T-002 (rol diseno-capitulos). Es la referencia de la
+> **No es una ficha.** Guardado sin cambios el 2026-11-08 al empezar T-002 (rol diseno-capitulos). Es la referencia de la
 > que parte `diseno/cap3/diseno.md`. No se edita: si el autor cambia algo, la decisión se escribe en
 > `diseno.md`, y si el autor entrega una versión nueva del esquema, se añade debajo con fecha.
 

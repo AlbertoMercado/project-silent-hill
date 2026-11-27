@@ -1,20 +1,34 @@
 # Diseño del capítulo 3 — La Huida
 
-> Rol: diseno-capitulos (T-002). Parte del esquema literal del autor, hoy en
-> `diseno/cap3/fichas/_esquema-autor.md` (**ubicación provisional**, no es una ficha; su sitio definitivo es
-> `diseno/cap3/esquema-autor.md` cuando se cierre T-021).
+> Rol: diseno-capitulos (T-002). Parte del esquema literal del autor, `diseno/cap3/esquema-autor.md` (no es una ficha).
 > El `.twee` de `Capitulo 3/deployment/` es material de partida, no contrato: el autor ha decidido
 > rehacer el capítulo casi por completo. Las tablas «Pasajes» y «Transiciones» y el grafo se
 > comprobarán con `python3 tools/comprobar_grafo.py 3` cuando el capítulo esté en `fuente/` (T-005).
-> **Estado: borrador. Primeras decisiones del autor recogidas (2026-11-08); siguiente paso, el grafo.**
+> **Estado: grafo y tablas propuestos (2026-11-27), pendientes del visto bueno del autor. Las fichas esperan a ese visto bueno.**
 
 ## Objetivo del capítulo
 
-(por completar cuando se cierren las decisiones D-xx)
+Samantha sale de la sesión con Hartmann y, por primera vez, consigue salir del hospital: por la puerta principal, con la llave de la recepción, o por el patio que le enseña Cheshire. Por el camino descubre que la planta 1, vacía en los capítulos anteriores, está llena de gente cuyo rostro no consigue ver, y se cruza con tres jóvenes que la afectan sin saber por qué. Si lee su expediente, recibe la primera pieza de su pasado (fragmento 1 de la Verdad) y su propio cuerpo la contradice o le da la razón. Desde este capítulo cuentan la cordura, el inventario y la afinidad con Cheshire.
 
 ## Información que debe aparecer
 
-(por completar)
+- **Cheshire pide la clave**, rompiendo la cuarta pared, y reacciona al código: `Recapitulación` y lo común (D-32, T-054).
+- **Cordura e inventario a la vista** (HUD, M-05 y M-12) en todos los pasajes salvo los `no-hud`. La afinidad **nunca** se ve (D-27).
+- **Marta increpa a Samantha y se va por un pasillo** (D-28); la **estatua de Hartmann** (D-19, HAR-05); si Cheshire espera, **Cheshire tras la escalera haciendo señas**: `Inicio`.
+- **Hartmann sale de la consulta** la primera vez que Samantha vuelve de aseos, cafetería o biblioteca: `_frag/cap3/hall/hartmann`.
+- **La puerta principal está cerrada** y, al otro lado de la recepción **vacía**, se ve un destello (HOS-09, D-28): `Puerta Principal`.
+- **Vitrina con candado de 4 cifras y la llave «Puerta Principal»** (HOS-09, M-13): `Recepción`, `Candado`, `Vitrina Abierta`. **Marta vuelve por el ruido** al salir con la llave: `Recepción Marta`.
+- **El espejo de los aseos es normal** (HOS-07, D-30) y solo muestra lo que llega del cap. 2 (arañazo, herida del antebrazo, sangre del filo): `Aseos`.
+- **Cafetería y biblioteca llenas de gente sin rostro** (HOS-06, M-14), con sus figurantes (cajera, recepcionista): `Cafetería`, `Biblioteca`.
+- **El chico de la sudadera** (JUS-01, sin nombre: JUS-02): el sonrojo, la mesa vacía, el **dibujo de Cheshire con rasgos felinos**, el sándwich que paga y el «¿quién eres?»: `Cafetería`, `Cafetería Mesa`, `Cafetería Dibujo`, `Cafetería Cola`. Samantha **no lleva dinero** (SAM-12).
+- **A Samantha siempre le gustó leer**, con sus cuatro libros (SAM-12, SAM-03): `Biblioteca Pasillos`.
+- **La pelirroja** (VAL-01, sin nombre: VAL-04) y el **acertijo** con el texto de M-13: `Biblioteca Pasillos`.
+- **Cheshire revela la puerta del patio** tras la escalera (HOS-08): `_frag/cap3/escalera/patio`. Pista y chiste sobre el acertijo (D-10): `_frag/cap3/cheshire/acertijo`.
+- **Los tres expedientes de la mesa**, el de Justin el más incompleto (D-31, H-09): `Consulta Escritorio`.
+- **El fragmento 1 de la Verdad** (SAM-07, HAR-07, MAR-06) **solo dentro del expediente** (V-5): páginas comunes (T-049); la reacción de los brazos (V-4, SAM-14): `_frag/verdad/1/reaccion`.
+- **Herida reflejada al herir a Marta** (M-15, SAM-13, D-29): `Marta Defensa`.
+- **Patio**: pacientes cabizbajos, enfermeros, el deportista (DER-01, sin nombre: DER-03), Cheshire en los arbustos y la **valla rota** (HOS-04): `Patio`, `Patio Deportista`, `Patio Sándwich`, `Patio Levantarse`, `Patio Cheshire`.
+- **La mujer de la planta 3**, si Samantha la vio en el cap. 2: en la escalera al salir por la puerta (`Salida Puerta`), en una ventana de la planta 3 al salir por el patio (`Salida Patio`) y arañando la pared en el `Epílogo`, que enseña el **código de salida** (D-25; cómo, C-17).
 
 ## Decisiones importantes
 
@@ -29,8 +43,8 @@ decisión pendiente que resuelve.
 
 ### Estado de entrada
 - **D-03 Cordura inicial: 4. Baja solo si Samantha llegó herida del cap. 2** (códigos BLOOD y REJECT), y baja a 3, un nivel (S-1, confirmado).
-- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: `cheshire` = plan en el eslabón del cap. 2 (hoy, los códigos HELP, OUR-WAY y NO-ESCAPE; mañana, también las palabras nuevas de T-023 con plan). Con `desconocido`, no espera (D-33).
-- **KNIFE implica que vio a la mujer.** *Porqué:* en el cap. 2 el cuchillo solo se usa contra ella.
+- **Cheshire espera tras la escalera** si pidió ayuda a Cheshire en el cap. 2: `cheshire` = plan en el eslabón del cap. 2 (HELP, OUR-WAY y NO-ESCAPE; T-023 confirmó que no hay palabras nuevas). Con `desconocido` (solo UNKNOWN), no espera (D-33).
+- **Usar el cuchillo en el cap. 2 implica haber visto a la mujer** (KNIFE y HOPE). *Porqué:* en el cap. 2 el cuchillo solo se usa contra ella, y «entregado» solo sale de «utilizado» (T-047).
 
 ### Código de entrada (T-034)
 - **D-32 Reacciones de Cheshire al código** (`docs/CODIGO-ENCADENADO.md` §2 y §5; CHE-08, CHE-06). La escena es la ruptura de la cuarta pared del esquema: Cheshire, en la oscuridad, pide «la clave». Con un código válido sonríe y deja pasar. Con uno que no lo es muestra enfado e irritación y se queda esperando otro. **Después de un error solo se puede reintentar** (autor, 2026-11-10).
@@ -55,7 +69,7 @@ decisión pendiente que resuelve.
   - **Desde el cap. 4** aparecen `incompleto` (por ejemplo, un código antiguo del cap. 2 solo) y `erroneo` con posición. Cada capítulo lo diseña; si las reacciones deben ser comunes para no copiarlas, lo decide arquitectura (T-044).
 
 ### Cordura y Game Over
-- **Niveles:** Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo). Nunca pasa de 4. Canon en T-017.
+- **Niveles:** Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo). Nunca pasa de 4. Canon: M-05 (T-017).
 - **Restan cordura (−1):** que Marta atrape a Samantha y la encierre en la 207, y el susto de Cheshire en la escalera. Nada más. *Historia:* el autor dijo primero que solo restaba Marta y luego corrigió: el susto también resta (2026-11-08).
 - **Suben la cordura:** los aseos (+1, una sola visita) y el baño de la 207 (+1 en cada visita, S-2 confirmado). El baño de la 207 sirve para recuperarla tras un encierro. Nunca pasa de 4.
 - **D-04 Game Over es un pasaje común a todo el juego.** No importa que en el cap. 3 sea difícil de alcanzar. Vive fuera del capítulo: T-022, arquitectura.
@@ -129,7 +143,7 @@ Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen comple
 - **D-24 La habitación 207 tras el encierro es un mini-hub** (cama, escritorio, baño con +1 de cordura) antes de que Cheshire abra la puerta.
 
 ### Afinidad con Cheshire
-Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
+Añadido del autor al esquema (2026-11-08). Canon: M-08 y M-09 (T-024; C-16 canonizado).
 - **D-27 Es un dato oculto.** El lector nunca sabe cuánta afinidad tiene: no sale en el HUD. Se nota en cómo trata Cheshire a Samantha (más hostil o más amigable) en capítulos futuros, y como dato es clave para llegar a un final concreto de la historia.
 - **Regla:** sube al hacer caso a Cheshire; baja al llevarle la contraria, discutir con ella o no aceptar su ayuda.
 - **D-26 Qué la mueve en el cap. 3.** Pasos de M-08: ++ = +10, + = +5, − = −5, −− = −10, 0 sin efecto. Revisada con el autor el 2026-11-16 (T-025).
@@ -164,10 +178,57 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 - Con la entrada del cap. 2 (35-65, M-08), el cap. 3 termina entre 10 y 100, y se acota con `(max:)`.
 - **Distinto de M-08**, cuyo *porqué* dice «entre −45 y +55»: pendiente para diseno-narrativo (T-042). No cambia ninguna regla ni ningún valor de paso.
 
+### Estructura del grafo (rol, 2026-11-27; se revisan con el grafo)
+Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Son propuestas del rol: el autor las aprueba, cambia o descarta al revisar el grafo.
+
+- **D-34 Estado del capítulo en `$estado's cap3`** (regla 5: enums, no booleanos sueltos). Lo crea `_frag/cap3/estado_inicial` (D-45). *Porqué:* una clave por cada cosa que el grafo tiene que recordar, y `cuchillo` es ya el valor de P3 (D-25), así el epílogo no reconstruye nada. *Descartado:* las más de 30 variables sueltas del `.twee`.
+
+| clave | valores | al empezar | la cambian |
+|---|---|---|---|
+| `cheshire_hall` | esperando, se_fue, no | esperando si `h2's cheshire` es `plan` (D-07, D-33); si no, no | el menú del hall: se_fue al elegir algo que no es la escalera |
+| `escalera` | sin_visitar, visitada | sin_visitar | `Escalera` (guarda) |
+| `consulta` | oculta, hartmann_sale, abierta, cerrada | oculta | «Volver al hall» de aseos, cafetería y biblioteca (hartmann_sale); `Hall` (abierta, guarda); cerrar el expediente completo (cerrada, V-3) |
+| `puerta` | sin_visitar, visitada | sin_visitar | `Puerta Principal` (guarda) |
+| `recepcion` | sin_visitar, visitada | sin_visitar | `Recepción` (guarda) |
+| `aseos` | sin_visitar, visitados | sin_visitar | `Aseos` (guarda) |
+| `cafeteria` | sin_visitar, visitada | sin_visitar | `Cafetería` (guarda) |
+| `cola` | pendiente, hecha | pendiente | `Cafetería Cola` (guarda) |
+| `biblioteca` | sin_visitar, visitada | sin_visitar | `Biblioteca` (guarda) |
+| `acertijo` | sin_encontrar, encontrado, preguntado | sin_encontrar | `Biblioteca Pasillos` (guarda); preguntar a Cheshire (enlace, D-10) |
+| `esquive` | disponible, gastado | disponible | opciones de Marta (enlace) |
+| `cuchillo` | nunca, guardado, usado, perdido | guardado si `h2's cuchillo` es `aceptado` o `utilizado`; si no, nunca | opciones de Marta (enlace, D-13) |
+| `habitacion_207` | sin_explorar, explorada | sin_explorar | volver de cama, escritorio o baño (enlace, D-40) |
+| `deportista` | sin_ayudar, levantado, sandwich | sin_ayudar | `Patio Deportista` (enlaces) |
+
+  - **Inventario** (`$estado's inventario`, M-12): «Cuchillo» (al empezar, si `cuchillo` es guardado), «Dibujo», «Sándwich», «Acertijo» y «Llave», en el orden en que se recogen. Son los nombres de M-12; la ficha de `_frag/cap3/estado_inicial` puede afinar cómo se ven. `cuchillo` y «Cuchillo» cambian siempre en el mismo enlace.
+  - **D-23 al final:** el sándwich y el acertijo no cruzan, y el inventario tampoco viaja en el código (M-12), así que el epílogo no tiene que quitarlos.
+- **D-35 Un solo menú del hall,** `_frag/cap3/hall/menu`, que muestran `Inicio` y `Hall`. Pinta con un bucle los destinos disponibles de `_datos/cap3/destinos`, que solo guarda el texto y el pasaje de cada uno (regla 6). La disponibilidad es la de la tabla «Transiciones». Su enlace hace lo que depende del destino: con Cheshire esperando, la escalera suma +10 (D-26) y cualquier otro destino la hace irse (D-07). *Porqué:* D-06 pide un solo menú; si viviera en `Hall`, `Inicio` tendría que copiarlo (regla 7).
+- **D-36 Dónde va cada cambio de estado** (regla 4):
+  - **Con guarda de primera vez, en la sala** que solo se visita una vez o cuyo suceso solo ocurre una vez: el +1 de los aseos, el susto (−1) y la marca de la escalera, los objetos de la cola y de los pasillos, las primeras visitas.
+  - **En el enlace que toma la decisión:** la cordura del encierro y la afinidad del cuchillo, en las opciones de Marta, para que la escena de la captura se vea ya con la cordura nueva (D-05); el +1 del baño de la 207 (S-2, en cada visita); la afinidad de la puerta de la 207, del patio y del acertijo; el dibujo, la llave y el sándwich que se entregan.
+  - **V-3** (consulta cerrada y afinidad −5), en el enlace que cierra un expediente leído completo, junto con `_frag/verdad/completar`.
+  - **La afinidad de la salida** (D-26), en el enlace que lleva al `Epílogo` desde `Salida Puerta` (−10) o `Salida Patio` (+10).
+  - **La vuelta de sala** (D-06, S-3), en el enlace «Volver al hall» de aseos, cafetería y biblioteca: si `consulta` es oculta, pasa a hartmann_sale.
+  - **La afinidad cambia con un fragmento común,** `_frag/afinidad/cambiar`, igual que la cordura con `_frag/cordura/cambiar`: suma `_delta` y acota de 0 a 100 (M-08). Aún no existe: T-057 (arquitectura). *Porqué:* sin él, cada uno de los nueve sitios que la mueven repetiría el acotado.
+- **D-37 Puerta principal con la llave:** el mismo destino del menú lleva a `Salida Puerta` en vez de a `Puerta Principal` (esquema: «utilizará la llave directamente»). Sin la llave, `Puerta Principal`: la primera vez, el destello y se desbloquea la recepción; después, el suspiro.
+- **D-38 Recepción y candado:** `Candado` pide las cuatro cifras. Si acierta, `Vitrina Abierta` (coge la llave y lee la etiqueta), cuyo único enlace, salir de la recepción, lleva a `Recepción Marta` (D-12, D-28). Si falla, `Candado Fallido` (suelta el candado), que deja reintentar o volver a la recepción. *Porqué:* Marta aparece siempre al salir con la llave recién cogida, y no hace falta recordar si es «recién».
+- **D-39 Marta: un fragmento de opciones,** `_frag/cap3/marta/opciones`, que muestran `Recepción Marta` y `Expediente Completo` (esquema: «una secuencia que se repetiría»).
+  - «Esquivar a Marta» sale siempre (D-14): con el esquive disponible, `Marta Huida`; gastado, `Marta Atrapada`.
+  - «Defenderse con el cuchillo» solo con el cuchillo en el inventario: con `cuchillo` guardado, `Marta Defensa`; con `cuchillo` usado, `Marta Desarme` (D-13).
+  - La aparición se queda en su escena (recepción o consulta). En las dos, con `cuchillo` usado, Marta lleva el brazo vendado (esquema).
+  - *Porqué:* las salidas no dependen de dónde apareció: huir y defenderse vuelven al hall; la captura, a la 207.
+- **D-40 La 207 (D-24):** `Habitación 207` es el mini-hub; cama, escritorio y baño vuelven a él. Cheshire llama a la puerta cuando Samantha ha mirado al menos una de las tres, y entonces aparecen «Acercarse a la puerta» (`207 Cheshire`) e «Ignorarla» (`207 Ignorar`); las tres siguen disponibles. Las dos salidas llevan al hall (esquema). *Porqué:* en el `.twee` la llamada llega al terminar cama, baño o escritorio; así el baño (+1) sigue a mano. *Descartado:* que Cheshire llame nada más entrar, que deja el mini-hub sin uso.
+- **D-41 El acertijo con Cheshire** se pregunta con un enlace en la misma escena (`Escalera` o `207 Cheshire`), que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). *Porqué:* un solo texto para los dos sitios (regla 7) y sin pasaje de ida y vuelta.
+- **D-42 Escalera:** `Escalera` muestra `_frag/cap3/escalera/plan` (Cheshire esperaba) o `_frag/cap3/escalera/susto` (con la variante de la mujer dentro), y termina siempre con `_frag/cap3/escalera/patio` (D-09).
+- **D-43 Patio:** `Patio` no tiene vuelta al hall. Se elige entre el deportista (`Patio Deportista`, −10) y Cheshire (`Patio Cheshire`, +10). Desde el deportista, `Patio Sándwich` (si lo lleva) o `Patio Levantarse`, y los dos siguen a `Patio Cheshire`, que varía según `deportista`. `Salida Patio` es el vistazo atrás y lleva al epílogo.
+- **D-44 Expediente con el lector común** (`docs/VERDAD.md`): `Consulta Archivador` abre la lectura; `Expediente` pagina; su enlace de cerrar va a `Expediente Completo` o a `Expediente Incompleto` según `$lectura's completo` (V-2). `Expediente Incompleto` deja volver a abrirlo (empieza en la página 1) o volver a la sala. La reacción V-4 es común (`_frag/verdad/1/reaccion`, T-049), y `Expediente Completo` la muestra con `_frag/verdad/reaccion`. Desaparece `Cerrar` del `.twee`.
+- **D-45 Inicio** solo se ve una vez; las vueltas son `Hall`. Con guarda de primera vez muestra `_frag/cap3/estado_inicial` (claves de D-34 e inventario, desde `h2`; la cordura y la afinidad ya las pone `_frag/codigo/aplicar`). Cheshire tras la escalera es una variante de `Inicio`.
+- **D-46 Sin añadido del cap. 3 a las reacciones al código** (`_frag/cap3/codigo/<r>`, `docs/CODIGO-ENCADENADO.md` §5 bis): D-32 cabe entero en las reacciones comunes (T-054).
+
 ## Decisiones pendientes
 
 - **D-01 (decidida; pasada al código encadenado en T-027).** El cap. 3 lee su código de entrada con el mecanismo común de `shared/logic` (`_frag/codigo/comprobar` y `_frag/codigo/aplicar`, `docs/CODIGO-ENCADENADO.md` §5; hecho en T-026). Para empezar el cap. 3, el código es **una sola palabra**: el eslabón del cap. 2 (`bible/decisiones.md`). Del cap. 2 al 3 no viajan cordura ni afinidad: el cap. 3 las calcula al empezar (D-03; M-08).
-  - **Qué lee el cap. 3 del eslabón:** `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (siempre 0), de `_datos/codigo/cap2`. Las 20 palabras antiguas valen, con los supuestos de la tabla «Estado que llega del cap. 2». Las palabras nuevas por combinación completa llegan con T-023, T-032 y T-035, en la misma tabla y junto a las antiguas.
+  - **Qué lee el cap. 3 del eslabón:** `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (siempre 0), de `_datos/codigo/cap2`. Valen las 20 palabras antiguas, con los valores reales de la tabla «Estado que llega del cap. 2». T-023 comprobó que las 19 que genera el cap. 2 ya son una por combinación completa: no hacen falta palabras nuevas del cap. 2.
   - **Qué cambia en el capítulo:** solo los pasajes de la clave. «Comprobación Código Capítulo 2» y «Configuración Variables Finales» del `.twee` se sustituyen por el contrato de §5 (T-005). El resto del diseño lee `$estado` y `$estado's heredado's cap2`, nunca el texto del código.
   - **Salida:** D-25.
 - **D-02 (decidida; T-027).** UNKNOWN es un **código antiguo válido sin estado**: todas sus dimensiones son `desconocido`, la afinidad empieza en 50 y la cordura en 4, con `$codigo's sin_estado` a `true` (`docs/CODIGO-ENCADENADO.md` §6). Ningún código nuevo genera UNKNOWN, porque la tabla del cap. 2 cubrirá todas las combinaciones. Reacción de Cheshire: D-32; qué ve el cap. 3 con cada dimensión `desconocido`: D-33 (en D-25).
@@ -229,23 +290,24 @@ Añadido del autor al esquema (2026-11-08). Canon pendiente en T-024 (C-16).
 
 #### Puntos del cap. 3 que leen el cap. 2: caso `desconocido`
 
-Un código antiguo puede no transmitir una dimensión (`desconocido`, `_datos/codigo/cap2`; `docs/CODIGO-ENCADENADO.md` §6). Regla del contrato (`bible/decisiones.md`, lectura 5): no se inventan decisiones que el jugador no tomó. **D-33 (autor, 2026-11-16, T-034): en el cap. 3, `desconocido` se lee siempre como «no ocurrió»**, también el uso del cuchillo en HOPE. No cambia el número de combinaciones: cada caso acaba en uno de los valores ya contados.
+Un código antiguo puede no transmitir una dimensión (`desconocido`, `_datos/codigo/cap2`; `docs/CODIGO-ENCADENADO.md` §6). Desde T-023 **solo UNKNOWN** llega con `desconocido`, y en todas las dimensiones; las demás palabras llevan su valor real (tabla «Estado que llega del cap. 2», actualizada en T-047). Regla del contrato (`bible/decisiones.md`, lectura 5): no se inventan decisiones que el jugador no tomó. **D-33 (autor, 2026-11-16, T-034): en el cap. 3, `desconocido` se lee siempre como «no ocurrió».** No cambia el número de combinaciones: cada caso acaba en uno de los valores ya contados.
 
-| punto del cap. 3 | dimensión del cap. 2 | códigos con `desconocido` | qué ve el cap. 3 |
+| punto del cap. 3 | dimensión del cap. 2 | qué lo activa | con UNKNOWN (`desconocido`) |
 |---|---|---|---|
-| Afinidad inicial (M-08) | cuchillo, cheshire | cuchillo: UNKNOWN. cheshire: SCARE, BLOOD, REJECT, FEAR, NOTHING, HIDDEN, GRATEFUL, KNIFE, HOPE, UNKNOWN | cuenta 0 (contrato) |
-| Cordura inicial (D-03) | herida | UNKNOWN | cordura 4 (contrato) |
-| Inventario inicial (M-12) | cuchillo | UNKNOWN | **sin cuchillo**: su eslabón del cap. 3 lleva el cuchillo como «nunca». Solo empiezan con cuchillo `aceptado` y `utilizado`; HOPE (`entregado`) no lo tiene |
-| Inicio: Cheshire espera tras la escalera; diálogo del plan fallido (D-07, D-09) | cheshire (plan) | los diez de la fila de afinidad | **sin plan**: Cheshire no espera; en la escalera, el susto |
-| Aseos: arañazo en la cara | herida | UNKNOWN | **sin herida**: no hay arañazo |
-| Aseos: herida en el antebrazo y sangre en el filo | cuchillo (utilizado) | UNKNOWN; HOPE (`entregado` no dice si lo usó antes) | **no lo usó**: ni herida ni sangre |
-| Expediente: cicatriz reciente y antiguas (D-15, SAM-14) | cuchillo (utilizado) | UNKNOWN; HOPE | **no lo usó**: piel limpia, salvo que hiera a Marta en el cap. 3. Coincide con los aseos (D-15) |
-| Escalera sin Cheshire: recuerdo de la mujer o inquietud | encuentro | HOPE, UNKNOWN | **no la vio**: inquietud ante la oscuridad |
-| Salida por la puerta: figura en la escalera | encuentro | HOPE, UNKNOWN | **no la vio**: sin figura |
-| Salida por el patio: figura en la ventana | encuentro | HOPE, UNKNOWN | **no la vio**: sin figura |
+| Afinidad inicial (M-08) | cuchillo, cheshire | tabla `afinidad_cap2` | cuenta 0: empieza en 50 (contrato) |
+| Cordura inicial (D-03) | herida | `si` (BLOOD, REJECT) | cordura 4 (contrato) |
+| Inventario inicial (M-12) | cuchillo | `aceptado` o `utilizado` | **sin cuchillo**: `cuchillo` nunca |
+| Inicio: Cheshire espera tras la escalera; diálogo del plan fallido (D-07, D-09) | cheshire | `plan` (HELP, OUR-WAY, NO-ESCAPE) | **sin plan**: no espera; en la escalera, el susto |
+| Aseos: arañazo en la cara | herida | `si` | **sin herida**: no hay arañazo |
+| Aseos: herida en el antebrazo | cuchillo | `utilizado` o `entregado` (KNIFE, HOPE) | **no lo usó**: sin herida |
+| Aseos: sangre en el filo | cuchillo | `utilizado` (KNIFE: lo usó y lo tiene) | sin sangre |
+| Expediente: cicatriz reciente y antiguas (D-15, SAM-14) | cuchillo | `utilizado` o `entregado`, o herir a Marta en el cap. 3 | **no lo usó**: piel limpia, salvo que hiera a Marta en el cap. 3 |
+| Escalera sin Cheshire: recuerdo de la mujer o inquietud | encuentro | `si` | **no la vio**: inquietud ante la oscuridad |
+| Salida por la puerta: figura en la escalera | encuentro | `si` | **no la vio**: sin figura |
+| Salida por el patio: figura en la ventana | encuentro | `si` | **no la vio**: sin figura |
 | Código de entrada: reacción a UNKNOWN | todas (`sin_estado`) | UNKNOWN | D-32 |
 
-*Para la implementación:* el capítulo compara cada dimensión con su valor positivo (`is "si"`, `is "plan"`, `is in (a:"aceptado","utilizado")`, `is "utilizado"`), nunca con el negativo. Así, `desconocido` cae solo en «no ocurrió». *Descartado:* una variante neutra propia para «no se sabe», que añade textos sin decisiones detrás.
+*Para la implementación:* el capítulo compara cada dimensión con su valor positivo (`is "si"`, `is "plan"`, `is in (a:"aceptado","utilizado")`, `is in (a:"utilizado","entregado")`, `is "utilizado"`), nunca con el negativo. Así, `desconocido` cae solo en «no ocurrió». *Descartado:* una variante neutra propia para «no se sabe», que añade textos sin decisiones detrás.
 
 ### Propuesta para D-01 (y D-02, D-25), aprobada por el autor el 2026-11-08: una palabra por recorrido, sacada de una tabla común
 > **Superada en parte (T-037).** Desde T-018 y T-026 el código es una cadena (M-04): esta propuesta sigue valiendo para el **primer eslabón** (frontera 2→3). Para la salida al cap. 4 manda «D-25 Código de salida al cap. 4» y `bible/decisiones.md`.
@@ -264,97 +326,505 @@ Un código antiguo puede no transmitir una dimensión (`desconocido`, `_datos/co
 
 ## Estado que llega del cap. 2
 
-Deducido de `Capitulo 2/fuente/final.twee`, que elige la primera condición que se cumple. Datos
-del cap. 2: `ataque_planta_3` es haber visto a la mujer; «utilizado» y `herida` solo ocurren tras
-verla, y son excluyentes (con cuchillo lo usa, sin él la hiere). `?` = el código no lo transmite.
+Fuente: `_datos/codigo/cap2` en `shared/logic/codigo_datos.twee` (T-023), con los **valores reales** que da el grafo de `Capitulo 2/fuente/` (`docs/CODIGO-ENCADENADO.md` §6; `tests/combinaciones/capitulo-2.json`). Actualizada en T-047 (2026-11-27). Las 19 palabras que genera el cap. 2 son una por combinación de `encuentro` × `herida` × `cuchillo` × `cheshire`; **solo UNKNOWN** lleva `desconocido`. Todas llevan `fragmentos` 0. Las cuatro últimas columnas son lo que el cap. 3 saca de ellas.
 
-| código | mujer vista | herida en la cara | cuchillo | Cheshire en planta 1 |
-|---|---|---|---|---|
-| SPEED | no | no | sin_ofrecer | no la vio |
-| IGNORE | no | no | sin_ofrecer | ignorada |
-| ANGRY | no | no | sin_ofrecer | enfadada |
-| HELP | no | no | sin_ofrecer | ayuda (plan de distracción) |
-| SCARE | sí | no | sin_ofrecer | ? |
-| BLOOD | sí | sí | sin_ofrecer | ? |
-| REJECT | sí | sí | rechazado | ? |
-| FEAR | sí | no | rechazado | ? |
-| MY-WAY | no | no | rechazado | ignorada |
-| MAD | no | no | rechazado | enfadada |
-| OUR-WAY | no | no | rechazado | ayuda |
-| NOTHING | no | no | rechazado | sin elección |
-| HIDDEN | sí | no | aceptado | ? |
-| CHANGE | no | no | aceptado o entregado ? | ignorada |
-| CRAZY | no | no | aceptado o entregado ? | enfadada |
-| NO-ESCAPE | no | no | aceptado o entregado ? | ayuda |
-| GRATEFUL | no | no | aceptado | sin elección |
-| KNIFE | sí | no | utilizado | ? |
-| HOPE | ? | no | entregado (¿usado antes? ?) | ? |
-| UNKNOWN | — | — | — | — |
+| código | encuentro (vio a la mujer) | herida (arañazo) | cuchillo | cheshire | cordura inicial (D-03) | afinidad inicial (M-08) | cuchillo en el cap. 3 (D-34) | Cheshire espera (D-07) |
+|---|---|---|---|---|---|---|---|---|
+| SPEED | no | no | sin_ofrecer | sin_encuentro | 4 | 50 | nunca | no |
+| IGNORE | no | no | sin_ofrecer | ignorada | 4 | 45 | nunca | no |
+| ANGRY | no | no | sin_ofrecer | enfadada | 4 | 40 | nunca | no |
+| HELP | no | no | sin_ofrecer | plan | 4 | 60 | nunca | **sí** |
+| SCARE | si | no | sin_ofrecer | sin_encuentro | 4 | 50 | nunca | no |
+| BLOOD | si | si | sin_ofrecer | sin_encuentro | 3 | 50 | nunca | no |
+| REJECT | si | si | rechazado | sin_encuentro | 3 | 45 | nunca | no |
+| FEAR | si | no | rechazado | sin_encuentro | 4 | 45 | nunca | no |
+| MY-WAY | no | no | rechazado | ignorada | 4 | 40 | nunca | no |
+| MAD | no | no | rechazado | enfadada | 4 | 35 | nunca | no |
+| OUR-WAY | no | no | rechazado | plan | 4 | 55 | nunca | **sí** |
+| NOTHING | no | no | rechazado | sin_encuentro | 4 | 45 | nunca | no |
+| HIDDEN | si | no | aceptado | sin_encuentro | 4 | 55 | guardado | no |
+| CHANGE | no | no | aceptado | ignorada | 4 | 50 | guardado | no |
+| CRAZY | no | no | aceptado | enfadada | 4 | 45 | guardado | no |
+| NO-ESCAPE | no | no | aceptado | plan | 4 | 65 | guardado | **sí** |
+| GRATEFUL | no | no | aceptado | sin_encuentro | 4 | 55 | guardado | no |
+| KNIFE | si | no | utilizado | sin_encuentro | 4 | 55 | guardado | no |
+| HOPE | si | no | entregado | sin_encuentro | 4 | 45 | nunca | no |
+| UNKNOWN | desconocido | desconocido | desconocido | desconocido | 4 | 50 | nunca | no |
 
-Diferencias con la tabla del `.twee` («Configuración Variables Finales»): KNIFE no marca la mujer como vista, aunque usar el cuchillo implica haberla visto; la ayuda de Cheshire solo se marca con HELP, no con OUR-WAY ni NO-ESCAPE; HOPE se da por «usado».
+**Qué significa cada valor para el cap. 3:**
+- `cheshire`: `plan` = aceptó el plan de distracción y corrió; `enfadada` = lo aceptó y se arrepintió; `ignorada` = ignoró la propuesta; `sin_encuentro` = no se cruzó con Cheshire en la planta 1 (tras ver a la mujer, Samantha solo puede ir a la consulta). Ya no existe «sin elección».
+- `cuchillo`: `utilizado` = lo usó contra la mujer y lo conserva; `entregado` = lo usó contra la mujer y **después** se lo dio a Hartmann (en el cap. 2, «entregado» solo sale de «utilizado», `planta1_consulta.twee`). Así que en el cap. 3 **usó el cuchillo** quien llega con `utilizado` o `entregado`, y **lo tiene** quien llega con `aceptado` o `utilizado`.
+
+**Qué cambia respecto a la versión anterior de esta tabla** (deducida de `final.twee`, con `?` donde la palabra no lo transmitía):
+- La actitud de Cheshire tras ver a la mujer ya no es `?`: es `sin_encuentro` en SCARE, BLOOD, REJECT, FEAR, HIDDEN, KNIFE y HOPE. NOTHING y GRATEFUL pasan de «sin elección» a `sin_encuentro`. En la afinidad no cambia nada: `sin_encuentro` y `desconocido` cuentan 0.
+- **HOPE vio a la mujer** (antes `?`): ve los atisbos de la mujer en la escalera, en las salidas y en el epílogo.
+- **HOPE usó el cuchillo** (antes «¿usado antes? ?», que D-33 leía como «no lo usó»): **ve la herida del antebrazo en los aseos** (sin la sangre del filo, porque no lo tiene) **y las cicatrices al leer el expediente** (D-15, SAM-14). Es lo que el esquema llama «lo tenga o no actualmente».
+- KNIFE ya marca que vio a la mujer. CHANGE, CRAZY y NO-ESCAPE son solo `aceptado`, no «aceptado o entregado».
+- Cordura y afinidad de entrada no cambian.
 
 ## Conflictos con el canon
 
 Una entrada por concepto. Estado: `pendiente de canonizar` / `canonizado` / `descartado (adaptado al canon)`.
-Las zonas afectadas quedan como **DUDA** en el diseño y en sus fichas.
+Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo lo que pedía el esquema está canonizado tal como lo usa el diseño, sin cambios que choquen con ninguna decisión D-xx. La única zona que sigue como **DUDA** es C-17.
 
-| id | concepto | origen | choca con / falta | tarea | zonas y fichas afectadas (DUDA) | estado |
+| id | concepto | origen | canon que lo resuelve | tarea | zonas y fichas afectadas | estado |
 |---|---|---|---|---|---|---|
-| C-01 | Cafetería y biblioteca en la planta 1, con su gente (cola, cajera, gente sin rostro; recepcionista, lectores) | esquema (y enlaces vacíos del `.twee`) | HOS-06 sigue en [PROPUESTO]; HOS-01 no las lista | T-016 | Cafetería, Cafetería Mesa, Cafetería Cola, Biblioteca, Biblioteca Pasillos | pendiente de canonizar |
-| C-02 | Aseos de la planta 1; puerta tras la escalera al patio; vitrina con candado de 4 cifras y llave «Puerta Principal» en recepción; arbustos y valla rota del patio | esquema (aseos y puerta del patio también en el `.twee`) | HOS-01 y HOS-04 no los incluyen | T-016 | Aseos, Escaleras, Recepción, Candado, Patio | pendiente de canonizar |
-| C-03 | Cordura: Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo); tope 4; por debajo de 1, Game Over, pasaje común a todo el juego; restan el encierro de Marta y el susto de la escalera, suman los aseos y el baño de la 207 | esquema y decisiones del autor (2026-11-08) | M-05 [PROPUESTO] usa otros nombres (Normal, Nerviosa, Ansiosa, Pánico) y deja el 0 sin decidir | T-017 | HUD (fragmento), todos los pasajes que restan cordura, Game Over | pendiente de canonizar |
-| C-04 | Escena de Game Over: Samantha con camisa de fuerza en un rincón de su habitación, tics; Hartmann tras la mirilla: «Lo siento, Sam…» | esquema | No existe en el canon; revisar C5: insinúa SAM-10 y MUJ-05 (la Samantha «actual» encerrada) | T-017 | Game Over | pendiente de canonizar |
-| C-05 | Inventario y sus objetos: cuchillo, dibujo, sándwich, acertijo, llave | esquema | No está en `mundo.md` ni en `decisiones.md`; `contexto-minimo.md` solo cita cordura y HUD | T-018 | HUD, Aseos, Cafetería Mesa, Cafetería Cola, Biblioteca Pasillos, Recepción, Marta, Escaleras, Patio | pendiente de canonizar |
-| C-06 | «Verdad»: hito al leer el expediente completo, que influye en el final de la historia | esquema | Mecánica nueva, sin canon (M-xx) | T-018 | Expediente, Expediente Cerrar, Epílogo (código) | pendiente de canonizar |
-| C-07 | Acertijo de la biblioteca y combinación 0812 | esquema | Sin canon; ¿0812 significa algo en la historia (p. ej., los 8 años de SAM-07)? | T-018 | Biblioteca Pasillos, Escaleras, Candado | pendiente de canonizar |
-| C-08 | Chico de la sudadera negra (dibuja a Cheshire con rasgos felinos; paga el sándwich; Samantha se sonroja), chica pelirroja del vestido, chico deportista: los tres expedientes de H-09 en persona | esquema | Personajes nuevos sin ficha; H-09 sin pago decidido; posible relación con CHE-09 y H-13 (spoiler) | T-019 | Cafetería, Cafetería Mesa, Cafetería Cola, Biblioteca Pasillos, Patio y sus ramas | pendiente de canonizar |
-| C-09 | Figurantes con papel: cajera, recepcionista de la biblioteca, enfermeros del patio | esquema | Sin canon; el estilo prohíbe añadir personas que no estén en la ficha | T-019 | Cafetería Cola, Biblioteca, Patio | pendiente de canonizar |
-| C-10 | Samantha: siempre le gustó leer (Alicia, Los tres mosqueteros, Jekyll y Hyde, Drácula); se sonroja con el chico; no lleva dinero | esquema | Pasado de Samantha no canonizado; Alicia enlaza con CHE-04 y CHE-09 | T-020 | Biblioteca, Biblioteca Pasillos, Cafetería, Cafetería Cola | pendiente de canonizar |
-| C-11 | Heridas reflejadas: herir a la mujer (cap. 2) o a Marta (cap. 3) abre la misma herida o cicatriz en el antebrazo de Samantha; cicatrices antiguas (`.twee`) | esquema y `.twee` | H-12 abierto, sin pago; N8 (autolesión) | T-020 | Aseos, Marta Defensa, Expediente Cerrar | pendiente de canonizar |
-| C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06). La versión del texto ya no es conflicto: sigue la del `.twee` y SAM-07 (D-18) | `.twee` | SAM-07, HAR-07 y MAR-06 son SPOILER-NO-REVELAR pero su fuente es este expediente | T-020 | Archivador, Expediente (páginas) | pendiente de canonizar |
-| C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` estaba en [PROPUESTO]; canonizado en T-033 y aplicado en D-25 (T-037). Quedan abiertas las reacciones a `desconocido` (T-034) | T-018, T-033 | Clave (entrada), Epílogo (código) | canonizado |
-| C-16 | Afinidad con Cheshire: mecánica nueva que sube al hacerle caso y baja al llevarle la contraria, discutir o rechazar su ayuda; clave para el final; se cuenta desde el cap. 2 (cuchillo aceptado o rechazado, plan de distracción aceptado o arrepentimiento) | añadido del autor al esquema (2026-11-08) | Sin canon; relación con CHE-10 y M-06 (spoiler: Cheshire es el mecanismo de defensa) | T-024 | Inicio/Hall, Escalera, 207 Cheshire, Marta, Patio y sus ramas, salidas, Epílogo (código) | pendiente de canonizar |
+| C-01 | Cafetería y biblioteca en la planta 1, con su gente (cola, cajera, gente sin rostro; recepcionista, lectores) | esquema (y enlaces vacíos del `.twee`) | HOS-06 [CANON]; gente sin rostro y figurantes en M-14 | T-016, T-019 | Cafetería, Cafetería Mesa, Cafetería Cola, Biblioteca, Biblioteca Pasillos | canonizado |
+| C-02 | Aseos de la planta 1; puerta tras la escalera al patio; vitrina con candado de 4 cifras y llave «Puerta Principal» en recepción; arbustos y valla rota del patio | esquema (aseos y puerta del patio también en el `.twee`) | HOS-07 (aseos, espejo normal), HOS-08 (puerta al patio), HOS-09 (vitrina y llave; Marta no está, sin motivo canónico: D-28), HOS-04 ampliado (valla rota tras los arbustos) | T-016 | Aseos, Escalera, Recepción, Candado, Vitrina Abierta, Patio, Patio Cheshire | canonizado |
+| C-03 | Cordura: niveles, tope 4, Game Over por debajo de 1; qué la mueve en el cap. 3 | esquema y decisiones del autor (2026-11-08) | M-05 con los nombres del esquema (Tranquila, Incómoda, Nerviosa, Pánico); el 0 es Game Over (M-10). M-05 dice que en el cap. 3 el Game Over no se alcanza: el grafo lo confirma (lo peor: 3 de entrada, −1 del susto y un solo encierro, porque con dos encuentros con Marta el primer esquive o el primer cuchillo siempre salen bien) | T-017 | HUD, Aseos, Escalera, opciones de Marta, Habitación 207 | canonizado |
+| C-04 | Escena de Game Over: camisa de fuerza, tics, Hartmann tras la mirilla: «Lo siento, Sam…» | esquema | M-10 (AVISO C5 aceptado: no se dice que sea la mujer de la planta 3). Ficha común: T-050 | T-017 | Game Over (común) | canonizado |
+| C-05 | Inventario y sus objetos: cuchillo, dibujo, sándwich, acertijo, llave | esquema | M-12 (qué se pierde y qué cruza: G-4, D-11, D-13, D-22, D-23) | T-018 | HUD, Aseos, Cafetería Mesa, Cafetería Cola, Biblioteca Pasillos, Candado, opciones de Marta, Patio Deportista | canonizado |
+| C-06 | «Verdad»: hito al leer el expediente completo, que influye en el final de la historia | esquema | M-11 (6 fragmentos, orden y forma fijos; el expediente es el fragmento 1), M-09; aplicado en V-1…V-6 | T-018 | Consulta Archivador, Expediente, Expediente Completo, Expediente Incompleto, Epílogo (código) | canonizado |
+| C-07 | Acertijo de la biblioteca y combinación 0812 | esquema | M-13: texto literal; 0812 sin significado en la historia (guiño del autor); motivo de la pelirroja en VAL-02 | T-018, T-019 | Biblioteca Pasillos, Candado, `_frag/cap3/cheshire/acertijo` | canonizado |
+| C-08 | Chico de la sudadera negra, chica pelirroja, chico deportista: los tres expedientes de H-09 en persona | esquema | JUS-01…JUS-06, VAL-01…VAL-05, DER-01…DER-04; ningún nombre en el cap. 3 (JUS-02, VAL-04, DER-03); H-09 y H-15 | T-019 | Cafetería, Cafetería Mesa, Cafetería Dibujo, Cafetería Cola, Biblioteca Pasillos, Consulta Escritorio, Patio y sus ramas | canonizado |
+| C-09 | Figurantes con papel: cajera, recepcionista de la biblioteca, enfermeros del patio | esquema | M-14: forman parte del lugar, sin nombre ni historia ni papel fuera de su escena | T-019 | Cafetería Cola, Biblioteca, Biblioteca Pasillos, Patio, Patio Sándwich | canonizado |
+| C-10 | Samantha: siempre le gustó leer (cuatro libros); se sonroja con el chico; no lleva dinero | esquema | SAM-12 (libros y sin dinero; AVISO C5 aceptado), SAM-03 (la amnesia es de lo vivido), JUS-01 (el sonrojo) | T-020 | Biblioteca Pasillos, Cafetería, Cafetería Cola | canonizado |
+| C-11 | Heridas reflejadas: herir a la mujer (cap. 2) o a Marta (cap. 3) abre la misma herida en el antebrazo; cicatrices antiguas | esquema y `.twee` | M-15 y SAM-13 (antebrazo derecho, idéntica y fresca; nunca se explica), SAM-14 (cicatrices antiguas con las condiciones de D-15; si no, piel limpia y la duda); H-12 sigue abierto como hilo, sin bloquear | T-020 | Aseos, Marta Defensa, `_frag/verdad/1/reaccion` (T-049) | canonizado |
+| C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06) | `.twee` | SAM-07 pasa a `[SPOILER HASTA EL FRAGMENTO 1]`; M-11: ningún texto ajeno al fragmento 1 los adelanta (V-5) | T-020 | Consulta Archivador, Expediente (páginas comunes, T-049), Expediente Incompleto, frases de Marta | canonizado |
+| C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` (T-033), M-04; aplicado en D-25 (T-037) y en «Estado que llega del cap. 2» (T-047) | T-018, T-033 | Recapitulación, `_frag/cap3/estado_inicial`, Epílogo | canonizado |
+| C-16 | Afinidad con Cheshire: sube al hacerle caso y baja al llevarle la contraria; clave para el final; se cuenta desde el cap. 2 | añadido del autor al esquema (2026-11-08) | M-08 (0-100, tramos, pasos, oculta) y M-09 (sentido, spoiler); aplicada en D-26 y D-27. El *porqué* de M-08 cita un rango distinto del de D-26: T-042, que no cambia ningún valor | T-024 | menú del hall, Escalera, Habitación 207, 207 Cheshire, opciones de Marta, Expediente, Patio, salidas, Epílogo (código) | canonizado |
+| C-17 | Cómo enseña el epílogo el código de salida. El esquema pide que los arañazos de la mujer «formen una palabra» que permita saber en el cap. 4 lo que ha ocurrido, pero desde M-04 el código es una cadena (`P2_P3_C_A`, por ejemplo `KNIFE_<palabra del cap. 3>_3_<tramo>`), no una palabra | esquema y M-04 | **falta canon**: M-04 dice qué lleva el código, no cómo aparece dentro de la ficción. En el cap. 2 lo da Hartmann escrito en un papel. **DUDA**, opciones: (a) los arañazos forman la cadena entera, tal cual, con los «_»; (b) los arañazos forman solo la palabra del cap. 3 y la cadena completa aparece aparte, como rótulo de cuarta pared antes de «FIN CAPÍTULO 3»; (c) los arañazos forman la palabra del cap. 3 y la cadena la enseña Cheshire en una última línea que rompe la cuarta pared | T-058 | Epílogo | pendiente de canonizar |
 
 (C-13 y C-14 se reservaron para la estatua y las cicatrices antiguas; se tratan como decisiones D-19 y D-16, y solo pasan a conflicto si la decisión exige cambiar el canon.)
 
 ## Diferencias con el `.twee` actual
 
-(se completa al cerrar el grafo; el análisis inicial está en la conversación del 2026-11-08 y se resume en las decisiones D-xx)
+`Capitulo 3/deployment/Capitulo 3 -  La Huida.twee` tiene 50 pasajes, más `StoryTitle`, `StoryData` y la hoja de estilos. Se reescribe entero (G-1). De él se recupera **texto de base** para las fichas (G-3), no su estructura. Diferencias generales:
+- **Estado:** las más de 30 variables sueltas de `Variables Globales` (`$aseos_disponibles`, `$cheshire_escaleras`, `$marta_herida`…) pasan a `$estado's cap3` con enums (D-34, regla 5).
+- **Menús:** desaparecen los arrays de strings con enlaces de `Salir`, `Escaleras`, `Marta` y `Puerta Principal` (regla 6). Hay un solo menú, en el hall (D-06, D-35).
+- **Cambios de estado:** en el `.twee`, `Marta` resta cordura y `Escaleras` marca el patio sin guarda, cada vez que se muestran. Pasan a guardas de primera vez o a enlaces (D-36, regla 4).
+- **Piezas comunes:** código, HUD, cordura, Game Over, Verdad y aviso viven en `shared/` (T-022, T-026, T-039, T-043, T-044).
+- Las etiquetas de estilo del `.twee` (`escena-sin-titulo`, `hud`, `escena-principal`) y su hoja de estilos son de arquitectura (T-005); el diseño solo fija `no-hud` y las etiquetas de arranque.
+
+| pasaje del `.twee` | qué pasa | pasaje del diseño | porqué |
+|---|---|---|---|
+| Variables Globales (`startup`) | desaparece | `_frag/cap3/estado_inicial` | estado agrupado y con guarda (D-34, D-45) |
+| Recapitulación | se queda (base del texto) | Recapitulación | su enlace usa `_frag/codigo/comprobar`; etiquetas `inicio-capitulo` y `pedir-codigo` (T-044, T-039) |
+| Comprobación Código Capítulo 2, Configuración Variables Finales | desaparecen | `Comprobación del código` (común) y `_frag/codigo/aplicar` | contrato del código encadenado (D-01, T-026) |
+| Código Erróneo, Código Desconocido, Código Válido, Nuevo código | salen del capítulo | reacciones comunes `_frag/codigo/reaccion/<r>` (T-054) | comunes a todos los capítulos (T-044); son la base de sus fichas, sin «vuelve a verme» (D-32) |
+| HUD (`header`) | desaparece | `HUD` común | T-022 |
+| Inicio | se queda; cambia | Inicio | Marta se va (D-28) y la estatua (D-19) se quedan; el menú pasa a `_frag/cap3/hall/menu` |
+| Cheshire Hall | pasa a variante | Inicio | Cheshire tras la escalera solo en Inicio (D-07, D-45) |
+| Salir | cambia de papel | Hall y `_frag/cap3/hall/hartmann` | es la vuelta al hall: hub único (D-06); Hartmann, una vez (S-3) |
+| Puerta Principal | se queda; cambia | Puerta Principal y Salida Puerta | sin menú propio (D-06); se quitan «las enfermeras en recepción» (D-28); con la llave, `Salida Puerta` (D-37) |
+| Recepcion (vacío) | nuevo | Recepción, Candado, Vitrina Abierta, Candado Fallido, Recepción Marta | esquema; D-12, D-28, D-38 |
+| Aseos, Aseos - Cuchillo, Aseos - Herida, Aseos - Sin Cuchillo, Aseos - Sin Incidentes | se unen | Aseos | variantes con `(if:)` en un solo pasaje (regla 7); se quita el espejo «rajado en una esquina» (D-30) |
+| Cafeteria (vacío) | nuevo | Cafetería, Cafetería Mesa, Cafetería Dibujo, Cafetería Cola | esquema; D-20, D-22, D-23 |
+| Biblioteca (vacío) | nuevo | Biblioteca, Biblioteca Pasillos | esquema; D-21 |
+| Escaleras, Cheshire Escaleras, Susto Escaleras, Susto Escaleras Version 2 | se reorganizan | Escalera, `_frag/cap3/escalera/plan`, `_frag/cap3/escalera/susto`, `_frag/cap3/escalera/patio` | los dos sustos (con y sin la mujer) son una variante de un fragmento (regla 7); final común (D-09, D-42); sin menú propio |
+| Sala de Consulta | se queda | Sala de Consulta | — |
+| Escritorio | se renombra; cambia | Consulta Escritorio | el nombre chocaba con `Escritorio 207`; D-31 quita «autodestrucción», «riesgo elevado de conducta autolesiva» y «trazos torpes» |
+| Archivador | se renombra | Consulta Archivador | abre la lectura con el lector común (D-44) |
+| Expediente, Página 1, Página 2, Página 3 | cambian | Expediente; las páginas, a `shared/verdad/` (`_frag/verdad/1/pagina/1…3`) | lector común; el fragmento se escribe una vez (M-11, T-043, T-029, T-049) |
+| Cerrar | desaparece | (el enlace de cerrar de Expediente) | la decisión completo o incompleto va en el enlace (D-44); deja de mezclar el expediente con Marta |
+| Expediente Completo, Expediente Incompleto | se quedan | Expediente Completo, Expediente Incompleto | V-2, V-3, V-5 |
+| Cicatriz, Sin Cicatriz | salen del capítulo | `_frag/verdad/1/reaccion` (común) | la reacción va con el fragmento 1, no con el cap. 3 (V-4, T-049) |
+| Marta | desaparece | `_frag/cap3/marta/opciones` | ya no resta cordura sin más ni pinta un menú; las opciones se muestran desde las dos apariciones (D-39) |
+| Huida, Atrapada, Defensa, Perder cuchillo | se renombran | Marta Huida, Marta Atrapada, Marta Defensa, Marta Desarme | D-13, D-14, D-29 (herida reflejada) |
+| Habitacion 207 | se queda; cambia | Habitación 207 | mini-hub (D-24, D-40); «el dolor en el brazo» solo si tiene la herida (variante de la ficha) |
+| Cama, Baño, Escritorio 207 | se renombran | 207 Cama, 207 Baño, 207 Escritorio | vuelven al mini-hub; el baño suma +1 (S-2) |
+| Ignorar | se renombra | 207 Ignorar | sale al hall (esquema), no a `Pasillo 207` |
+| Puerta 207 (vacío) | nuevo | 207 Cheshire | esquema: reproche o burla; acertijo (D-10, D-41) |
+| Pasillo 207 (vacío) | desaparece | — | la 207 sale directamente al hall |
+| Patio (vacío) | nuevo | Patio, Patio Deportista, Patio Sándwich, Patio Levantarse, Patio Cheshire, Salida Patio | esquema; D-43 |
+| (no existía) | nuevo | Salida Puerta, Epílogo | el capítulo no terminaba: no había llave ni epílogo |
+| StoryStylesheet | fuera del diseño | — | estilo, de arquitectura (T-005) |
+
+## Piezas comunes
+
+No están en `Capitulo 3/fuente/`, así que no van en la tabla «Pasajes» (`comprobar_grafo.py` solo lee `fuente/`). Las transiciones del capítulo **hacia** ellas sí van en «Transiciones», porque el código las tendrá. No se rediseñan aquí: sus fichas son T-049 (Verdad), T-050 (Game Over), T-052 (aviso) y T-054 (reacciones al código).
+
+| pieza | dónde vive | qué hace en el cap. 3 |
+|---|---|---|
+| `Aviso de contenido` | shared/aviso/ (implementacion, T-053) | pasaje de arranque; «Continuar» va al pasaje con la etiqueta inicio-capitulo (Recapitulación) |
+| `Comprobación del código` | shared/juego/codigo_reaccion.twee | reacción común de Cheshire (_frag/codigo/reaccion/<r>, shared/comun/, T-054/T-055); válido: aplica el código y va a primera-escena (Inicio); no válido: vuelve a pedir-codigo (Recapitulación) |
+| `_frag/codigo/comprobar` | shared/logic/codigo.twee | valida el código (en el enlace de Recapitulación) |
+| `_frag/codigo/generar` | shared/logic/codigo.twee | código de salida P2_P3_C_A (Epílogo) |
+| `HUD` | shared/juego/juego.twee | cordura e inventario, solo; no sale en los pasajes no-hud |
+| `_frag/cordura/cambiar` | shared/juego/juego.twee | suma _delta a la cordura y acota 0-4 |
+| `_frag/afinidad/cambiar` | **no existe**: T-057 (arquitectura) | suma _delta a la afinidad y acota 0-100 (M-08) |
+| `Game Over` | shared/comun/game_over.twee (T-050/T-051); desvío en shared/juego | se llega solo, por el desvío, con cordura 0 (D-05); reinicia el capítulo desde el aviso |
+| `_frag/verdad/enlace_abrir` | shared/logic/verdad.twee | enlace que abre el siguiente fragmento (el 1 en el cap. 3) y va a Expediente |
+| `_frag/verdad/pagina` | shared/logic/verdad.twee | página actual |
+| `_frag/verdad/navegacion` | shared/logic/verdad.twee | anterior y siguiente |
+| `_frag/verdad/completar` | shared/logic/verdad.twee | suma la Verdad si la lectura fue completa |
+| `_frag/verdad/reaccion` | shared/logic/verdad.twee | muestra _frag/verdad/1/reaccion (V-4; texto en shared/verdad/, T-049) |
 
 ## Pasajes
 
-(por diseñar)
+Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2` (lo escribe `_frag/codigo/aplicar`); `inv` = `$estado's inventario`; «afinidad» y «cordura» = `$estado's afinidad` y `$estado's cordura`, siempre con `_frag/afinidad/cambiar` y `_frag/cordura/cambiar`. Etiquetas: `Recapitulación` lleva `inicio-capitulo`, `pedir-codigo` y `no-hud`; `Inicio`, `primera-escena`; `Expediente` y `Epílogo`, `no-hud`; `_datos/cap3/destinos`, `biblioteca datos`; los `_frag/`, `biblioteca fragmento`. Las fichas están por crear (paso 6, tras el visto bueno del grafo).
+
+| pasaje | tipo | ficha | lee | escribe | decisiones |
+|---|---|---|---|---|---|
+| Recapitulación | escena | diseno/cap3/fichas/recapitulacion.md | $codigo | $codigo (en el enlace, con _frag/codigo/comprobar) | D-01, D-32, D-46 |
+| Inicio | hub | diseno/cap3/fichas/inicio.md | h2's cheshire; c3's cheshire_hall | c3 e inv (guarda de primera vez, con _frag/cap3/estado_inicial) | D-06, D-07, D-19, D-28, D-45 |
+| _frag/cap3/estado_inicial | fragmento | diseno/cap3/fichas/estado-inicial.md | h2 (cuchillo, cheshire) | c3 (todas las claves), inv (Cuchillo) | D-03, D-33, D-34, D-45; M-12 |
+| _datos/cap3/destinos | datos | diseno/cap3/fichas/destinos.md | — | tabla de destinos del hall (texto y pasaje) | D-06, D-35 |
+| _frag/cap3/hall/menu | fragmento | diseno/cap3/fichas/hall-menu.md | c3 (puerta, aseos, escalera, consulta, cheshire_hall), inv (Llave) | en el enlace: c3's cheshire_hall; afinidad +10 | D-06, D-07, D-08, D-12, D-26, D-35, D-37 |
+| Hall | hub | diseno/cap3/fichas/hall.md | c3's consulta | c3's consulta (hartmann_sale a abierta, guarda) | D-06, S-3 |
+| _frag/cap3/hall/hartmann | fragmento | diseno/cap3/fichas/hall-hartmann.md | — | — | D-06, S-3 |
+| Puerta Principal | escena | diseno/cap3/fichas/puerta-principal.md | c3's puerta | c3's puerta (guarda) | D-28, D-37 |
+| Salida Puerta | escena | diseno/cap3/fichas/salida-puerta.md | h2's encuentro | afinidad −10 (en el enlace al epílogo) | D-26, D-36, D-37 |
+| Recepción | escena | diseno/cap3/fichas/recepcion.md | c3's recepcion | c3's recepcion (guarda) | D-12, D-28, D-38 |
+| Candado | escena | diseno/cap3/fichas/candado.md | — | inv (Llave, en el enlace del acierto) | D-38; M-13 |
+| Vitrina Abierta | escena | diseno/cap3/fichas/vitrina-abierta.md | — | — | D-12, D-38 |
+| Candado Fallido | escena | diseno/cap3/fichas/candado-fallido.md | — | — | D-38 |
+| Recepción Marta | escena | diseno/cap3/fichas/recepcion-marta.md | c3's cuchillo | — | D-12, D-28, D-39 |
+| Aseos | escena | diseno/cap3/fichas/aseos.md | h2 (herida, cuchillo), inv, c3's aseos | c3's aseos, cordura +1 (guarda); c3's consulta (enlace) | D-30, D-33, D-36; HOS-07, M-15 |
+| Cafetería | escena | diseno/cap3/fichas/cafeteria.md | c3 (cafeteria, cola), inv (Dibujo) | c3's cafeteria (guarda); c3's consulta (enlace) | D-20, D-36; HOS-06, M-14 |
+| Cafetería Mesa | escena | diseno/cap3/fichas/cafeteria-mesa.md | — | inv (Dibujo, en el enlace) | D-20, D-22; JUS-01 |
+| Cafetería Dibujo | escena | diseno/cap3/fichas/cafeteria-dibujo.md | — | — | D-22; JUS-01 |
+| Cafetería Cola | escena | diseno/cap3/fichas/cafeteria-cola.md | c3's cola | c3's cola, inv (Sándwich) (guarda) | D-20, D-23; JUS-01, SAM-12 |
+| Biblioteca | escena | diseno/cap3/fichas/biblioteca.md | c3 (biblioteca, acertijo) | c3's biblioteca (guarda); c3's consulta (enlace) | D-21; HOS-06, SAM-12 |
+| Biblioteca Pasillos | escena | diseno/cap3/fichas/biblioteca-pasillos.md | c3's acertijo | c3's acertijo, inv (Acertijo) (guarda) | D-21; VAL-01, M-13, SAM-12 |
+| Escalera | escena | diseno/cap3/fichas/escalera.md | c3 (escalera, cheshire_hall, acertijo) | c3's escalera, cordura −1 si susto (guarda); en el enlace: c3's acertijo, afinidad +5 | D-07, D-08, D-09, D-10, D-36, D-41, D-42 |
+| _frag/cap3/escalera/plan | fragmento | diseno/cap3/fichas/escalera-plan.md | — | — | D-07, D-09, D-42 |
+| _frag/cap3/escalera/susto | fragmento | diseno/cap3/fichas/escalera-susto.md | h2's encuentro | — | D-09, D-42, D-33 |
+| _frag/cap3/escalera/patio | fragmento | diseno/cap3/fichas/escalera-patio.md | — | — | D-08, D-09, D-42; HOS-08 |
+| _frag/cap3/cheshire/acertijo | fragmento | diseno/cap3/fichas/cheshire-acertijo.md | — | — | D-10, D-41; M-13 |
+| Sala de Consulta | escena | diseno/cap3/fichas/consulta.md | — | — | D-17 |
+| Consulta Escritorio | escena | diseno/cap3/fichas/consulta-escritorio.md | — | — | D-31; H-09 |
+| Consulta Archivador | escena | diseno/cap3/fichas/consulta-archivador.md | $estado's verdad (lector) | $lectura (lector, en el enlace) | V-1, V-5, D-44 |
+| Expediente | escena | diseno/cap3/fichas/expediente.md | $lectura | en el enlace de cerrar: $estado's verdad (lector), si completo c3's consulta y afinidad −5 | V-2, V-3, D-17, D-36, D-44 |
+| Expediente Incompleto | escena | diseno/cap3/fichas/expediente-incompleto.md | — | $lectura (lector, en el enlace) | V-2, V-5, D-44 |
+| Expediente Completo | escena | diseno/cap3/fichas/expediente-completo.md | c3's cuchillo | — | V-3, V-4, D-15, D-39, D-44 |
+| _frag/cap3/marta/opciones | fragmento | diseno/cap3/fichas/marta-opciones.md | c3 (esquive, cuchillo), inv (Cuchillo) | en los enlaces: c3 (esquive, cuchillo), inv, cordura −1, afinidad +10 | D-13, D-14, D-26, D-36, D-39 |
+| Marta Huida | escena | diseno/cap3/fichas/marta-huida.md | — | — | D-14, D-39 |
+| Marta Atrapada | escena | diseno/cap3/fichas/marta-atrapada.md | — | — | D-11, D-14, D-39 |
+| Marta Defensa | escena | diseno/cap3/fichas/marta-defensa.md | — | — | D-29, D-39; M-15, SAM-13 |
+| Marta Desarme | escena | diseno/cap3/fichas/marta-desarme.md | — | — | D-11, D-13, D-39 |
+| Habitación 207 | hub | diseno/cap3/fichas/habitacion-207.md | c3 (habitacion_207, escalera) | en los enlaces: c3's habitacion_207, cordura +1 (baño), afinidad (puerta) | D-24, D-26, D-40, S-2 |
+| 207 Cama | escena | diseno/cap3/fichas/207-cama.md | — | — | D-24, D-40 |
+| 207 Escritorio | escena | diseno/cap3/fichas/207-escritorio.md | — | — | D-24, D-40 |
+| 207 Baño | escena | diseno/cap3/fichas/207-bano.md | — | — | D-24, D-40, S-2 |
+| 207 Ignorar | escena | diseno/cap3/fichas/207-ignorar.md | — | — | D-26, D-40 |
+| 207 Cheshire | escena | diseno/cap3/fichas/207-cheshire.md | c3 (escalera, acertijo) | en el enlace: c3's acertijo, afinidad +5 | D-10, D-26, D-40, D-41 |
+| Patio | escena | diseno/cap3/fichas/patio.md | — | en los enlaces: afinidad −10 o +10 | D-26, D-43; HOS-04, M-14 |
+| Patio Deportista | escena | diseno/cap3/fichas/patio-deportista.md | inv (Sándwich) | en los enlaces: c3's deportista, inv (Sándwich) | D-23, D-43; DER-01 |
+| Patio Sándwich | escena | diseno/cap3/fichas/patio-sandwich.md | — | — | D-23, D-43; DER-01 |
+| Patio Levantarse | escena | diseno/cap3/fichas/patio-levantarse.md | — | — | D-43; DER-01 |
+| Patio Cheshire | escena | diseno/cap3/fichas/patio-cheshire.md | c3's deportista | — | D-26, D-43; HOS-04 |
+| Salida Patio | escena | diseno/cap3/fichas/salida-patio.md | h2's encuentro | afinidad +10 (en el enlace al epílogo) | D-26, D-36, D-43 |
+| Epílogo | escena | diseno/cap3/fichas/epilogo.md | $estado's verdad, c3's cuchillo, inv (Dibujo) | $codigo_final (con _frag/codigo/generar) | D-25; C-17 (DUDA) |
 
 ## Grafo
 
-(por diseñar)
+Flechas continuas: las de la tabla «Transiciones» (`comprobar_grafo.py` las compara). Flechas punteadas: las que hacen solas las piezas comunes (etiquetas `inicio-capitulo`, `primera-escena` y `pedir-codigo`, desvío al Game Over y reinicio); no salen en la tabla porque el código del capítulo no las contiene.
+
+```mermaid
+flowchart TD
+  subgraph entrada["Clave"]
+    p1["Recapitulación"]
+  end
+  subgraph hall["Hall"]
+    p2["Inicio"]
+    p3["_frag/cap3/estado_inicial"]
+    p4["_datos/cap3/destinos"]
+    p5["_frag/cap3/hall/menu"]
+    p6["Hall"]
+    p7["_frag/cap3/hall/hartmann"]
+  end
+  subgraph puerta["Puerta principal y recepción"]
+    p8["Puerta Principal"]
+    p9["Salida Puerta"]
+    p10["Recepción"]
+    p11["Candado"]
+    p12["Vitrina Abierta"]
+    p13["Candado Fallido"]
+  end
+  subgraph salas["Aseos, cafetería y biblioteca"]
+    p15["Aseos"]
+    p16["Cafetería"]
+    p17["Cafetería Mesa"]
+    p18["Cafetería Dibujo"]
+    p19["Cafetería Cola"]
+    p20["Biblioteca"]
+    p21["Biblioteca Pasillos"]
+  end
+  subgraph escalera["Escalera"]
+    p22["Escalera"]
+    p23["_frag/cap3/escalera/plan"]
+    p24["_frag/cap3/escalera/susto"]
+    p25["_frag/cap3/escalera/patio"]
+    p26["_frag/cap3/cheshire/acertijo"]
+  end
+  subgraph consulta["Consulta y expediente"]
+    p27["Sala de Consulta"]
+    p28["Consulta Escritorio"]
+    p29["Consulta Archivador"]
+    p30["Expediente"]
+    p31["Expediente Incompleto"]
+    p32["Expediente Completo"]
+  end
+  subgraph marta["Marta"]
+    p14["Recepción Marta"]
+    p33["_frag/cap3/marta/opciones"]
+    p34["Marta Huida"]
+    p35["Marta Atrapada"]
+    p36["Marta Defensa"]
+    p37["Marta Desarme"]
+  end
+  subgraph h207["Habitación 207 (mini-hub)"]
+    p38["Habitación 207"]
+    p39["207 Cama"]
+    p40["207 Escritorio"]
+    p41["207 Baño"]
+    p42["207 Ignorar"]
+    p43["207 Cheshire"]
+  end
+  subgraph patio["Patio"]
+    p44["Patio"]
+    p45["Patio Deportista"]
+    p46["Patio Sándwich"]
+    p47["Patio Levantarse"]
+    p48["Patio Cheshire"]
+    p49["Salida Patio"]
+  end
+  subgraph fin["Final"]
+    p50["Epílogo"]
+  end
+  subgraph comunes["Piezas comunes (shared/)"]
+    c1["Aviso de contenido"]
+    c2["Comprobación del código"]
+    c3["_frag/codigo/comprobar"]
+    c4["_frag/codigo/generar"]
+    c5["HUD"]
+    c6["_frag/cordura/cambiar"]
+    c7["_frag/afinidad/cambiar"]
+    c8["Game Over"]
+    c9["_frag/verdad/enlace_abrir"]
+    c10["_frag/verdad/pagina"]
+    c11["_frag/verdad/navegacion"]
+    c12["_frag/verdad/completar"]
+    c13["_frag/verdad/reaccion"]
+  end
+  p1 --> c3
+  p1 --> c2
+  p2 --> p3
+  p2 --> p5
+  p6 --> p7
+  p6 --> p5
+  p5 --> p4
+  p5 --> p8
+  p5 --> p9
+  p5 --> p10
+  p5 --> p15
+  p5 --> p16
+  p5 --> p20
+  p5 --> p22
+  p5 --> p27
+  p5 --> p44
+  p5 --> c7
+  p8 --> p6
+  p9 --> c7
+  p9 --> p50
+  p10 --> p11
+  p10 --> p6
+  p11 --> p12
+  p11 --> p13
+  p13 --> p11
+  p13 --> p10
+  p12 --> p14
+  p14 --> p33
+  p15 --> c6
+  p15 --> p6
+  p16 --> p17
+  p16 --> p19
+  p16 --> p6
+  p17 --> p18
+  p17 --> p16
+  p18 --> p16
+  p19 --> p16
+  p20 --> p21
+  p20 --> p6
+  p21 --> p20
+  p22 --> p23
+  p22 --> p24
+  p22 --> c6
+  p22 --> p25
+  p22 --> p26
+  p22 --> c7
+  p22 --> p6
+  p27 --> p28
+  p27 --> p29
+  p27 --> p6
+  p28 --> p27
+  p29 --> c9
+  p29 --> p30
+  p29 --> p27
+  p30 --> c10
+  p30 --> c11
+  p30 --> c12
+  p30 --> p32
+  p30 --> p31
+  p30 --> c7
+  p31 --> c9
+  p31 --> p30
+  p31 --> p27
+  p32 --> c13
+  p32 --> p33
+  p33 --> p34
+  p33 --> p35
+  p33 --> p36
+  p33 --> p37
+  p33 --> c6
+  p33 --> c7
+  p34 --> p6
+  p36 --> p6
+  p35 --> p38
+  p37 --> p38
+  p38 --> p39
+  p38 --> p40
+  p38 --> p41
+  p38 --> c6
+  p38 --> p43
+  p38 --> p42
+  p38 --> c7
+  p39 --> p38
+  p40 --> p38
+  p41 --> p38
+  p42 --> p6
+  p43 --> p26
+  p43 --> c7
+  p43 --> p6
+  p44 --> p45
+  p44 --> p48
+  p44 --> c7
+  p45 --> p46
+  p45 --> p47
+  p46 --> p48
+  p47 --> p48
+  p48 --> p49
+  p49 --> c7
+  p49 --> p50
+  p50 --> c4
+  c1 -.->|"Continuar (inicio-capitulo)"| p1
+  c2 -.->|"válido (primera-escena)"| p2
+  c2 -.->|"no válido (pedir-codigo)"| p1
+  p22 -.->|"cordura 0"| c8
+  p35 -.->|"cordura 0"| c8
+  p37 -.->|"cordura 0"| c8
+  c8 -.->|"volver a empezar"| c1
+```
 
 ## Transiciones
 
-(por diseñar)
+La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:)` que hace la transición (regla 4). Las flechas a `_frag/…` son `(display:)`.
+
+| de | a | condición |
+|---|---|---|
+| Recapitulación | _frag/codigo/comprobar | en el enlace de enviar el código |
+| Recapitulación | Comprobación del código | enlace de enviar el código |
+| Inicio | _frag/cap3/estado_inicial | primera vez (aún no existe c3) |
+| Inicio | _frag/cap3/hall/menu | siempre; antes, Cheshire tras la escalera si cheshire_hall es esperando |
+| Hall | _frag/cap3/hall/hartmann | consulta es hartmann_sale (una vez: pasa a abierta) |
+| Hall | _frag/cap3/hall/menu | siempre |
+| _frag/cap3/hall/menu | _datos/cap3/destinos | siempre |
+| _frag/cap3/hall/menu | Puerta Principal | sin la Llave |
+| _frag/cap3/hall/menu | Salida Puerta | con la Llave (D-37) |
+| _frag/cap3/hall/menu | Recepción | puerta visitada y sin la Llave (D-12) |
+| _frag/cap3/hall/menu | Aseos | aseos sin_visitar |
+| _frag/cap3/hall/menu | Cafetería | siempre |
+| _frag/cap3/hall/menu | Biblioteca | siempre |
+| _frag/cap3/hall/menu | Escalera | escalera sin_visitar; con cheshire_hall esperando, el texto es acercarse a Cheshire (+10) |
+| _frag/cap3/hall/menu | Sala de Consulta | consulta abierta |
+| _frag/cap3/hall/menu | Patio | escalera visitada (D-08) |
+| _frag/cap3/hall/menu | _frag/afinidad/cambiar | en el enlace de la escalera con cheshire_hall esperando (+10); cualquier otro destino pone cheshire_hall a se_fue |
+| Puerta Principal | Hall | siempre |
+| Salida Puerta | _frag/afinidad/cambiar | en el enlace al epílogo (−10) |
+| Salida Puerta | Epílogo | siempre |
+| Recepción | Candado | inspeccionar el candado |
+| Recepción | Hall | volver |
+| Candado | Vitrina Abierta | combinación 0812 (en el enlace: Llave al inventario) |
+| Candado | Candado Fallido | otra combinación |
+| Candado Fallido | Candado | volver a intentarlo |
+| Candado Fallido | Recepción | dejarlo |
+| Vitrina Abierta | Recepción Marta | salir de la recepción (D-12) |
+| Recepción Marta | _frag/cap3/marta/opciones | siempre |
+| Aseos | _frag/cordura/cambiar | primera visita (+1) |
+| Aseos | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
+| Cafetería | Cafetería Mesa | sin el Dibujo |
+| Cafetería | Cafetería Cola | cola pendiente |
+| Cafetería | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
+| Cafetería Mesa | Cafetería Dibujo | coger la hoja (en el enlace: Dibujo al inventario) |
+| Cafetería Mesa | Cafetería | dejarla |
+| Cafetería Dibujo | Cafetería | siempre |
+| Cafetería Cola | Cafetería | siempre |
+| Biblioteca | Biblioteca Pasillos | acertijo sin_encontrar |
+| Biblioteca | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
+| Biblioteca Pasillos | Biblioteca | siempre |
+| Escalera | _frag/cap3/escalera/plan | cheshire_hall esperando (viene de Inicio) |
+| Escalera | _frag/cap3/escalera/susto | cheshire_hall no o se_fue |
+| Escalera | _frag/cordura/cambiar | susto, primera visita (−1) |
+| Escalera | _frag/cap3/escalera/patio | siempre (D-09) |
+| Escalera | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar; pasa a preguntado) |
+| Escalera | _frag/afinidad/cambiar | en el enlace del acertijo (+5) |
+| Escalera | Hall | volver |
+| Sala de Consulta | Consulta Escritorio | revisar el escritorio |
+| Sala de Consulta | Consulta Archivador | revisar el archivador |
+| Sala de Consulta | Hall | volver |
+| Consulta Escritorio | Sala de Consulta | siempre |
+| Consulta Archivador | _frag/verdad/enlace_abrir | siempre (en el cap. 3 hay siempre fragmento 1) |
+| Consulta Archivador | Expediente | enlace del lector (_destino) |
+| Consulta Archivador | Sala de Consulta | no leerlo |
+| Expediente | _frag/verdad/pagina | siempre |
+| Expediente | _frag/verdad/navegacion | siempre |
+| Expediente | _frag/verdad/completar | en el enlace de cerrar |
+| Expediente | Expediente Completo | cerrar con la lectura completa (en el enlace: consulta cerrada, afinidad −5) |
+| Expediente | Expediente Incompleto | cerrar antes de la última página |
+| Expediente | _frag/afinidad/cambiar | en el enlace de cerrar, si completo (−5) |
+| Expediente Incompleto | _frag/verdad/enlace_abrir | volver a abrirlo (empieza en la página 1) |
+| Expediente Incompleto | Expediente | enlace del lector (_destino) |
+| Expediente Incompleto | Sala de Consulta | dejarlo |
+| Expediente Completo | _frag/verdad/reaccion | siempre (V-4) |
+| Expediente Completo | _frag/cap3/marta/opciones | siempre (Marta aparece) |
+| _frag/cap3/marta/opciones | Marta Huida | esquivar con esquive disponible (pasa a gastado) |
+| _frag/cap3/marta/opciones | Marta Atrapada | esquivar con esquive gastado (D-14); cordura −1 |
+| _frag/cap3/marta/opciones | Marta Defensa | con el Cuchillo y cuchillo guardado (pasa a usado); afinidad +10 |
+| _frag/cap3/marta/opciones | Marta Desarme | con el Cuchillo y cuchillo usado (pasa a perdido; sale del inventario); afinidad +10; cordura −1 |
+| _frag/cap3/marta/opciones | _frag/cordura/cambiar | en los enlaces que acaban en la 207 (−1) |
+| _frag/cap3/marta/opciones | _frag/afinidad/cambiar | en los enlaces del cuchillo (+10) |
+| Marta Huida | Hall | siempre |
+| Marta Defensa | Hall | siempre |
+| Marta Atrapada | Habitación 207 | siempre |
+| Marta Desarme | Habitación 207 | siempre |
+| Habitación 207 | 207 Cama | siempre |
+| Habitación 207 | 207 Escritorio | siempre |
+| Habitación 207 | 207 Baño | siempre (en el enlace: cordura +1, cada visita) |
+| Habitación 207 | _frag/cordura/cambiar | en el enlace del baño (+1) |
+| Habitación 207 | 207 Cheshire | habitacion_207 explorada: acercarse a la puerta (+10; −10 si escalera visitada) |
+| Habitación 207 | 207 Ignorar | habitacion_207 explorada: ignorarla (−10) |
+| Habitación 207 | _frag/afinidad/cambiar | en los enlaces de la puerta |
+| 207 Cama | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
+| 207 Escritorio | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
+| 207 Baño | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
+| 207 Ignorar | Hall | siempre |
+| 207 Cheshire | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar; pasa a preguntado) |
+| 207 Cheshire | _frag/afinidad/cambiar | en el enlace del acertijo (+5) |
+| 207 Cheshire | Hall | siempre |
+| Patio | Patio Deportista | ayudar al chico (−10) |
+| Patio | Patio Cheshire | ir con Cheshire (+10) |
+| Patio | _frag/afinidad/cambiar | en los dos enlaces |
+| Patio Deportista | Patio Sándwich | con el Sándwich (en el enlace: sale del inventario; deportista sandwich) |
+| Patio Deportista | Patio Levantarse | ayudarle a levantarse (en el enlace: deportista levantado) |
+| Patio Sándwich | Patio Cheshire | siempre |
+| Patio Levantarse | Patio Cheshire | siempre |
+| Patio Cheshire | Salida Patio | salir por la valla |
+| Salida Patio | _frag/afinidad/cambiar | en el enlace al epílogo (+10) |
+| Salida Patio | Epílogo | siempre |
+| Epílogo | _frag/codigo/generar | siempre |
 
 ## Progreso
 
 - **Hecho:**
-  - Rama `capitulo-3`, subida.
-  - Esquema literal del autor (ubicación provisional, ver más abajo).
-  - Análisis inicial.
-  - Tabla de estado que llega del cap. 2.
-  - Registro de conflictos (C-01…C-12, C-15; tareas T-016…T-020).
-  - Decisiones del autor: G-1…G-4, D-01…D-24 salvo D-25, y S-1 y S-2. S-3 rechazado: Hartmann solo aparece al volver de aseos, cafetería o biblioteca.
-  - Tareas de arquitectura T-021, T-022 y T-023 (esta, aprobada).
-  - Afinidad con Cheshire: el añadido del autor está al final del esquema; conflicto C-16 y tarea T-024; D-26 (qué la mueve en el cap. 3) y D-27 (oculta) decididas por el autor.
-- **Falta:** objetivo, información que debe aparecer, pasajes, grafo, transiciones, diferencias con el `.twee` y esqueletos de ficha.
-- **D-25 decidida (T-037):** eslabón del cap. 3 al contrato de `bible/decisiones.md`; 14 combinaciones alcanzables; casos `desconocido` anotados para T-034.
-- **T-034:** D-32 (reacciones de Cheshire al código, con tres niveles según los intentos) y D-33 (`desconocido` = «no ocurrió»).
-- **T-030:** D-31 (los tres expedientes; el de Justin, el más incompleto, sin la línea de autolesión ni «trazos torpes»).
-- **T-028:** D-28 (Marta fuera de la recepción y vuelta por el ruido), D-29 (herida reflejada) y D-30 (espejo normal).
-- **T-027:** D-01 y D-02 pasadas al código encadenado; Verdad en el cap. 3 (V-1…V-6).
-- **D-26 revisada (T-025):** valores de M-08 en la tabla; reproche de la 207 automático, solo si se acerca a la puerta; segundo uso del cuchillo ++; salto del deportista intencionado. Rango del cap. 3: de −25 a +50.
-- **Decisiones pendientes:** ninguna de afinidad (calibrada en T-024 y T-025).
-- **Conflictos abiertos:** todos, pendientes de canonizar (T-016…T-020 y T-024).
-- **Ubicación provisional del esquema:** `diseno/cap3/fichas/_esquema-autor.md` **no es una ficha**. Está ahí porque las comprobaciones aún no admiten `diseno/cap3/esquema-autor.md` (T-021). Cuando arquitectura cierre T-021: `git mv diseno/cap3/fichas/_esquema-autor.md diseno/cap3/esquema-autor.md`, quitar el aviso de su cabecera y actualizar las referencias (cabecera de este fichero, T-002, T-016 y T-021 en `pendientes.md`).
-- **Por dónde seguir:**
-  1. Dibujar el grafo completo con hub único: clave → Inicio/Hall → puerta, recepción y candado, aseos, cafetería, biblioteca, escalera, consulta y expediente, Marta, 207 mini-hub, patio, epílogo y Game Over. Las zonas que dependen de T-016…T-020 quedan marcadas DUDA.
-  2. El autor revisa el grafo.
-  3. Esqueletos de ficha.
+  - Rama `capitulo-3`.
+  - Esquema literal del autor en `diseno/cap3/esquema-autor.md` (T-045, 2026-11-27).
+  - Análisis inicial; decisiones del autor G-1…G-4, D-01…D-33, V-1…V-6, S-1 y S-2 (S-3 rechazado).
+  - Afinidad (D-26, D-27; T-024, T-025), código de salida (D-25, T-037), código de entrada (D-32, D-33, T-034), Verdad (V-1…V-6, T-027), recepción y espejo (D-28…D-30, T-028), expedientes (D-31, T-030).
+  - **2026-11-27:** conflictos C-01…C-16 revisados contra `bible/`: todos canonizados; C-17 nuevo (cómo enseña el epílogo el código), DUDA para diseno-narrativo (T-058).
+  - **2026-11-27 (T-047):** «Estado que llega del cap. 2» con los valores reales de `_datos/codigo/cap2`; D-33 y los casos `desconocido` de D-25 al día (solo UNKNOWN). Cambio en el juego: HOPE vio a la mujer **y usó el cuchillo**.
+  - **2026-11-27:** objetivo, información que debe aparecer, decisiones de estructura D-34…D-46 (propuestas del rol), piezas comunes, pasajes (50), grafo, transiciones (100) y diferencias con el `.twee`.
+- **Falta:**
+  1. **Visto bueno del autor** al grafo, a las tablas y a D-34…D-46.
+  2. Esqueletos de ficha, uno por pasaje de la tabla «Pasajes» (paso 6 de T-002). Las fichas de lo común no van aquí (T-049, T-050, T-052, T-054).
+- **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-058 (C-17, diseno-narrativo), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
