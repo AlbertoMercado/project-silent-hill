@@ -4,7 +4,7 @@
 > El `.twee` de `Capitulo 3/deployment/` es material de partida, no contrato: el autor ha decidido
 > rehacer el capítulo casi por completo. Las tablas «Pasajes» y «Transiciones» y el grafo se
 > comprobarán con `python3 tools/comprobar_grafo.py 3` cuando el capítulo esté en `fuente/` (T-005).
-> **Estado: grafo y tablas propuestos (2026-11-27), pendientes del visto bueno del autor. Las fichas esperan a ese visto bueno.**
+> **Estado: diseño cerrado (T-002). Grafo, tablas y D-34…D-46 aprobados por el autor el 2026-11-27; 50 fichas en `esqueleto` en `diseno/cap3/fichas/`.**
 
 ## Objetivo del capítulo
 
@@ -178,8 +178,8 @@ Añadido del autor al esquema (2026-11-08). Canon: M-08 y M-09 (T-024; C-16 cano
 - Con la entrada del cap. 2 (35-65, M-08), el cap. 3 termina entre 10 y 100, y se acota con `(max:)`.
 - **Distinto de M-08**, cuyo *porqué* dice «entre −45 y +55»: pendiente para diseno-narrativo (T-042). No cambia ninguna regla ni ningún valor de paso.
 
-### Estructura del grafo (rol, 2026-11-27; se revisan con el grafo)
-Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Son propuestas del rol: el autor las aprueba, cambia o descarta al revisar el grafo.
+### Estructura del grafo (rol; aprobadas por el autor el 2026-11-27)
+Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las propuso el rol y **el autor las aprobó con el grafo el 2026-11-27**, sin cambios.
 
 - **D-34 Estado del capítulo en `$estado's cap3`** (regla 5: enums, no booleanos sueltos). Lo crea `_frag/cap3/estado_inicial` (D-45). *Porqué:* una clave por cada cosa que el grafo tiene que recordar, y `cuchillo` es ya el valor de P3 (D-25), así el epílogo no reconstruye nada. *Descartado:* las más de 30 variables sueltas del `.twee`.
 
@@ -452,7 +452,7 @@ No están en `Capitulo 3/fuente/`, así que no van en la tabla «Pasajes» (`com
 
 ## Pasajes
 
-Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2` (lo escribe `_frag/codigo/aplicar`); `inv` = `$estado's inventario`; «afinidad» y «cordura» = `$estado's afinidad` y `$estado's cordura`, siempre con `_frag/afinidad/cambiar` y `_frag/cordura/cambiar`. Etiquetas: `Recapitulación` lleva `inicio-capitulo`, `pedir-codigo` y `no-hud`; `Inicio`, `primera-escena`; `Expediente` y `Epílogo`, `no-hud`; `_datos/cap3/destinos`, `biblioteca datos`; los `_frag/`, `biblioteca fragmento`. Las fichas están por crear (paso 6, tras el visto bueno del grafo).
+Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2` (lo escribe `_frag/codigo/aplicar`); `inv` = `$estado's inventario`; «afinidad» y «cordura» = `$estado's afinidad` y `$estado's cordura`, siempre con `_frag/afinidad/cambiar` y `_frag/cordura/cambiar`. Etiquetas: `Recapitulación` lleva `inicio-capitulo`, `pedir-codigo` y `no-hud`; `Inicio`, `primera-escena`; `Expediente` y `Epílogo`, `no-hud`; `_datos/cap3/destinos`, `biblioteca datos`; los `_frag/`, `biblioteca fragmento`. Las fichas existen en estado `esqueleto` desde el 2026-11-27.
 
 | pasaje | tipo | ficha | lee | escribe | decisiones |
 |---|---|---|---|---|---|
@@ -816,7 +816,7 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 
 ## Progreso
 
-- **Hecho:**
+- **Hecho (T-002 cerrada el 2026-11-27):**
   - Rama `capitulo-3`.
   - Esquema literal del autor en `diseno/cap3/esquema-autor.md` (T-045, 2026-11-27).
   - Análisis inicial; decisiones del autor G-1…G-4, D-01…D-33, V-1…V-6, S-1 y S-2 (S-3 rechazado).
@@ -824,7 +824,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-11-27:** conflictos C-01…C-16 revisados contra `bible/`: todos canonizados; C-17 nuevo (cómo enseña el epílogo el código), DUDA para diseno-narrativo (T-058).
   - **2026-11-27 (T-047):** «Estado que llega del cap. 2» con los valores reales de `_datos/codigo/cap2`; D-33 y los casos `desconocido` de D-25 al día (solo UNKNOWN). Cambio en el juego: HOPE vio a la mujer **y usó el cuchillo**.
   - **2026-11-27:** objetivo, información que debe aparecer, decisiones de estructura D-34…D-46 (propuestas del rol), piezas comunes, pasajes (50), grafo, transiciones (100) y diferencias con el `.twee`.
-- **Falta:**
-  1. **Visto bueno del autor** al grafo, a las tablas y a D-34…D-46.
-  2. Esqueletos de ficha, uno por pasaje de la tabla «Pasajes» (paso 6 de T-002). Las fichas de lo común no van aquí (T-049, T-050, T-052, T-054).
+  - **2026-11-27:** el autor aprueba el grafo, las tablas y D-34…D-46. Esqueletos de ficha de los 50 pasajes en `diseno/cap3/fichas/` (estado `esqueleto`, `comprobar_ficha.py` sin errores). Las fichas de lo común no van aquí (T-049, T-050, T-052, T-054).
+- **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`), cuánto dice la pista del acertijo (`cheshire-acertijo`) y C-17 en el `epilogo` (T-058).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-058 (C-17, diseno-narrativo), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
