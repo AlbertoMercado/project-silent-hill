@@ -1,0 +1,13 @@
+:: _frag/aviso/continuar [biblioteca fragmento]
+<!-- lee: etiquetas de los pasajes | escribe: —
+     Final del pasaje común «Aviso de contenido» (T-039, docs/JUEGO.md §6; texto en shared/aviso/, lo escribe implementacion):
+     enlace «Continuar» a la primera pantalla del capítulo, que es el único pasaje con la etiqueta inicio-capitulo.
+     Así el mismo aviso vale para todos los capítulos. Si no hay exactamente uno, lo dice en pantalla (error de montaje). -->{
+(set:_inicio to (passages: where its tags contains "inicio-capitulo"))
+(if:_inicio's length is 1)[
+(link:"Continuar")[(goto:_inicio's 1st's name)]
+]
+(else:)[
+(print:"ERROR DE MONTAJE: el capítulo necesita un único pasaje con la etiqueta inicio-capitulo (hay " + (str:_inicio's length) + ").")
+]
+}

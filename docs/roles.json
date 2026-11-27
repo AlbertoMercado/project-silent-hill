@@ -21,7 +21,7 @@
       "diseno/cap*/fichas/**", "diseno/verdad/**", "diseno/comun/**"
     ],
     "implementacion": [
-      "Capitulo */fuente/**", "Capitulo 3/deployment/**", "Capitulo */build/**", "shared/verdad/**", "shared/comun/**",
+      "Capitulo */fuente/**", "Capitulo 3/deployment/**", "Capitulo */build/**", "shared/verdad/**", "shared/comun/**", "shared/aviso/**",
       "tests/dorado/**", "tests/semillas/**",
       "diseno/cap*/fichas/**", "diseno/verdad/**", "diseno/comun/**"
     ]

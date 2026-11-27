@@ -3,7 +3,7 @@
 Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idioma de la obra: español.
 
 ## Estructura
-- `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`) · `shared/juego/` HUD, cordura y Game Over desde el cap. 3 (ver `docs/JUEGO.md`) · `shared/comun/` texto común a varios capítulos (Game Over) · `shared/verdad/` texto de los fragmentos de la Verdad, comunes a todos los capítulos desde el 3 (ver `docs/VERDAD.md`)
+- `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`) · `shared/juego/` HUD, cordura y Game Over desde el cap. 3 (ver `docs/JUEGO.md`) · `shared/comun/` texto común a varios capítulos (Game Over) · `shared/aviso/` aviso de contenido, en todos los capítulos · `shared/verdad/` texto de los fragmentos de la Verdad, comunes a todos los capítulos desde el 3 (ver `docs/VERDAD.md`)
 - `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo 3/deployment/` el capítulo 3, provisionalmente en un único .twee sin build ni tests (hasta T-005) · `Capitulo N/build/` HTML publicados
 - `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo)
 - `diseno/` producción: `capN/diseno.md` y `capN/fichas/` (una ficha por pasaje); `verdad/` fichas de los fragmentos de la Verdad; `comun/` fichas del texto común; `_plantilla.md` y un ejemplo
@@ -42,6 +42,7 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 - Si tocaste el código entre capítulos (`shared/logic/codigo*.twee`): `python3 tools/test_codigo.py`.
 - Si tocaste el lector de la Verdad (`shared/logic/verdad.twee`): `python3 tools/test_verdad.py`.
 - Si tocaste `shared/juego/` (HUD, cordura, Game Over): `python3 tools/test_juego.py`.
+- Si tocaste el aviso de contenido (`shared/logic/aviso.twee`, `shared/aviso/`): `python3 tools/test_aviso.py`.
 - Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.
 - Si tocaste el diseño o los enlaces de un capítulo: `python3 tools/comprobar_grafo.py N` sin diferencias.
 - Antes de proponer una narración enriquecida al autor: `python3 tools/revisar_texto.py <ficha>` sin BLOQUEA.

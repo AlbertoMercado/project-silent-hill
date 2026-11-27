@@ -59,7 +59,9 @@ def compilar(n):
     """Compila el capítulo en un temporal (no toca Capitulo N/build/, que publica implementacion)."""
     d = f'Capitulo {n}'
     inc = ['shared/style', 'shared/logic'] if os.path.exists(os.path.join(RAIZ, d, 'fuente', '_historia.twee')) else []
-    if inc and n >= 3:   # como tools/build.sh
+    if inc and os.path.isdir(os.path.join(RAIZ, 'shared', 'aviso')):   # como tools/build.sh
+        inc.append('shared/aviso')
+    if inc and n >= 3:
         inc += [d for d in ('shared/juego', 'shared/comun', 'shared/verdad') if os.path.isdir(os.path.join(RAIZ, d))]
     sal = tempfile.NamedTemporaryFile(suffix='.html', delete=False).name
     env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))

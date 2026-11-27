@@ -61,3 +61,27 @@ Va en el trabajo `codigo` de la CI.
 - **diseno-capitulos:** esqueleto de `diseno/comun/game-over.md` (M-10).
 - **implementacion:** el pasaje `Game Over` en `shared/comun/game_over.twee`, con su ficha aprobada.
 - **T-005:** el cap. 3 usa estas piezas. Sus `$cordura`, `$cordura_maxima`, `$mostrar_hud`, `$inventario` y el pasaje `HUD` del `deployment` pasan a `$estado's cordura`, `$estado's inventario` y la etiqueta `no-hud`.
+
+## 6. Aviso de contenido (T-039)
+
+*Decidido por el autor (2026-11-27):*
+- El aviso sale **al empezar cada capítulo**, porque se puede entrar en cualquiera con su clave.
+- Es un mismo texto para todos.
+- Da un recurso de ayuda **genérico**, sin números concretos.
+- El texto va por el flujo de fichas y lo aprueba el autor. No debe adelantar la Verdad (C5): ni nombrar a Justin ni decir cómo muere.
+
+| qué | dónde | quién lo escribe |
+|---|---|---|
+| Pasaje `Aviso de contenido` (etiqueta `no-hud`), que termina con `(display:"_frag/aviso/continuar")` | `shared/aviso/aviso.twee` | **implementacion**, desde su ficha aprobada |
+| Ficha | `diseno/comun/aviso-contenido.md`, con `capitulo: aviso` (así `comprobar_pasaje.py` busca el pasaje en `shared/aviso/`) | diseno-capitulos (esqueleto), preparacion-pasaje, generacion-pasaje, implementacion |
+| `_frag/aviso/continuar`: enlace «Continuar» al único pasaje del capítulo con la etiqueta `inicio-capitulo` | `shared/logic/aviso.twee` | **arquitectura** |
+
+**Enganche en cada capítulo** (lo hace implementacion cuando el texto esté aprobado, porque cambia lo que se ve):
+1. En `_historia.twee`, `"start": "Aviso de contenido"`.
+2. La primera pantalla del capítulo lleva la etiqueta `inicio-capitulo`. En los caps. 1 y 2 es `Inicio`. En el cap. 3, la pantalla de la clave (T-005).
+3. Regrabar el dorado del capítulo con `--actualizar` en el mismo commit: todos los caminos empiezan ahora por el aviso.
+
+Si un capítulo no tiene exactamente un pasaje `inicio-capitulo`, el aviso muestra «ERROR DE MONTAJE» en vez de «Continuar».
+
+`tools/build.sh` incluye `shared/aviso/` en **todos** los capítulos migrados (los otros textos comunes solo entran desde el cap. 3). Prueba: `python3 tools/test_aviso.py`, que va en el trabajo `codigo` de la CI. Compila el aviso con dos capítulos de prueba y uno sin `inicio-capitulo`. Cuando exista `shared/aviso/`, comprueba además que su pasaje termina con el enlace común.
+

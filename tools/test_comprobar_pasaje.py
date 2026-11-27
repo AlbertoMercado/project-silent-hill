@@ -44,6 +44,7 @@ caso('sin cabecera', cp.comparar('## Narración\nx', pasajes(TEXTO)), False, 'ca
 caso('capitulo: verdad -> shared/verdad/ (T-043)', [] if cp.carpeta_de('verdad', '/r') == os.path.join('/r', 'shared', 'verdad') else [cp.carpeta_de('verdad', '/r')], True)
 caso('capitulo: 3 -> Capitulo 3/fuente/', [] if cp.carpeta_de('3', '/r') == os.path.join('/r', 'Capitulo 3', 'fuente') else [cp.carpeta_de('3', '/r')], True)
 caso('capitulo: comun -> shared/comun/ (T-022)', [] if cp.carpeta_de('comun', '/r') == os.path.join('/r', 'shared', 'comun') else [cp.carpeta_de('comun', '/r')], True)
+caso('capitulo: aviso -> shared/aviso/ (T-039)', [] if cp.carpeta_de('aviso', '/r') == os.path.join('/r', 'shared', 'aviso') else [cp.carpeta_de('aviso', '/r')], True)
 caso('capitulo desconocido -> sin carpeta', [] if cp.carpeta_de('x', '/r') is None else [cp.carpeta_de('x', '/r')], True)
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')

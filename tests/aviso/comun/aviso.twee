@@ -1,0 +1,3 @@
+:: Aviso de contenido [no-hud]
+<!-- lee: — | escribe: — (de prueba: el de verdad lo escribe implementacion en shared/aviso/, T-039) -->AVISO-RELLENO
+(display:"_frag/aviso/continuar")

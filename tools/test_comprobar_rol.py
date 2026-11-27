@@ -37,6 +37,8 @@ prueba_rutas('implementacion', ['shared/verdad/fragmento-1.twee', 'diseno/verdad
 prueba_rutas('implementacion', ['shared/logic/verdad.twee'], ['shared/logic/verdad.twee'])
 prueba_rutas('implementacion', ['shared/comun/game_over.twee', 'diseno/comun/game-over.md'], [])
 prueba_rutas('implementacion', ['shared/juego/juego.twee'], ['shared/juego/juego.twee'])
+prueba_rutas('implementacion', ['shared/aviso/aviso.twee', 'diseno/comun/aviso-contenido.md'], [])
+prueba_rutas('implementacion', ['shared/logic/aviso.twee'], ['shared/logic/aviso.twee'])
 prueba_rutas('diseno-capitulos', ['diseno/comun/game-over.md'], [])
 prueba_rutas('arquitectura', ['shared/juego/juego.twee', 'shared/juego/hud.css'], [])
 prueba_rutas('diseno-narrativo', ['diseno/verdad/fragmento-1-pagina-1.md'], ['diseno/verdad/fragmento-1-pagina-1.md'])

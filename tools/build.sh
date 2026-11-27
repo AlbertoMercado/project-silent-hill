@@ -11,8 +11,10 @@ mkdir -p "$dir/build"
 # Desde el cap. 3 entran además (si existen) el HUD, la cordura y el Game Over (shared/juego/, docs/JUEGO.md),
 # el texto común (shared/comun/) y los fragmentos de la Verdad (shared/verdad/, docs/VERDAD.md); así nada de eso
 # aparece en el HTML de los capítulos anteriores. Misma lista en tools/contar_combinaciones.py.
+# El aviso de contenido (shared/aviso/, T-039) entra en todos los capítulos migrados.
 if [ -f "$dir/fuente/_historia.twee" ]; then inc=(shared/style shared/logic); else inc=(); fi
 lint_inc=(shared/logic)
+if [ "${#inc[@]}" -gt 0 ] && [ -d shared/aviso ]; then inc+=(shared/aviso); lint_inc+=(shared/aviso); fi
 if [ "${#inc[@]}" -gt 0 ] && [ "$n" -ge 3 ]; then
   for d in shared/juego shared/comun shared/verdad; do
     [ -d "$d" ] && inc+=("$d") && lint_inc+=("$d")
