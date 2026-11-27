@@ -41,7 +41,7 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 - `tools/comprobar_flujo.sh` sin fallos (es lo que ejecuta la CI en el trabajo `flujo`).
 - Si tocaste el código entre capítulos (`shared/logic/codigo*.twee`): `python3 tools/test_codigo.py`.
 - Si tocaste el lector de la Verdad (`shared/logic/verdad.twee`): `python3 tools/test_verdad.py`.
-- Si tocaste `shared/juego/` (HUD, cordura, Game Over): `python3 tools/test_juego.py`.
+- Si tocaste `shared/juego/` (HUD, cordura, Game Over, reacciones al código): `python3 tools/test_juego.py` y `python3 tools/test_codigo_reaccion.py`.
 - Si tocaste el aviso de contenido (`shared/logic/aviso.twee`, `shared/aviso/`): `python3 tools/test_aviso.py`.
 - Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.
 - Si tocaste el diseño o los enlaces de un capítulo: `python3 tools/comprobar_grafo.py N` sin diferencias.

@@ -1,0 +1,42 @@
+:: Comprobación del código [no-hud]
+<!-- lee: $codigo | escribe: $estado (en el enlace «Comenzar capítulo N», con _frag/codigo/aplicar)
+     Reacción de Cheshire al código de entrada (T-044, opción C; docs/CODIGO-ENCADENADO.md §5 bis; D-32). Se llega aquí
+     desde el pasaje del capítulo con la etiqueta pedir-codigo, después de _frag/codigo/comprobar. Muestra la reacción
+     común (_frag/codigo/reaccion/<r>, texto en shared/comun/), el añadido del capítulo si existe
+     (_frag/capN/codigo/<r>) y la salida: con un código válido, empezar el capítulo; si no, solo reintentar. -->(display:"_frag/codigo/reaccion")
+
+:: _frag/codigo/reaccion [biblioteca fragmento]
+<!-- lee: $codigo, nombres y etiquetas de los pasajes | escribe: $estado (solo dentro del enlace de empezar)
+     <r> = $codigo's resultado (vacio, incompleto, sobrante, erroneo o valido), salvo UNKNOWN (válido sin estado,
+     D-02), que es «desconocido». Los niveles según $codigo's intentos van dentro de cada reacción común.
+     Los (display:) van fuera de las llaves para que el texto de las reacciones conserve sus saltos de línea. -->{
+(set:_r to $codigo's resultado)
+(if:_r is "valido" and $codigo's sin_estado)[
+(set:_r to "desconocido")
+]
+(set:_comun to "_frag/codigo/reaccion/" + _r)
+(set:_extra to "_frag/cap" + (str:$codigo's capitulo) + "/codigo/" + _r)
+(set:_hay_comun to (passages: where its name is _comun)'s length is 1)
+(set:_hay_extra to (passages: where its name is _extra)'s length is 1)
+}(if:_hay_comun)[(display:_comun)]
+(unless:_hay_comun)[(print:"ERROR DE MONTAJE: falta la reacción común «" + _comun + "» (shared/comun/).")]
+(if:_hay_extra)[(display:_extra)]
+(display:"_frag/codigo/reaccion_salida")
+
+:: _frag/codigo/reaccion_salida [biblioteca fragmento]
+<!-- lee: $codigo, etiquetas de los pasajes | escribe: $estado (dentro del enlace de empezar)
+     Válido: «Comenzar capítulo N» aplica el código y va al pasaje con la etiqueta primera-escena.
+     No válido: «Introducir código de nuevo» vuelve al pasaje con la etiqueta pedir-codigo (después de un error solo
+     se puede reintentar, D-32). -->{
+(set:_primera to (passages: where its tags contains "primera-escena"))
+(set:_pedir to (passages: where its tags contains "pedir-codigo"))
+(if:$codigo's resultado is "valido" and _primera's length is 1)[
+(link:"Comenzar capítulo " + (str:$codigo's capitulo))[(display:"_frag/codigo/aplicar")(goto:_primera's 1st's name)]
+]
+(else-if:$codigo's resultado is not "valido" and _pedir's length is 1)[
+(link:"Introducir código de nuevo")[(goto:_pedir's 1st's name)]
+]
+(else:)[
+(print:"ERROR DE MONTAJE: el capítulo necesita un único pasaje con la etiqueta primera-escena y otro con pedir-codigo.")
+]
+}

@@ -131,7 +131,32 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
   - `intentos`: cuántos códigos no válidos se han introducido. Se acumula durante la partida y Cheshire puede reaccionar distinto la segunda vez;
   - `sin_estado`: si el código empieza por UNKNOWN.
 - *Decidido por el autor (2026-11-10):* con un código erróneo, incompleto o sobrante **solo se puede reintentar**. No hay forma de empezar sin código ni de aprovechar la parte válida.
-- **Lo que dice Cheshire no es de arquitectura.** Hacen falta pasajes de reacción para `vacio`, `incompleto`, `sobrante` y `erroneo` (que puede usar `erroneos` y `orden` para señalar qué capítulo falla), y para UNKNOWN. Pendiente para diseno-capitulos (T-034).
+- **Lo que dice Cheshire no es de arquitectura.** Hacen falta pasajes de reacción para `vacio`, `incompleto`, `sobrante` y `erroneo` (que puede usar `erroneos` y `orden` para señalar qué capítulo falla), y para UNKNOWN. Pendiente para diseno-capitulos (T-034). Dónde viven: §5 bis.
+
+### 5 bis. Reacciones de Cheshire: comunes, con un añadido por capítulo (T-044)
+
+*Decidido por el autor (2026-11-27), opción C:* cada reacción se escribe **una vez** y vale para todos los capítulos (regla 7). Un capítulo puede añadir una línea propia sin tocar la común.
+
+| qué | dónde | quién lo escribe |
+|---|---|---|
+| Pasaje `Comprobación del código` (`no-hud`), que elige la reacción y la salida | `shared/juego/codigo_reaccion.twee` | **arquitectura** |
+| Reacción común de cada resultado: `_frag/codigo/reaccion/vacio`, `/incompleto`, `/sobrante`, `/erroneo`, `/valido` y `/desconocido` (UNKNOWN: válido sin estado, D-02). Los tres niveles según `$codigo's intentos` (D-32) van dentro, con `(if:)` | `shared/comun/codigo_reacciones.twee` | **implementacion**, desde fichas en `diseno/comun/` (`capitulo: comun`) |
+| Añadido opcional de un capítulo: `_frag/capN/codigo/<r>` (por ejemplo, el cap. 4 diciendo qué eslabón falla con `$codigo's erroneos`) | `Capitulo N/fuente/` | **implementacion** |
+
+**Qué pone el capítulo:**
+- El pasaje que pide el código, con la etiqueta `pedir-codigo`. Su enlace de enviar hace `(set:_capitulo to N)`, `(set:_entrada to …)` y `(display:"_frag/codigo/comprobar")`, y lleva a `Comprobación del código`.
+- La primera escena, con la etiqueta `primera-escena`.
+
+**Qué hace `Comprobación del código`:**
+1. Muestra la reacción común.
+2. Muestra el añadido del capítulo, si existe.
+3. Muestra la salida:
+   - **código válido:** «Comenzar capítulo N», que ejecuta `_frag/codigo/aplicar` dentro del enlace (regla 4) y va a `primera-escena`;
+   - **código no válido:** solo «Introducir código de nuevo», que vuelve a `pedir-codigo` (D-32).
+
+Si falta una reacción común o una de las dos etiquetas, se ve «ERROR DE MONTAJE» en pantalla.
+
+Los `(display:)` de las reacciones van **fuera** de las llaves `{}`, que colapsan los espacios: así el texto conserva sus saltos de línea. Prueba: `python3 tools/test_codigo_reaccion.py` (CI, trabajo `codigo`).
 
 ## 6. Compatibilidad con los códigos antiguos
 
@@ -186,6 +211,6 @@ En `pendientes.md`:
 - **T-023:** cambia de alcance. Hecha (2026-11-17): no hacen falta palabras nuevas del cap. 2 (§6).
 - **T-032 (autor):** las palabras.
 - **T-033 (diseno-narrativo):** qué codifica cada eslabón y las DUDAS.
-- **T-034 (diseno-capitulos):** las reacciones de Cheshire y los supuestos `desconocido`.
+- **T-034 (diseno-capitulos):** las reacciones de Cheshire y los supuestos `desconocido`. Dónde vive su texto: §5 bis (T-044).
 - **T-035 (implementacion):** el Final del cap. 2 con `_frag/codigo/generar` (las palabras no cambian).
 - **T-005:** cómo enganchar el código al migrar el cap. 3.

@@ -15,6 +15,7 @@ Piezas de juego comunes a todos los capítulos desde el 3. Las decide **arquitec
 | qué | dónde | quién lo escribe |
 |---|---|---|
 | HUD, cambio de cordura, desvío al Game Over, enlace de reinicio y CSS del HUD | `shared/juego/` (`juego.twee`, `hud.css`) | **arquitectura** |
+| Pasaje `Comprobación del código` (reacción de Cheshire al código de entrada; reacciones comunes en `shared/comun/`) | `shared/juego/codigo_reaccion.twee` | **arquitectura** (contrato en `docs/CODIGO-ENCADENADO.md` §5 bis) |
 | Pasaje `Game Over`: escena de M-10, rótulo y `(display:"_frag/juego/reiniciar")` al final | `shared/comun/game_over.twee` | **implementacion**, desde su ficha aprobada |
 | Ficha del Game Over | `diseno/comun/game-over.md` (`capitulo: comun`) | diseno-capitulos (esqueleto), preparacion-pasaje, generacion-pasaje, implementacion |
 | Qué decisiones mueven la cordura | el diseño de cada capítulo (en el cap. 3, D-03 y M-05) | diseno-capitulos |

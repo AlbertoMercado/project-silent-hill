@@ -1,0 +1,29 @@
+:: _frag/codigo/reaccion/vacio [biblioteca fragmento]
+REACCION-vacio
+NIVEL-(print:(str:$codigo's intentos))
+
+
+:: _frag/codigo/reaccion/erroneo [biblioteca fragmento]
+REACCION-erroneo
+NIVEL-(print:(str:$codigo's intentos))
+
+
+:: _frag/codigo/reaccion/sobrante [biblioteca fragmento]
+REACCION-sobrante
+NIVEL-(print:(str:$codigo's intentos))
+
+
+:: _frag/codigo/reaccion/incompleto [biblioteca fragmento]
+REACCION-incompleto
+
+
+:: _frag/codigo/reaccion/valido [biblioteca fragmento]
+REACCION-valido
+
+
+:: _frag/codigo/reaccion/desconocido [biblioteca fragmento]
+REACCION-desconocido
+
+
+:: _frag/cap3/codigo/erroneo [biblioteca fragmento]
+EXTRA-CAP3-ERRONEO
