@@ -1,7 +1,7 @@
 ---
 id: cap3/estado-inicial
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -26,7 +26,7 @@ Fragmento de datos sin texto visible: crea el estado del capítulo y el inventar
 - `cuchillo` es guardado si el cuchillo del cap. 2 es `aceptado` o `utilizado`; si no, nunca. Con guardado, «Cuchillo» entra en `$estado's inventario` (M-12).
 - No toca la cordura ni la afinidad: ya las pone `_frag/codigo/aplicar` (D-03, M-08).
 - Se muestra una sola vez, con guarda (regla 4).
-- Nombres de los objetos en el HUD: «Cuchillo», «Dibujo», «Sándwich», «Acertijo» y «Llave» (D-34, M-12).
+- Nombres de los objetos en el HUD: «Cuchillo», «Dibujo», «Sándwich», «Acertijo» y «Llave» (D-34, M-12), sin nombre más descriptivo (decidido por el autor, T-060, opción a).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 -
@@ -42,7 +42,8 @@ Fragmento de datos sin texto visible: crea el estado del capítulo y el inventar
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Aprobado por el autor (T-060). -->
+Sin texto visible: fragmento de datos. Crea `$estado's cap3` con los valores iniciales de D-34 y, si `cuchillo` es guardado, añade «Cuchillo» a `$estado's inventario`. Nombres del inventario: «Cuchillo», «Dibujo», «Sándwich», «Acertijo», «Llave».
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
