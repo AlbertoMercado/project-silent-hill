@@ -1,7 +1,7 @@
 ---
 id: cap3/hall
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: hub
@@ -24,6 +24,8 @@ Vuelta al hall desde cualquier sala: Samantha vuelve al centro de la planta 1 y 
 - Es el hub único del capítulo: todas las salas vuelven aquí (D-06).
 - La primera vez que `consulta` es hartmann_sale (vuelve de aseos, cafetería o biblioteca), muestra `_frag/cap3/hall/hartmann` y pasa a abierta, con guarda (S-3).
 - Al final, el menú del hall.
+- Un solo texto de vuelta, igual con cualquier cordura (decidido por el autor, T-060, DUDA a). Empieza «Samantha vuelve al hall principal», sin puerta que chirría: se vuelve también desde sitios sin puerta (decidido por el autor, T-060).
+- No se muestra que Cheshire se ha ido al elegir otro destino mientras espera: su ausencia ya se nota en `Escalera` (decidido por el autor, T-060).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Base: «Salir» del `.twee` (la vuelta al hall), en versión breve.
@@ -40,7 +42,14 @@ Breve; el hall como lugar de paso cada vez más familiar e inquietante.
 - Texto corto de vuelta; con hartmann_sale, primero la escena de Hartmann.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): versión breve de «Salir» del .twee, en presente, solo con recortes. La guarda de hartmann_sale la fija implementacion (S-3). -->
+(if: $estado's cap3's consulta is "hartmann_sale")[(display: "_frag/cap3/hall/hartmann")]
+Samantha vuelve al hall principal. Sus pasos resuenan demasiado fuertes. Cada movimiento reverbera contra las paredes como si el lugar entero estuviera escuchando.
+Se detiene. Mira en todas direcciones. Puertas cerradas, pasillos que se pierden en la oscuridad, una recepción en penumbra al fondo. Nadie. Nada. Y aun así, no puede sacudirse la sensación de que alguien —o algo— la observa desde lo alto.
+
+(text-colour:yellow)[Samantha:] —Solo… sigue adelante.
+
+(display: "_frag/cap3/hall/menu")
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
@@ -50,4 +59,3 @@ Breve; el hall como lugar de paso cada vez más familiar e inquietante.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-- DUDA (texto): si la vuelta cambia con la cordura (M-05 lo permite, no lo exige). Opciones: (a) un solo texto; (b) una línea distinta en Pánico.
