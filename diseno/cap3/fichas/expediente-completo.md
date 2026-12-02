@@ -7,7 +7,7 @@ aprobacion:
 tipo: escena
 personajes: [samantha, marta]
 lugares: [hospital]
-lee_estado: [$estado's cap3's cuchillo]
+lee_estado: [$estado's cap3's cuchillo, $estado's heredado's cap2's cuchillo]
 escribe_estado: []
 salidas: [_frag/verdad/reaccion, cap3/marta/opciones]
 longitud: media
@@ -22,12 +22,13 @@ Samantha termina de leer su expediente, se mira los brazos, y Marta la descubre.
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Samantha acaba de leer su expediente completo (V-3).
-- Muestra la reacción del fragmento 1 (`_frag/verdad/reaccion`, común: los brazos y las cicatrices o la piel limpia, V-4, T-049); no se escribe aquí.
+- Muestra la reacción del fragmento 1 (`_frag/verdad/reaccion`, común: los brazos y las cicatrices o la piel limpia, V-4; ficha `diseno/verdad/fragmento-1-reaccion.md`); no se escribe aquí.
+- Antes de mostrar la reacción define la temporal `_brazos` (T-049, DUDA-1 a): `"marcados"` si el cuchillo del cap. 2 es `utilizado` o `entregado` o `$estado's cap3's cuchillo` es `usado` o `perdido` (D-15, SAM-14); si no, `"limpios"`.
 - La enfermera Marta aparece y la descubre (esquema, V-3).
 - Al final, las opciones de Marta (`_frag/cap3/marta/opciones`, D-39).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
-- Base: «Expediente Completo» del `.twee`, sin la parte de las cicatrices (va en la reacción común).
+- Base: «Expediente Completo» del `.twee`, sin la frase «Temblando, baja la mirada hacia sus brazos… páginas del expediente.» ni «Cicatriz» o «Sin Cicatriz»: van en la reacción común (T-049).
 
 ## Prohibido
 - Que Marta deje ver que conoce a Samantha desde niña (MAR-06, V-5).

@@ -128,6 +128,8 @@ Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen comple
   - cicatriz reciente (D-15) y cicatrices antiguas (SAM-14) si usó el cuchillo en el cap. 2 o hirió a Marta en el cap. 3. Si no, piel limpia y la duda «¿Estaba el doctor mintiendo?».
 
   Si un capítulo posterior muestra el fragmento 1 a quien no lo leyó aquí, esta reacción va con él (anotado en T-038).
+
+  *Fichas (T-049, 2026-12-02):* `diseno/verdad/fragmento-1-pagina-1…3.md` y `fragmento-1-reaccion.md`. Decidido por el autor: la reacción no lee claves de ningún capítulo; quien la muestra define antes la temporal `_brazos` (`"marcados"` o `"limpios"`), y en el cap. 3 lo hace «Expediente Completo» con la condición de arriba (contrato: T-069). Una sola marca fresca aunque se cumplan las dos condiciones. El contenedor y la cabecera «Página P» van en cada página. La frase de mirarse los brazos pasa de «Expediente Completo» a la reacción.
 - **V-5 Sin adelantos.** Ningún texto del cap. 3 fuera de Página 1-3 puede adelantar SAM-07, HAR-07 ni MAR-06 (M-11). Zonas que vigilar en sus fichas:
   - el archivador antes de abrirlo;
   - «Expediente Incompleto», que no resume páginas no leídas;
