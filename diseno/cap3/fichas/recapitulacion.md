@@ -13,7 +13,7 @@ salidas: [_frag/codigo/comprobar, Comprobación del código]
 longitud: corta
 ---
 <!--
-Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «Recapitulación». Decisiones: D-01, D-32, D-46 (diseno/cap3/diseno.md).
+Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «Recapitulación». Decisiones: D-01, D-32, D-46 (diseno/cap3/diseno.md). Variante de reintento: T-054 (2026-12-02).
 Lo que sale de una variable de estado se nombra con su clave de D-34. Siguiente paso: preparacion-pasaje («Narración»).
 Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
@@ -27,7 +27,7 @@ Ruptura de la cuarta pared: Cheshire, en la oscuridad, pide al lector la clave c
 - La reacción al código no está aquí: es común (T-054).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
-- Base: el texto de «Recapitulación» del `.twee`.
+- Base: el texto de «Recapitulación» del `.twee`; para la variante de reintento, el de «Nuevo código» (Cheshire tamborilea los dedos contra su brazo, golpea el suelo con el pie, da vueltas; «—Vamos, vamos… ¿qué esperas? Enséñame un código nuevo…», «—No me hagas esperar. Odio esperar…»). Erratas: «En medio de ella, Cheshire, tamborilea» → sin la coma tras «Cheshire»; `[Cheshire ]:` → `[Cheshire: ] —` (estilo.md). «Sus colmillos» no está en CHE-01: lo decide el autor al preparar.
 - El tono de Cheshire de CHE-06 (ironía, preguntas, frases abiertas).
 
 ## Prohibido
@@ -38,7 +38,8 @@ Ruptura de la cuarta pared: Cheshire, en la oscuridad, pide al lector la clave c
 Juguetón e inquietante; la cuarta pared rota como en el final de los caps. 1 y 2.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Ninguna.
+- Primera vez (`$codigo` aún no es un datamap): el texto de «Recapitulación» del `.twee`.
+- Reintento (`$codigo is a datamap`: ya se envió un código no válido y `Comprobación del código` devolvió aquí): segunda petición, impaciente, sin repetir «Así que has decidido volver…»; base «Nuevo código» del `.twee` (decidido por el autor, T-054, DUDA-10 a). El campo de texto y el enlace de enviar son los mismos en las dos variantes.
 
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->

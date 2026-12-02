@@ -48,13 +48,13 @@ decisión pendiente que resuelve.
 
 ### Código de entrada (T-034)
 - **D-32 Reacciones de Cheshire al código** (`docs/CODIGO-ENCADENADO.md` §2 y §5; CHE-08, CHE-06). La escena es la ruptura de la cuarta pared del esquema: Cheshire, en la oscuridad, pide «la clave». Con un código válido sonríe y deja pasar. Con uno que no lo es muestra enfado e irritación y se queda esperando otro. **Después de un error solo se puede reintentar** (autor, 2026-11-10).
-  - **Pasajes** (nombres definitivos en las fichas): `Recapitulación` pide el código, con el texto del `.twee` como base, y una reacción por resultado, que elige `Comprobación del código` con `$codigo's resultado` (§5). Las variantes van con `(if:)` dentro de la misma reacción (regla 7).
+  - **Pasajes:** `Recapitulación` pide el código, con el texto del `.twee` como base; al reintentar muestra una variante de segunda petición, con «Nuevo código» del `.twee` como base (T-054, DUDA-10 a). Una reacción por resultado, **común a todos los capítulos** (T-044, `docs/CODIGO-ENCADENADO.md` §5 bis; fichas `diseno/comun/codigo-reaccion-<r>.md`, T-054), que elige `Comprobación del código` con `$codigo's resultado`. Las variantes van con `(if:)` dentro de la misma reacción (regla 7).
   - **Resultados posibles en el cap. 3.** El código esperado es un solo eslabón, el del cap. 2:
 
 | `$codigo's resultado` | cuándo, en el cap. 3 | qué tiene que transmitir Cheshire | sale a |
 |---|---|---|---|
 | `vacio` | no ha escrito nada | impaciencia: no le ha dicho nada; vuelve a pedirlo | reintentar |
-| `sobrante` | más de una palabra (p. ej., un código del cap. 4 o un «_» de más) | le trae más de lo que pide: solo quiere **una** palabra, la del final del capítulo anterior. Sin tecnicismos («eslabón», «posición») | reintentar |
+| `sobrante` | más de una palabra (p. ej., un código del cap. 4 o un «_» de más) | le trae más de lo que pide: solo quiere lo que apareció al final del capítulo anterior, ni más ni menos. **Sin contar palabras**, porque la reacción es común y desde el cap. 4 el código tiene varias (autor, T-054, DUDA-3 a). Sin tecnicismos («eslabón», «posición») | reintentar |
 | `erroneo` | una palabra que no está en la tabla del cap. 2 | no conoce esa palabra; irritación (base: «Código Erróneo» del `.twee`) | reintentar |
 | `incompleto` | **no puede darse** en el cap. 3: una sola palabra esperada, y cero es `vacio` | — | — |
 | `valido`, con `sin_estado` falso | una palabra del cap. 2 | sonríe y deja pasar (base: «Código Válido» del `.twee`) | «Comenzar capítulo 3»: `_frag/codigo/aplicar` y luego `Inicio` |
@@ -63,10 +63,12 @@ decisión pendiente que resuelve.
   - **Intentos** (autor, 2026-11-16). `$codigo's intentos` cuenta todos los no válidos, también el vacío, y se acumula durante la partida. Las tres reacciones de error (`vacio`, `sobrante` y `erroneo`) suben de tono igual:
     - **Fallo 1:** irritación leve, como el `.twee`.
     - **Fallo 2:** más enfado.
-    - **Fallo 3 o más:** sigue enfadada, pero **dice dónde está el código**: la palabra que apareció al final del capítulo anterior. *Porqué:* como solo se puede reintentar, nadie debe quedarse atascado.
+    - **Fallo 3 o más:** sigue enfadada, pero **dice dónde está el código**: lo que apareció escrito al final del capítulo anterior, tal cual, sin nombrar dónde apareció ni quién lo dio (vale también cuando el código tiene varias palabras; autor, T-054). *Porqué:* como solo se puede reintentar, nadie debe quedarse atascado.
+    - Cada reacción tiene sus tres textos y da la pista a su manera: nueve textos, sin niveles ni pista compartidos (autor, T-054, DUDA-1 a y DUDA-2 a). `valido` y `desconocido` no cambian con los fallos previos (DUDA-6 a).
     - *Descartados:* dos niveles sin pista y una reacción única.
   - **Lo que no se usa en el cap. 3:** `$codigo's erroneos` y `orden` solo informan cuando hay varios eslabones (cap. 4 y siguientes: el capítulo que falla, la cordura o la afinidad). En el cap. 3 el único eslabón posible es el del cap. 2.
-  - **Desde el cap. 4** aparecen `incompleto` (por ejemplo, un código antiguo del cap. 2 solo) y `erroneo` con posición. Cada capítulo lo diseña; si las reacciones deben ser comunes para no copiarlas, lo decide arquitectura (T-044).
+  - **Desde el cap. 4** aparecen `incompleto` (por ejemplo, un código antiguo del cap. 2 solo) y `erroneo` con posición. Las reacciones son comunes (T-044, opción C); lo propio de un capítulo va en su añadido `_frag/capN/codigo/<r>`. La ficha de `incompleto` y el añadido del cap. 4 por posición van con el diseño del cap. 4 (T-076).
+  - **Lo que no pasa a la reacción común** (T-054): el papel que sostiene Cheshire en el `.twee` (es el del cap. 2; el código del cap. 3 son arañazos) y «la habitación» (es de `Recapitulación`).
 
 ### Cordura y Game Over
 - **Niveles:** Tranquila 4 (verde), Incómoda 3 (amarillo), Nerviosa 2 (naranja), Pánico 1 (rojo). Nunca pasa de 4. Canon: M-05 (T-017).
@@ -403,7 +405,8 @@ Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo l
 | Variables Globales (`startup`) | desaparece | `_frag/cap3/estado_inicial` | estado agrupado y con guarda (D-34, D-45) |
 | Recapitulación | se queda (base del texto) | Recapitulación | su enlace usa `_frag/codigo/comprobar`; etiquetas `inicio-capitulo` y `pedir-codigo` (T-044, T-039) |
 | Comprobación Código Capítulo 2, Configuración Variables Finales | desaparecen | `Comprobación del código` (común) y `_frag/codigo/aplicar` | contrato del código encadenado (D-01, T-026) |
-| Código Erróneo, Código Desconocido, Código Válido, Nuevo código | salen del capítulo | reacciones comunes `_frag/codigo/reaccion/<r>` (T-054) | comunes a todos los capítulos (T-044); son la base de sus fichas, sin «vuelve a verme» (D-32) |
+| Código Erróneo, Código Desconocido, Código Válido | salen del capítulo | reacciones comunes `_frag/codigo/reaccion/<r>` (T-054) | comunes a todos los capítulos (T-044); son la base de sus fichas, sin «vuelve a verme» (D-32) ni el papel |
+| Nuevo código | pasa a variante | Recapitulación | es la segunda petición del código, no una reacción: al reintentar se vuelve a `pedir-codigo` (T-054, DUDA-10 a) |
 | HUD (`header`) | desaparece | `HUD` común | T-022 |
 | Inicio | se queda; cambia | Inicio | Marta se va (D-28) y la estatua (D-19) se quedan; el menú pasa a `_frag/cap3/hall/menu` |
 | Cheshire Hall | pasa a variante | Inicio | Cheshire tras la escalera solo en Inicio (D-07, D-45) |
@@ -828,5 +831,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-11-27 (T-047):** «Estado que llega del cap. 2» con los valores reales de `_datos/codigo/cap2`; D-33 y los casos `desconocido` de D-25 al día (solo UNKNOWN). Cambio en el juego: HOPE vio a la mujer **y usó el cuchillo**.
   - **2026-11-27:** objetivo, información que debe aparecer, decisiones de estructura D-34…D-46 (propuestas del rol), piezas comunes, pasajes (50), grafo, transiciones (100) y diferencias con el `.twee`.
   - **2026-11-27:** el autor aprueba el grafo, las tablas y D-34…D-46. Esqueletos de ficha de los 50 pasajes en `diseno/cap3/fichas/` (estado `esqueleto`, `comprobar_ficha.py` sin errores). Las fichas de lo común no van aquí (T-049, T-050, T-052, T-054).
+  - **2026-12-02 (T-054):** reacciones de Cheshire al código en `diseno/comun/codigo-reaccion-<r>.md` (cinco esqueletos, comunes); D-32 generalizado (`sobrante` sin contar palabras, pista del nivel 3 válida para cualquier capítulo, sin el papel); «Nuevo código» pasa a variante de reintento de `Recapitulación` (decisiones del autor, DUDA-1…10 a).
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
