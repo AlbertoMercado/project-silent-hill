@@ -1,7 +1,7 @@
 ---
 id: cap3/candado-fallido
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -22,7 +22,8 @@ La combinación no es correcta y Samantha suelta el candado, frustrada.
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - El candado no se abre; Samantha lo suelta frustrada (esquema).
-- Puede volver a intentarlo (`Candado`) o dejarlo (`Recepción`) (D-38).
+- Puede volver a intentarlo (`Candado`) o dejarlo (`Recepción`) (D-38). Enlaces: «Intentarlo de nuevo» y «Apartarse de la vitrina» (decidido por el autor, T-060).
+- El mismo texto sale con cualquier combinación errónea, también con el campo vacío (decidido por el autor, T-060).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 -
@@ -37,7 +38,16 @@ Frustración breve.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): sin base en el .twee; borrador desde el esquema (línea 109), aprobado tal cual por el autor. Mismo texto en cada fallo, también con el campo vacío. -->
+Clic. Clic. Clic. Clic. Las cuatro ruedecillas quedan alineadas y Samantha tira del arco con todas sus fuerzas.
+Nada. El candado no cede ni un milímetro; solo responde un leve traqueteo metálico, casi burlón, contra las asas de la vitrina. Lo intenta otra vez, retorciéndolo, como si a fuerza de insistir pudiera convencerlo. El latón le muerde los dedos.
+Al otro lado del cristal, la llave sigue colgada de su gancho, quieta, brillando bajo el fluorescente como si nada de esto fuera con ella.
+Samantha suelta el candado de golpe. Rebota contra el cristal con un tintineo seco que la hace encogerse y mirar por encima del hombro, hacia el pasillo vacío.
+
+(text-colour:yellow)[Samantha:] —Vamos… ¿cuál eres? —murmura entre dientes, con la frente apoyada en el vidrio frío.
+
+[[Intentarlo de nuevo->Candado]]
+[[Apartarse de la vitrina->Recepción]]
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
