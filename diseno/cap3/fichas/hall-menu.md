@@ -1,7 +1,7 @@
 ---
 id: cap3/hall/menu
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -39,7 +39,8 @@ Menú único del hall: pinta los destinos disponibles con un bucle sobre `_datos
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Aprobado por el autor (T-060). Nota del autor para la ficha `hall` (T-060): al elegir otro destino con Cheshire esperando, el menú la hace irse sin texto; si se muestra («Al volver la vista, Cheshire ya no está»), va en `Hall` o en el destino, nunca aquí. -->
+Sin texto propio: solo los enlaces de `_datos/cap3/destinos` (ficha `destinos`), en el orden de esa tabla, filtrados por la disponibilidad de los hechos obligatorios.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
