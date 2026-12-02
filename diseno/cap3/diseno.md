@@ -28,7 +28,7 @@ Samantha sale de la sesión con Hartmann y, por primera vez, consigue salir del 
 - **El fragmento 1 de la Verdad** (SAM-07, HAR-07, MAR-06) **solo dentro del expediente** (V-5): páginas comunes (T-049); la reacción de los brazos (V-4, SAM-14): `_frag/verdad/1/reaccion`.
 - **Herida reflejada al herir a Marta** (M-15, SAM-13, D-29): `Marta Defensa`.
 - **Patio**: pacientes cabizbajos, enfermeros, el deportista (DER-01, sin nombre: DER-03), Cheshire en los arbustos y la **valla rota** (HOS-04): `Patio`, `Patio Deportista`, `Patio Sándwich`, `Patio Levantarse`, `Patio Cheshire`.
-- **La mujer de la planta 3**, si Samantha la vio en el cap. 2: en la escalera al salir por la puerta (`Salida Puerta`), en una ventana de la planta 3 al salir por el patio (`Salida Patio`) y arañando la pared en el `Epílogo`, que enseña el **código de salida** (D-25; cómo, C-17).
+- **La mujer de la planta 3**, si Samantha la vio en el cap. 2: en la escalera al salir por la puerta (`Salida Puerta`), en una ventana de la planta 3 al salir por el patio (`Salida Patio`) y arañando la pared en el `Epílogo`: sus arañazos son el **código de salida** entero (D-25; cómo: C-17, M-04 y MUJ-07).
 
 ## Decisiones importantes
 
@@ -365,7 +365,7 @@ Fuente: `_datos/codigo/cap2` en `shared/logic/codigo_datos.twee` (T-023), con lo
 ## Conflictos con el canon
 
 Una entrada por concepto. Estado: `pendiente de canonizar` / `canonizado` / `descartado (adaptado al canon)`.
-Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo lo que pedía el esquema está canonizado tal como lo usa el diseño, sin cambios que choquen con ninguna decisión D-xx. La única zona que sigue como **DUDA** es C-17.
+Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo lo que pedía el esquema está canonizado tal como lo usa el diseño, sin cambios que choquen con ninguna decisión D-xx. C-17, la única zona que quedaba como **DUDA**, está canonizada desde T-058 (2026-12-01); no queda ninguna DUDA de canon.
 
 | id | concepto | origen | canon que lo resuelve | tarea | zonas y fichas afectadas | estado |
 |---|---|---|---|---|---|---|
@@ -383,7 +383,7 @@ Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo l
 | C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06) | `.twee` | SAM-07 pasa a `[SPOILER HASTA EL FRAGMENTO 1]`; M-11: ningún texto ajeno al fragmento 1 los adelanta (V-5) | T-020 | Consulta Archivador, Expediente (páginas comunes, T-049), Expediente Incompleto, frases de Marta | canonizado |
 | C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` (T-033), M-04; aplicado en D-25 (T-037) y en «Estado que llega del cap. 2» (T-047) | T-018, T-033 | Recapitulación, `_frag/cap3/estado_inicial`, Epílogo | canonizado |
 | C-16 | Afinidad con Cheshire: sube al hacerle caso y baja al llevarle la contraria; clave para el final; se cuenta desde el cap. 2 | añadido del autor al esquema (2026-11-08) | M-08 (0-100, tramos, pasos, oculta) y M-09 (sentido, spoiler); aplicada en D-26 y D-27. El *porqué* de M-08 cita un rango distinto del de D-26: T-042, que no cambia ningún valor | T-024 | menú del hall, Escalera, Habitación 207, 207 Cheshire, opciones de Marta, Expediente, Patio, salidas, Epílogo (código) | canonizado |
-| C-17 | Cómo enseña el epílogo el código de salida. El esquema pide que los arañazos de la mujer «formen una palabra» que permita saber en el cap. 4 lo que ha ocurrido, pero desde M-04 el código es una cadena (`P2_P3_C_A`, por ejemplo `KNIFE_<palabra del cap. 3>_3_<tramo>`), no una palabra | esquema y M-04 | **falta canon**: M-04 dice qué lleva el código, no cómo aparece dentro de la ficción. En el cap. 2 lo da Hartmann escrito en un papel. **DUDA**, opciones: (a) los arañazos forman la cadena entera, tal cual, con los «_»; (b) los arañazos forman solo la palabra del cap. 3 y la cadena completa aparece aparte, como rótulo de cuarta pared antes de «FIN CAPÍTULO 3»; (c) los arañazos forman la palabra del cap. 3 y la cadena la enseña Cheshire en una última línea que rompe la cuarta pared | T-058 | Epílogo | pendiente de canonizar |
+| C-17 | Cómo enseña el epílogo el código de salida. El esquema pide que los arañazos de la mujer «formen una palabra» que permita saber en el cap. 4 lo que ha ocurrido, pero desde M-04 el código es una cadena (`P2_P3_C_A`, por ejemplo `KNIFE_MARKS_2_WIND`), no una palabra | esquema y M-04 | M-04, «Cómo aparece dentro de la ficción» (opción d): los arañazos forman la cadena entera, con los «_»; el código sale una sola vez, completo, al final del epílogo y dentro de la ficción, en texto legible como el papel del cap. 2, y la narración no explica los eslabones. MUJ-07 (AVISO C5 aceptado: que la mujer «anote» lo ocurrido insinúa MUJ-05, sin explicarlo). Descartadas (b) y (c) (motivos en M-04) | T-058 | Epílogo | canonizado |
 
 (C-13 y C-14 se reservaron para la estatua y las cicatrices antiguas; se tratan como decisiones D-19 y D-16, y solo pasan a conflicto si la decisión exige cambiar el canon.)
 
@@ -505,7 +505,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Patio Levantarse | escena | diseno/cap3/fichas/patio-levantarse.md | — | — | D-43; DER-01 |
 | Patio Cheshire | escena | diseno/cap3/fichas/patio-cheshire.md | c3's deportista | — | D-26, D-43; HOS-04 |
 | Salida Patio | escena | diseno/cap3/fichas/salida-patio.md | h2's encuentro | afinidad +10 (en el enlace al epílogo) | D-26, D-36, D-43 |
-| Epílogo | escena | diseno/cap3/fichas/epilogo.md | $estado's verdad, c3's cuchillo, inv (Dibujo) | $codigo_final (con _frag/codigo/generar) | D-25; C-17 (DUDA) |
+| Epílogo | escena | diseno/cap3/fichas/epilogo.md | $estado's verdad, c3's cuchillo, inv (Dibujo) | $codigo_final (con _frag/codigo/generar) | D-25; C-17 (M-04, MUJ-07) |
 
 ## Grafo
 
@@ -822,8 +822,9 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - Análisis inicial; decisiones del autor G-1…G-4, D-01…D-33, V-1…V-6, S-1 y S-2 (S-3 rechazado).
   - Afinidad (D-26, D-27; T-024, T-025), código de salida (D-25, T-037), código de entrada (D-32, D-33, T-034), Verdad (V-1…V-6, T-027), recepción y espejo (D-28…D-30, T-028), expedientes (D-31, T-030).
   - **2026-11-27:** conflictos C-01…C-16 revisados contra `bible/`: todos canonizados; C-17 nuevo (cómo enseña el epílogo el código), DUDA para diseno-narrativo (T-058).
+  - **2026-12-02 (T-061):** C-17 canonizado por T-058 (opción d, M-04 y MUJ-07); ficha `epilogo` al día: el código va en el mismo contenedor que el papel del cap. 2 y la mujer mira a cámara (decisiones del autor).
   - **2026-11-27 (T-047):** «Estado que llega del cap. 2» con los valores reales de `_datos/codigo/cap2`; D-33 y los casos `desconocido` de D-25 al día (solo UNKNOWN). Cambio en el juego: HOPE vio a la mujer **y usó el cuchillo**.
   - **2026-11-27:** objetivo, información que debe aparecer, decisiones de estructura D-34…D-46 (propuestas del rol), piezas comunes, pasajes (50), grafo, transiciones (100) y diferencias con el `.twee`.
   - **2026-11-27:** el autor aprueba el grafo, las tablas y D-34…D-46. Esqueletos de ficha de los 50 pasajes en `diseno/cap3/fichas/` (estado `esqueleto`, `comprobar_ficha.py` sin errores). Las fichas de lo común no van aquí (T-049, T-050, T-052, T-054).
-- **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`), cuánto dice la pista del acertijo (`cheshire-acertijo`) y C-17 en el `epilogo` (T-058).
-- **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-058 (C-17, diseno-narrativo), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
+- **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
+- **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
