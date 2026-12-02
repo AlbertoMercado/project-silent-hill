@@ -1,7 +1,7 @@
 ---
 id: cap3/inicio
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: hub
@@ -27,6 +27,7 @@ Samantha, recién salida de la sesión con Hartmann, está en el hall; Marta la 
 - En el hall está la estatua de mármol que se parece a Hartmann (D-19, HAR-05).
 - Al final, el menú del hall (`_frag/cap3/hall/menu`).
 - Con guarda de primera vez, muestra `_frag/cap3/estado_inicial` antes de nada (D-45).
+- Tras irse Marta, Samantha no vuelve a sentarse: ya está de pie y da el primer paso (decidido por el autor, T-060). El repaso del hall nombra la recepción, aunque aún no esté en el menú (D-37).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Base: «Inicio» del `.twee` (Marta, la estatua, la marcha de Marta).
@@ -44,7 +45,52 @@ Tensión contenida; Samantha aún aturdida por la sesión.
 - `$estado's cap3's cheshire_hall` es esperando: un párrafo más antes del menú, en el que Samantha mira a la escalera y ve a Cheshire escondida detrás, sonriendo y haciéndole señas cómplices para que se acerque (esquema; base: «Cheshire Hall» del `.twee`). Ese día el destino de la escalera es acercarse a Cheshire (D-35).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base del .twee en presente (EST-01), con las correcciones aceptadas. La guarda y los (display:) los fija implementacion (D-45, D-35). -->
+(if: visits is 1)[(display: "_frag/cap3/estado_inicial")]
+<span class="titulo">CAPÍTULO 3 - LA HUIDA</span>
+
+El eco de sus pasos resuena en el vasto hall principal del hospital. Samantha camina despacio, con la cabeza gacha, los hombros pesados como si cada movimiento le costara un mundo. El suelo de baldosas refleja la luz grisácea que entra por los altos ventanales, aunque nada en aquel lugar transmite calor ni vida.
+En el centro del vestíbulo, se detiene frente a una estatua de mármol. Representa a un hombre erguido, con gesto solemne, sosteniendo un libro contra el pecho.
+Samantha lo observa fijamente, frunciendo el ceño.
+La escultura, con sus rasgos finos y el porte distinguido, le resulta inquietantemente familiar.
+
+(text-colour:yellow)[Samantha:] —¿Hartmann…? No… no puede ser… ¿o sí? —murmura.
+
+Insegura, sacude la cabeza. El cansancio la vence: se sienta en el suelo, apoyando la espalda contra el pedestal frío de la estatua. Abraza sus rodillas y trata de poner en orden sus pensamientos.
+Si de verdad está en un hospital psiquiátrico… ¿cómo ha llegado hasta allí? ¿Desde cuándo lleva en ese lugar?
+Y lo más importante… ¿por qué alguien como ella va a estar en un sitio así?
+La última pregunta retumba en su mente como un golpe, y un dolor punzante la atraviesa de inmediato. Samantha se lleva ambas manos a la cabeza, apretando los ojos con fuerza para soportar la migraña. Su respiración se acelera, hasta que una voz áspera la arranca de su ensimismamiento.
+
+(text-colour:red)[Enfermera Marta:] —¿Qué haces ahí tirada?
+
+Samantha abre los ojos y alza la mirada con cautela. Frente a ella, la figura rígida de la enfermera Marta la contempla con gesto de desaprobación, los labios apretados en una línea severa. Su uniforme blanco está perfectamente planchado, pero sus ojos transmiten una impaciencia gélida.
+Samantha, incómoda, se incorpora lentamente ayudándose de la estatua como apoyo. No se atreve a responder.
+
+(text-colour:red)[Enfermera Marta:] —¿Ya terminaste la sesión con el doctor? —dice, echando un vistazo fugaz a la Sala de Consultas de la que Samantha ha salido hace apenas unos minutos.
+
+Samantha asiente tímidamente, sin pronunciar palabra.
+
+(text-colour:red)[Enfermera Marta:] —Entonces vuelve a tu habitación y deja de estorbar de una vez.
+
+Su tono es cortante, casi cruel. Sin darle más importancia, Marta se gira y camina con paso firme hacia uno de los pasillos, desapareciendo tras una esquina.
+Samantha se queda en silencio, observando cómo se aleja. Cuando vuelve la vista al vestíbulo, repara en los carteles de las grandes puertas dobles:
+//"Cafetería"//, al fondo a la izquierda. //"Biblioteca"//, al otro lado del hall.
+Cerca, una pequeña puerta marcada con el símbolo de los Aseos.
+Además, distingue la Recepción, donde la enfermera Marta suele vigilar, la puerta principal cerrada al exterior y, en el centro, la amplia escalera que conecta con los pisos superiores.
+Por primera vez desde que despertó, Samantha percibe el hospital en toda su extensión. Y con ello, el peso de una certeza la oprime:
+
+(text-colour:yellow)[Samantha:] —Ahora solo tengo que encontrar una manera de salir de aquí… Me niego a creer que deba estar aquí —susurra.
+
+Respira hondo y da el primer paso.
+(if: $estado's cap3's cheshire_hall is "esperando")[
+Samantha echa un vistazo a su alrededor preguntándose por dónde ir, y entonces… algo llama su atención.
+Entre las sombras, detrás de la escalera, percibe una figura menuda que la observa en silencio. Samantha entrecierra los ojos, su corazón acelerado.
+Un destello de azul, una sonrisa ladeada, unas medias de rayas moradas y negras.
+Cheshire.
+La chica gótica la saluda con la mano, divertida, como si el caos de hace un rato nunca hubiera ocurrido. Luego, llevándose un dedo a los labios en gesto de complicidad, le hace señas para que se acerque.
+]
+
+(display: "_frag/cap3/hall/menu")
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
