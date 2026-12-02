@@ -21,11 +21,11 @@ Para empezar el cap. N:   P2_P3_…_P(N−1)_C_A
 2. **Afinidad.** Al empezar el cap. 3 se calcula desde 50 con el cuchillo y la actitud de Cheshire del cap. 2 (M-08). Desde el cap. 4 sale **solo de A** (25, 40, 60 o 75). Las decisiones de los eslabones anteriores **no se vuelven a contar**, porque ya están dentro del tramo.
 3. **Cordura.** Al empezar el cap. 3 sale de la herida del cap. 2 (D-03). Desde el cap. 4, de C.
 4. **Si dos eslabones se contradicen** (por ejemplo, un código escrito a mano), **manda el último que transmite el dato.** No hay suma de control (`docs/CODIGO-ENCADENADO.md` §9).
-5. **`desconocido`** es una dimensión que un código antiguo no transmite. Cuenta 0 en la afinidad, y una herida desconocida deja la cordura en 4 (D-03: solo baja si se sabe que llegó herida). Se arrastra por toda la cadena: cada capítulo que lea una dimensión del cap. 2 tiene que prever ese caso. *Porqué:* no se inventan decisiones que el jugador no tomó, y solo afecta a los códigos antiguos.
+5. **`desconocido`** es el valor de una dimensión que el código no transmite. Hoy solo lo transmite la palabra antigua UNKNOWN, en todas sus dimensiones (D-02). Las 19 palabras que genera el `Final` del cap. 2 llevan siempre valores reales. Cuenta 0 en la afinidad, y una herida desconocida deja la cordura en 4 (D-03: solo baja si se sabe que llegó herida). Se arrastra por toda la cadena: cada capítulo que lea una dimensión del cap. 2 tiene que prever ese caso. *Porqué:* no se inventan decisiones que el jugador no tomó, y solo afecta a los códigos antiguos.
 
 ## Eslabón del cap. 2 [CANON]
 
-Lo escribe el `Final` del cap. 2. Hoy son las 20 palabras antiguas, con los supuestos de `diseno/cap3/diseno.md`, «Estado que llega del cap. 2». Las palabras nuevas por combinación completa llegan con T-023.
+Lo escribe el `Final` del cap. 2: una palabra por cada combinación alcanzable de `encuentro` × `herida` × `cuchillo` × `cheshire`, 19 en total, todas con sus valores reales (T-023, contadas con los recorridos). No todas las combinaciones de la tabla se pueden dar: por ejemplo, tras ver a la mujer no hay encuentro con Cheshire. La tabla del código tiene además UNKNOWN, un código antiguo válido sin estado (D-02) que ningún recorrido genera. Compatibilidad con los códigos antiguos y lista de combinaciones: `docs/CODIGO-ENCADENADO.md` §6.
 
 | dimensión | valores | dónde se usa |
 |---|---|---|
