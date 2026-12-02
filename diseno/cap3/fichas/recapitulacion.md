@@ -1,7 +1,7 @@
 ---
 id: cap3/recapitulacion
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -25,9 +25,11 @@ Ruptura de la cuarta pared: Cheshire, en la oscuridad, pide al lector la clave c
 - Cheshire aparece en una oscuridad y pide «la clave», como entre capítulos (CHE-08); habla al lector, no a Samantha.
 - Hay un campo de texto para escribir el código y un enlace para enviarlo, que lleva a `Comprobación del código` (D-32).
 - La reacción al código no está aquí: es común (T-054).
+- Cheshire dice «clave», no «código de seguridad» ni «código nuevo»; el enlace de enviar dice «Entregar la clave» (decidido por el autor, T-060).
+- Cheshire no le da género al lector: «no te hagas de rogar» en lugar de «no seas tímida» (decidido por el autor, T-060).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
-- Base: el texto de «Recapitulación» del `.twee`; para la variante de reintento, el de «Nuevo código» (Cheshire tamborilea los dedos contra su brazo, golpea el suelo con el pie, da vueltas; «—Vamos, vamos… ¿qué esperas? Enséñame un código nuevo…», «—No me hagas esperar. Odio esperar…»). Erratas: «En medio de ella, Cheshire, tamborilea» → sin la coma tras «Cheshire»; `[Cheshire ]:` → `[Cheshire: ] —` (estilo.md). «Sus colmillos» no está en CHE-01: lo decide el autor al preparar.
+- Base: el texto de «Recapitulación» del `.twee`; para la variante de reintento, el de «Nuevo código» (Cheshire tamborilea los dedos contra su brazo, golpea el suelo con el pie, da vueltas; «—Vamos, vamos… ¿qué esperas? Enséñame un código nuevo…», «—No me hagas esperar. Odio esperar…»). Erratas: «En medio de ella, Cheshire, tamborilea» → sin la coma tras «Cheshire»; `[Cheshire ]:` → `[Cheshire: ] —` (estilo.md). «Sus colmillos» no está en CHE-01: pasa a «Sus dientes», como imagen y no como rasgo (decidido por el autor, T-060, opción b).
 - El tono de Cheshire de CHE-06 (ironía, preguntas, frases abiertas).
 
 ## Prohibido
@@ -42,7 +44,31 @@ Juguetón e inquietante; la cuarta pared rota como en el final de los caps. 1 y 
 - Reintento (`$codigo is a datamap`: ya se envió un código no válido y `Comprobación del código` devolvió aquí): segunda petición, impaciente, sin repetir «Así que has decidido volver…»; base «Nuevo código» del `.twee` (decidido por el autor, T-054, DUDA-10 a). El campo de texto y el enlace de enviar son los mismos en las dos variantes.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base del .twee con las correcciones aceptadas. El campo y el enlace de enviar siguen el contrato de docs/CODIGO-ENCADENADO.md §5; los escribe implementacion. -->
+(if: $codigo is a datamap)[
+La oscuridad vibra como si respirara. En medio de ella, Cheshire tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso.
+Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
+
+(text-colour:purple)[Cheshire: ] —Vamos, vamos… ¿qué esperas? Enséñame una clave nueva. Quiero ver hasta dónde has llegado…
+
+Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus dientes apenas visibles brillan en la penumbra.
+
+(text-colour:purple)[Cheshire: ] —No me hagas esperar. Odio esperar…
+]
+(else:)[
+La oscuridad es densa, casi tangible.  
+En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
+De repente, la chica se detiene. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
+
+(text-colour:purple)[Cheshire: ] —Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
+
+Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.  
+
+(text-colour:purple)[Cheshire: ] —Antes de dejarte continuar, necesito que me digas la clave. Vamos, no te hagas de rogar… seguro que te llevaste una al final del último capítulo, ¿no es así?
+]
+
+(input: bind $codigo_capitulo_anterior)
+(link: "Entregar la clave")[(go-to: "Comprobación del código")]
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
