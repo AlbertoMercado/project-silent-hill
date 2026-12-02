@@ -1,6 +1,6 @@
 # Decisiones que viajan entre capítulos (contrato de estado)
 
-Qué codifica cada eslabón del código encadenado (M-04). Decidido por el autor el 2026-11-10 (T-026 y T-033). El mecanismo está en `docs/CODIGO-ENCADENADO.md` y el espejo en código, en `shared/logic/codigo_datos.twee`. Las palabras las elige el autor (T-032).
+Qué codifica cada eslabón del código encadenado (M-04). Decidido por el autor el 2026-11-10 (T-026 y T-033). El mecanismo está en `docs/CODIGO-ENCADENADO.md` y el espejo en código, en `shared/logic/codigo_datos.twee`. Las palabras las eligió el autor el 2026-12-02 (T-032), en inglés como las del cap. 2.
 
 ## Formato y orden de los eslabones [CANON]
 
@@ -46,6 +46,28 @@ Afinidad inicial del cap. 3 (M-08), en valores netos: cuchillo aceptado o utiliz
 | dibujo | si, no | dibujo de Cheshire con rasgos felinos (JUS-01) | cap. 4 (D-22) |
 
 - **Combinaciones:** 2 × 4 × 2 = 16. Si Marta solo puede enfrentarse a Samantha dos veces (al salir de la recepción y al leer el expediente, D-12 y D-17), «perdido» exige haber leído el expediente: quedan **14** combinaciones alcanzables, que hay que confirmar con el grafo. Una palabra por combinación alcanzable.
+
+**Palabras del cap. 3** (T-032; espejo en `_datos/codigo/cap3` y `tests/combinaciones/capitulo-3.json`):
+
+| fragmentos | cuchillo | dibujo | palabra |
+|---|---|---|---|
+| 0 | nunca | no | UNARMED |
+| 0 | nunca | si | SKETCH |
+| 0 | guardado | no | RESTRAINT |
+| 0 | guardado | si | KEEPSAKE |
+| 0 | usado | no | RED-HANDED |
+| 0 | usado | si | STAINED |
+| 1 | nunca | no | PAST |
+| 1 | nunca | si | PORTRAIT |
+| 1 | guardado | no | SILENCE |
+| 1 | guardado | si | SOUVENIRS |
+| 1 | usado | no | DEFENSE |
+| 1 | usado | si | MARKS |
+| 1 | perdido | no | DISARMED |
+| 1 | perdido | si | TRADE |
+
+0 con «perdido» no se alcanza (sin palabra).
+
 - *Porqué del cuchillo con 4 valores:* la herida a Marta deja marca permanente en Samantha (M-15). Con «perdido» la herida ya está implícita, y sin cuchillo no pudo herirla. Unirlo al cuchillo evita una dimensión aparte llena de combinaciones imposibles.
 - *Porqué «nunca» aunque se deduzca del cap. 2:* el eslabón describe el estado al terminar el capítulo y se lee solo (regla 4).
 
@@ -61,7 +83,9 @@ Afinidad inicial del cap. 3 (M-08), en valores netos: cuchillo aceptado o utiliz
 | eslabón | valores | lectura |
 |---|---|---|
 | C, cordura | 1, 2, 3, 4 | cordura inicial del capítulo (M-05) |
-| A, afinidad | 4 palabras (T-032): hostil, recelosa, cómplice, aliada | hostil → 25, recelosa → 40, cómplice → 60, aliada → 75 (M-08). Tramos: hostil ≤ 25 < recelosa ≤ 50 < cómplice < 75 ≤ aliada |
+| A, afinidad | RAIN (hostil), FOG (recelosa), WIND (cómplice), SNOW (aliada) (T-032) | RAIN → 25, FOG → 40, WIND → 60, SNOW → 75 (M-08). Tramos: hostil ≤ 25 < recelosa ≤ 50 < cómplice < 75 ≤ aliada |
+
+*Porqué del tiempo atmosférico:* son palabras sin orden ni valencia, así que no delatan el tramo (D-27).
 
 ## Estado dentro de un capítulo (no es un eslabón)
 
