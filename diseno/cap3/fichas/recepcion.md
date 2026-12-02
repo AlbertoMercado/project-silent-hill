@@ -1,7 +1,7 @@
 ---
 id: cap3/recepcion
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -23,7 +23,7 @@ Samantha se asoma a la recepción vacía y descubre de dónde venía el destello
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - La recepción está vacía: Marta no está y nadie más ocupa el mostrador (D-28, HOS-09).
 - La primera vez se describe todo el lugar, y Samantha se da cuenta de que el destello viene de una llave dentro de una vitrina de cristal cerrada con un candado de números (esquema, HOS-09).
-- Puede inspeccionar el candado (`Candado`) o volver al hall.
+- Puede inspeccionar el candado (`Candado`) o volver al hall. Enlaces: «Examinar el candado» y «Salir de la recepción» (decidido por el autor, T-060).
 - Solo se puede visitar mientras no tenga la llave (D-12).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
@@ -38,10 +38,26 @@ Samantha se asoma a la recepción vacía y descubre de dónde venía el destello
 Curiosidad nerviosa; el silencio de un puesto vacío.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-- Visitas siguientes: texto corto, sin la descripción completa.
+- Visitas siguientes: texto corto, sin la descripción completa. Sin ser escueto: tres párrafos breves (decidido por el autor, T-060).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): sin base en el .twee (pasaje vacío); borrador desde el esquema (línea 108), aprobado por el autor con la frase final de Samantha explícita. La guarda de `recepcion` la fija implementacion (D-34, regla 4). -->
+(if: $estado's cap3's recepcion is "sin_visitar")[
+Samantha rodea el mostrador despacio, como quien entra en un sitio prohibido. Nadie le sale al paso. La silla de Marta está vacía, apartada de la mesa.
+Sobre el mostrador, el desorden que vio desde la puerta: carpetas apiladas sin criterio, hojas sueltas con los bordes doblados, un bolígrafo sin capuchón. Huele a papel viejo y a desinfectante. Un fluorescente parpadea encima de ella, con un zumbido que se le mete en los dientes.
+Al fondo, contra la pared, hay una vitrina de cristal. Es ahí donde nace el destello. Samantha se acerca hasta que su aliento empaña el vidrio: dentro, colgada de un pequeño gancho, hay una llave. El metal recoge la luz intermitente del techo y la devuelve en destellos breves, insistentes, igual que cuando la llamaba desde la puerta.
+Prueba a abrir la vitrina. No cede. Un candado de números mantiene cerradas las dos hojas de cristal.
+
+(text-colour:yellow)[Samantha:] —Así que eso era lo que brillaba…
+]
+(else:)[
+La recepción sigue igual de vacía. La silla de Marta, apartada de la mesa; las carpetas, en el mismo desorden; el fluorescente, zumbando sobre el mostrador como un insecto atrapado.
+Samantha mira hacia el pasillo por el que se marchó la enfermera y aguza el oído. Nada. Solo el silencio pesado del hall a su espalda.
+Al fondo, tras el cristal de la vitrina, la llave sigue colgada de su gancho, brillando a ratos bajo la luz intermitente. Tan cerca. Y el candado, cerrado, esperándola.
+]
+
+[[Examinar el candado->Candado]]
+[[Salir de la recepción->Hall]]
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
