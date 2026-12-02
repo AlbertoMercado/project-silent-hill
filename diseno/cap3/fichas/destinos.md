@@ -1,7 +1,7 @@
 ---
 id: cap3/destinos
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: datos
@@ -24,6 +24,7 @@ Tabla de datos con el texto del enlace y el pasaje de cada destino del menú del
 - Una fila por destino: puerta principal (a `Puerta Principal` o, con la llave, a `Salida Puerta`), recepción, aseos, cafetería, biblioteca, escalera, sala de consultas y patio (tabla «Transiciones»).
 - Solo datos: la disponibilidad la decide el menú (D-35, regla 6).
 - El destino de la escalera tiene dos textos: el normal y acercarse a Cheshire, cuando espera (D-07).
+- Con la llave, el destino de la puerta principal cambia de texto y dice que usa la llave: «Abrir la puerta principal con la llave» (decidido por el autor, T-060, DUDA opción b).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Los textos de enlace del `.twee` como base («Asomarse a la Recepción», «Salir al patio»…).
@@ -38,7 +39,19 @@ Textos de enlace breves, en la voz de las decisiones de Samantha.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Aprobado por el autor (T-060): textos de enlace desde la base del .twee. Sin texto visible fuera del menú; el orden de la tabla es el del menú. -->
+| destino | pasaje | texto del enlace |
+|---|---|---|
+| puerta principal (sin la llave) | Puerta Principal | Ir a la puerta principal |
+| puerta principal (con la llave) | Salida Puerta | Abrir la puerta principal con la llave |
+| recepción | Recepción | Asomarse a la recepción |
+| aseos | Aseos | Ir a los aseos |
+| cafetería | Cafetería | Ir a la cafetería |
+| biblioteca | Biblioteca | Ir a la biblioteca |
+| escalera (normal) | Escalera | Subir las escaleras |
+| escalera (Cheshire espera) | Escalera | Acercarse a Cheshire |
+| sala de consultas | Sala de Consulta | Entrar en la sala de consultas |
+| patio | Patio | Salir al patio |
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
@@ -48,4 +61,3 @@ Ninguna.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-- DUDA (texto): si el destino de la puerta principal con la llave cambia de texto o no (D-37). Opciones: (a) el mismo texto siempre; (b) un texto que diga que usa la llave.
