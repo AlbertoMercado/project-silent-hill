@@ -1,7 +1,7 @@
 ---
 id: cap3/hall/hartmann
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -23,7 +23,8 @@ Hartmann sale de la sala de consultas; así Samantha sabe que la sala está vac�
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Ocurre una sola vez, la primera vez que Samantha vuelve al hall desde aseos, cafetería o biblioteca (D-06, S-3).
 - Samantha ve al doctor Hartmann salir de la sala de consultas (esquema).
-- Desbloquea «Ir a la sala de consultas» (lo pinta el menú).
+- Desbloquea «Entrar en la sala de consultas» (lo pinta el menú; texto de la ficha `destinos`).
+- Queda ambiguo si Hartmann la ve: «No la ve, o finge no hacerlo» (EST-01; decidido por el autor, T-060, DUDA d).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - HAR-01: bata, gafas, porte sereno.
@@ -38,7 +39,10 @@ Observación sigilosa.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): el bloque de Hartmann de «Salir» del .twee, en presente, con «a mitad del hall». Va en `Hall` después del texto de vuelta y antes del menú. -->
+Samantha se detiene a mitad del hall cuando escucha el crujido de una bisagra.
+El doctor Hartmann sale de la sala de consultas, cerrándose la bata mientras avanza con paso firme. No la ve, o finge no hacerlo. Sus zapatos resuenan sobre el suelo encerado hasta perderse en la penumbra de otro pasillo.
+Samantha gira la cabeza. La puerta de la consulta ha quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
@@ -48,4 +52,3 @@ Ninguna.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-- DUDA (esquema): si Hartmann ve a Samantha. Opciones: (a) no la ve; (b) la ve y no dice nada; (c) le dedica un gesto.

@@ -39,16 +39,16 @@ Vuelta al hall desde cualquier sala: Samantha vuelve al centro de la planta 1 y 
 Breve; el hall como lugar de paso cada vez más familiar e inquietante.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-- Texto corto de vuelta; con hartmann_sale, primero la escena de Hartmann.
+- Texto corto de vuelta; con hartmann_sale, después la escena de Hartmann y antes del menú, como en el `.twee` (decidido por el autor, T-060, en la ficha `hall-hartmann`).
 
 ## Narración
 <!-- Texto del autor (T-060): versión breve de «Salir» del .twee, en presente, solo con recortes. La guarda de hartmann_sale la fija implementacion (S-3). -->
-(if: $estado's cap3's consulta is "hartmann_sale")[(display: "_frag/cap3/hall/hartmann")]
 Samantha vuelve al hall principal. Sus pasos resuenan demasiado fuertes. Cada movimiento reverbera contra las paredes como si el lugar entero estuviera escuchando.
 Se detiene. Mira en todas direcciones. Puertas cerradas, pasillos que se pierden en la oscuridad, una recepción en penumbra al fondo. Nadie. Nada. Y aun así, no puede sacudirse la sensación de que alguien —o algo— la observa desde lo alto.
 
 (text-colour:yellow)[Samantha:] —Solo… sigue adelante.
 
+(if: $estado's cap3's consulta is "hartmann_sale")[(display: "_frag/cap3/hall/hartmann")]
 (display: "_frag/cap3/hall/menu")
 
 ## Narración enriquecida
