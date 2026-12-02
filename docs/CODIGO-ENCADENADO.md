@@ -53,18 +53,19 @@ Todas están en `shared/logic/codigo_datos.twee` y se cargan bajo demanda en `$c
 
 | pasaje | contenido |
 |---|---|
-| `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (palabra → tramo); `tramo_inicio` (tramo → 25/40/60/75, M-08); `limites` (afinidad inicial 50, cortes de los tramos, Verdad máxima 6) |
+| `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (palabra → tramo: RAIN hostil, FOG recelosa, WIND cómplice, SNOW aliada; T-032); `tramo_inicio` (tramo → 25/40/60/75, M-08); `limites` (afinidad inicial 50, cortes de los tramos, Verdad máxima 6) |
 | `_datos/codigo/cap2` | primer eslabón: las 20 palabras que escribe el Final del cap. 2 → datamap con `encuentro`, `herida`, `cuchillo`, `cheshire` y `fragmentos` (T-023): 19 cubren una a una las combinaciones alcanzables (§6) y UNKNOWN no transmite nada. También `afinidad_cap2` (lo que suma o resta cada valor, M-08) y `cordura_cap2` (herida → cordura inicial, D-03) |
-| `_datos/codigo/cap3` | segundo eslabón, con las dimensiones de `bible/decisiones.md` (T-033): `fragmentos` 0-1, `cuchillo` al terminar (nunca, guardado, usado, perdido) y `dibujo` (sí, no). Una palabra por cada una de las **14 combinaciones alcanzables** de D-25 (`tests/combinaciones/capitulo-3.json`; «perdido» exige `fragmentos` 1). Las palabras son **de relleno** (`RELLENO-3-01`…`14`) hasta T-032 (T-036) |
+| `_datos/codigo/cap3` | segundo eslabón, con las dimensiones de `bible/decisiones.md` (T-033): `fragmentos` 0-1, `cuchillo` al terminar (nunca, guardado, usado, perdido) y `dibujo` (sí, no). Una palabra por cada una de las **14 combinaciones alcanzables** de D-25 (`tests/combinaciones/capitulo-3.json`; «perdido» exige `fragmentos` 1). Palabras elegidas por el autor (T-032, 2026-12-02): UNARMED, SKETCH, RESTRAINT, KEEPSAKE, RED-HANDED, STAINED, PAST, PORTRAIT, SILENCE, SOUVENIRS, DEFENSE, MARKS, DISARMED, TRADE |
 | `_datos/codigo/capN` | uno por capítulo; `cargar_tablas` los encuentra por su nombre |
 
 **Reglas de una tabla de capítulo:**
 - Las palabras van en mayúsculas, sin «_» ni espacios y sin ser solo un número. El guion vale (MY-WAY).
 - Cada fila es un datamap con las **mismas claves**.
+- Ninguna palabra se repite entre tablas (cap. 2, cap. 3… y afinidad).
 - Cada combinación de decisiones tiene **una sola palabra**. Si tuviera dos, `generar` no sabría cuál elegir y dejaría el código vacío.
 - Cada fila lleva `fragmentos`: cuántos fragmentos de la Verdad completos se leyeron en ese capítulo.
 
-`tools/test_codigo.py --estatico` comprueba todo esto y además que las palabras del Final del cap. 2 estén en la tabla.
+`tools/test_codigo.py --estatico` comprueba todo esto (también que ninguna palabra se repite entre tablas) y además que las palabras del Final del cap. 2 estén en la tabla.
 
 ## 4. Acumulados
 
@@ -209,7 +210,7 @@ Va en el trabajo `codigo` de la CI. La parte sin navegador (`--estatico`) va en 
 
 En `pendientes.md`:
 - **T-023:** cambia de alcance. Hecha (2026-11-17): no hacen falta palabras nuevas del cap. 2 (§6).
-- **T-032 (autor):** las palabras.
+- **T-032 (autor):** las palabras. Hecha (2026-12-02): afinidad RAIN, FOG, WIND y SNOW; las 14 del cap. 3 en §3.
 - **T-033 (diseno-narrativo):** qué codifica cada eslabón y las DUDAS.
 - **T-034 (diseno-capitulos):** las reacciones de Cheshire y los supuestos `desconocido`. Dónde vive su texto: §5 bis (T-044).
 - **T-035 (implementacion):** el Final del cap. 2 con `_frag/codigo/generar` (las palabras no cambian).

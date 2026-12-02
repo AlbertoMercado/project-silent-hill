@@ -1,12 +1,12 @@
 :: _datos/codigo/comun [biblioteca datos]
 <!-- Datos del código encadenado comunes a todo el juego (docs/CODIGO-ENCADENADO.md, T-026). Solo datos; la lógica está en codigo.twee.
-     Las palabras RELLENO-* son provisionales: las elige el autor (T-032). -->{
+     Palabras de tramo elegidas por el autor (T-032, 2026-12-02): tiempo atmosférico, sin orden ni valencia, para no delatar el tramo (D-27). -->{
 (set:$codigo_tablas's cordura to (dm:"1", 1, "2", 2, "3", 3, "4", 4))
 (set:$codigo_tablas's afinidad to (dm:
-"RELLENO-HOSTIL", "hostil",
-"RELLENO-RECELOSA", "recelosa",
-"RELLENO-COMPLICE", "complice",
-"RELLENO-ALIADA", "aliada"))
+"RAIN", "hostil",
+"FOG", "recelosa",
+"WIND", "complice",
+"SNOW", "aliada"))
 (set:$codigo_tablas's tramo_inicio to (dm:"hostil", 25, "recelosa", 40, "complice", 60, "aliada", 75))
 (set:$codigo_tablas's limites to (dm:"afinidad_inicial", 50, "hostil_max", 25, "recelosa_max", 50, "aliada_min", 75, "verdad_max", 6))
 }
@@ -48,20 +48,20 @@
 <!-- Segundo eslabón: palabra del cap. 3 -> decisiones del cap. 3. Dimensiones de bible/decisiones.md, «Eslabón del cap. 3» (T-033):
      fragmentos (0-1, Verdad, M-11), cuchillo al terminar el capítulo (nunca, guardado, usado, perdido; M-15) y dibujo (si, no).
      Una palabra por cada una de las 14 combinaciones alcanzables (diseno/cap3/diseno.md, D-25; tests/combinaciones/capitulo-3.json):
-     «perdido» exige fragmentos 1. Las palabras son DE RELLENO hasta que el autor elija las suyas (T-032). -->{
+     «perdido» exige fragmentos 1. Palabras elegidas por el autor (T-032, 2026-12-02). -->{
 (set:$codigo_tablas's cap3 to (dm:
-"RELLENO-3-01", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
-"RELLENO-3-02", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),
-"RELLENO-3-03", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "no"),
-"RELLENO-3-04", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "si"),
-"RELLENO-3-05", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "no"),
-"RELLENO-3-06", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "si"),
-"RELLENO-3-07", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "no"),
-"RELLENO-3-08", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "si"),
-"RELLENO-3-09", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "no"),
-"RELLENO-3-10", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "si"),
-"RELLENO-3-11", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "no"),
-"RELLENO-3-12", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "si"),
-"RELLENO-3-13", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
-"RELLENO-3-14", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
+"UNARMED", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
+"SKETCH", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),
+"RESTRAINT", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "no"),
+"KEEPSAKE", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "si"),
+"RED-HANDED", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "no"),
+"STAINED", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "si"),
+"PAST", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "no"),
+"PORTRAIT", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "si"),
+"SILENCE", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "no"),
+"SOUVENIRS", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "si"),
+"DEFENSE", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "no"),
+"MARKS", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "si"),
+"DISARMED", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
+"TRADE", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
 }

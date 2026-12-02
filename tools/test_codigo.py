@@ -98,6 +98,13 @@ def estaticas():
             decisiones = [d for p, d in filas.items() if p != 'UNKNOWN']
             dup = {d for d in decisiones if decisiones.count(d) > 1}
             comprobar(f'{nombre}: ninguna combinación de decisiones tiene dos palabras', not dup, dup)
+    vistas = {}
+    for nombre, filas in t.items():
+        if nombre.startswith('cap') or nombre == 'afinidad':
+            for p in filas:
+                vistas.setdefault(p, []).append(nombre)
+    repetidas = {p: n for p, n in vistas.items() if len(n) > 1}
+    comprobar('ninguna palabra se repite entre tablas (cap2, cap3…, afinidad)', not repetidas, repetidas)
     comprobar('afinidad: una palabra por tramo', sorted(t.get('afinidad', {}).values()) ==
               ['aliada', 'complice', 'hostil', 'recelosa'], t.get('afinidad'))
     finales = palabras_final_cap2()
@@ -125,7 +132,7 @@ ESPERADO_CAP3 = {
     'OUR-WAY': (55, 4), 'NOTHING': (45, 4), 'HIDDEN': (55, 4), 'CHANGE': (50, 4), 'CRAZY': (45, 4),
     'NO-ESCAPE': (65, 4), 'GRATEFUL': (55, 4), 'KNIFE': (55, 4), 'HOPE': (45, 4), 'UNKNOWN': (50, 4),
 }
-OK4 = 'KNIFE_RELLENO-3-10_2_RELLENO-ALIADA'
+OK4 = 'KNIFE_SOUVENIRS_2_SNOW'
 # (id, capítulo, entrada, resultado, erróneos, afinidad, cordura, verdad)  None = no se comprueba
 CASOS = [
     ('vacio', 3, '', 'vacio', '', None, None, None),
@@ -139,23 +146,23 @@ CASOS = [
     ('solo-guion', 3, '_', 'sobrante', '', None, None, None),
     ('cap4-en-cap3', 3, OK4, 'sobrante', '', None, None, None),
     ('cap4-valido', 4, OK4, 'valido', '', 75, 2, 1),
-    ('cap4-minusculas', 4, ' knife_relleno-3-10_2_relleno-aliada ', 'valido', '', 75, 2, 1),
+    ('cap4-minusculas', 4, ' knife_souvenirs_2_snow ', 'valido', '', 75, 2, 1),
     ('cap4-antiguo', 4, 'KNIFE', 'incompleto', '', None, None, None),
-    ('cap4-sin-estado', 4, 'KNIFE_RELLENO-3-10', 'incompleto', '', None, None, None),
-    ('cap4-sin-afinidad', 4, 'KNIFE_RELLENO-3-10_2', 'incompleto', '', None, None, None),
-    ('cap4-cordura-5', 4, 'KNIFE_RELLENO-3-10_5_RELLENO-ALIADA', 'erroneo', '3', None, None, None),
-    ('cap4-cordura-0', 4, 'KNIFE_RELLENO-3-10_0_RELLENO-ALIADA', 'erroneo', '3', None, None, None),
-    ('cap4-afinidad-mala', 4, 'KNIFE_RELLENO-3-10_2_ALIADA', 'erroneo', '4', None, None, None),
-    ('cap4-cap2-malo', 4, 'FOO_RELLENO-3-10_2_RELLENO-ALIADA', 'erroneo', '1', None, None, None),
-    ('cap4-orden-cambiado', 4, 'KNIFE_RELLENO-3-10_RELLENO-ALIADA_2', 'erroneo', '3,4', None, None, None),
-    ('cap4-eslabon-vacio', 4, 'KNIFE__2_RELLENO-ALIADA', 'erroneo', '2', None, None, None),
+    ('cap4-sin-estado', 4, 'KNIFE_SOUVENIRS', 'incompleto', '', None, None, None),
+    ('cap4-sin-afinidad', 4, 'KNIFE_SOUVENIRS_2', 'incompleto', '', None, None, None),
+    ('cap4-cordura-5', 4, 'KNIFE_SOUVENIRS_5_SNOW', 'erroneo', '3', None, None, None),
+    ('cap4-cordura-0', 4, 'KNIFE_SOUVENIRS_0_SNOW', 'erroneo', '3', None, None, None),
+    ('cap4-afinidad-mala', 4, 'KNIFE_SOUVENIRS_2_ALIADA', 'erroneo', '4', None, None, None),
+    ('cap4-cap2-malo', 4, 'FOO_SOUVENIRS_2_SNOW', 'erroneo', '1', None, None, None),
+    ('cap4-orden-cambiado', 4, 'KNIFE_SOUVENIRS_SNOW_2', 'erroneo', '3,4', None, None, None),
+    ('cap4-eslabon-vacio', 4, 'KNIFE__2_SNOW', 'erroneo', '2', None, None, None),
     ('cap4-sobra', 4, OK4 + '_X', 'sobrante', '', None, None, None),
-    ('cap4-unknown', 4, 'UNKNOWN_RELLENO-3-01_4_RELLENO-RECELOSA', 'valido', '', 40, 4, 0),
-    ('cap4-hostil', 4, 'MAD_RELLENO-3-07_1_RELLENO-HOSTIL', 'valido', '', 25, 1, 1),
-    ('cap4-complice', 4, 'HELP_RELLENO-3-02_3_RELLENO-COMPLICE', 'valido', '', 60, 3, 0),
-    ('cap5-valido', 5, 'HOPE_RELLENO-3-07_RELLENO-4-B_1_RELLENO-HOSTIL', 'valido', '', 25, 1, 2),
-    ('cap5-falta-cap4', 5, 'HOPE_RELLENO-3-07_1_RELLENO-HOSTIL', 'incompleto', '', None, None, None),
-    ('cap5-cap3-malo', 5, 'HOPE_RELLENO-4-B_RELLENO-4-B_1_RELLENO-HOSTIL', 'erroneo', '2', None, None, None),
+    ('cap4-unknown', 4, 'UNKNOWN_UNARMED_4_FOG', 'valido', '', 40, 4, 0),
+    ('cap4-hostil', 4, 'MAD_PAST_1_RAIN', 'valido', '', 25, 1, 1),
+    ('cap4-complice', 4, 'HELP_SKETCH_3_WIND', 'valido', '', 60, 3, 0),
+    ('cap5-valido', 5, 'HOPE_PAST_RELLENO-4-B_1_RAIN', 'valido', '', 25, 1, 2),
+    ('cap5-falta-cap4', 5, 'HOPE_PAST_1_RAIN', 'incompleto', '', None, None, None),
+    ('cap5-cap3-malo', 5, 'HOPE_RELLENO-4-B_RELLENO-4-B_1_RAIN', 'erroneo', '2', None, None, None),
 ]
 for palabra, (afi, cor) in ESPERADO_CAP3.items():
     CASOS.append(('antiguo-' + palabra, 3, palabra, 'valido', '', afi, cor, 0))
@@ -163,6 +170,7 @@ for palabra, (afi, cor) in ESPERADO_CAP3.items():
 SECUENCIA = [('int-1', 'FOO', 1), ('int-2', 'BAR', 2), ('int-3', 'KNIFE', 2)]
 
 FILAS_CAP3 = {}
+PALABRA_TRAMO = {}  # tramo -> palabra de afinidad (de _datos/codigo/comun)
 AFINIDADES = [0, 24, 25, 26, 50, 51, 74, 75, 100]
 LOTE = 8
 TRAMO_INICIO = lambda a: 25 if a <= 25 else 40 if a <= 50 else 60 if a < 75 else 75  # noqa: E731
@@ -173,8 +181,9 @@ def dm_harlowe(texto_dm):
 
 
 def casos_twee():
-    global FILAS_CAP3
+    global FILAS_CAP3, PALABRA_TRAMO
     FILAS_CAP3 = tablas()['cap3']
+    PALABRA_TRAMO = {tramo: p for p, tramo in tablas()['afinidad'].items()}
     filas = []
     # la secuencia de intentos va primero: tiene que caer entera en el mismo lote
     for (i, entrada, _n) in SECUENCIA:
@@ -251,8 +260,8 @@ def ejecutar():
         generados += 1
         palabra, afi, cor = re.match(r'gen-(.+)-(\d+)-(\d+)$', clave).groups()
         tramo = TRAMO_INICIO(int(afi))
-        nombre_tramo = {25: 'HOSTIL', 40: 'RECELOSA', 60: 'COMPLICE', 75: 'ALIADA'}[tramo]
-        esperado = f'KNIFE_{palabra}_{cor}_RELLENO-{nombre_tramo}'
+        nombre_tramo = {25: 'hostil', 40: 'recelosa', 60: 'complice', 75: 'aliada'}[tramo]
+        esperado = f'KNIFE_{palabra}_{cor}_{PALABRA_TRAMO[nombre_tramo]}'
         verdad = re.search(r'"fragmentos", (\d)', FILAS_CAP3[palabra]).group(1)
         comprobar(f'{clave}: genera {esperado}', r[0] == esperado, r[0])
         comprobar(f'{clave}: se vuelve a leer en el cap. 4 con el mismo estado',
