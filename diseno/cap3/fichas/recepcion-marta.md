@@ -1,13 +1,13 @@
 ---
 id: cap3/recepcion-marta
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, marta]
 lugares: [hospital]
-lee_estado: [$estado's cap3's cuchillo]
+lee_estado: [$estado's cap3's cuchillo, $estado's cap3's consulta]
 escribe_estado: []
 salidas: [cap3/marta/opciones]
 longitud: media
@@ -37,10 +37,36 @@ Al salir de la recepción con la llave, Marta vuelve por el ruido y sorprende a 
 Tensión súbita.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-- `$estado's cap3's cuchillo` es usado (Samantha la hirió antes en la consulta): Marta lleva el brazo vendado (esquema, D-39).
+- `$estado's cap3's consulta` es cerrada (ya se vieron en la consulta tras el expediente completo): segundo encuentro; Samantha se ve acorralada otra vez (caso 2 o 3). Si no, primer encuentro (caso 1).
+- `$estado's cap3's cuchillo` es usado (Samantha la hirió antes en la consulta; solo en el segundo encuentro): Marta lleva el brazo vendado (esquema, D-39) (caso 3).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): sin base en el .twee; borrador desde el esquema y la ficha, aprobado por el autor con cambios (2026-12-03).
+Texto plano por casos: la implementación lo traduce a Harlowe. Samantha no saca el cuchillo en esta escena. -->
+**Texto común (todos los casos)**
+
+Samantha da un paso hacia la salida de la recepción, con la llave apretada contra el pecho, y se detiene en seco.
+Pasos. Firmes, rápidos, cada vez más cerca. Un taconeo seco que no titubea, como si quien camina supiera exactamente adónde va.
+No hay tiempo de esconderse. No hay tiempo de nada.
+Una silueta blanca llena el umbral. El uniforme planchado, sin una arruga. El moño tirante, con sus mechones blanquecinos. Marta recorre la recepción con la mirada: el candado en el suelo, la hoja de la vitrina entreabierta… y, por último, el puño cerrado de Samantha.
+
+**Caso 1. Primer encuentro (`consulta` no es cerrada)**
+
+—¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. Marta se planta entre ella y la puerta. La única salida queda a su espalda.
+
+**Caso 2. Segundo encuentro, sin herida (`consulta` es cerrada y `cuchillo` no es usado)**
+
+—Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. Otra vez esos ojos encima. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
+
+**Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
+
+Lleva el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, con una mancha parda que ha traspasado la gasa. Lo mantiene pegado al cuerpo, un poco apartado, como si todavía le doliera.
+—Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. Otra vez esos ojos encima, ahora más fríos que nunca. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
+
+**Después, en todos los casos:** las opciones de Marta (`_frag/cap3/marta/opciones`), sin texto propio aquí.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
