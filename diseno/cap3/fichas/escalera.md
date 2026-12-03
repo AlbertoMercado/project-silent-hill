@@ -1,7 +1,7 @@
 ---
 id: cap3/escalera
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -40,7 +40,16 @@ El de cada fragmento.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Escena contenedora (T-060): sin texto propio; el texto está en los fragmentos `plan`, `susto` y `patio`, con ficha propia. Orden y enlaces aprobados por el autor (2026-12-03).
+Texto plano: la implementación lo traduce a Harlowe. -->
+**Orden**
+1. Si Cheshire esperaba (`cheshire_hall` es esperando): `_frag/cap3/escalera/plan`. Si no: `_frag/cap3/escalera/susto`; dentro del susto, si ya se vieron en la 207, una línea de Cheshire que lo recuerda (DUDA resuelta, opción b; el texto va en la ficha `escalera-susto` y la clave que lo recuerda está pendiente: T-085).
+2. Siempre: `_frag/cap3/escalera/patio` (Cheshire revela la puerta del patio).
+3. Los enlaces.
+
+**Enlaces**
+- «Preguntarle por el acertijo»: solo si lleva el acertijo y no ha preguntado aún (`acertijo` es encontrado). Muestra en la misma escena `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41); después desaparece.
+- «Alejarse de la escalera»: vuelve a `Hall`. No dice «Volver al hall» porque Samantha no sale de ninguna sala: ya está en el hall.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
@@ -50,4 +59,4 @@ Ninguna.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-- DUDA (texto): si el susto, cuando Samantha ya ha hablado con Cheshire en la 207, debe darse por enterado. Opciones: (a) igual, sin referencia (D-09); (b) una línea de Cheshire que lo recuerde.
+- RESUELTA (autor, 2026-12-03: opción b; clave pendiente en T-085). DUDA (texto): si el susto, cuando Samantha ya ha hablado con Cheshire en la 207, debe darse por enterado. Opciones: (a) igual, sin referencia (D-09); (b) una línea de Cheshire que lo recuerde.
