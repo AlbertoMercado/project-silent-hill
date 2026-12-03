@@ -1,7 +1,7 @@
 ---
 id: cap3/escalera/plan
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -39,7 +39,16 @@ Complicidad irónica.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Cheshire Escaleras» del .twee hasta que Samantha asiente, en presente; lo que sigue (la puerta del patio) va en `_frag/cap3/escalera/patio` (D-09). Añadidos de CHE-06: el canturreo, «¿Y quién sabe?» y el balanceo. Aprobado por el autor (2026-12-03).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha se acerca a la escalera con paso inseguro. Entre los barrotes de la barandilla, una silueta la observa. Cheshire.
+La chica gótica asoma medio rostro desde su escondite, con los ojos brillándole de picardía, y le hace señas con la mano para que se acerque más.
+—Espero que ese peñazo de doctor no te haya dado mucho la lata —dice, en un susurro que suena a canturreo—. Es una pena que el plan no saliera bien…
+Samantha suspira y baja la mirada un instante.
+—No fue culpa tuya. Esa enfermera… ¿por qué me tendrá tanta manía?
+Cheshire pone los ojos en blanco y sale un poco más de su escondite.
+—¿Y quién sabe? Olvídate de esa amargada. —Se balancea sobre los talones, como si no pudiera estarse quieta—. Tengo otra idea. Si aún quieres salir de aquí, claro.
+Samantha entrecierra los ojos, dudando. Pero al final asiente.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
