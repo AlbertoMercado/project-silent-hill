@@ -1,0 +1,6 @@
+:: Game Over [no-hud]
+''GAME OVER''
+
+[Escena pendiente: ficha diseno/comun/game-over.md, M-10.]
+
+(display:"_frag/juego/reiniciar")
