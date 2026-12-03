@@ -1,7 +1,7 @@
 ---
 id: cap3/consulta
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -39,7 +39,24 @@ Intromisión silenciosa.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Sala de Consulta» del .twee, en presente; «minutos antes» → «la última vez»; añadidos de HAR-02 (cuero negro, estanterías, ventanal) y los enlaces del archivador y del hall. Aprobado por el autor (2026-12-03). Mismo texto en todas las visitas (la ficha no tiene variantes).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha empuja la puerta con cautela. El chirrido de la bisagra le suena más fuerte de lo que esperaba, como si todo el hospital la oyera entrar.
+La sala de consultas está exactamente igual que la última vez:
+El sillón donde se sentaba el doctor Hartmann, todavía con la hendidura marcada en el respaldo.
+El diván de cuero negro donde ella permaneció inmóvil, ahora vacío, como si aún guardara el calor de su cuerpo.
+Las estanterías, cargadas de libros y carpetas. El gran ventanal, que deja entrar una luz quieta, sin sombras.
+El escritorio domina la estancia, abarrotado de papeles apilados sin demasiado orden: carpetas abiertas, notas rápidas en hojas arrugadas y un bolígrafo que parece abandonado a toda prisa.
+Junto a la mesa hay un archivador metálico. Uno de sus cajones está abierto lo justo para dejar ver el borde de unas carpetas de color crema, con etiquetas apenas legibles desde la distancia.
+Samantha se acerca despacio. Aquí el aire parece más pesado, cargado de una calma que roza lo inquietante.
+Con la punta de los dedos, recorre el respaldo del diván. Luego su mirada vuelve al cajón entreabierto.
+La curiosidad la quema.
+Traga saliva.
+
+**Enlaces**
+- «Revisar el escritorio»: va a `Consulta Escritorio`.
+- «Revisar el archivador»: va a `Consulta Archivador`.
+- «Volver al hall»: va a `Hall` (sale físicamente de la sala).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
