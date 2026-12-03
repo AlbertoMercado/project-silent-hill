@@ -1,7 +1,7 @@
 ---
 id: cap3/escalera/patio
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -23,6 +23,7 @@ Cheshire le revela a Samantha una puerta tras la escalera que da al patio.
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Cheshire revela un nuevo destino: el patio, por una puerta tras la escalera (esquema, HOS-08).
 - Desde ahora el menú ofrece «Salir al patio» (D-08).
+- Cheshire no se marcha en este fragmento: se queda junto a la puerta, con la mano en el picaporte, para que en `Escalera` se le pueda preguntar por el acertijo (D-41). Su marcha queda implícita al elegir «Alejarse de la escalera». Decidido por el autor (2026-12-03, T-060, opción a).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - CHE-06.
@@ -38,7 +39,14 @@ Cómplice.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, el final de «Cheshire Escaleras» y de «Susto Escaleras» del .twee, en presente; empieza con «Pues conozco un modo» para seguir a `plan` y a `susto`, que terminan con Samantha asintiendo. Sin la marcha de Cheshire (opción a). Aprobado por el autor (2026-12-03).
+Texto plano: la implementación lo traduce a Harlowe. -->
+—Pues conozco un modo.
+La sonrisa de Cheshire se ensancha. Con un ademán amplio, cómplice, señala un rincón en sombra detrás de la escalera, donde Samantha no había reparado hasta ahora: una puerta pequeña, casi escondida, encajada bajo los peldaños.
+—Esa puerta da al patio. —Da un par de saltitos hasta ella y apoya la mano en el picaporte—. Y desde allí… bueno, digamos que hay un modo de salir al exterior. ¿O no te fías de mí?
+Le guiña un ojo, sin esperar respuesta.
+—Te espero fuera.
+Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser una salida tanto como una trampa.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
