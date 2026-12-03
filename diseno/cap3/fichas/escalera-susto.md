@@ -1,7 +1,7 @@
 ---
 id: cap3/escalera/susto
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -40,9 +40,61 @@ Miedo súbito y luego culpa juguetona.
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
 - `encuentro` del cap. 2 es si: al pisar el peldaño tiene un pequeño recuerdo de la mujer de la planta 3 y un escalofrío (esquema).
 - Si no (también UNKNOWN, D-33): siente inquietud al ver la oscuridad de los pisos superiores (esquema).
+- Si ya se vio con Cheshire en la 207 antes de esta primera visita a la escalera: una línea de Cheshire que lo recuerda (DUDA de `escalera` resuelta por el autor el 2026-12-03, opción b). La clave que lo registra está pendiente (T-085); cuando exista, se añade a `lee_estado`.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Susto Escaleras» y «Susto Escaleras Version 2» del .twee, en presente, hasta que Samantha asiente; la revelación de la puerta del patio va en `_frag/cap3/escalera/patio` (D-09). Añadidos: la línea de la 207, mirarse los dedos tras el golpe (adelantado) y «a regañadientes». Aprobado por el autor (2026-12-03).
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**Inicio (todos los casos)**
+
+Samantha se acerca despacio a la escalera. Su pie se posa sobre el primer peldaño, y una punzada le recorre la espalda.
+
+**Si se cruzó con la mujer de la planta 3 (`encuentro` del cap. 2 es sí)**
+
+El recuerdo del tercer piso, de aquella mujer de movimientos antinaturales, todavía la persigue.
+
+**Si no (también UNKNOWN)**
+
+No sabría explicarlo, pero se siente observada por alguien en la oscuridad.
+
+**Común**
+
+Le tiemblan las piernas.
+Alza la vista hacia la oscuridad que cubre los pisos superiores. Allí, en la penumbra, algo parece moverse. Una silueta.
+Se le agita la respiración.
+
+*Con la mujer:* —No… no puede ser…
+*Sin ella:* —¿Qué es eso…?
+
+Entrecierra los ojos, intentando distinguir si de verdad hay alguien… o si su mente le está jugando otra mala pasada. Entonces, un destello azul. La figura se inclina y, de pronto, salta hacia ella.
+—¡Buu!
+El grito retumba justo antes de que un cuerpo aterrice con agilidad frente a Samantha.
+La sorpresa es tan brutal que las piernas le fallan. Tropieza hacia atrás y la cabeza le choca contra la pared con un golpe seco. Samantha gime y se lleva una mano a la nuca. Se mira los dedos: no hay sangre. Cuando alza la mirada, la rabia le hierve en los ojos.
+Cheshire está al pie de la escalera, con las manos tapándose la boca, como una niña que ha llevado una broma demasiado lejos.
+—¿Qué demonios crees que estás haciendo?
+Cheshire corre hacia ella y junta las manos frente a la cara, en un gesto teatral de disculpa.
+—¡Lo siento, lo siento! No pensé que te asustarías tanto…
+
+**Si ya se vieron en la 207 (clave pendiente, T-085)**
+
+—Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?
+
+**Común**
+
+Samantha la fulmina con la mirada.
+
+**Con la mujer**
+
+—Creía que eras otra persona…
+Cheshire arquea una ceja y ladea la cabeza, con genuina curiosidad.
+—¿Y quién iba a ser?
+—Olvídalo…
+
+**Final (todos los casos)**
+
+Una sonrisa traviesa vuelve a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+—Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
+Samantha, todavía frotándose la nuca, asiente a regañadientes.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
