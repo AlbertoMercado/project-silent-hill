@@ -1,15 +1,15 @@
 ---
 id: cap3/cafeteria/dibujo
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, cheshire]
 lugares: [hospital]
-lee_estado: []
-escribe_estado: []
-salidas: [cap3/cafeteria]
+lee_estado: [$estado's cap3's cola]
+escribe_estado: [$estado's cap3's consulta (enlace)]
+salidas: [cap3/cafeteria/cola, cap3/hall]
 longitud: corta
 ---
 <!--
@@ -24,6 +24,7 @@ La hoja es un dibujo de Cheshire con rasgos felinos.
 - La hoja muestra un dibujo de una figura que Samantha reconoce de inmediato: una figura gótica con camiseta sin mangas, pantalón vaquero corto, medias de rayas y guantes que cubren los antebrazos: Cheshire (esquema, CHE-02).
 - El dibujo la muestra con rasgos felinos (JUS-01).
 - Samantha guarda el dibujo (ya está en el inventario; no tiene uso en el cap. 3, D-22).
+- Salidas: ir a la barra (mientras no haya hecho la cola; va a `Cafetería Cola`) o volver al hall (va a `Hall` y marca la vuelta de sala, D-36). Decidido por el autor (2026-12-03, T-060), como en `Cafetería Mesa`; antes: volver a `Cafetería`.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 -
@@ -40,7 +41,18 @@ Desconcierto.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): sin base en el .twee; borrador desde el esquema (línea 57), JUS-01 y CHE-02, aprobado tal cual por el autor (2026-12-03).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha coge la hoja y le da la vuelta.
+Lo reconoce al instante. Es un dibujo, y la figura que la mira desde el papel no podría ser de nadie más: una chica gótica con una camiseta sin mangas, un pantalón vaquero corto, medias de rayas y unos guantes que le cubren los antebrazos. Cheshire.
+Pero no es exactamente ella. Hay algo en el dibujo que la convierte en otra cosa. Entre el pelo le asoman unas orejas puntiagudas, los ojos son rasgados, con las pupilas finas como rendijas, y la sonrisa es un poco demasiado ancha. Es Cheshire, y a la vez es un gato.
+Samantha levanta la vista hacia la sala. La gente sigue con sus bandejas, sus colas y sus mesas, sin mirarla. El chico no está por ninguna parte.
+Vuelve a mirar el dibujo. ¿De qué conoce él a Cheshire?
+No encuentra respuesta. Dobla la hoja con cuidado, por la misma esquina que ya estaba doblada, y la guarda.
+
+**Enlaces**
+- «Ir a la barra»: solo si aún no ha hecho la cola; va a `Cafetería Cola`.
+- «Volver al hall»: va a `Hall`; marca la vuelta de sala (D-36).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
