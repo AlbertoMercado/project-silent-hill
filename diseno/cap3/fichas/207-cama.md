@@ -1,15 +1,15 @@
 ---
 id: cap3/207/cama
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha]
 lugares: [hab207]
-lee_estado: []
-escribe_estado: []
-salidas: [cap3/habitacion-207]
+lee_estado: [$estado's cap3 (habitacion_207, escalera)]
+escribe_estado: [en los enlaces: $estado's cap3's habitacion_207, cordura +1 (baño), afinidad (puerta)]
+salidas: [cap3/207/escritorio, cap3/207/bano, _frag/cordura/cambiar, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar]
 longitud: corta
 ---
 <!--
@@ -22,7 +22,7 @@ Samantha se sienta en la cama de la 207.
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - La cama individual con el colchón hundido (L207-01).
-- Vuelve a `Habitación 207` (en el enlace, `habitacion_207` explorada, D-40).
+- No vuelve a `Habitación 207` (decidido por el autor, 2026-12-05, T-088; antes D-40): termina con la llamada de Cheshire y ofrece el escritorio, el baño (cordura +1), «Acercarse a la puerta» (+10, y −10 si `escalera` es visitada, D-26) e «Ignorar a Cheshire» (−10). Todos los enlaces pasan `habitacion_207` a explorada.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Base: «Cama» del `.twee`.
@@ -34,10 +34,38 @@ Samantha se sienta en la cama de la 207.
 Agotamiento.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Ninguna.
+- `habitacion_207` sin_explorar (es la primera subescena que mira): Cheshire llama por primera vez, «¿Estás ahí?» (caso 1).
+- `habitacion_207` explorada (ya miró otra): Cheshire insiste, con el texto común a las tres subescenas (caso 2; T-088).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Cama» del .twee (diálogo con raya). Caso 2: borrador de la insistencia de Cheshire, común a `207 Cama`, `207 Escritorio` y `207 Baño` (un solo texto, regla 7), aprobado por el autor tal cual (2026-12-05). Enlace «Ignorar a Cheshire», como el .twee (decidido por el autor).
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**Texto común (los dos casos)**
+
+Samantha se acerca a la cama como si las piernas le pesaran. Cada paso arrastra la resignación de saber que está encerrada, sin salida posible.
+El colchón hundido la recibe con un crujido leve cuando se sienta en el borde. Por un instante, solo escucha su respiración y el golpeteo suave del corazón en las sienes.
+Al cabo de unos segundos, se deja caer hacia atrás, quedando boca arriba, mirando el techo gris.
+Coloca una mano sobre la frente y cierra los ojos. El aire estancado de la habitación parece aplastarla, y el silencio le recuerda el peso de todo lo que ha intentado negar.
+Las sombras del techo se deforman con la luz mortecina del fluorescente, dibujando formas que parecen moverse lentamente, casi con vida propia.
+Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, escuchando el leve zumbido eléctrico que llena el vacío.
+
+**Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
+
+Entonces, un pequeño ruido en la puerta la sobresalta.
+El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
+Una voz familiar, suave y burlona, atraviesa el silencio:
+—¿Estás ahí?
+
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada; texto común a las tres subescenas)**
+
+Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera.
+—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
+
+**Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
+- «Inspeccionar el escritorio»: va a `207 Escritorio`.
+- «Ir al baño»: cordura +1 (`_frag/cordura/cambiar`) y va a `207 Baño`.
+- «Acercarse a la puerta»: afinidad +10 y, si `escalera` es visitada, −10 (`_frag/afinidad/cambiar`, D-26); va a `207 Cheshire`.
+- «Ignorar a Cheshire»: afinidad −10 y va a `207 Ignorar`.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
