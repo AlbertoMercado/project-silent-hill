@@ -1,7 +1,7 @@
 ---
 id: cap3/marta/defensa
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -41,7 +41,29 @@ Violencia breve seguida de desconcierto.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Defensa» del .twee, con «murmura» (errata), «por la estancia», «que le ha hecho», punto tras «Sale corriendo» y el corte en el «antebrazo» (casa con la venda de `Recepción Marta` y `Expediente Completo` y con SAM-13). Enlace «Apartarse de la pared» (decidido por el autor el 2026-12-05): el texto ya la deja en el hall, así que no dice «Volver al hall».
+Sin variantes: vale como primer o segundo encuentro.
+Texto plano: la implementación lo traduce a Harlowe (diálogos con el formato que use el capítulo). Los cambios de estado ya van en el enlace de las opciones (D-13, D-26). -->
+Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de fastidio.
+Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
+Saca el cuchillo.
+El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+—¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+—No sabes lo que estás haciendo… —murmura, avanzando un paso más.
+De pronto, la enfermera se abalanza sobre ella.
+El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el antebrazo.
+El grito de la enfermera resuena por la estancia.
+Samantha, con los ojos muy abiertos, no espera a ver más. Sale corriendo. El eco de sus pasos se mezcla con la respiración agitada y el sonido distante de la maldición de Marta.
+Cuando llega al hall principal, se detiene, apoyándose contra la pared. Se lleva la mano al brazo derecho, y entonces siente un dolor punzante que no había estado ahí antes.
+Mira.
+Una línea roja, idéntica a la herida que le ha hecho a Marta, se abre en su propia piel.
+Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+—¿Qué… qué me está pasando…?
+El filo sigue manchado. Y ahora, también, lo está ella.
+
+**Enlaces**
+- «Apartarse de la pared»: va a `Hall` (ya está en el hall; no marca vuelta de sala, D-06).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
