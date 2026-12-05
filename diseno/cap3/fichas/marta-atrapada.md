@@ -1,7 +1,7 @@
 ---
 id: cap3/marta/atrapada
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -40,7 +40,23 @@ Impotencia.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Atrapada» del .twee, en presente («Llegan», «la hace trastabillar», «arde»), con la mano sobre la muñeca (MAR-02, y casa con el final), la coma tras «la puerta» y «¿Adónde crees que vas?». Sin trayecto añadido hasta la planta 2 (decidido por el autor el 2026-12-05). Enlace «Mirar a su alrededor» (decidido por el autor, frente a «Continuar» o «Habitación 207»).
+Sin variantes: Marta nunca llega aquí vendada (atrapada exige `esquive` gastado, así que el primer encuentro fue una huida y `cuchillo` no puede ser usado).
+Texto plano: la implementación lo traduce a Harlowe. La cordura −1 ya va en el enlace de las opciones (D-36). -->
+El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar por uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta, una mano dura se cierra sobre su muñeca.
+—¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
+Samantha intenta zafarse, pero el apretón es como una garra.
+—Vas a dejar de dar problemas de una vez…
+Sin darle oportunidad de responder, Marta la arrastra con brusquedad. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
+Llegan a una habitación. La misma en la que había despertado. Su *"celda disfrazada"*.
+Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hace trastabillar, y cierra tras ella con un portazo.
+Samantha se lleva la mano a la muñeca. El lugar donde la ha sujetado arde, enrojecido, palpitante por la presión. Afuera, el sonido metálico de una llave girando retumba como una sentencia.
+Clac.
+Silencio.
+Está atrapada de nuevo.
+
+**Enlaces**
+- «Mirar a su alrededor»: va a `Habitación 207`.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
