@@ -1,7 +1,7 @@
 ---
 id: cap3/marta/huida
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -37,7 +37,20 @@ Huida a la carrera.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-060): base, «Huida» del .twee, sin la primera línea de diálogo de Marta (la escena de la que viene ya acaba con ella hablando; decidido por el autor el 2026-12-05, D1 a), con «los ojos fríos como bisturís» (errata «sus son ojos»), «por la estancia» (empieza en la recepción o en la consulta) y en presente («Se ha librado. De momento.»). Sin variante si Marta lleva la venda (decidido por el autor, D2 a): el texto vale para los dos casos.
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha retrocede un par de pasos, pero antes de poder reaccionar, Marta se abalanza sobre ella, con los ojos fríos como bisturís. Su mano busca de nuevo su muñeca, esa garra implacable que tantas veces la ha reducido a la impotencia.
+Pero esta vez, Samantha no lo permite.
+Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
+El sonido de los tacones de Marta se escucha por la estancia, persiguiéndola como un depredador.
+—¡Ven aquí ahora mismo!
+Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
+Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar.
+Samantha se apoya contra la pared, jadeante. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.
+Se ha librado. De momento.
+
+**Enlaces**
+- «Volver al hall»: va a `Hall` (ha salido físicamente de la sala; no marca vuelta de sala, D-06).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
