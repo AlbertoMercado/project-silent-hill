@@ -30,14 +30,19 @@
 :: _frag/cordura/cambiar [biblioteca fragmento]
 <!-- lee: _delta (temporal de quien lo muestra), $estado's cordura | escribe: $estado's cordura
      Suma _delta a la cordura, acotada de 0 a 4 (M-05). Se muestra dentro de un (link:) o con guarda de primera vez (regla 4).
-     0 = Game Over pendiente: el siguiente enlace que elija lleva a Game Over (D-05, Desvio Game Over). -->{
+     0 = Game Over pendiente: el siguiente clic en un enlace lleva a Game Over, también sin salir del pasaje (D-05, T-086):
+     por eso pinta aquí mismo el enlace oculto del desvío, sin esperar al pie del siguiente pasaje. -->{
 (set:$estado's cordura to (min:4, (max:0, $estado's cordura + _delta)))
+(if:$estado's cordura < 1 and (passage:)'s name is not "Game Over")[
+(display:"_frag/juego/desvio")
+]
 }
 
 :: Desvio Game Over [footer]
 <!-- lee: $estado's cordura, nombre del pasaje | escribe: —
-     D-05: con cordura < 1 el pasaje se muestra entero, pero cualquier enlace lleva a Game Over. Este pie pinta un
-     enlace oculto a Game Over; el script «Desvio Game Over JS» redirige a él cualquier clic en otro enlace. -->{
+     D-05: con cordura < 1 el pasaje se muestra entero, pero cualquier enlace lleva a Game Over. Este pie pinta el
+     enlace oculto a Game Over al entrar en el pasaje; si la cordura baja dentro del pasaje, lo pinta
+     _frag/cordura/cambiar (T-086). El script «Desvio Game Over JS» redirige a él cualquier clic en otro enlace. -->{
 (set:_desviar to false)
 (if:$estado is a datamap)[
 (set:_desviar to $estado contains "cordura")
@@ -46,12 +51,17 @@
 (set:_desviar to $estado's cordura < 1 and (passage:)'s name is not "Game Over")
 ]
 (if:_desviar)[
-<span class="desvio-game-over" hidden>(link-goto:"game-over", "Game Over")</span>
+(display:"_frag/juego/desvio")
 ]
 }
 
+:: _frag/juego/desvio [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Enlace oculto a Game Over que busca «Desvio Game Over JS». Lo muestran el pie «Desvio Game Over» y
+     _frag/cordura/cambiar, solo con cordura < 1 y fuera del propio Game Over (D-05, T-086). --><span class="desvio-game-over" hidden>(link-goto:"game-over", "Game Over")</span>
+
 :: Desvio Game Over JS [script]
-/* D-05 (T-022, docs/JUEGO.md): si el pasaje actual tiene el enlace oculto de «Desvio Game Over», cualquier clic en
+/* D-05 (T-022, T-086, docs/JUEGO.md): si el pasaje actual tiene el enlace oculto de _frag/juego/desvio, cualquier clic en
    otro enlace se cambia por un clic en él. Se escucha en fase de captura para adelantarse a Harlowe. */
 document.addEventListener('click', function (e) {
   var enlace = e.target.closest && e.target.closest('tw-link');

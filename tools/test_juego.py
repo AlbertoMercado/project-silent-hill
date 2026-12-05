@@ -4,7 +4,8 @@
 Compila con Tweego shared/juego + tests/juego/ (arnés con un Game Over de prueba), lo juega en Chromium y comprueba:
 el HUD con los cuatro niveles de cordura (nombre y color, M-05) y el inventario (M-12), que nunca enseña la afinidad
 (M-08), que respeta la etiqueta no-hud, que la cordura se acota de 0 a 4, que con cordura 0 el pasaje se ve entero
-pero cualquier enlace lleva a Game Over (D-05) sin ejecutar lo que hacía el enlace, y que «volver a empezar» reinicia.
+pero cualquier enlace lleva a Game Over (D-05) sin ejecutar lo que hacía el enlace, también cuando la cordura baja a 0
+dentro del mismo pasaje sin cambiar de pasaje (T-086), y que «volver a empezar» reinicia.
 
 Uso: python3 tools/test_juego.py     (código de salida 0 = todo bien)
 """
@@ -99,6 +100,17 @@ def desvio_por_tipo(pag_nueva, enlace):
     comprobar(f'cordura 0: «{enlace}» lleva a Game Over', 'GAME-OVER-PRUEBA' in p.texto(), p.texto())
 
 
+def desvio_mismo_pasaje(pag_nueva, enlace):
+    """T-086: un (link:) baja la cordura a 0 sin cambiar de pasaje; el siguiente clic, de cualquier tipo, va a Game Over."""
+    p = Partida(pag_nueva)
+    p.pag.locator('tw-passage').last.locator('tw-link', has_text='Hundir aquí').first.click()
+    p.pag.wait_for_function(f"() => {ULTIMO}.innerText.includes('HUNDIDA')", timeout=5000)
+    comprobar('T-086: la cordura baja a 0 sin salir del pasaje, que se sigue viendo entero',
+              'INICIO-TEXTO-COMPLETO' in p.texto() and p.pag.locator('.desvio-game-over tw-link').count() == 1, p.texto())
+    p.pulsar(enlace)
+    comprobar(f'T-086: en el mismo pasaje, «{enlace}» lleva a Game Over', 'GAME-OVER-PRUEBA' in p.texto(), p.texto())
+
+
 def main():
     from playwright.sync_api import sync_playwright
     env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
@@ -120,6 +132,11 @@ def main():
                 pag.goto('file://' + html)
                 pag.wait_for_selector('tw-passage')
                 desvio_por_tipo(pag, enlace)
+            for enlace in ('Subir', 'Sin HUD', 'Otra'):
+                pag = nav.new_page()
+                pag.goto('file://' + html)
+                pag.wait_for_selector('tw-passage')
+                desvio_mismo_pasaje(pag, enlace)
         except Exception as e:  # un enlace que no aparece, por ejemplo
             comprobar('la partida de prueba llega al final', False, repr(e)[:300])
         nav.close()

@@ -31,8 +31,8 @@ Piezas de juego comunes a todos los capítulos desde el 3. Las decide **arquitec
 | pieza | cómo se usa | qué hace |
 |---|---|---|
 | `HUD` (`[header]`) | nada: sale sola | Si `$estado` tiene `cordura` y el pasaje **no** lleva la etiqueta `no-hud`, pinta la barra fija `#hud`: cordura con su nombre y color (verde, amarillo, naranja, rojo) e inventario. **Nunca** la afinidad (M-08). Los caps. 1 y 2 no tienen `cordura` y no la ven |
-| `_frag/cordura/cambiar` | `(set:_delta to -1)` y `(display:"_frag/cordura/cambiar")`, **dentro de un `(link:)` o con guarda de primera vez** (regla 4) | suma `_delta` y acota de 0 a 4 |
-| `Desvio Game Over` (`[footer]`) y `Desvio Game Over JS` (`[script]`) | nada: actúan solos | Con cordura 0, el pasaje se ve entero (D-05) y **cualquier** enlace (`[[ ]]`, `(link-goto:)`, `(link:)`) lleva a `Game Over`. Lo que hiciera el enlace (por ejemplo un `(set:)`) **no** se ejecuta. No actúa en el propio `Game Over` |
+| `_frag/cordura/cambiar` | `(set:_delta to -1)` y `(display:"_frag/cordura/cambiar")`, **dentro de un `(link:)` o con guarda de primera vez** (regla 4). Es la **única** forma de cambiar la cordura: si se cambia a mano, el desvío no se entera hasta el siguiente pasaje | suma `_delta` y acota de 0 a 4. Si la deja en 0, pinta ahí mismo el enlace oculto del desvío (`_frag/juego/desvio`) |
+| `Desvio Game Over` (`[footer]`) y `Desvio Game Over JS` (`[script]`) | nada: actúan solos | Con cordura 0, el pasaje se ve entero (D-05) y **cualquier** enlace (`[[ ]]`, `(link-goto:)`, `(link:)`) lleva a `Game Over`. Lo que hiciera el enlace (por ejemplo un `(set:)`) **no** se ejecuta. No actúa en el propio `Game Over`. *Decidido por el autor (2026-12-05, T-086):* si un `(link:)` baja la cordura a 0 **sin cambiar de pasaje**, el desvío actúa ya en el **siguiente clic dentro del mismo pasaje** |
 | `_frag/juego/reiniciar` | al final del pasaje `Game Over` | enlace «Volver a empezar el capítulo»: `(restart:)` recarga la página y vuelve a la primera pantalla del capítulo, que pide la clave. No queda estado |
 
 El pasaje `Game Over` lleva la etiqueta `no-hud`. El espacio que deja la barra fija lo da el CSS de las etiquetas de escena de cada capítulo (en el `deployment` del cap. 3, `padding-top` en `escena-sin-titulo`).
@@ -44,7 +44,7 @@ Harlowe 3.3.9 no tiene una forma de cambiar el destino de todos los enlaces de u
 - `(enchant:)`: solo cambia el aspecto, no el destino.
 - Escribir cada enlace del capítulo como `(link-goto:"…", (cond: cordura < 1, "Game Over", "Destino"))`: el lint y `comprobar_grafo.py` dejarían de ver los enlaces, y todos los pasajes en los que puede bajar la cordura lo tendrían que repetir.
 
-El pie pinta un enlace oculto de Harlowe a `Game Over` solo cuando hace falta. El script, en fase de captura, cambia cualquier otro clic por un clic en ese enlace. La navegación la sigue haciendo Harlowe y los enlaces del capítulo quedan como `[[ ]]` normales. El icono de deshacer (`tw-icon`) no es un enlace y sigue funcionando: deshace la última decisión, la que bajó la cordura.
+El pie pinta un enlace oculto de Harlowe a `Game Over` (`_frag/juego/desvio`) solo cuando hace falta; si la cordura baja a 0 dentro del pasaje, lo pinta `_frag/cordura/cambiar` en ese momento (T-086). El script, en fase de captura, cambia cualquier otro clic por un clic en ese enlace. La navegación la sigue haciendo Harlowe y los enlaces del capítulo quedan como `[[ ]]` normales. El icono de deshacer (`tw-icon`) no es un enlace y sigue funcionando: deshace la última decisión, la que bajó la cordura.
 
 ## 4. Prueba
 
@@ -53,6 +53,7 @@ El pie pinta un enlace oculto de Harlowe a `Game Over` solo cuando hace falta. E
 - la etiqueta `no-hud`;
 - el tope de 4;
 - con cordura 0, el texto completo, que los tres tipos de enlace llevan a `Game Over` y que el HUD no enseña nivel;
+- que si un `(link:)` baja la cordura a 0 sin cambiar de pasaje, el siguiente clic de cualquiera de los tres tipos ya lleva a `Game Over` (T-086);
 - el reinicio.
 
 Va en el trabajo `codigo` de la CI.

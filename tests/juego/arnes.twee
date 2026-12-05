@@ -30,6 +30,10 @@ Pruebas del HUD, la cordura y el Game Over
 (display:"_frag/cordura/cambiar")
 (goto:"Inicio")
 }]
+(link:"Hundir aquí")[{
+(set:_delta to -4)
+(display:"_frag/cordura/cambiar")
+}HUNDIDA]
 [[Sin HUD]]
 (link-goto:"Otra", "Otra")
 
