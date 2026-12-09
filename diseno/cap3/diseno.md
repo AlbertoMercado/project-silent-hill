@@ -4,7 +4,7 @@
 > El `.twee` de `Capitulo 3/deployment/` es material de partida, no contrato: el autor ha decidido
 > rehacer el capítulo casi por completo. Las tablas «Pasajes» y «Transiciones» y el grafo se
 > comprobarán con `python3 tools/comprobar_grafo.py 3` cuando el capítulo esté en `fuente/` (T-005).
-> **Estado: diseño cerrado (T-002). Grafo, tablas y D-34…D-46 aprobados por el autor el 2026-11-27; 50 fichas en `esqueleto` en `diseno/cap3/fichas/`.**
+> **Estado: diseño cerrado (T-002). Grafo, tablas y D-34…D-46 aprobados por el autor el 2026-11-27; 50 fichas en `esqueleto` en `diseno/cap3/fichas/`. Puesto al día el 2026-12-09 con las decisiones del autor de T-060 (T-079…T-089): 51 pasajes y fichas (`_frag/cap3/207/insiste`, T-088).**
 
 ## Objetivo del capítulo
 
@@ -231,7 +231,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
   - **V-3** (consulta cerrada y afinidad −5), en el enlace que cierra un expediente leído completo, junto con `_frag/verdad/completar`.
   - **La afinidad de la salida** (D-26), en el enlace que lleva al `Epílogo` desde `Salida Puerta` (−10) o `Salida Patio` (+10).
   - **La vuelta de sala** (D-06, S-3), en el enlace «Volver al hall» de aseos, cafetería y biblioteca y de sus subescenas: si `consulta` es oculta, pasa a hartmann_sale.
-  - **La afinidad cambia con un fragmento común,** `_frag/afinidad/cambiar`, igual que la cordura con `_frag/cordura/cambiar`: suma `_delta` y acota de 0 a 100 (M-08). Aún no existe: T-057 (arquitectura). *Porqué:* sin él, cada uno de los nueve sitios que la mueven repetiría el acotado.
+  - **La afinidad cambia con un fragmento común,** `_frag/afinidad/cambiar`, igual que la cordura con `_frag/cordura/cambiar`: suma `_delta` y acota de 0 a 100 (M-08). Aún no existe: T-057 (arquitectura). *Porqué:* sin él, cada uno de los once pasajes que la mueven (tabla «Transiciones»; eran nueve antes de T-088, que reparte la puerta de la 207 entre cama, escritorio y baño) repetiría el acotado.
 - **D-37 Puerta principal con la llave:** el mismo destino del menú lleva a `Salida Puerta` en vez de a `Puerta Principal` (esquema: «utilizará la llave directamente»). Sin la llave, `Puerta Principal`: la primera vez, el destello y se desbloquea la recepción; después, el suspiro.
 - **D-38 Recepción y candado:** `Candado` pide las cuatro cifras. Si acierta, `Vitrina Abierta` (coge la llave y lee la etiqueta), cuyo único enlace, salir de la recepción, lleva a `Recepción Marta` (D-12, D-28). Si falla, `Candado Fallido` (suelta el candado), que deja reintentar o volver a la recepción. Un campo vacío cuenta como combinación no válida y también va a `Candado Fallido`. Desde `Candado` también se vuelve a la recepción sin probar ninguna combinación, con «Soltar el candado» (autor, 2026-12-02, T-060; T-079). *Porqué:* Marta aparece siempre al salir con la llave recién cogida, y no hace falta recordar si es «recién». Sin «Soltar el candado», quien no tiene el acertijo solo podría salir fallando a propósito.
 - **D-39 Marta: un fragmento de opciones,** `_frag/cap3/marta/opciones`, que muestran `Recepción Marta` y `Expediente Completo` (esquema: «una secuencia que se repetiría»).

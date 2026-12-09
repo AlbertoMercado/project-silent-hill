@@ -6,20 +6,20 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-09, al cerrar la sesión de preparacion-pasaje sobre T-060 (las 50 fichas del cap. 3, preparadas)._
+_Actualizado: 2026-12-09, al cerrar la sesión de diseno-capitulos sobre T-079…T-089 (diseño del cap. 3 al día con las fichas preparadas)._
 
-**Abre con:** `Rol: diseno-capitulos. Tarea: T-079` (recomendación de `python3 tools/pendientes.py`; detrás, del mismo rol, T-082 a T-089, todas decisiones del autor tomadas en T-060 que hay que llevar a `diseno/cap3/diseno.md`).
+**Abre con:** `Rol: arquitectura. Tarea: T-057` (elegida por el autor: es la cadena que falta para T-005, la migración del cap. 3 a `fuente/`; detrás, en la misma sesión, T-059, y después T-081 con `Rol: implementacion`). `python3 tools/pendientes.py` recomienda T-068 (preparacion-pasaje, fragmento 1 de la Verdad), que no está en esa cadena.
 
-**Qué es:** poner al día `diseno/cap3/diseno.md` con lo que el autor decidió mientras se preparaban las fichas: `Candado` → `Recepción` (T-079), segundo encuentro con Marta (T-082), aseos y herida de Marta (T-083), salidas de las subescenas (T-084), clave del encuentro en la 207 para la escalera (T-085), dos textos del archivador (T-087), la 207 sin vuelta al mini-hub (T-088) y el puente del acertijo en `207 Cheshire` (T-089). Se puede hacer todo en una sesión, tarea a tarea.
+**Qué es:** las tres tareas que bloquean T-005. T-057: el fragmento común `_frag/afinidad/cambiar` (suma `_delta` y acota 0-100, M-08); ahora lo usan **once** pasajes del cap. 3, no nueve (tras T-088, la puerta de la 207 está en `207 Cama`, `207 Escritorio` y `207 Baño`; D-36 y tabla «Transiciones» de `diseno/cap3/diseno.md`). T-059: que `comprobar_grafo.py` y el lint vean los destinos del menú del hall (`_datos/cap3/destinos`) y el `_destino` del lector de la Verdad. T-081: `$combinacion` en lugar de `_combinacion` en `Candado`, con la DUDA para arquitectura de si va suelta o en un datamap (puede resolverse en la sesión de T-057/T-059).
 
 **Proceso:**
-1. Leer `docs/ROLES.md`, `prompts/roles/diseno-capitulos.md`, `diseno/cap3/diseno.md` y las filas T-079 a T-089 de `pendientes.md`; las fichas afectadas de `diseno/cap3/fichas/` ya llevan lo decidido (son la referencia, no se tocan salvo el esqueleto).
-2. Por tarea: decisiones (D-xx), tablas «Pasajes» y «Transiciones» y grafo Mermaid; enseñar el cambio al autor antes de escribirlo.
-3. Al terminar: `python3 tools/comprobar_ficha.py diseno`, `python3 tools/comprobar_rol.py diseno-capitulos --contra origin/capitulo-3`, `tools/comprobar_flujo.sh` (`comprobar_grafo.py 3` solo cuando exista `Capitulo 3/fuente/`, T-005).
+1. Leer `docs/ROLES.md`, `prompts/roles/arquitectura.md`, las filas T-057, T-059, T-081 y T-005 de `pendientes.md`, `docs/JUEGO.md` §2 (`_frag/cordura/cambiar`, el modelo de T-057) y, en `diseno/cap3/diseno.md`, D-35, D-36, D-44, «Piezas comunes» y «Transiciones».
+2. T-057: el fragmento en `shared/juego/` (o donde decida arquitectura) con su prueba (`tools/test_juego.py` o la que toque) y `docs/JUEGO.md` al día. T-059: decidir con el autor cómo se reconocen las dos transiciones indirectas y probarlo con `python3 tools/test_comprobar_grafo.py`. Enseñar al autor cada cambio antes de escribirlo.
+3. Al terminar: `tools/comprobar_flujo.sh`, `python3 tools/comprobar_rol.py arquitectura --contra origin/capitulo-3` y las pruebas de lo que se toque (`AGENTS.md`, «Antes de dar nada por terminado»).
 
-**Alternativa:** `Rol: generacion-pasaje` sobre las fichas del cap. 3, que ya están todas en `preparada` (no hay tarea abierta para ello: crearla en el triaje si el autor la prefiere).
+**Alternativa:** `Rol: preparacion-pasaje. Tarea: T-090` y T-091 (ajustes pequeños de fichas del cap. 3 que dejó esta sesión), o T-068.
 
-**Dónde se quedó:** rama `capitulo-3`; T-060 y T-062 hechas (último commit de fichas: `epilogo`). Commits locales sin subir hasta que el autor lo apruebe.
+**Dónde se quedó:** rama `capitulo-3`. T-079, T-082, T-083, T-084, T-085, T-087, T-088 y T-089 hechas, un commit local por tarea; nuevas T-090 y T-091 (preparacion-pasaje) y la ficha `diseno/cap3/fichas/207-insiste.md` en `esqueleto`. `python3 tools/comprobar_grafo.py 3` sigue sin poder pasarse hasta que exista `Capitulo 3/fuente/` (T-005). Commits locales sin subir hasta que el autor lo apruebe.
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
