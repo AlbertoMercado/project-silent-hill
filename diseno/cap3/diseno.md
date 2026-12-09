@@ -18,7 +18,7 @@ Samantha sale de la sesión con Hartmann y, por primera vez, consigue salir del 
 - **Hartmann sale de la consulta** la primera vez que Samantha vuelve de aseos, cafetería o biblioteca: `_frag/cap3/hall/hartmann`.
 - **La puerta principal está cerrada** y, al otro lado de la recepción **vacía**, se ve un destello (HOS-09, D-28): `Puerta Principal`.
 - **Vitrina con candado de 4 cifras y la llave «Puerta Principal»** (HOS-09, M-13): `Recepción`, `Candado`, `Vitrina Abierta`. **Marta vuelve por el ruido** al salir con la llave: `Recepción Marta`.
-- **El espejo de los aseos es normal** (HOS-07, D-30) y solo muestra lo que llega del cap. 2 (arañazo, herida del antebrazo, sangre del filo): `Aseos`.
+- **El espejo de los aseos es normal** (HOS-07, D-30). Samantha solo ve sus propias marcas: las que llegan del cap. 2 (arañazo, herida del antebrazo, sangre del filo) y, si hirió a Marta antes de entrar, la herida reflejada y la sangre del filo (T-083): `Aseos`.
 - **Cafetería y biblioteca llenas de gente sin rostro** (HOS-06, M-14), con sus figurantes (cajera, recepcionista): `Cafetería`, `Biblioteca`.
 - **El chico de la sudadera** (JUS-01, sin nombre: JUS-02): el sonrojo, la mesa vacía, el **dibujo de Cheshire con rasgos felinos**, el sándwich que paga y el «¿quién eres?»: `Cafetería`, `Cafetería Mesa`, `Cafetería Dibujo`, `Cafetería Cola`. Samantha **no lleva dinero** (SAM-12).
 - **A Samantha siempre le gustó leer**, con sus cuatro libros (SAM-12, SAM-03): `Biblioteca Pasillos`.
@@ -141,6 +141,13 @@ Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen comple
 
 ### Salas
 - **D-30 Espejo de los aseos (T-028; HOS-07).** Es un espejo **normal**: no está rajado, empañado de forma rara ni deformado, y no muestra ninguna anomalía. Solo refleja lo que diga la ficha: el arañazo de la cara si llegó herida del cap. 2, y su cara cansada. *Porqué:* es el tercer espejo de la obra, y repetir el recurso del espejo roto (H-05) lo acercaría a «el espejo que dice la verdad». **No se recupera del `.twee`:** «Aseos - Herida» lo pinta «rajado en una esquina».
+  - **Qué ve Samantha** (autor, 2026-12-03, T-060, DUDA de `aseos` opción b; T-083). Los aseos reaccionan al cap. 2 **y a haber herido a Marta antes de entrar**:
+    - **arañazo** en la cara si `h2's herida` es si;
+    - **herida del antebrazo** si el cuchillo del cap. 2 es `utilizado` o `entregado`;
+    - **herida reflejada de Marta** si `c3's cuchillo` es usado o perdido (D-29). Sabe cuándo apareció, pero no cómo. Si también tiene la del cap. 2, se ven las dos;
+    - **sangre en el filo** si lleva el cuchillo manchado: `c3's cuchillo` usado, o guardado con el del cap. 2 `utilizado`;
+    - **reflexión** si no se da ninguna de las anteriores (también con UNKNOWN, D-33).
+  - *Porqué:* como en D-15, la herida que se abre al herir a Marta no puede pasar desapercibida al lavarse. Ningún texto la explica (M-07) ni apunta al corte de la infancia (V-5).
 - **D-20 Cafetería:** revisitable siempre; «Acercarse a la mesa» (y coger la hoja) y «Hacer cola» siguen disponibles hasta hacerlas. Las visitas siguientes tienen texto corto.
 - **D-21 Biblioteca:** revisitable siempre; «Explorar los pasillos» está disponible hasta obtener el acertijo. Después, solo la descripción y la recepcionista mirando mal a Samantha.
 - **D-22 El dibujo no tiene uso en el cap. 3; es para el futuro,** así que su posesión tiene que llegar al cap. 4 (D-25).
@@ -418,7 +425,7 @@ Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo l
 | Salir | cambia de papel | Hall y `_frag/cap3/hall/hartmann` | es la vuelta al hall: hub único (D-06); Hartmann, una vez (S-3) |
 | Puerta Principal | se queda; cambia | Puerta Principal y Salida Puerta | sin menú propio (D-06); se quitan «las enfermeras en recepción» (D-28); con la llave, `Salida Puerta` (D-37) |
 | Recepcion (vacío) | nuevo | Recepción, Candado, Vitrina Abierta, Candado Fallido, Recepción Marta | esquema; D-12, D-28, D-38 |
-| Aseos, Aseos - Cuchillo, Aseos - Herida, Aseos - Sin Cuchillo, Aseos - Sin Incidentes | se unen | Aseos | variantes con `(if:)` en un solo pasaje (regla 7); se quita el espejo «rajado en una esquina» (D-30) |
+| Aseos, Aseos - Cuchillo, Aseos - Herida, Aseos - Sin Cuchillo, Aseos - Sin Incidentes | se unen | Aseos | variantes con `(if:)` en un solo pasaje (regla 7), más la herida por Marta (D-30); se quita el espejo «rajado en una esquina» (D-30) |
 | Cafeteria (vacío) | nuevo | Cafetería, Cafetería Mesa, Cafetería Dibujo, Cafetería Cola | esquema; D-20, D-22, D-23 |
 | Biblioteca (vacío) | nuevo | Biblioteca, Biblioteca Pasillos | esquema; D-21 |
 | Escaleras, Cheshire Escaleras, Susto Escaleras, Susto Escaleras Version 2 | se reorganizan | Escalera, `_frag/cap3/escalera/plan`, `_frag/cap3/escalera/susto`, `_frag/cap3/escalera/patio` | los dos sustos (con y sin la mujer) son una variante de un fragmento (regla 7); final común (D-09, D-42); sin menú propio |
@@ -480,7 +487,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Vitrina Abierta | escena | diseno/cap3/fichas/vitrina-abierta.md | — | — | D-12, D-38 |
 | Candado Fallido | escena | diseno/cap3/fichas/candado-fallido.md | — | — | D-38 |
 | Recepción Marta | escena | diseno/cap3/fichas/recepcion-marta.md | c3 (cuchillo, consulta) | — | D-12, D-28, D-39 |
-| Aseos | escena | diseno/cap3/fichas/aseos.md | h2 (herida, cuchillo), inv, c3's aseos | c3's aseos, cordura +1 (guarda); c3's consulta (enlace) | D-30, D-33, D-36; HOS-07, M-15 |
+| Aseos | escena | diseno/cap3/fichas/aseos.md | h2 (herida, cuchillo), inv, c3 (aseos, cuchillo) | c3's aseos, cordura +1 (guarda); c3's consulta (enlace) | D-29, D-30, D-33, D-36; HOS-07, M-15 |
 | Cafetería | escena | diseno/cap3/fichas/cafeteria.md | c3 (cafeteria, cola), inv (Dibujo) | c3's cafeteria (guarda); c3's consulta (enlace) | D-20, D-36; HOS-06, M-14 |
 | Cafetería Mesa | escena | diseno/cap3/fichas/cafeteria-mesa.md | — | inv (Dibujo, en el enlace) | D-20, D-22; JUS-01 |
 | Cafetería Dibujo | escena | diseno/cap3/fichas/cafeteria-dibujo.md | — | — | D-22; JUS-01 |
@@ -844,5 +851,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-02 (T-065):** D-02 en presente (T-023 comprobó que las 19 palabras cubren las 19 combinaciones) y aclarado qué son las 20 palabras antiguas.
   - **2026-12-09 (T-079):** `Candado` → `Recepción` («Soltar el candado»); el campo vacío cuenta como fallo (D-38).
   - **2026-12-09 (T-082):** primer y segundo encuentro con Marta en `Recepción Marta` y `Expediente Completo` (D-39).
+  - **2026-12-09 (T-083):** los aseos reaccionan también a haber herido a Marta (D-30).
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
