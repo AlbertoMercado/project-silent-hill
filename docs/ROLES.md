@@ -6,6 +6,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 - **Sabes qué quieres:** un mensaje de una línea: `Rol: diseno-narrativo. Tarea: T-001` (o la tarea en texto libre). La sesión lee este documento y `prompts/roles/<rol>.md`, y empieza.
 - **No lo sabes:** `Triaje`. La sesión lee `pendientes.md`, lista lo que bloquea avance por orden de prioridad, recomienda la primera tarea y, cuando el autor decide, prepara el mensaje de una línea para la sesión nueva.
 - Sin rol indicado, la IA **pregunta** qué rol toca antes de hacer nada.
+- **Al terminar:** `/cierre-sesion` (`.claude/skills/cierre-sesion/SKILL.md`) revisa la documentación, guarda en `tools/` los scripts útiles, deja en `pendientes.md` la sección «Siguiente sesión» con la línea para abrirla y su proceso, hace el commit local y pide `/clear`.
 
 ## Reglas comunes
 1. Un rol escribe solo en sus carpetas (tabla de abajo). Todo lo demás es de solo lectura.
@@ -28,7 +29,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | `shared/aviso/` | texto del aviso de contenido (pasaje `Aviso de contenido`, T-039), desde su ficha aprobada en `diseno/comun/` (`capitulo: aviso`); entra en **todos** los capítulos | **Implementación** (Arquitectura mantiene `_frag/aviso/continuar`) |
 | `shared/comun/` | ese texto común (pasaje `Game Over`…), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el HUD, la cordura y el desvío de `shared/juego/`) |
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
-| `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
+| `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `.claude/` (skills), `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |
 
 `diseno/_plantilla.md` es la plantilla de ficha y `diseno/ejemplo-cap1-bano.md` un ejemplo (las mantiene Arquitectura). `Capitulo 3/deployment/` guarda provisionalmente el capítulo 3 (un único `.twee`, sin build ni tests) hasta que se migre a `fuente/` (T-005); pueden tocarlo Arquitectura e Implementación.

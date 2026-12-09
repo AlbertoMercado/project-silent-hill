@@ -4,6 +4,22 @@ Tareas que pasan de un rol a otro. Reglas en `docs/ROLES.md`. Las dudas de canon
 
 Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo fuera de su rol **lo añade aquí**; cada rol solo cierra las suyas.
 
+## Siguiente sesión
+
+_Actualizado: 2026-12-09, al añadir la skill de cierre de sesión (`/cierre-sesion`, `.claude/skills/cierre-sesion/SKILL.md`). Cada cierre sustituye esta sección._
+
+**Abre con:** `Rol: preparacion-pasaje. Tarea: T-060` (recomendación de `python3 tools/pendientes.py`).
+
+**Qué es:** rellenar la «Narración» de las fichas del cap. 3 que siguen en `esqueleto`. Van 39 de 50 preparadas; quedan 11: `207-escritorio`, `207-bano`, `207-cheshire`, `207-ignorar`, `patio`, `patio-cheshire`, `patio-deportista`, `patio-levantarse`, `patio-sandwich`, `salida-patio` y `epilogo`.
+
+**Proceso:**
+1. Leer `docs/ROLES.md`, `prompts/roles/preparacion-pasaje.md`, la fila de T-060 (decisiones del autor de las sesiones anteriores), `diseno/cap3/diseno.md` y `diseno/cap3/esquema-autor.md`.
+2. Por ficha, en el orden de la tabla «Pasajes» de `diseno/cap3/diseno.md`: base del `.twee` de `Capitulo 3/deployment/` si la ficha la cita; si no hay texto, borrador desde el esquema que el autor aprueba o cambia. Texto plano con los casos marcados (sin Harlowe), todos los estados que lee la ficha, enlaces de vuelta según T-084.
+3. Se retoma en `207-escritorio`: aplicar T-088 y ajustar «madera» a L207-01 (escritorio metálico).
+4. Al terminar cada ficha: `python3 tools/comprobar_ficha.py diseno`; al cerrar: `python3 tools/comprobar_rol.py preparacion-pasaje --contra <rama base>` y `tools/comprobar_flujo.sh`.
+
+**Dónde se quedó:** rama `capitulo-3`, último commit de fichas `207-cama` (ficha 39).
+
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
 | T-001 | diseno-narrativo | Revisar el canon: cerrar P-01…P-06 (`bible/pendientes.md`) y los hechos marcados `[PROPUESTO]`, empezando por lo que afecta al capítulo 3 | T-002 | hecha |

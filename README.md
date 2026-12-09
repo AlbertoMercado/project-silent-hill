@@ -29,7 +29,7 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | `bible/` | canon: personajes, lugares, estilo, fichas de pasaje |
 | `prompts/` | un prompt por tarea de IA (A canon, B fichas, C redacción, D código, E cierre) |
 | `tests/` | `dorado/` (pantallas aprobadas de cada capítulo) y `semillas/` (paseos de prueba) |
-| `tools/` | build, lint, test de recorridos, portada del sitio, `prompt.py` (prompt listo para pegar), formato Harlowe |
+| `tools/` | build, lint, test de recorridos, portada del sitio, `prompt.py` (prompt listo para pegar), formato Harlowe; índice en `tools/README.md` |
 | `docs/` | metodología, guía de trabajo con la IA, tests y despliegue |
 | `Concept Art/` | bocetos de personajes; la web los usa como referencia para sus imágenes |
 | `web/` | lo que necesita la web point & click además de los capítulos: escenas, sonido, biblia de arte e imágenes (ver `web/README.md`) |
