@@ -220,7 +220,11 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 - **D-39 Marta: un fragmento de opciones,** `_frag/cap3/marta/opciones`, que muestran `Recepción Marta` y `Expediente Completo` (esquema: «una secuencia que se repetiría»).
   - «Esquivar a Marta» sale siempre (D-14): con el esquive disponible, `Marta Huida`; gastado, `Marta Atrapada`.
   - «Defenderse con el cuchillo» solo con el cuchillo en el inventario: con `cuchillo` guardado, `Marta Defensa`; con `cuchillo` usado, `Marta Desarme` (D-13).
-  - La aparición se queda en su escena (recepción o consulta). En las dos, con `cuchillo` usado, Marta lleva el brazo vendado (esquema).
+  - La aparición se queda en su escena (recepción o consulta), y cada una distingue **primer y segundo encuentro** con tres casos (autor, 2026-12-03 y 2026-12-05, T-060; T-082):
+    - **primer encuentro**;
+    - **segundo, sin herida:** Samantha se ve otra vez acorralada y Marta le dice «Otra vez tú»;
+    - **segundo, con `cuchillo` usado:** como el anterior, y Marta lleva el brazo vendado (esquema). Solo puede darse en el segundo encuentro.
+  - Cómo sabe cada escena que ya hubo un encuentro: `Recepción Marta` lee `consulta` cerrada (D-17: se cierra en el enlace que lleva a `Expediente Completo`); `Expediente Completo` lee «Llave» en el inventario (se coge justo antes de `Recepción Marta`, D-12, y no se pierde, D-11). *Porqué:* no hace falta ninguna clave nueva en D-34.
   - *Porqué:* las salidas no dependen de dónde apareció: huir y defenderse vuelven al hall; la captura, a la 207.
 - **D-40 La 207 (D-24):** `Habitación 207` es el mini-hub; cama, escritorio y baño vuelven a él. Cheshire llama a la puerta cuando Samantha ha mirado al menos una de las tres, y entonces aparecen «Acercarse a la puerta» (`207 Cheshire`) e «Ignorarla» (`207 Ignorar`); las tres siguen disponibles. Las dos salidas llevan al hall (esquema). *Porqué:* en el `.twee` la llamada llega al terminar cama, baño o escritorio; así el baño (+1) sigue a mano. *Descartado:* que Cheshire llame nada más entrar, que deja el mini-hub sin uso.
 - **D-41 El acertijo con Cheshire** se pregunta con un enlace en la misma escena (`Escalera` o `207 Cheshire`), que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). *Porqué:* un solo texto para los dos sitios (regla 7) y sin pasaje de ida y vuelta.
@@ -475,7 +479,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Candado | escena | diseno/cap3/fichas/candado.md | — | inv (Llave, en el enlace del acierto) | D-38; M-13 |
 | Vitrina Abierta | escena | diseno/cap3/fichas/vitrina-abierta.md | — | — | D-12, D-38 |
 | Candado Fallido | escena | diseno/cap3/fichas/candado-fallido.md | — | — | D-38 |
-| Recepción Marta | escena | diseno/cap3/fichas/recepcion-marta.md | c3's cuchillo | — | D-12, D-28, D-39 |
+| Recepción Marta | escena | diseno/cap3/fichas/recepcion-marta.md | c3 (cuchillo, consulta) | — | D-12, D-28, D-39 |
 | Aseos | escena | diseno/cap3/fichas/aseos.md | h2 (herida, cuchillo), inv, c3's aseos | c3's aseos, cordura +1 (guarda); c3's consulta (enlace) | D-30, D-33, D-36; HOS-07, M-15 |
 | Cafetería | escena | diseno/cap3/fichas/cafeteria.md | c3 (cafeteria, cola), inv (Dibujo) | c3's cafeteria (guarda); c3's consulta (enlace) | D-20, D-36; HOS-06, M-14 |
 | Cafetería Mesa | escena | diseno/cap3/fichas/cafeteria-mesa.md | — | inv (Dibujo, en el enlace) | D-20, D-22; JUS-01 |
@@ -493,7 +497,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Consulta Archivador | escena | diseno/cap3/fichas/consulta-archivador.md | $estado's verdad (lector) | $lectura (lector, en el enlace) | V-1, V-5, D-44 |
 | Expediente | escena | diseno/cap3/fichas/expediente.md | $lectura | en el enlace de cerrar: $estado's verdad (lector), si completo c3's consulta y afinidad −5 | V-2, V-3, D-17, D-36, D-44 |
 | Expediente Incompleto | escena | diseno/cap3/fichas/expediente-incompleto.md | — | $lectura (lector, en el enlace) | V-2, V-5, D-44 |
-| Expediente Completo | escena | diseno/cap3/fichas/expediente-completo.md | c3's cuchillo | — | V-3, V-4, D-15, D-39, D-44 |
+| Expediente Completo | escena | diseno/cap3/fichas/expediente-completo.md | c3's cuchillo, h2's cuchillo, inv (Llave) | — | V-3, V-4, D-15, D-39, D-44 |
 | _frag/cap3/marta/opciones | fragmento | diseno/cap3/fichas/marta-opciones.md | c3 (esquive, cuchillo), inv (Cuchillo) | en los enlaces: c3 (esquive, cuchillo), inv, cordura −1, afinidad +10 | D-13, D-14, D-26, D-36, D-39 |
 | Marta Huida | escena | diseno/cap3/fichas/marta-huida.md | — | — | D-14, D-39 |
 | Marta Atrapada | escena | diseno/cap3/fichas/marta-atrapada.md | — | — | D-11, D-14, D-39 |
@@ -839,5 +843,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-02 (T-064):** D-26 deja escrito que el rango asimétrico (−25/+50) es intencionado, con su porqué (M-09); no cambia ningún valor.
   - **2026-12-02 (T-065):** D-02 en presente (T-023 comprobó que las 19 palabras cubren las 19 combinaciones) y aclarado qué son las 20 palabras antiguas.
   - **2026-12-09 (T-079):** `Candado` → `Recepción` («Soltar el candado»); el campo vacío cuenta como fallo (D-38).
+  - **2026-12-09 (T-082):** primer y segundo encuentro con Marta en `Recepción Marta` y `Expediente Completo` (D-39).
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
