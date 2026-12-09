@@ -79,7 +79,7 @@ decisión pendiente que resuelve.
 
 ### Hall y navegación
 - **D-06 (rol) Hub único `Hall`.** Inicio (primera vez, Marta) y `Hall` (vueltas) pintan el mismo menú con un bucle sobre una tabla de destinos disponibles (regla 6). Todos los destinos vuelven a `Hall`. *Porqué:* el grafo es una estrella, hay un solo menú que mantener, los eventos del hall (Hartmann, Cheshire) viven en un único sitio y es más fácil de probar. *Descartado:* menú repetido en cada pasaje (malla, como el `.twee`), que ahorra un clic desde la puerta y la recepción, pero multiplica las transiciones.
-- **Hartmann sale de la consulta la primera vez que Samantha vuelve a `Hall` desde una sala en la que tuvo que entrar: aseos, cafetería o biblioteca.** Volver desde la puerta principal, la recepción o la escalera no cuenta (S-3 rechazado por el autor). Desbloquea «Ir a la sala de consultas». *En el grafo:* con hub único, los enlaces «Volver al hall» de esas tres salas marcan que se vuelve de una sala, para que `Hall` sepa si toca la escena de Hartmann.
+- **Hartmann sale de la consulta la primera vez que Samantha vuelve a `Hall` desde una sala en la que tuvo que entrar: aseos, cafetería o biblioteca.** Volver desde la puerta principal, la recepción o la escalera no cuenta (S-3 rechazado por el autor). Desbloquea «Ir a la sala de consultas». *En el grafo:* con hub único, los enlaces «Volver al hall» de esas tres salas y de sus subescenas marcan que se vuelve de una sala, para que `Hall` sepa si toca la escena de Hartmann.
 - **D-07 La escalera está disponible desde el principio hasta la primera visita.** Lo único que cambia es si Cheshire está allí haciendo señas, solo en Inicio y con los códigos de ayuda. Si Samantha elige otra cosa, Cheshire ya no estará; la escalera sigue disponible, ahora con el susto.
 - **D-08 Al visitar la escalera se habilita el patio y la escalera desaparece del menú:** la opción pasa a ser «Salir al patio».
 - **D-09 El final de la escalera es el mismo con o sin Cheshire esperando** (revela el patio y, si lleva el acertijo, se puede preguntar por él). El susto solo ocurre si Cheshire no esperaba.
@@ -149,7 +149,15 @@ Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen comple
     - **reflexión** si no se da ninguna de las anteriores (también con UNKNOWN, D-33).
   - *Porqué:* como en D-15, la herida que se abre al herir a Marta no puede pasar desapercibida al lavarse. Ningún texto la explica (M-07) ni apunta al corte de la infancia (V-5).
 - **D-20 Cafetería:** revisitable siempre; «Acercarse a la mesa» (y coger la hoja) y «Hacer cola» siguen disponibles hasta hacerlas. Las visitas siguientes tienen texto corto.
-- **D-21 Biblioteca:** revisitable siempre; «Explorar los pasillos» está disponible hasta obtener el acertijo. Después, solo la descripción y la recepcionista mirando mal a Samantha.
+  - **Las subescenas no vuelven a su sala** (autor, 2026-12-03 y 2026-12-05, T-060; T-084). Ofrecen las otras acciones que queden y «Volver al hall». *Porqué:* volver a la sala repetiría su texto de entrada, así que el texto de las visitas siguientes solo se ve al entrar de nuevo desde el hall.
+    - `Cafetería Mesa`: coger la hoja (`Cafetería Dibujo`), ir a la barra (`Cafetería Cola`, mientras `cola` sea pendiente) y volver al hall.
+    - `Cafetería Dibujo`: ir a la barra (mientras `cola` sea pendiente) y volver al hall.
+    - `Cafetería Cola`: acercarse a la mesa (`Cafetería Mesa`, mientras no tenga el Dibujo) y volver al hall.
+    - `Biblioteca Pasillos`: solo volver al hall (D-21).
+    - `Consulta Escritorio`: revisar el archivador y volver al hall.
+    - `Consulta Archivador` y `Expediente Incompleto`: leer el expediente, revisar el escritorio y volver al hall (D-44).
+    - «Volver al hall» va a `Hall`. En la cafetería y la biblioteca marca la vuelta de sala (D-06, D-36); en la consulta no, porque `consulta` ya es abierta.
+- **D-21 Biblioteca:** revisitable siempre; «Explorar los pasillos» está disponible hasta obtener el acertijo. Después, solo la descripción y la recepcionista mirando mal a Samantha. Las subescenas no vuelven a la sala: `Biblioteca Pasillos` sale solo al hall (D-20).
 - **D-22 El dibujo no tiene uso en el cap. 3; es para el futuro,** así que su posesión tiene que llegar al cap. 4 (D-25).
 - **D-24 La habitación 207 tras el encierro es un mini-hub** (cama, escritorio, baño con +1 de cordura) antes de que Cheshire abra la puerta.
 
@@ -199,7 +207,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 |---|---|---|---|
 | `cheshire_hall` | esperando, se_fue, no | esperando si `h2's cheshire` es `plan` (D-07, D-33); si no, no | el menú del hall: se_fue al elegir algo que no es la escalera |
 | `escalera` | sin_visitar, visitada | sin_visitar | `Escalera` (guarda) |
-| `consulta` | oculta, hartmann_sale, abierta, cerrada | oculta | «Volver al hall» de aseos, cafetería y biblioteca (hartmann_sale); `Hall` (abierta, guarda); cerrar el expediente completo (cerrada, V-3) |
+| `consulta` | oculta, hartmann_sale, abierta, cerrada | oculta | «Volver al hall» de aseos, cafetería y biblioteca y de sus subescenas (hartmann_sale); `Hall` (abierta, guarda); cerrar el expediente completo (cerrada, V-3) |
 | `puerta` | sin_visitar, visitada | sin_visitar | `Puerta Principal` (guarda) |
 | `recepcion` | sin_visitar, visitada | sin_visitar | `Recepción` (guarda) |
 | `aseos` | sin_visitar, visitados | sin_visitar | `Aseos` (guarda) |
@@ -220,7 +228,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
   - **En el enlace que toma la decisión:** la cordura del encierro y la afinidad del cuchillo, en las opciones de Marta, para que la escena de la captura se vea ya con la cordura nueva (D-05); el +1 del baño de la 207 (S-2, en cada visita); la afinidad de la puerta de la 207, del patio y del acertijo; el dibujo, la llave y el sándwich que se entregan.
   - **V-3** (consulta cerrada y afinidad −5), en el enlace que cierra un expediente leído completo, junto con `_frag/verdad/completar`.
   - **La afinidad de la salida** (D-26), en el enlace que lleva al `Epílogo` desde `Salida Puerta` (−10) o `Salida Patio` (+10).
-  - **La vuelta de sala** (D-06, S-3), en el enlace «Volver al hall» de aseos, cafetería y biblioteca: si `consulta` es oculta, pasa a hartmann_sale.
+  - **La vuelta de sala** (D-06, S-3), en el enlace «Volver al hall» de aseos, cafetería y biblioteca y de sus subescenas: si `consulta` es oculta, pasa a hartmann_sale.
   - **La afinidad cambia con un fragmento común,** `_frag/afinidad/cambiar`, igual que la cordura con `_frag/cordura/cambiar`: suma `_delta` y acota de 0 a 100 (M-08). Aún no existe: T-057 (arquitectura). *Porqué:* sin él, cada uno de los nueve sitios que la mueven repetiría el acotado.
 - **D-37 Puerta principal con la llave:** el mismo destino del menú lleva a `Salida Puerta` en vez de a `Puerta Principal` (esquema: «utilizará la llave directamente»). Sin la llave, `Puerta Principal`: la primera vez, el destello y se desbloquea la recepción; después, el suspiro.
 - **D-38 Recepción y candado:** `Candado` pide las cuatro cifras. Si acierta, `Vitrina Abierta` (coge la llave y lee la etiqueta), cuyo único enlace, salir de la recepción, lleva a `Recepción Marta` (D-12, D-28). Si falla, `Candado Fallido` (suelta el candado), que deja reintentar o volver a la recepción. Un campo vacío cuenta como combinación no válida y también va a `Candado Fallido`. Desde `Candado` también se vuelve a la recepción sin probar ninguna combinación, con «Soltar el candado» (autor, 2026-12-02, T-060; T-079). *Porqué:* Marta aparece siempre al salir con la llave recién cogida, y no hace falta recordar si es «recién». Sin «Soltar el candado», quien no tiene el acertijo solo podría salir fallando a propósito.
@@ -237,7 +245,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 - **D-41 El acertijo con Cheshire** se pregunta con un enlace en la misma escena (`Escalera` o `207 Cheshire`), que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). *Porqué:* un solo texto para los dos sitios (regla 7) y sin pasaje de ida y vuelta.
 - **D-42 Escalera:** `Escalera` muestra `_frag/cap3/escalera/plan` (Cheshire esperaba) o `_frag/cap3/escalera/susto` (con la variante de la mujer dentro), y termina siempre con `_frag/cap3/escalera/patio` (D-09).
 - **D-43 Patio:** `Patio` no tiene vuelta al hall. Se elige entre el deportista (`Patio Deportista`, −10) y Cheshire (`Patio Cheshire`, +10). Desde el deportista, `Patio Sándwich` (si lo lleva) o `Patio Levantarse`, y los dos siguen a `Patio Cheshire`, que varía según `deportista`. `Salida Patio` es el vistazo atrás y lleva al epílogo.
-- **D-44 Expediente con el lector común** (`docs/VERDAD.md`): `Consulta Archivador` abre la lectura; `Expediente` pagina; su enlace de cerrar va a `Expediente Completo` o a `Expediente Incompleto` según `$lectura's completo` (V-2). `Expediente Incompleto` deja volver a abrirlo (empieza en la página 1) o volver a la sala. La reacción V-4 es común (`_frag/verdad/1/reaccion`, T-049), y `Expediente Completo` la muestra con `_frag/verdad/reaccion`. Desaparece `Cerrar` del `.twee`.
+- **D-44 Expediente con el lector común** (`docs/VERDAD.md`): `Consulta Archivador` abre la lectura; `Expediente` pagina; su enlace de cerrar va a `Expediente Completo` o a `Expediente Incompleto` según `$lectura's completo` (V-2). `Expediente Incompleto` deja volver a abrirlo (empieza en la página 1), revisar el escritorio o volver al hall; ni él ni `Consulta Archivador` vuelven a `Sala de Consulta` (D-20). La reacción V-4 es común (`_frag/verdad/1/reaccion`, T-049), y `Expediente Completo` la muestra con `_frag/verdad/reaccion`. Desaparece `Cerrar` del `.twee`.
 - **D-45 Inicio** solo se ve una vez; las vueltas son `Hall`. Con guarda de primera vez muestra `_frag/cap3/estado_inicial` (claves de D-34 e inventario, desde `h2`; la cordura y la afinidad ya las pone `_frag/codigo/aplicar`). Cheshire tras la escalera es una variante de `Inicio`.
 - **D-46 Sin añadido del cap. 3 a las reacciones al código** (`_frag/cap3/codigo/<r>`, `docs/CODIGO-ENCADENADO.md` §5 bis): D-32 cabe entero en las reacciones comunes (T-054).
 
@@ -489,21 +497,21 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Recepción Marta | escena | diseno/cap3/fichas/recepcion-marta.md | c3 (cuchillo, consulta) | — | D-12, D-28, D-39 |
 | Aseos | escena | diseno/cap3/fichas/aseos.md | h2 (herida, cuchillo), inv, c3 (aseos, cuchillo) | c3's aseos, cordura +1 (guarda); c3's consulta (enlace) | D-29, D-30, D-33, D-36; HOS-07, M-15 |
 | Cafetería | escena | diseno/cap3/fichas/cafeteria.md | c3 (cafeteria, cola), inv (Dibujo) | c3's cafeteria (guarda); c3's consulta (enlace) | D-20, D-36; HOS-06, M-14 |
-| Cafetería Mesa | escena | diseno/cap3/fichas/cafeteria-mesa.md | — | inv (Dibujo, en el enlace) | D-20, D-22; JUS-01 |
-| Cafetería Dibujo | escena | diseno/cap3/fichas/cafeteria-dibujo.md | — | — | D-22; JUS-01 |
-| Cafetería Cola | escena | diseno/cap3/fichas/cafeteria-cola.md | c3's cola | c3's cola, inv (Sándwich) (guarda) | D-20, D-23; JUS-01, SAM-12 |
+| Cafetería Mesa | escena | diseno/cap3/fichas/cafeteria-mesa.md | c3's cola | inv (Dibujo, en el enlace); c3's consulta (enlace) | D-20, D-22, D-36; JUS-01 |
+| Cafetería Dibujo | escena | diseno/cap3/fichas/cafeteria-dibujo.md | c3's cola | c3's consulta (enlace) | D-20, D-22, D-36; JUS-01 |
+| Cafetería Cola | escena | diseno/cap3/fichas/cafeteria-cola.md | c3's cola, inv (Dibujo) | c3's cola, inv (Sándwich) (guarda); c3's consulta (enlace) | D-20, D-23, D-36; JUS-01, SAM-12 |
 | Biblioteca | escena | diseno/cap3/fichas/biblioteca.md | c3 (biblioteca, acertijo) | c3's biblioteca (guarda); c3's consulta (enlace) | D-21; HOS-06, SAM-12 |
-| Biblioteca Pasillos | escena | diseno/cap3/fichas/biblioteca-pasillos.md | c3's acertijo | c3's acertijo, inv (Acertijo) (guarda) | D-21; VAL-01, M-13, SAM-12 |
+| Biblioteca Pasillos | escena | diseno/cap3/fichas/biblioteca-pasillos.md | c3's acertijo | c3's acertijo, inv (Acertijo) (guarda); c3's consulta (enlace) | D-21, D-36; VAL-01, M-13, SAM-12 |
 | Escalera | escena | diseno/cap3/fichas/escalera.md | c3 (escalera, cheshire_hall, acertijo) | c3's escalera, cordura −1 si susto (guarda); en el enlace: c3's acertijo, afinidad +5 | D-07, D-08, D-09, D-10, D-36, D-41, D-42 |
 | _frag/cap3/escalera/plan | fragmento | diseno/cap3/fichas/escalera-plan.md | — | — | D-07, D-09, D-42 |
 | _frag/cap3/escalera/susto | fragmento | diseno/cap3/fichas/escalera-susto.md | h2's encuentro | — | D-09, D-42, D-33 |
 | _frag/cap3/escalera/patio | fragmento | diseno/cap3/fichas/escalera-patio.md | — | — | D-08, D-09, D-42; HOS-08 |
 | _frag/cap3/cheshire/acertijo | fragmento | diseno/cap3/fichas/cheshire-acertijo.md | — | — | D-10, D-41; M-13 |
 | Sala de Consulta | escena | diseno/cap3/fichas/consulta.md | — | — | D-17 |
-| Consulta Escritorio | escena | diseno/cap3/fichas/consulta-escritorio.md | — | — | D-31; H-09 |
-| Consulta Archivador | escena | diseno/cap3/fichas/consulta-archivador.md | $estado's verdad (lector) | $lectura (lector, en el enlace) | V-1, V-5, D-44 |
+| Consulta Escritorio | escena | diseno/cap3/fichas/consulta-escritorio.md | — | — | D-20, D-31; H-09 |
+| Consulta Archivador | escena | diseno/cap3/fichas/consulta-archivador.md | $estado's verdad (lector) | $lectura (lector, en el enlace) | V-1, V-5, D-20, D-44 |
 | Expediente | escena | diseno/cap3/fichas/expediente.md | $lectura | en el enlace de cerrar: $estado's verdad (lector), si completo c3's consulta y afinidad −5 | V-2, V-3, D-17, D-36, D-44 |
-| Expediente Incompleto | escena | diseno/cap3/fichas/expediente-incompleto.md | — | $lectura (lector, en el enlace) | V-2, V-5, D-44 |
+| Expediente Incompleto | escena | diseno/cap3/fichas/expediente-incompleto.md | — | $lectura (lector, en el enlace) | V-2, V-5, D-20, D-44 |
 | Expediente Completo | escena | diseno/cap3/fichas/expediente-completo.md | c3's cuchillo, h2's cuchillo, inv (Llave) | — | V-3, V-4, D-15, D-39, D-44 |
 | _frag/cap3/marta/opciones | fragmento | diseno/cap3/fichas/marta-opciones.md | c3 (esquive, cuchillo), inv (Cuchillo) | en los enlaces: c3 (esquive, cuchillo), inv, cordura −1, afinidad +10 | D-13, D-14, D-26, D-36, D-39 |
 | Marta Huida | escena | diseno/cap3/fichas/marta-huida.md | — | — | D-14, D-39 |
@@ -650,12 +658,15 @@ flowchart TD
   p16 --> p19
   p16 --> p6
   p17 --> p18
-  p17 --> p16
-  p18 --> p16
-  p19 --> p16
+  p17 --> p19
+  p17 --> p6
+  p18 --> p19
+  p18 --> p6
+  p19 --> p17
+  p19 --> p6
   p20 --> p21
   p20 --> p6
-  p21 --> p20
+  p21 --> p6
   p22 --> p23
   p22 --> p24
   p22 --> c6
@@ -666,10 +677,12 @@ flowchart TD
   p27 --> p28
   p27 --> p29
   p27 --> p6
-  p28 --> p27
+  p28 --> p29
+  p28 --> p6
   p29 --> c9
   p29 --> p30
-  p29 --> p27
+  p29 --> p28
+  p29 --> p6
   p30 --> c10
   p30 --> c11
   p30 --> c12
@@ -678,7 +691,8 @@ flowchart TD
   p30 --> c7
   p31 --> c9
   p31 --> p30
-  p31 --> p27
+  p31 --> p28
+  p31 --> p6
   p32 --> c13
   p32 --> p33
   p33 --> p34
@@ -766,12 +780,15 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Cafetería | Cafetería Cola | cola pendiente |
 | Cafetería | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Cafetería Mesa | Cafetería Dibujo | coger la hoja (en el enlace: Dibujo al inventario) |
-| Cafetería Mesa | Cafetería | dejarla |
-| Cafetería Dibujo | Cafetería | siempre |
-| Cafetería Cola | Cafetería | siempre |
+| Cafetería Mesa | Cafetería Cola | ir a la barra; cola pendiente |
+| Cafetería Mesa | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
+| Cafetería Dibujo | Cafetería Cola | ir a la barra; cola pendiente |
+| Cafetería Dibujo | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
+| Cafetería Cola | Cafetería Mesa | acercarse a la mesa; sin el Dibujo |
+| Cafetería Cola | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Biblioteca | Biblioteca Pasillos | acertijo sin_encontrar |
 | Biblioteca | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
-| Biblioteca Pasillos | Biblioteca | siempre |
+| Biblioteca Pasillos | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Escalera | _frag/cap3/escalera/plan | cheshire_hall esperando (viene de Inicio) |
 | Escalera | _frag/cap3/escalera/susto | cheshire_hall no o se_fue |
 | Escalera | _frag/cordura/cambiar | susto, primera visita (−1) |
@@ -782,10 +799,12 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Sala de Consulta | Consulta Escritorio | revisar el escritorio |
 | Sala de Consulta | Consulta Archivador | revisar el archivador |
 | Sala de Consulta | Hall | volver |
-| Consulta Escritorio | Sala de Consulta | siempre |
+| Consulta Escritorio | Consulta Archivador | revisar el archivador |
+| Consulta Escritorio | Hall | volver (sin vuelta de sala) |
 | Consulta Archivador | _frag/verdad/enlace_abrir | siempre (en el cap. 3 hay siempre fragmento 1) |
 | Consulta Archivador | Expediente | enlace del lector (_destino) |
-| Consulta Archivador | Sala de Consulta | no leerlo |
+| Consulta Archivador | Consulta Escritorio | revisar el escritorio |
+| Consulta Archivador | Hall | volver (sin vuelta de sala) |
 | Expediente | _frag/verdad/pagina | siempre |
 | Expediente | _frag/verdad/navegacion | siempre |
 | Expediente | _frag/verdad/completar | en el enlace de cerrar |
@@ -794,7 +813,8 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Expediente | _frag/afinidad/cambiar | en el enlace de cerrar, si completo (−5) |
 | Expediente Incompleto | _frag/verdad/enlace_abrir | volver a abrirlo (empieza en la página 1) |
 | Expediente Incompleto | Expediente | enlace del lector (_destino) |
-| Expediente Incompleto | Sala de Consulta | dejarlo |
+| Expediente Incompleto | Consulta Escritorio | revisar el escritorio |
+| Expediente Incompleto | Hall | volver (sin vuelta de sala) |
 | Expediente Completo | _frag/verdad/reaccion | siempre (V-4) |
 | Expediente Completo | _frag/cap3/marta/opciones | siempre (Marta aparece) |
 | _frag/cap3/marta/opciones | Marta Huida | esquivar con esquive disponible (pasa a gastado) |
@@ -852,5 +872,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-09 (T-079):** `Candado` → `Recepción` («Soltar el candado»); el campo vacío cuenta como fallo (D-38).
   - **2026-12-09 (T-082):** primer y segundo encuentro con Marta en `Recepción Marta` y `Expediente Completo` (D-39).
   - **2026-12-09 (T-083):** los aseos reaccionan también a haber herido a Marta (D-30).
+  - **2026-12-09 (T-084):** las subescenas de cafetería, biblioteca y consulta no vuelven a su sala (D-20, D-21, D-44); −7 / +13 transiciones.
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
