@@ -216,7 +216,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
   - **La vuelta de sala** (D-06, S-3), en el enlace «Volver al hall» de aseos, cafetería y biblioteca: si `consulta` es oculta, pasa a hartmann_sale.
   - **La afinidad cambia con un fragmento común,** `_frag/afinidad/cambiar`, igual que la cordura con `_frag/cordura/cambiar`: suma `_delta` y acota de 0 a 100 (M-08). Aún no existe: T-057 (arquitectura). *Porqué:* sin él, cada uno de los nueve sitios que la mueven repetiría el acotado.
 - **D-37 Puerta principal con la llave:** el mismo destino del menú lleva a `Salida Puerta` en vez de a `Puerta Principal` (esquema: «utilizará la llave directamente»). Sin la llave, `Puerta Principal`: la primera vez, el destello y se desbloquea la recepción; después, el suspiro.
-- **D-38 Recepción y candado:** `Candado` pide las cuatro cifras. Si acierta, `Vitrina Abierta` (coge la llave y lee la etiqueta), cuyo único enlace, salir de la recepción, lleva a `Recepción Marta` (D-12, D-28). Si falla, `Candado Fallido` (suelta el candado), que deja reintentar o volver a la recepción. *Porqué:* Marta aparece siempre al salir con la llave recién cogida, y no hace falta recordar si es «recién».
+- **D-38 Recepción y candado:** `Candado` pide las cuatro cifras. Si acierta, `Vitrina Abierta` (coge la llave y lee la etiqueta), cuyo único enlace, salir de la recepción, lleva a `Recepción Marta` (D-12, D-28). Si falla, `Candado Fallido` (suelta el candado), que deja reintentar o volver a la recepción. Un campo vacío cuenta como combinación no válida y también va a `Candado Fallido`. Desde `Candado` también se vuelve a la recepción sin probar ninguna combinación, con «Soltar el candado» (autor, 2026-12-02, T-060; T-079). *Porqué:* Marta aparece siempre al salir con la llave recién cogida, y no hace falta recordar si es «recién». Sin «Soltar el candado», quien no tiene el acertijo solo podría salir fallando a propósito.
 - **D-39 Marta: un fragmento de opciones,** `_frag/cap3/marta/opciones`, que muestran `Recepción Marta` y `Expediente Completo` (esquema: «una secuencia que se repetiría»).
   - «Esquivar a Marta» sale siempre (D-14): con el esquive disponible, `Marta Huida`; gastado, `Marta Atrapada`.
   - «Defenderse con el cuchillo» solo con el cuchillo en el inventario: con `cuchillo` guardado, `Marta Defensa`; con `cuchillo` usado, `Marta Desarme` (D-13).
@@ -628,6 +628,7 @@ flowchart TD
   p10 --> p6
   p11 --> p12
   p11 --> p13
+  p11 --> p10
   p13 --> p11
   p13 --> p10
   p12 --> p14
@@ -742,7 +743,8 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Recepción | Candado | inspeccionar el candado |
 | Recepción | Hall | volver |
 | Candado | Vitrina Abierta | combinación 0812 (en el enlace: Llave al inventario) |
-| Candado | Candado Fallido | otra combinación |
+| Candado | Candado Fallido | otra combinación, o el campo vacío |
+| Candado | Recepción | soltar el candado (volver sin probar) |
 | Candado Fallido | Candado | volver a intentarlo |
 | Candado Fallido | Recepción | dejarlo |
 | Vitrina Abierta | Recepción Marta | salir de la recepción (D-12) |
@@ -836,5 +838,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-02 (T-063):** quitadas de D-26 y de C-16 las referencias al rango antiguo de M-08 (T-042 hecha); el rango del cap. 3 vive solo en D-26.
   - **2026-12-02 (T-064):** D-26 deja escrito que el rango asimétrico (−25/+50) es intencionado, con su porqué (M-09); no cambia ningún valor.
   - **2026-12-02 (T-065):** D-02 en presente (T-023 comprobó que las 19 palabras cubren las 19 combinaciones) y aclarado qué son las 20 palabras antiguas.
+  - **2026-12-09 (T-079):** `Candado` → `Recepción` («Soltar el candado»); el campo vacío cuenta como fallo (D-38).
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
