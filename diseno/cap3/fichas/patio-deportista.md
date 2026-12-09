@@ -1,7 +1,7 @@
 ---
 id: cap3/patio/deportista
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -38,7 +38,18 @@ Precaución.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador desde el esquema y DER-01 (T-060): el .twee no tiene texto. «Maldita sea» por «maldice» (la obra no usa palabrotas). Sin nombre ni descripción física (DER-03); obsesión y agotamiento, no amenaza (DER-02, N8). Aprobado por el autor tal cual (2026-12-09).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha se acerca despacio, con precaución, sin apartar la vista del chico. Nadie más parece haberse dado cuenta de la caída.
+Él sigue en el suelo, a cuatro patas, con la cabeza colgando entre los hombros. Respira a bocanadas, con un silbido ronco que le sale del pecho. Tiene las palmas raspadas contra el cemento, y el sudor le gotea de la frente y se pierde en el suelo gris.
+—¿Estás bien? —pregunta Samantha, en voz baja.
+Él no parece oírla. Golpea el suelo con el puño, una vez, sin fuerza.
+—Maldita sea… —jadea—. Otra vez… No es suficiente… Tengo que mejorar el rendimiento… Tengo que mejorar…
+Repite las palabras entre dientes, como una letanía, mientras intenta incorporarse y los brazos le tiemblan. Samantha se detiene a un paso de él, sin saber muy bien qué hacer.
+
+**Enlaces**
+- «Ofrecerle el sándwich»: solo si «Sándwich» está en el inventario. Lo saca del inventario, pasa `deportista` a sandwich y va a `Patio Sándwich`.
+- «Ayudarle a levantarse»: pasa `deportista` a levantado y va a `Patio Levantarse`.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
