@@ -159,7 +159,7 @@ Canon: M-11 (6 fragmentos en orden y forma fijos; cuentan solo si se leen comple
     - «Volver al hall» va a `Hall`. En la cafetería y la biblioteca marca la vuelta de sala (D-06, D-36); en la consulta no, porque `consulta` ya es abierta.
 - **D-21 Biblioteca:** revisitable siempre; «Explorar los pasillos» está disponible hasta obtener el acertijo. Después, solo la descripción y la recepcionista mirando mal a Samantha. Las subescenas no vuelven a la sala: `Biblioteca Pasillos` sale solo al hall (D-20).
 - **D-22 El dibujo no tiene uso en el cap. 3; es para el futuro,** así que su posesión tiene que llegar al cap. 4 (D-25).
-- **D-24 La habitación 207 tras el encierro es un mini-hub** (cama, escritorio, baño con +1 de cordura) antes de que Cheshire abra la puerta.
+- **D-24 La habitación 207 tras el encierro** se explora antes de que Cheshire abra la puerta: cama, escritorio y baño (con +1 de cordura). Ya no es un mini-hub: `Habitación 207` solo se ve una vez y las subescenas enlazan entre sí (D-40; autor, 2026-12-05, T-060; T-088).
 
 ### Afinidad con Cheshire
 Añadido del autor al esquema (2026-11-08). Canon: M-08 y M-09 (T-024; C-16 canonizado).
@@ -217,7 +217,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 | `acertijo` | sin_encontrar, encontrado, preguntado | sin_encontrar | `Biblioteca Pasillos` (guarda); preguntar a Cheshire (enlace, D-10) |
 | `esquive` | disponible, gastado | disponible | opciones de Marta (enlace) |
 | `cuchillo` | nunca, guardado, usado, perdido | guardado si `h2's cuchillo` es `aceptado` o `utilizado`; si no, nunca | opciones de Marta (enlace, D-13) |
-| `habitacion_207` | sin_explorar, explorada | sin_explorar | volver de cama, escritorio o baño (enlace, D-40) |
+| `habitacion_207` | sin_explorar, explorada | sin_explorar | todos los enlaces de cama, escritorio y baño (D-40) |
 | `deportista` | sin_ayudar, levantado, sandwich | sin_ayudar | `Patio Deportista` (enlaces) |
 | `cheshire_207` | sin_ver, vista | sin_ver | «Volver al hall» de `207 Cheshire` y de `207 Ignorar` (enlace): vista. La lee el susto de la escalera (D-42; T-085) |
 
@@ -243,7 +243,13 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
     - **segundo, con `cuchillo` usado:** como el anterior, y Marta lleva el brazo vendado (esquema). Solo puede darse en el segundo encuentro.
   - Cómo sabe cada escena que ya hubo un encuentro: `Recepción Marta` lee `consulta` cerrada (D-17: se cierra en el enlace que lleva a `Expediente Completo`); `Expediente Completo` lee «Llave» en el inventario (se coge justo antes de `Recepción Marta`, D-12, y no se pierde, D-11). *Porqué:* no hace falta ninguna clave nueva en D-34.
   - *Porqué:* las salidas no dependen de dónde apareció: huir y defenderse vuelven al hall; la captura, a la 207.
-- **D-40 La 207 (D-24):** `Habitación 207` es el mini-hub; cama, escritorio y baño vuelven a él. Cheshire llama a la puerta cuando Samantha ha mirado al menos una de las tres, y entonces aparecen «Acercarse a la puerta» (`207 Cheshire`) e «Ignorarla» (`207 Ignorar`); las tres siguen disponibles. Las dos salidas llevan al hall (esquema). *Porqué:* en el `.twee` la llamada llega al terminar cama, baño o escritorio; así el baño (+1) sigue a mano. *Descartado:* que Cheshire llame nada más entrar, que deja el mini-hub sin uso.
+- **D-40 La 207 (D-24)** (autor, 2026-12-05, T-060; T-088). `Habitación 207` solo se ve una vez: a la 207 se llega una única vez, en el segundo encuentro con Marta (C-03). Ofrece la cama, el escritorio y el baño (+1 en el enlace). Cama, escritorio y baño **no vuelven a `Habitación 207`**: cada uno termina con la llamada de Cheshire y ofrece:
+  - las otras dos subescenas (al baño, con cordura +1 en el enlace, en cada visita, S-2);
+  - «Acercarse a la puerta» (`207 Cheshire`: +10, y −10 si `escalera` es visitada, D-26);
+  - «Ignorar a Cheshire» (`207 Ignorar`, −10).
+
+  Todos esos enlaces pasan `habitacion_207` a explorada. La llamada depende de esa clave: con sin_explorar (primera subescena), «¿Estás ahí?» (base, el `.twee`); con explorada, Cheshire insiste con **un solo texto común** a las tres, `_frag/cap3/207/insiste` (regla 7). Las dos salidas llevan al hall (esquema).
+  *Porqué:* volver a `Habitación 207` repetiría su texto de entrada (como las subescenas de las salas, D-20), y en el `.twee` la llamada llega al terminar cada subescena. El baño (+1) sigue a mano desde las otras dos. *Descartado:* el mini-hub de la versión anterior (`Habitación 207` con la llamada y los enlaces de la puerta) y que Cheshire llame nada más entrar.
 - **D-41 El acertijo con Cheshire** se pregunta con un enlace en la misma escena (`Escalera` o `207 Cheshire`), que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). *Porqué:* un solo texto para los dos sitios (regla 7) y sin pasaje de ida y vuelta.
 - **D-42 Escalera:** `Escalera` muestra `_frag/cap3/escalera/plan` (Cheshire esperaba) o `_frag/cap3/escalera/susto` (con las variantes de la mujer y de la 207 dentro), y termina siempre con `_frag/cap3/escalera/patio` (D-09).
   - **La línea de la 207** (autor, 2026-12-03 y 2026-12-09, T-060, DUDA de `escalera` opción b; T-085). Si `cheshire_207` es vista, en el susto Cheshire recuerda que ya le abrió la puerta de su cuarto. Sale tanto si Samantha se acercó a la puerta como si la ignoró, porque en los dos casos Cheshire la deja abierta. Solo puede darse en el susto: si Samantha pasó antes por la 207, Cheshire ya no esperaba en el hall (D-07).
@@ -410,7 +416,7 @@ Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo l
 | C-11 | Heridas reflejadas: herir a la mujer (cap. 2) o a Marta (cap. 3) abre la misma herida en el antebrazo; cicatrices antiguas | esquema y `.twee` | M-15 y SAM-13 (antebrazo derecho, idéntica y fresca; nunca se explica), SAM-14 (cicatrices antiguas con las condiciones de D-15; si no, piel limpia y la duda); H-12 sigue abierto como hilo, sin bloquear | T-020 | Aseos, Marta Defensa, `_frag/verdad/1/reaccion` (T-049) | canonizado |
 | C-12 | Revelación al lector del expediente de Samantha (SAM-07, HAR-07, MAR-06) | `.twee` | SAM-07 pasa a `[SPOILER HASTA EL FRAGMENTO 1]`; M-11: ningún texto ajeno al fragmento 1 los adelanta (V-5) | T-020 | Consulta Archivador, Expediente (páginas comunes, T-049), Expediente Incompleto, frases de Marta | canonizado |
 | C-15 | Contrato de estado entre capítulos (entrada del cap. 2; salida al cap. 4) | esquema y `.twee` | `bible/decisiones.md` (T-033), M-04; aplicado en D-25 (T-037) y en «Estado que llega del cap. 2» (T-047) | T-018, T-033 | Recapitulación, `_frag/cap3/estado_inicial`, Epílogo | canonizado |
-| C-16 | Afinidad con Cheshire: sube al hacerle caso y baja al llevarle la contraria; clave para el final; se cuenta desde el cap. 2 | añadido del autor al esquema (2026-11-08) | M-08 (0-100, tramos, pasos, oculta) y M-09 (sentido, spoiler); aplicada en D-26 y D-27. | T-024 | menú del hall, Escalera, Habitación 207, 207 Cheshire, opciones de Marta, Expediente, Patio, salidas, Epílogo (código) | canonizado |
+| C-16 | Afinidad con Cheshire: sube al hacerle caso y baja al llevarle la contraria; clave para el final; se cuenta desde el cap. 2 | añadido del autor al esquema (2026-11-08) | M-08 (0-100, tramos, pasos, oculta) y M-09 (sentido, spoiler); aplicada en D-26 y D-27. | T-024 | menú del hall, Escalera, 207 Cama, 207 Escritorio, 207 Baño, 207 Cheshire, opciones de Marta, Expediente, Patio, salidas, Epílogo (código) | canonizado |
 | C-17 | Cómo enseña el epílogo el código de salida. El esquema pide que los arañazos de la mujer «formen una palabra» que permita saber en el cap. 4 lo que ha ocurrido, pero desde M-04 el código es una cadena (`P2_P3_C_A`, por ejemplo `KNIFE_MARKS_2_WIND`), no una palabra | esquema y M-04 | M-04, «Cómo aparece dentro de la ficción» (opción d): los arañazos forman la cadena entera, con los «_»; el código sale una sola vez, completo, al final del epílogo y dentro de la ficción, en texto legible como el papel del cap. 2, y la narración no explica los eslabones. MUJ-07 (AVISO C5 aceptado: que la mujer «anote» lo ocurrido insinúa MUJ-05, sin explicarlo). Descartadas (b) y (c) (motivos en M-04) | T-058 | Epílogo | canonizado |
 
 (C-13 y C-14 se reservaron para la estatua y las cicatrices antiguas; se tratan como decisiones D-19 y D-16, y solo pasan a conflicto si la decisión exige cambiar el canon.)
@@ -450,8 +456,8 @@ Revisada el 2026-11-27 contra `bible/` tras T-016…T-020, T-024 y T-033: todo l
 | Cicatriz, Sin Cicatriz | salen del capítulo | `_frag/verdad/1/reaccion` (común) | la reacción va con el fragmento 1, no con el cap. 3 (V-4, T-049) |
 | Marta | desaparece | `_frag/cap3/marta/opciones` | ya no resta cordura sin más ni pinta un menú; las opciones se muestran desde las dos apariciones (D-39) |
 | Huida, Atrapada, Defensa, Perder cuchillo | se renombran | Marta Huida, Marta Atrapada, Marta Defensa, Marta Desarme | D-13, D-14, D-29 (herida reflejada) |
-| Habitacion 207 | se queda; cambia | Habitación 207 | mini-hub (D-24, D-40); «el dolor en el brazo» solo si tiene la herida (variante de la ficha) |
-| Cama, Baño, Escritorio 207 | se renombran | 207 Cama, 207 Baño, 207 Escritorio | vuelven al mini-hub; el baño suma +1 (S-2) |
+| Habitacion 207 | se queda; cambia | Habitación 207 | se ve una sola vez (D-24, D-40); «el dolor en el brazo» solo si tiene la herida (variante de la ficha) |
+| Cama, Baño, Escritorio 207 | se renombran | 207 Cama, 207 Baño, 207 Escritorio | no vuelven a `Habitación 207`: terminan con la llamada de Cheshire, como el `.twee`, y enlazan entre sí y con la puerta (D-40); el baño suma +1 (S-2) |
 | Ignorar | se renombra | 207 Ignorar | sale al hall (esquema), no a `Pasillo 207` |
 | Puerta 207 (vacío) | nuevo | 207 Cheshire | esquema: reproche o burla; acertijo (D-10, D-41) |
 | Pasillo 207 (vacío) | desaparece | — | la 207 sale directamente al hall |
@@ -522,10 +528,11 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Marta Atrapada | escena | diseno/cap3/fichas/marta-atrapada.md | — | — | D-11, D-14, D-39 |
 | Marta Defensa | escena | diseno/cap3/fichas/marta-defensa.md | — | — | D-29, D-39; M-15, SAM-13 |
 | Marta Desarme | escena | diseno/cap3/fichas/marta-desarme.md | — | — | D-11, D-13, D-39 |
-| Habitación 207 | hub | diseno/cap3/fichas/habitacion-207.md | c3 (habitacion_207, escalera) | en los enlaces: c3's habitacion_207, cordura +1 (baño), afinidad (puerta) | D-24, D-26, D-40, S-2 |
-| 207 Cama | escena | diseno/cap3/fichas/207-cama.md | — | — | D-24, D-40 |
-| 207 Escritorio | escena | diseno/cap3/fichas/207-escritorio.md | — | — | D-24, D-40 |
-| 207 Baño | escena | diseno/cap3/fichas/207-bano.md | — | — | D-24, D-40, S-2 |
+| Habitación 207 | escena | diseno/cap3/fichas/habitacion-207.md | h2's cuchillo, c3's cuchillo | cordura +1 (en el enlace del baño) | D-24, D-40, S-2 |
+| 207 Cama | escena | diseno/cap3/fichas/207-cama.md | c3 (habitacion_207, escalera) | en los enlaces: c3's habitacion_207, cordura +1 (baño), afinidad (puerta) | D-24, D-26, D-40, S-2 |
+| 207 Escritorio | escena | diseno/cap3/fichas/207-escritorio.md | c3 (habitacion_207, escalera) | en los enlaces: c3's habitacion_207, cordura +1 (baño), afinidad (puerta) | D-24, D-26, D-40, S-2 |
+| 207 Baño | escena | diseno/cap3/fichas/207-bano.md | c3 (habitacion_207, escalera) | en los enlaces: c3's habitacion_207, afinidad (puerta) | D-24, D-26, D-40, S-2 |
+| _frag/cap3/207/insiste | fragmento | diseno/cap3/fichas/207-insiste.md | — | — | D-40 |
 | 207 Ignorar | escena | diseno/cap3/fichas/207-ignorar.md | — | en el enlace: c3's cheshire_207 | D-26, D-40, D-42 |
 | 207 Cheshire | escena | diseno/cap3/fichas/207-cheshire.md | c3 (escalera, acertijo) | en los enlaces: c3's acertijo, afinidad +5 (acertijo); c3's cheshire_207 (volver al hall) | D-10, D-26, D-40, D-41, D-42 |
 | Patio | escena | diseno/cap3/fichas/patio.md | — | en los enlaces: afinidad −10 o +10 | D-26, D-43; HOS-04, M-14 |
@@ -593,13 +600,14 @@ flowchart TD
     p36["Marta Defensa"]
     p37["Marta Desarme"]
   end
-  subgraph h207["Habitación 207 (mini-hub)"]
+  subgraph h207["Habitación 207"]
     p38["Habitación 207"]
     p39["207 Cama"]
     p40["207 Escritorio"]
     p41["207 Baño"]
     p42["207 Ignorar"]
     p43["207 Cheshire"]
+    p51["_frag/cap3/207/insiste"]
   end
   subgraph patio["Patio"]
     p44["Patio"]
@@ -713,12 +721,26 @@ flowchart TD
   p38 --> p40
   p38 --> p41
   p38 --> c6
-  p38 --> p43
-  p38 --> p42
-  p38 --> c7
-  p39 --> p38
-  p40 --> p38
-  p41 --> p38
+  p39 --> p40
+  p39 --> p41
+  p39 --> c6
+  p39 --> p43
+  p39 --> p42
+  p39 --> c7
+  p39 --> p51
+  p40 --> p39
+  p40 --> p41
+  p40 --> c6
+  p40 --> p43
+  p40 --> p42
+  p40 --> c7
+  p40 --> p51
+  p41 --> p39
+  p41 --> p40
+  p41 --> p43
+  p41 --> p42
+  p41 --> c7
+  p41 --> p51
   p42 --> p6
   p43 --> p26
   p43 --> c7
@@ -835,12 +857,26 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Habitación 207 | 207 Escritorio | siempre |
 | Habitación 207 | 207 Baño | siempre (en el enlace: cordura +1, cada visita) |
 | Habitación 207 | _frag/cordura/cambiar | en el enlace del baño (+1) |
-| Habitación 207 | 207 Cheshire | habitacion_207 explorada: acercarse a la puerta (+10; −10 si escalera visitada) |
-| Habitación 207 | 207 Ignorar | habitacion_207 explorada: ignorarla (−10) |
-| Habitación 207 | _frag/afinidad/cambiar | en los enlaces de la puerta |
-| 207 Cama | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
-| 207 Escritorio | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
-| 207 Baño | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
+| 207 Cama | 207 Escritorio | inspeccionar el escritorio (en el enlace: habitacion_207 explorada) |
+| 207 Cama | 207 Baño | ir al baño (en el enlace: habitacion_207 explorada; cordura +1, cada visita) |
+| 207 Cama | _frag/cordura/cambiar | en el enlace del baño (+1) |
+| 207 Cama | 207 Cheshire | acercarse a la puerta (+10; −10 si escalera visitada) (en el enlace: habitacion_207 explorada) |
+| 207 Cama | 207 Ignorar | ignorar a Cheshire (−10) (en el enlace: habitacion_207 explorada) |
+| 207 Cama | _frag/afinidad/cambiar | en los enlaces de la puerta |
+| 207 Cama | _frag/cap3/207/insiste | habitacion_207 explorada (Cheshire insiste); si no, «¿Estás ahí?» |
+| 207 Escritorio | 207 Cama | tumbarse en la cama (en el enlace: habitacion_207 explorada) |
+| 207 Escritorio | 207 Baño | ir al baño (en el enlace: habitacion_207 explorada; cordura +1, cada visita) |
+| 207 Escritorio | _frag/cordura/cambiar | en el enlace del baño (+1) |
+| 207 Escritorio | 207 Cheshire | acercarse a la puerta (+10; −10 si escalera visitada) (en el enlace: habitacion_207 explorada) |
+| 207 Escritorio | 207 Ignorar | ignorar a Cheshire (−10) (en el enlace: habitacion_207 explorada) |
+| 207 Escritorio | _frag/afinidad/cambiar | en los enlaces de la puerta |
+| 207 Escritorio | _frag/cap3/207/insiste | habitacion_207 explorada (Cheshire insiste); si no, «¿Estás ahí?» |
+| 207 Baño | 207 Cama | tumbarse en la cama (en el enlace: habitacion_207 explorada) |
+| 207 Baño | 207 Escritorio | inspeccionar el escritorio (en el enlace: habitacion_207 explorada) |
+| 207 Baño | 207 Cheshire | acercarse a la puerta (+10; −10 si escalera visitada) (en el enlace: habitacion_207 explorada) |
+| 207 Baño | 207 Ignorar | ignorar a Cheshire (−10) (en el enlace: habitacion_207 explorada) |
+| 207 Baño | _frag/afinidad/cambiar | en los enlaces de la puerta |
+| 207 Baño | _frag/cap3/207/insiste | habitacion_207 explorada (Cheshire insiste); si no, «¿Estás ahí?» |
 | 207 Ignorar | Hall | siempre (en el enlace: cheshire_207 vista) |
 | 207 Cheshire | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar; pasa a preguntado) |
 | 207 Cheshire | _frag/afinidad/cambiar | en el enlace del acertijo (+5) |
@@ -879,5 +915,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-09 (T-084):** las subescenas de cafetería, biblioteca y consulta no vuelven a su sala (D-20, D-21, D-44); −7 / +13 transiciones.
   - **2026-12-09 (T-085):** clave `cheshire_207` (D-34) para la línea de la 207 en el susto de la escalera (D-42); se escribe en el enlace de volver al hall de `207 Cheshire` y `207 Ignorar`. Fichas: T-090 (preparacion-pasaje).
   - **2026-12-09 (T-087):** dos textos del archivador, primera visita y siguientes, con `visits` (D-44).
+  - **2026-12-09 (T-088):** la 207 deja de ser un mini-hub: `Habitación 207` se ve una vez y cama, escritorio y baño enlazan entre sí y con la puerta (D-24, D-40); fragmento nuevo `_frag/cap3/207/insiste` con su esqueleto de ficha (51 fichas); −6 / +20 transiciones. Fichas: T-091 (preparacion-pasaje).
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
