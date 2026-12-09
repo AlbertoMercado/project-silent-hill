@@ -219,8 +219,10 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 | `cuchillo` | nunca, guardado, usado, perdido | guardado si `h2's cuchillo` es `aceptado` o `utilizado`; si no, nunca | opciones de Marta (enlace, D-13) |
 | `habitacion_207` | sin_explorar, explorada | sin_explorar | volver de cama, escritorio o baño (enlace, D-40) |
 | `deportista` | sin_ayudar, levantado, sandwich | sin_ayudar | `Patio Deportista` (enlaces) |
+| `cheshire_207` | sin_ver, vista | sin_ver | «Volver al hall» de `207 Cheshire` y de `207 Ignorar` (enlace): vista. La lee el susto de la escalera (D-42; T-085) |
 
   - **Inventario** (`$estado's inventario`, M-12): «Cuchillo» (al empezar, si `cuchillo` es guardado), «Dibujo», «Sándwich», «Acertijo» y «Llave», en el orden en que se recogen. Son los nombres de M-12; la ficha de `_frag/cap3/estado_inicial` puede afinar cómo se ven. `cuchillo` y «Cuchillo» cambian siempre en el mismo enlace.
+  - **`cheshire_207`** (autor, 2026-12-09; T-085). Tiene dos valores y no tres: la línea de la escalera es la misma si Samantha se acercó a la puerta o la ignoró, porque en los dos casos Cheshire le abre la puerta. *Descartado:* `sin_ver`, `puerta`, `ignorada`, que añade un valor que nadie lee (si un capítulo futuro lo necesita, se añade entonces). Se escribe en el enlace de volver al hall: la 207 solo se ve una vez (C-03: el primer encuentro con Marta nunca acaba en la 207), así que equivale a una guarda de primera vez y queda en «Transiciones». No cruza al cap. 4 (D-25).
   - **D-23 al final:** el sándwich y el acertijo no cruzan, y el inventario tampoco viaja en el código (M-12), así que el epílogo no tiene que quitarlos.
 - **D-35 Un solo menú del hall,** `_frag/cap3/hall/menu`, que muestran `Inicio` y `Hall`. Pinta con un bucle los destinos disponibles de `_datos/cap3/destinos`, que solo guarda el texto y el pasaje de cada uno (regla 6). La disponibilidad es la de la tabla «Transiciones». Su enlace hace lo que depende del destino: con Cheshire esperando, la escalera suma +10 (D-26) y cualquier otro destino la hace irse (D-07). *Porqué:* D-06 pide un solo menú; si viviera en `Hall`, `Inicio` tendría que copiarlo (regla 7).
 - **D-36 Dónde va cada cambio de estado** (regla 4):
@@ -243,7 +245,8 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
   - *Porqué:* las salidas no dependen de dónde apareció: huir y defenderse vuelven al hall; la captura, a la 207.
 - **D-40 La 207 (D-24):** `Habitación 207` es el mini-hub; cama, escritorio y baño vuelven a él. Cheshire llama a la puerta cuando Samantha ha mirado al menos una de las tres, y entonces aparecen «Acercarse a la puerta» (`207 Cheshire`) e «Ignorarla» (`207 Ignorar`); las tres siguen disponibles. Las dos salidas llevan al hall (esquema). *Porqué:* en el `.twee` la llamada llega al terminar cama, baño o escritorio; así el baño (+1) sigue a mano. *Descartado:* que Cheshire llame nada más entrar, que deja el mini-hub sin uso.
 - **D-41 El acertijo con Cheshire** se pregunta con un enlace en la misma escena (`Escalera` o `207 Cheshire`), que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). *Porqué:* un solo texto para los dos sitios (regla 7) y sin pasaje de ida y vuelta.
-- **D-42 Escalera:** `Escalera` muestra `_frag/cap3/escalera/plan` (Cheshire esperaba) o `_frag/cap3/escalera/susto` (con la variante de la mujer dentro), y termina siempre con `_frag/cap3/escalera/patio` (D-09).
+- **D-42 Escalera:** `Escalera` muestra `_frag/cap3/escalera/plan` (Cheshire esperaba) o `_frag/cap3/escalera/susto` (con las variantes de la mujer y de la 207 dentro), y termina siempre con `_frag/cap3/escalera/patio` (D-09).
+  - **La línea de la 207** (autor, 2026-12-03 y 2026-12-09, T-060, DUDA de `escalera` opción b; T-085). Si `cheshire_207` es vista, en el susto Cheshire recuerda que ya le abrió la puerta de su cuarto. Sale tanto si Samantha se acercó a la puerta como si la ignoró, porque en los dos casos Cheshire la deja abierta. Solo puede darse en el susto: si Samantha pasó antes por la 207, Cheshire ya no esperaba en el hall (D-07).
 - **D-43 Patio:** `Patio` no tiene vuelta al hall. Se elige entre el deportista (`Patio Deportista`, −10) y Cheshire (`Patio Cheshire`, +10). Desde el deportista, `Patio Sándwich` (si lo lleva) o `Patio Levantarse`, y los dos siguen a `Patio Cheshire`, que varía según `deportista`. `Salida Patio` es el vistazo atrás y lleva al epílogo.
 - **D-44 Expediente con el lector común** (`docs/VERDAD.md`): `Consulta Archivador` abre la lectura; `Expediente` pagina; su enlace de cerrar va a `Expediente Completo` o a `Expediente Incompleto` según `$lectura's completo` (V-2). `Expediente Incompleto` deja volver a abrirlo (empieza en la página 1), revisar el escritorio o volver al hall; ni él ni `Consulta Archivador` vuelven a `Sala de Consulta` (D-20). La reacción V-4 es común (`_frag/verdad/1/reaccion`, T-049), y `Expediente Completo` la muestra con `_frag/verdad/reaccion`. Desaparece `Cerrar` del `.twee`.
 - **D-45 Inicio** solo se ve una vez; las vueltas son `Hall`. Con guarda de primera vez muestra `_frag/cap3/estado_inicial` (claves de D-34 e inventario, desde `h2`; la cordura y la afinidad ya las pone `_frag/codigo/aplicar`). Cheshire tras la escalera es una variante de `Inicio`.
@@ -504,7 +507,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Biblioteca Pasillos | escena | diseno/cap3/fichas/biblioteca-pasillos.md | c3's acertijo | c3's acertijo, inv (Acertijo) (guarda); c3's consulta (enlace) | D-21, D-36; VAL-01, M-13, SAM-12 |
 | Escalera | escena | diseno/cap3/fichas/escalera.md | c3 (escalera, cheshire_hall, acertijo) | c3's escalera, cordura −1 si susto (guarda); en el enlace: c3's acertijo, afinidad +5 | D-07, D-08, D-09, D-10, D-36, D-41, D-42 |
 | _frag/cap3/escalera/plan | fragmento | diseno/cap3/fichas/escalera-plan.md | — | — | D-07, D-09, D-42 |
-| _frag/cap3/escalera/susto | fragmento | diseno/cap3/fichas/escalera-susto.md | h2's encuentro | — | D-09, D-42, D-33 |
+| _frag/cap3/escalera/susto | fragmento | diseno/cap3/fichas/escalera-susto.md | h2's encuentro, c3's cheshire_207 | — | D-09, D-42, D-33 |
 | _frag/cap3/escalera/patio | fragmento | diseno/cap3/fichas/escalera-patio.md | — | — | D-08, D-09, D-42; HOS-08 |
 | _frag/cap3/cheshire/acertijo | fragmento | diseno/cap3/fichas/cheshire-acertijo.md | — | — | D-10, D-41; M-13 |
 | Sala de Consulta | escena | diseno/cap3/fichas/consulta.md | — | — | D-17 |
@@ -522,8 +525,8 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | 207 Cama | escena | diseno/cap3/fichas/207-cama.md | — | — | D-24, D-40 |
 | 207 Escritorio | escena | diseno/cap3/fichas/207-escritorio.md | — | — | D-24, D-40 |
 | 207 Baño | escena | diseno/cap3/fichas/207-bano.md | — | — | D-24, D-40, S-2 |
-| 207 Ignorar | escena | diseno/cap3/fichas/207-ignorar.md | — | — | D-26, D-40 |
-| 207 Cheshire | escena | diseno/cap3/fichas/207-cheshire.md | c3 (escalera, acertijo) | en el enlace: c3's acertijo, afinidad +5 | D-10, D-26, D-40, D-41 |
+| 207 Ignorar | escena | diseno/cap3/fichas/207-ignorar.md | — | en el enlace: c3's cheshire_207 | D-26, D-40, D-42 |
+| 207 Cheshire | escena | diseno/cap3/fichas/207-cheshire.md | c3 (escalera, acertijo) | en los enlaces: c3's acertijo, afinidad +5 (acertijo); c3's cheshire_207 (volver al hall) | D-10, D-26, D-40, D-41, D-42 |
 | Patio | escena | diseno/cap3/fichas/patio.md | — | en los enlaces: afinidad −10 o +10 | D-26, D-43; HOS-04, M-14 |
 | Patio Deportista | escena | diseno/cap3/fichas/patio-deportista.md | inv (Sándwich) | en los enlaces: c3's deportista, inv (Sándwich) | D-23, D-43; DER-01 |
 | Patio Sándwich | escena | diseno/cap3/fichas/patio-sandwich.md | — | — | D-23, D-43; DER-01 |
@@ -790,7 +793,7 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Biblioteca | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Biblioteca Pasillos | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Escalera | _frag/cap3/escalera/plan | cheshire_hall esperando (viene de Inicio) |
-| Escalera | _frag/cap3/escalera/susto | cheshire_hall no o se_fue |
+| Escalera | _frag/cap3/escalera/susto | cheshire_hall no o se_fue (con la línea de la 207 si cheshire_207 es vista) |
 | Escalera | _frag/cordura/cambiar | susto, primera visita (−1) |
 | Escalera | _frag/cap3/escalera/patio | siempre (D-09) |
 | Escalera | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar; pasa a preguntado) |
@@ -837,10 +840,10 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | 207 Cama | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
 | 207 Escritorio | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
 | 207 Baño | Habitación 207 | siempre (en el enlace: habitacion_207 explorada) |
-| 207 Ignorar | Hall | siempre |
+| 207 Ignorar | Hall | siempre (en el enlace: cheshire_207 vista) |
 | 207 Cheshire | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar; pasa a preguntado) |
 | 207 Cheshire | _frag/afinidad/cambiar | en el enlace del acertijo (+5) |
-| 207 Cheshire | Hall | siempre |
+| 207 Cheshire | Hall | siempre (en el enlace: cheshire_207 vista) |
 | Patio | Patio Deportista | ayudar al chico (−10) |
 | Patio | Patio Cheshire | ir con Cheshire (+10) |
 | Patio | _frag/afinidad/cambiar | en los dos enlaces |
@@ -873,5 +876,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-09 (T-082):** primer y segundo encuentro con Marta en `Recepción Marta` y `Expediente Completo` (D-39).
   - **2026-12-09 (T-083):** los aseos reaccionan también a haber herido a Marta (D-30).
   - **2026-12-09 (T-084):** las subescenas de cafetería, biblioteca y consulta no vuelven a su sala (D-20, D-21, D-44); −7 / +13 transiciones.
+  - **2026-12-09 (T-085):** clave `cheshire_207` (D-34) para la línea de la 207 en el susto de la escalera (D-42); se escribe en el enlace de volver al hall de `207 Cheshire` y `207 Ignorar`. Fichas: T-090 (preparacion-pasaje).
 - **Falta (de otros roles):** la «Narración» de cada ficha (preparacion-pasaje, con el texto del autor: T-060) y la migración a `fuente/` (T-005). Dudas de diseño abiertas en las fichas, para resolver al preparar: el texto del destino de la puerta con la llave (`destinos`), la vuelta al hall según la cordura (`hall`), si Hartmann ve a Samantha (`hall-hartmann`), si los aseos reaccionan a la herida de Marta (`aseos`), el susto tras la 207 (`escalera`) y cuánto dice la pista del acertijo (`cheshire-acertijo`). La ficha del `epilogo` ya no tiene DUDA de canon; falta su «Narración» (T-062).
 - **Pendientes de otros roles que salen del grafo:** T-057 (`_frag/afinidad/cambiar`, arquitectura), T-059 (`comprobar_grafo.py` y el lint no ven los destinos del menú del hall ni el `_destino` del lector de la Verdad, arquitectura).
