@@ -1,7 +1,7 @@
 ---
 id: cap3/patio
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -41,7 +41,26 @@ Aire libre que no alivia; gente vacía.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador desde el esquema (T-060): el .twee no tiene texto («Patio» vacío). HOS-04, HOS-08, DER-01 (sin descripción física ni nombre: DER-03), M-14. DUDA 1 (sin vuelta atrás): opción a, la puerta se cierra y no cede. DUDA 2 (rostros): opción a, la mirada resbala sobre las caras de los figurantes; la del chico sí se ve. Aprobado por el autor tal cual (2026-12-09).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha empuja la pequeña puerta escondida bajo la escalera. Las bisagras ceden con un gemido oxidado y una bocanada de aire frío le golpea la cara.
+Por un instante, la luz la ciega.
+Cuando sus ojos se acostumbran, ve un patio de cemento gris encerrado entre muros altos. Sobre ellos, un cielo blanquecino, sin sol, que no da calor.
+Detrás de ella, la puerta se cierra con un golpe seco. Samantha se gira y tira del picaporte: no cede. Ya no hay vuelta atrás.
+El aire libre debería aliviarla, pero no lo hace. El patio está lleno de gente y, aun así, apenas se oye nada.
+Varias personas caminan en círculos, despacio, arrastrando los pies. Visten largas batas que les cubren hasta los tobillos y llevan la cabeza gacha, la mirada clavada en el suelo, como seres sin alma que vagan sin rumbo. Otras permanecen sentadas en los bancos de hierro, inmóviles, con las manos en el regazo.
+Entre ellas se mueven algunos enfermeros con trajes azul claro. Uno sostiene del brazo a un paciente que apenas puede andar; otra se agacha junto a un banco y le habla en voz baja a alguien que no responde.
+Samantha intenta fijarse en sus caras, pero la mirada le resbala sobre ellas, como si no terminaran de estar ahí.
+Solo alguien rompe ese ritmo lento: un chico que corre alrededor del patio, pegado a los muros. Corre con los puños apretados y la respiración entrecortada, vuelta tras vuelta, como si lo persiguiera algo que solo él puede ver. A él sí puede verle la cara: roja por el esfuerzo, empapada en sudor.
+Entonces, un movimiento entre los arbustos del fondo llama su atención. Entre las ramas asoma una melena negra de puntas descoloridas y una sonrisa que reconocería en cualquier parte. Cheshire. Agazapada, le hace señas con la mano para que se acerque.
+Samantha duda.
+Antes de que pueda moverse, el chico tropieza en plena carrera. Las piernas se le enredan y cae de bruces contra el cemento con un golpe sordo.
+Ninguno de los pacientes levanta la vista.
+El chico se queda en el suelo, jadeando. Entre los arbustos, Cheshire sigue haciéndole señas, cada vez con más impaciencia.
+
+**Enlaces**
+- «Ayudar al chico»: afinidad −10 (`_frag/afinidad/cambiar`, D-26) y va a `Patio Deportista`.
+- «Ir con Cheshire»: afinidad +10 (`_frag/afinidad/cambiar`, D-26) y va a `Patio Cheshire`.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
