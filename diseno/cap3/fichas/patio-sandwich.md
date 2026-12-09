@@ -1,7 +1,7 @@
 ---
 id: cap3/patio/sandwich
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -40,7 +40,25 @@ Choque violento y súbito.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador desde el esquema y DER-01 (T-060): el .twee no tiene texto. Sin amenaza a Samantha (DER-02, N8): grita, se le quiebra la voz, se revuelve. Aprobado por el autor tal cual (2026-12-09).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha recuerda el sándwich que lleva guardado. Lo saca y se agacha junto al chico.
+—Toma. Quizá te venga bien comer algo.
+El chico levanta la cabeza. Mira el sándwich durante un momento largo, inmóvil, con la respiración todavía agitada. Algo cambia en sus ojos.
+De un manotazo, se lo arranca de la mano y lo lanza a un lado. El sándwich rueda por el cemento hasta detenerse junto a un banco.
+—¿Qué es esto? —Se pone en pie de golpe, tambaleándose, con la cara roja de furia—. ¿Me estás ofreciendo drogas? ¿Eso es lo que es?
+—¿Qué? No, yo solo…
+—¿Quién te crees que eres? ¡Yo nunca he aceptado esas sustancias! ¡Nunca! —La voz se le quiebra—. ¿Me oyes? ¡Nunca!
+Grita tan fuerte que, por primera vez, algunos pacientes se detienen y giran la cabeza.
+Antes de que pueda hacer nada más, dos enfermeros aparecen a su lado y lo sujetan por los brazos. El chico se revuelve, patalea, intenta zafarse.
+—¡Soltadme! ¡No he tomado nada!
+Los enfermeros no dicen una palabra. Lo arrastran hacia una puerta lateral del edificio, y sus gritos se apagan en cuanto se cierra tras ellos.
+El silencio vuelve al patio como si nunca se hubiera ido. Los pacientes retoman sus círculos.
+Samantha se queda allí, con el corazón desbocado y la mano todavía temblando en el aire.
+Desde los arbustos, Cheshire sigue haciéndole señas.
+
+**Enlace**
+- «Ir con Cheshire»: va a `Patio Cheshire` (el sándwich ya salió del inventario en el enlace de `Patio Deportista`).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
