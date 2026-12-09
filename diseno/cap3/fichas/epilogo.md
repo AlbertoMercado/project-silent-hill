@@ -1,7 +1,7 @@
 ---
 id: cap3/epilogo
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -45,7 +45,27 @@ Horror quieto; cierre de capítulo como en los anteriores.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador desde el esquema (T-060): el .twee no tiene epílogo. MUJ-01, MUJ-02, MUJ-07, M-04, T-061; precedente, el final del cap. 2 (`Capitulo 2/fuente/final.twee`: «a ti», contenedor del papel). DUDA (mirar a cámara): opción a, «Te miran a ti». Lo que lee la ficha (verdad, cuchillo, Dibujo) solo sirve para generar el código: el texto no cambia. Sin enlaces; etiqueta `no-hud`. Aprobado por el autor (2026-12-09).
+Texto plano: la implementación lo traduce a Harlowe. -->
+Oscuridad.
+Durante unos segundos no hay nada más. Solo un sonido.
+Un rascar lento, insistente. Algo duro arrastrándose contra una superficie lisa, una y otra vez, con la paciencia de quien no tiene otra cosa que hacer.
+Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación desnuda.
+Y, en un rincón, una figura encorvada contra la pared.
+Es una mujer. Una bata blanca, grande y manchada, le cuelga de los hombros huesudos. El pelo, rubio y apagado, le cae en mechones enredados sobre la espalda. Tiene los brazos alzados y las uñas largas clavadas en la pintura, y las arrastra hacia abajo, una y otra vez, sin descanso. Cada trazo deja un surco blanquecino en la pared y un chirrido que eriza la piel.
+Rasca. Rasca. Rasca.
+De pronto, se detiene.
+El silencio cae de golpe, más pesado que el ruido.
+La mujer gira la cabeza despacio, por encima del hombro, en un ángulo que un cuello no debería permitir. Entre los mechones asoman dos ojos azules, desorbitados, que no miran a la habitación.
+Te miran a ti.
+Un segundo. Dos.
+Entonces se deja caer a cuatro patas y sale corriendo, con los codos y las rodillas doblados como una araña, hasta que la oscuridad se la traga.
+La pared queda a la vista.
+Los arañazos se cruzan y se superponen, profundos, torcidos, como trazados por una mano que no sabe escribir. Y, sin embargo, parecen formar una palabra:
+
+**[Código de salida]** El que genera `_frag/codigo/generar` (D-25), una sola vez, con `(verbatim-print:)`, en el contenedor del papel del cap. 2 (`<div class="pagina-libro normas-juego"><h3>…</h3></div>`): mayúsculas, sin espacios, con los «_».
+
+FIN CAPÍTULO 3 (con el formato de título de los caps. 1 y 2)
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
