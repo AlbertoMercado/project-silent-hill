@@ -1,7 +1,7 @@
 ---
 id: cap3/consulta
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -60,10 +60,28 @@ Traga saliva.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha empuja la puerta con cautela. El chirrido de la bisagra le suena más fuerte de lo que esperaba, como si todo el hospital la oyera entrar.
+La sala de consultas está exactamente igual que la última vez:
+El sillón donde se sentaba el doctor Hartmann, todavía con la hendidura marcada en el respaldo.
+El diván de cuero negro donde ella permaneció inmóvil, ahora vacío, como si aún guardara el calor de su cuerpo.
+Las estanterías, cargadas de libros y carpetas. El gran ventanal, que deja entrar una luz quieta, sin sombras.
+El escritorio domina la estancia, abarrotado de papeles apilados sin demasiado orden: carpetas abiertas, notas rápidas en hojas arrugadas y un bolígrafo que parece abandonado a toda prisa.
+Junto a la mesa hay un archivador metálico. Uno de sus cajones está abierto lo justo para dejar ver el borde de unas carpetas de color crema, con etiquetas apenas legibles desde la distancia.
+Samantha se acerca despacio. Huele a cuero y a papel. Aquí el aire parece más pesado, cargado de una calma que roza lo inquietante.
+Con la punta de los dedos, recorre el respaldo del diván. El cuero cruje levemente bajo su roce. Luego su mirada vuelve al cajón entreabierto.
+La curiosidad la quema.
+Traga saliva.
+
+**Enlaces**
+- «Revisar el escritorio»: va a `Consulta Escritorio`.
+- «Revisar el archivador»: va a `Consulta Archivador`.
+- «Volver al hall»: va a `Hall` (sale físicamente de la sala).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Huele a cuero y a papel» (olor; el cuero del diván de HAR-02).
+- «El cuero cruje levemente bajo su roce» (sonido y tacto del diván).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

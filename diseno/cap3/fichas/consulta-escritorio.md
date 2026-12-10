@@ -1,7 +1,7 @@
 ---
 id: cap3/consulta/escritorio
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -86,10 +86,49 @@ De pronto, un leve ruido en el pasillo le hace levantar la cabeza. Nada. Solo el
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se acerca al escritorio.
+El olor a papel viejo y a tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe de dónde procede.
+Los documentos están esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados. Entre el desorden destacan tres expedientes.
+
+El primero es grueso, de varias páginas grapadas, con la fecha de ingreso en la cabecera y una firma al pie. Habla de una joven de buena presencia, descrita con palabras pulidas:
+
+> *Porte elegante, conducta envidiable, modelo de perfección ante los demás.*
+
+Pero, conforme avanza la lectura, las frases se tuercen:
+
+> *Oculto secreto que genera vergüenza persistente.*
+> *Doble vida que amenaza con destruir su autoimagen.*
+
+Samantha traga saliva. Una punzada incómoda le recorre el pecho.
+
+El segundo, igual de completo, está encabezado por un nombre tachado con bolígrafo. Habla de un muchacho deportista, obsesionado con su rendimiento físico:
+
+> *Entrenamientos compulsivos, obsesión con la imagen corporal, dependencia creciente de sustancias dopantes. Conducta asociada a cuadros de drogadicción.*
+
+Las últimas líneas parecen escritas con más prisa:
+
+> *Pérdida de control, agresividad en aumento, riesgo para sí mismo y para otros.*
+
+El tercero es apenas una hoja suelta, metida entre los otros dos casi como por descuido. No tiene fecha de ingreso, ni registro de sesiones, ni tratamiento, ni firma. Solo notas a mano, apuntadas con prisa:
+
+> *Adolescente. Introvertido.*
+> *Le cuesta relacionarse con…*
+> *¿Conducta depresiva? ¿Desde cuándo?*
+> *No habla de…*
+
+En los márgenes hay dibujos de tinta negra: figuras de cuerpos caídos, paisajes derruidos.
+Samantha le da la vuelta a la hoja. Está fría al tacto. Por detrás no hay nada más. Es mucho más pobre que los otros dos. Frunce el ceño, sin saber muy bien qué pensar de eso.
+Deja escapar un leve suspiro. No sabe por qué… pero cada expediente parece resonar con algo en su memoria, como si esas personas a las que nunca ha visto fueran más cercanas de lo que debería admitir.
+De pronto, un leve ruido en el pasillo le hace levantar la cabeza. Nada. Solo el silencio de la sala.
+
+**Enlaces**
+- «Revisar el archivador»: va a `Consulta Archivador`.
+- «Volver al hall»: va a `Hall`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Está fría al tacto» (temperatura de la hoja del tercer expediente; no califica los dibujos, D-31).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

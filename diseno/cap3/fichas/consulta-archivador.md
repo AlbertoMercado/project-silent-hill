@@ -1,7 +1,7 @@
 ---
 id: cap3/consulta/archivador
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -85,10 +85,54 @@ El doctor Hartmann puede regresar en cualquier momento.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Caso 1. Primera visita**
+
+Samantha se coloca frente al archivador. Huele a cartón y a polvo.
+El cajón entreabierto parece una boca a medio abrir, rebosante de carpetas apiladas con nombres que apenas reconoce.
+Recorre con sus dedos los lomos ásperos, uno tras otro. El roce del cartón y el sonido seco del papel son lo único que rompe el silencio de la sala.
+Entonces se detiene.
+Sus ojos se abren de golpe.
+El aire se vuelve más denso.
+Allí está.
+Un nombre escrito con letra inclinada, firme, inconfundible:
+*Samantha.*
+El temblor comienza en sus dedos y se extiende por sus muñecas.
+Toca la carpeta con la yema de los dedos, como si quemara. La retira al instante.
+Vuelve a posar la mano.
+Su respiración se acelera.
+El expediente está justo ahí. Esperando.
+Apenas un movimiento, y podría abrirlo.
+Pero algo en su interior se resiste.
+Como si una voz susurrara en la oscuridad de su mente: *“No lo leas… no querrás saber…”*
+Samantha traga saliva.
+Mira hacia la puerta, aún entreabierta.
+El doctor Hartmann puede regresar en cualquier momento.
+
+**Caso 2. Visitas siguientes (no lo leyó, o lo cerró a medias)**
+
+Samantha vuelve a colocarse frente al archivador. El mismo olor a cartón y a polvo.
+Esta vez no necesita buscar. Sus dedos van directos a la carpeta, sin rozar las demás, como si ya conocieran el camino.
+Ahí sigue. El mismo nombre, con la misma letra inclinada, firme, inconfundible:
+*Samantha.*
+Posa la mano sobre la cubierta. El cartón está frío y, aun así, le parece que quema.
+El temblor vuelve a sus dedos.
+Nada ha cambiado desde la última vez. Ni la carpeta, ni el nudo que se le cierra en el estómago.
+Apenas un movimiento, y podría abrirlo.
+La misma voz vuelve a susurrar en la oscuridad de su mente: *“No lo leas… no querrás saber…”*
+Samantha traga saliva.
+Mira hacia la puerta, aún entreabierta.
+El doctor Hartmann puede regresar en cualquier momento.
+
+**Enlaces (los dos casos)**
+- «Leer expediente»: abre la lectura con el lector común (`_frag/verdad/enlace_abrir`, fragmento 1) y va a `Expediente`.
+- «Revisar el escritorio»: va a `Consulta Escritorio`.
+- «Volver al hall»: va a `Hall` (sale físicamente de la sala; no marca vuelta de sala, D-06).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Caso 1: «Huele a cartón y a polvo» (olor).
+- Caso 2: «El mismo olor a cartón y a polvo» (olor; el mismo del caso 1).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+- Comillas rectas en la voz que susurra (`*"No lo leas… no querrás saber…"*`, casos 1 y 2; AVISO de `revisar_texto.py`). Opciones: a) dejarlas; b) comillas tipográficas, `*“No lo leas… no querrás saber…”*`, como decidió el autor para los rótulos de `inicio` (2026-12-10); c) quitarlas y dejar solo la cursiva. **Resuelta por el autor (2026-12-10): b**, aplicada en la narración enriquecida.

@@ -1,7 +1,7 @@
 ---
 id: cap3/expediente/completo
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -94,10 +94,59 @@ El corazón de Samantha estalla en su pecho. La enfermera avanza con decisión, 
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común, antes de la reacción (todos los casos)**
+
+Las hojas caen de sus manos y se esparcen como un abanico roto por el suelo. El eco del papel contra las baldosas le parece atronador.
+Samantha respira de manera entrecortada, cada inhalación más rápida que la anterior. Le sudan las palmas. La sala gira a su alrededor como si las palabras que acaba de leer se hubieran tatuado en las paredes.
+¿De verdad había pasado todo aquello?
+¿Son suyos esos recuerdos?
+¿Por qué no logra situarlos en su propia vida?
+
+**Reacción común** (`_frag/verdad/reaccion`; ficha `diseno/verdad/fragmento-1-reaccion.md`, no se escribe aquí). Antes, `_brazos` es "marcados" si el cuchillo del cap. 2 es utilizado o entregado o `$estado's cap3's cuchillo` es usado o perdido; si no, "limpios".
+
+**Texto común, después de la reacción (todos los casos)**
+
+Un golpe seco la arranca de su trance.
+La puerta se abre.
+Samantha levanta la cabeza.
+
+**Caso 1. Primer encuentro (no tiene la «Llave»)**
+
+Allí está Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
+—¡Tú! —Su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
+Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
+—Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
+Da otro paso, más rápido esta vez.
+—Ven conmigo. Ahora mismo.
+
+**Caso 2. Segundo encuentro, sin herida (tiene la «Llave» y `cuchillo` no es usado)**
+
+Allí está Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
+—Otra vez tú. —Su voz retumba en la estancia como un látigo—. No te bastó con la recepción, ¿verdad? Ahora te cuelas en la consulta del doctor como una ladrona. ¡Eres incorregible!
+Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
+—Esta vez no te me escapas. Ven conmigo. Ahora mismo.
+Da otro paso, más rápido esta vez.
+
+**Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
+
+Allí está Marta. En el umbral, con el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, pegado al cuerpo. La otra mano, cerrada en un puño. Los ojos entrecerrados como cuchillas de hielo.
+—Tú. —Su voz retumba en la estancia como un látigo—. Después de lo que me hiciste… ¿y todavía te atreves a colarte en la consulta del doctor?
+Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
+—Esta vez no te me escapas. Ven conmigo. Ahora mismo.
+Da otro paso, más rápido esta vez.
+
+**Texto común, al final (todos los casos)**
+
+El corazón de Samantha estalla en su pecho. La enfermera avanza con decisión, cada taconeo más cercano, más violento. Las hojas del suelo crujen bajo sus zapatos.
+
+**Enlaces**
+- Las opciones de Marta (`_frag/cap3/marta/opciones`, D-39).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Texto común, antes de la reacción: «Le sudan las palmas» (tacto).
+- Texto común, al final: «Las hojas del suelo crujen bajo sus zapatos» (sonido; las hojas caídas del principio, los pasos de Marta).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap3/expediente/incompleto
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -56,10 +56,25 @@ Tiene que moverse. Rápido.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+La respiración de Samantha se vuelve agitada, como si hubiera corrido. Sus dedos tiemblan todavía sobre la carpeta cuando, de pronto, la cierra de golpe y la devuelve al cajón abierto del archivador. El chasquido del cartón resuena en la sala.
+No entiende nada de lo que acaba de leer. Cada palabra del expediente le resulta ajena, como si hablara de otra persona que no es ella.
+Intenta forzar un recuerdo, cualquier cosa que le confirme que aquellas páginas hablan de ella.
+Una punzada le atraviesa la sien, tan aguda que tiene que llevarse la mano a la cabeza. El dolor le nubla la vista, como si su mente misma rechazara el contacto con la verdad escrita.
+Un ruido en el pasillo la saca de su ensimismamiento. Pasos. Voces lejanas.
+El pánico la devuelve al presente.
+Cierra con torpeza el cajón, que chirría al deslizarse, respira hondo y mira hacia la puerta entreabierta de la consulta. En cualquier momento alguien puede entrar.
+Tiene que moverse. Rápido.
+
+**Enlaces**
+- «Leer expediente»: vuelve a abrir la lectura desde la página 1 con el lector común (`_frag/verdad/enlace_abrir`, fragmento 1) y va a `Expediente`.
+- «Revisar el escritorio»: va a `Consulta Escritorio`.
+- «Volver al hall»: va a `Hall` (sale físicamente de la sala; no marca vuelta de sala, D-06).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El chasquido del cartón resuena en la sala» (sonido, al cerrar la carpeta).
+- «que chirría al deslizarse» (sonido del cajón).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
