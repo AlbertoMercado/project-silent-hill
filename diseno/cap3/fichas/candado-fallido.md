@@ -1,7 +1,7 @@
 ---
 id: cap3/candado-fallido
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -51,10 +51,21 @@ Samantha suelta el candado de golpe. Rebota contra el cristal con un tintineo se
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Clic. Clic. Clic. Clic. Las cuatro ruedecillas quedan alineadas y Samantha tira del arco con todas sus fuerzas.
+Nada. El candado no cede ni un milímetro; solo responde un leve traqueteo metálico, casi burlón, contra las asas de la vitrina. Lo intenta otra vez, retorciéndolo, como si a fuerza de insistir pudiera convencerlo. El latón le muerde los dedos y le deja en la piel un olor agrio a metal.
+Al otro lado del cristal, la llave sigue colgada de su gancho, quieta, brillando bajo el fluorescente como si nada de esto fuera con ella.
+Samantha suelta el candado de golpe. Rebota contra el cristal con un tintineo seco que la hace encogerse y mirar por encima del hombro, hacia el pasillo vacío. El tintineo se apaga poco a poco en el silencio.
+
+(text-colour:yellow)[Samantha:] —Vamos… ¿cuál eres? —murmura entre dientes, con la frente apoyada en el vidrio frío.
+
+[[Intentarlo de nuevo->Candado]]
+[[Apartarse de la vitrina->Recepción]]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «y le deja en la piel un olor agrio a metal» (olor, tras «El latón le muerde los dedos»).
+- «El tintineo se apaga poco a poco en el silencio» (sonido).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

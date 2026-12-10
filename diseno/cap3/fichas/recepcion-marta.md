@@ -1,7 +1,7 @@
 ---
 id: cap3/recepcion-marta
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -70,10 +70,37 @@ Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca con
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (todos los casos)**
+
+Samantha da un paso hacia la salida de la recepción, con la llave apretada contra el pecho, los dientes del metal clavados en la palma, y se detiene en seco.
+Pasos. Firmes, rápidos, cada vez más cerca. Un taconeo seco que no titubea, como si quien camina supiera exactamente adónde va.
+No hay tiempo de esconderse. No hay tiempo de nada.
+Una silueta blanca llena el umbral. Con ella llega el olor a desinfectante. El uniforme planchado, sin una arruga. El moño tirante, con sus mechones blanquecinos. Marta recorre la recepción con la mirada: el candado en el suelo, la hoja de la vitrina entreabierta… y, por último, el puño cerrado de Samantha.
+
+**Caso 1. Primer encuentro (`consulta` no es cerrada)**
+
+—¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Marta se planta entre ella y la puerta. La única salida queda a su espalda.
+
+**Caso 2. Segundo encuentro, sin herida (`consulta` es cerrada y `cuchillo` no es usado)**
+
+—Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
+
+**Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
+
+Lleva el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, con una mancha parda que ha traspasado la gasa. Lo mantiene pegado al cuerpo, un poco apartado, como si todavía le doliera.
+—Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima, ahora más fríos que nunca. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
+
+**Después, en todos los casos:** las opciones de Marta (`_frag/cap3/marta/opciones`), sin texto propio aquí.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Texto común: «los dientes del metal clavados en la palma» (tacto de la llave).
+- Texto común: «Con ella llega el olor a desinfectante» (olor; HOS-05; no describe a Marta).
+- Casos 1, 2 y 3: «El canto se le clava en los riñones» (tacto; la misma frase en los tres casos, tras «choca contra el mostrador»).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

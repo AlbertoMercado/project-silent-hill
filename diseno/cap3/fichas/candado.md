@@ -1,7 +1,7 @@
 ---
 id: cap3/candado
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -58,10 +58,25 @@ Samantha contiene la respiración. Cuatro números. Diez mil combinaciones.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se agacha frente a la vitrina y toma el candado entre los dedos. Es pequeño y pesado, de latón gastado, más frío de lo que debería. Huele a metal y a grasa vieja. El arco de acero atraviesa las asas de las dos hojas de cristal sin dejar un milímetro de holgura.
+En el cuerpo del candado hay cuatro ruedecillas numeradas, del cero al nueve. Las hace girar con la yema del pulgar, una a una, ásperas bajo la piel, y cada clic suena demasiado fuerte en el silencio de la recepción. No hay ninguna marca, ninguna muesca que delate cuál es la buena; solo el brillo de la llave al otro lado del cristal, a unos centímetros de su mano.
+Samantha contiene la respiración. Cuatro números. Diez mil combinaciones.
+
+(input: bind $combinacion)
+(link: "Probar la combinación")[
+(if: $combinacion is "0812")[
+(set: $estado's inventario to it + (a: "Llave"))
+(go-to: "Vitrina Abierta")
+]
+(else:)[(go-to: "Candado Fallido")]
+]
+[[Soltar el candado->Recepción]]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Huele a metal y a grasa vieja» (olor del candado).
+- «ásperas bajo la piel» (tacto de las ruedecillas).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

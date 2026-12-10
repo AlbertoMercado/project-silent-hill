@@ -1,7 +1,7 @@
 ---
 id: cap3/vitrina-abierta
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -54,10 +54,23 @@ Tiene que salir de aquí. Ya.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Clic. Clic. Clic. La última ruedecilla encaja en su sitio con un chasquido distinto, más hondo, y el arco del candado salta hacia arriba.
+Samantha se queda mirándolo un segundo, sin creérselo. Luego lo saca de las asas con dedos torpes. El latón está tibio de tanto manosearlo. Al tirar de la primera hoja, la vitrina protesta: las bisagras chirrían y el vidrio vibra contra el marco con un tintineo agudo que rebota por toda la recepción. El candado se le escurre de la mano y golpea el suelo. El estruendo metálico parece no acabar nunca.
+Se queda quieta, encogida, conteniendo el aliento. Escucha. Solo el zumbido del fluorescente… y, muy lejos, algo que podría ser un paso. O no.
+Mete la mano en la vitrina y descuelga la llave del gancho. Pesa más de lo que esperaba, y el metal, frío, se le pega a la palma sudada. De la anilla cuelga una pequeña etiqueta de cartón amarillento, áspera al tacto, escrita a mano con letra apretada:
+
+//«Puerta Principal»//
+
+Samantha cierra el puño en torno a la llave y se la lleva al pecho.
+Tiene que salir de aquí. Ya.
+
+[[Salir de la recepción->Recepción Marta]]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El latón está tibio de tanto manosearlo» (temperatura; el candado estaba «más frío de lo que debería» en `candado`).
+- «áspera al tacto» (textura de la etiqueta; no cambia lo que dice).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

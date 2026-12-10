@@ -1,7 +1,7 @@
 ---
 id: cap3/recepcion
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -61,10 +61,29 @@ Al fondo, tras el cristal de la vitrina, la llave sigue colgada de su gancho, br
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+(if: $estado's cap3's recepcion is "sin_visitar")[
+Samantha rodea el mostrador despacio, como quien entra en un sitio prohibido. Nadie le sale al paso. Sus zapatillas apenas hacen ruido sobre las baldosas. La silla de Marta está vacía, apartada de la mesa.
+Sobre el mostrador, el desorden que vio desde la puerta: carpetas apiladas sin criterio, hojas sueltas con los bordes doblados, un bolígrafo sin capuchón. Huele a papel viejo y a desinfectante. Un fluorescente parpadea encima de ella, con un zumbido que se le mete en los dientes.
+Al fondo, contra la pared, hay una vitrina de cristal. Es ahí donde nace el destello. Samantha se acerca hasta que su aliento empaña el vidrio: dentro, colgada de un pequeño gancho, hay una llave. El metal recoge la luz intermitente del techo y la devuelve en destellos breves, insistentes, igual que cuando la llamaba desde la puerta.
+Prueba a abrir la vitrina. No cede: las hojas solo tiemblan en el marco, con un roce de cristal contra cristal. Un candado de números mantiene cerradas las dos hojas de cristal.
+
+(text-colour:yellow)[Samantha:] —Así que eso era lo que brillaba…
+]
+(else:)[
+La recepción sigue igual de vacía. La silla de Marta, apartada de la mesa; las carpetas, en el mismo desorden; el fluorescente, zumbando sobre el mostrador como un insecto atrapado. El olor a papel viejo sigue ahí.
+Samantha mira hacia el pasillo por el que se marchó la enfermera y aguza el oído. Nada. Solo el silencio pesado del hall a su espalda.
+Al fondo, tras el cristal de la vitrina, la llave sigue colgada de su gancho, brillando a ratos bajo la luz intermitente. Tan cerca. Y el candado, cerrado, esperándola.
+]
+
+[[Examinar el candado->Candado]]
+[[Salir de la recepción->Hall]]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Primera vez: «Sus zapatillas apenas hacen ruido sobre las baldosas» (sonido; zapatillas de SAM-08, baldosas de HOS-05).
+- Primera vez: «las hojas solo tiemblan en el marco, con un roce de cristal contra cristal» (sonido y tacto; anticipa el tintineo de `vitrina-abierta`).
+- Vueltas: «El olor a papel viejo sigue ahí» (olor; el mismo de la primera visita).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
