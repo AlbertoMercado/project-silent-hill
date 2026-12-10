@@ -6,9 +6,9 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-10, al cerrar la sesión de arquitectura sobre T-100, T-114 y T-056 (hechas)._
+_Actualizado: 2026-12-10, al cerrar la sesión (generacion-pasaje, diseno-capitulos, preparacion-pasaje y arquitectura) sobre T-095 a T-114, T-068, T-100 y T-056 (todas hechas)._
 
-**Abre con:** revisión del autor (sin rol de IA): pasar a `aprobada` las fichas en `enriquecida`. Es lo que desbloquea la implementación: las 51 del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112) desbloquean T-005, y las 4 del fragmento 1 (T-115), T-029. Antes de cada zona, `python3 tools/revisar_texto.py <ficha>`; los AVISO de cada fila están explicados en ella.
+**Abre con:** revisión del autor (sin rol de IA): pasar a `aprobada` las fichas en `enriquecida`. Es lo que desbloquea la implementación: las 51 del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112) desbloquean T-005, y las 4 del fragmento 1 (T-115), T-029. Antes de cada zona, `python3 tools/revisar_texto.py <ficha>` (con `--ortografia --tiempo-verbal` si están instalados); los AVISO de cada fila están explicados en ella.
 
 **Si se quiere seguir con la IA:** `python3 tools/pendientes.py` recomienda `Rol: preparacion-pasaje. Tarea: T-070`, pero T-070, T-072 y T-075 esperan texto del autor (Game Over, aviso de contenido y reacciones de Cheshire al código). Con ese texto, se abre la que toque; el proceso es el de T-068: copiar el texto del autor, proponer solo erratas y mejoras que él decida, `estado: preparada` cuando lo apruebe.
 
@@ -17,7 +17,7 @@ _Actualizado: 2026-12-10, al cerrar la sesión de arquitectura sobre T-100, T-11
 2. Proponer al autor cada cambio exacto y aplicarlo solo cuando lo apruebe.
 3. Al terminar: las comprobaciones de «Antes de dar nada por terminado» de `AGENTS.md` que apliquen, como mínimo `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py <rol> --contra origin/capitulo-3`. Cerrar la fila, commit local y `/cierre-sesion`.
 
-**Dónde se quedó:** rama `capitulo-3`. T-113 (las 4 fichas de `diseno/verdad/` en `enriquecida`) y T-100 (`tools/rellenar_ficha.py`, que ya usa generacion-pasaje para montar y aplicar los borradores) están en `origin/capitulo-3`, y también T-114 y T-056: `revisar_texto.py --ortografia` (Hunspell es_ES) y `--tiempo-verbal` (spaCy), que la CI instala en el trabajo `flujo`; en local: `sudo apt-get install hunspell-es` y `pip install spylls "spacy>=3.8,<3.9"` más el modelo `es_core_news_sm` 3.8.0 (`docs/informes/T-009-revision-texto.md` §5). Al migrar el cap. 3 (T-005), `--tiempo-verbal` marca las escenas que siguen en pasado. Ninguna ficha está aún en `aprobada`.
+**Dónde se quedó:** rama `capitulo-3`. T-113 (las 4 fichas de `diseno/verdad/` en `enriquecida`) y T-100 (`tools/rellenar_ficha.py`, que ya usa generacion-pasaje para montar y aplicar los borradores) están en `origin/capitulo-3`, y también T-114 y T-056: `revisar_texto.py --ortografia` (Hunspell es_ES) y `--tiempo-verbal` (spaCy), que la CI instala en el trabajo `flujo`; en local: `sudo apt-get install hunspell-es` y `pip install spylls "spacy>=3.8,<3.9"` más el modelo `es_core_news_sm` 3.8.0 (`docs/informes/T-009-revision-texto.md` §5). Al migrar el cap. 3 (T-005), `--tiempo-verbal` marca las escenas que siguen en pasado. La CI del último commit (`250df21`) está en verde en sus 6 trabajos, y el de `flujo` ya ejecuta las dos reglas. Ninguna ficha está aún en `aprobada`.
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
