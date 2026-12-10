@@ -1,7 +1,7 @@
 ---
 id: cap3/epilogo
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -69,9 +69,31 @@ FIN CAPÍTULO 3 (con el formato de título de los caps. 1 y 2)
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Oscuridad.
+Durante unos segundos no hay nada más. Solo un sonido.
+Un rascar lento, insistente. Algo duro arrastrándose contra una superficie lisa, una y otra vez, con la paciencia de quien no tiene otra cosa que hacer.
+Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación desnuda. El aire huele a polvo y a humedad.
+Y, en un rincón, una figura encorvada contra la pared.
+Es una mujer. Una bata blanca, grande y manchada, le cuelga de los hombros huesudos. El pelo, rubio y apagado, le cae en mechones enredados sobre la espalda. Tiene los brazos alzados y las uñas largas clavadas en la pintura, y las arrastra hacia abajo, una y otra vez, sin descanso. Cada trazo deja un surco blanquecino en la pared y un chirrido que eriza la piel.
+Rasca. Rasca. Rasca.
+De pronto, se detiene.
+El silencio cae de golpe, más pesado que el ruido.
+La mujer gira la cabeza despacio, por encima del hombro, en un ángulo que un cuello no debería permitir. Entre los mechones asoman dos ojos azules, desorbitados, que no miran a la habitación.
+Te miran a ti.
+Un segundo. Dos.
+Entonces se deja caer a cuatro patas y sale corriendo, con los codos y las rodillas doblados como una araña. El roce de las uñas contra el suelo se aleja hasta que la oscuridad se la traga.
+La pared queda a la vista.
+Los arañazos se cruzan y se superponen, profundos, torcidos, como trazados por una mano que no sabe escribir. Y, sin embargo, parecen formar una palabra:
+
+**[Código de salida]** El que genera `_frag/codigo/generar` (D-25), una sola vez, con `(verbatim-print:)`, en el contenedor del papel del cap. 2 (`<div class="pagina-libro normas-juego"><h3>…</h3></div>`): mayúsculas, sin espacios, con los «_».
+
+FIN CAPÍTULO 3 (con el formato de título de los caps. 1 y 2)
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El aire huele a polvo y a humedad» (olor; olores recurrentes de `bible/estilo.md`).
+- «El roce de las uñas contra el suelo se aleja» (sonido; las uñas largas ya estaban, MUJ-01). Parte en dos la frase de la huida, sin cambiar el orden: se deja caer, corre, la oscuridad se la traga.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
+Ninguna.
