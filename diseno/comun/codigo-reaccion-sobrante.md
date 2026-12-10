@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-sobrante
 capitulo: comun
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -61,6 +61,27 @@ Ironía ante el exceso («¿y todo esto?») que se agria nivel a nivel; enfado c
 
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+(if:$codigo's intentos <= 1)[Cheshire arquea las cejas y suelta una risita.
+
+(text-colour:purple)[Cheshire: ] —Vaya, vaya… ¿y todo esto? —recorre el código con la mirada, de un extremo a otro—. Te pedí lo que tenías, no todo lo que se te ocurriera por el camino.
+
+Se inclina hacia delante, con los ojos entornados y la sonrisa intacta.
+
+(text-colour:purple)[Cheshire: ] —¿O es que vienes de más adelante y no me lo has contado?]
+(else-if:$codigo's intentos is 2)[Esta vez la risita no llega. Cheshire aparta la mirada del código como quien aparta un plato que no ha pedido.
+
+(text-colour:purple)[Cheshire: ] —Otra vez de más. ¿Qué es todo esto? ¿Te lo has inventado?
+
+La oscuridad se encoge a su alrededor, apretada, como si contuviera el aliento.
+
+(text-colour:purple)[Cheshire: ] —Lo que te pedí. Nada más. ¿Tan difícil es?]
+(else:)[Cheshire da un paso hacia delante. Sus ojos brillan en la oscuridad, sin rastro de juego.
+
+(text-colour:purple)[Cheshire: ] —Basta de adornos. Quiero lo último que leíste antes de venir. Lo último, ¿entiendes? Tal cual estaba escrito —hace una pausa—. Ni más… ni menos.
+
+Se queda inmóvil, con los brazos caídos a los costados, esperando.
+
+(text-colour:purple)[Cheshire: ] —Cuando quieras.]
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
