@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-valido
 capitulo: comun
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -53,6 +53,18 @@ Ninguna (DUDA-6 a).
 
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+Cheshire ladea la cabeza como si degustara cada letra, cada número, como si el código fuera más un acertijo que una simple clave.
+Sus labios se curvan lentamente en una sonrisa que le ilumina el rostro.
+
+(text-colour:purple)[Cheshire: ] —Ya veo… —su voz mezcla sorpresa y satisfacción—. Así que este ha sido tu camino por ahora…
+
+Levanta la vista, y sus ojos centellean de expectación.
+
+(text-colour:purple)[Cheshire: ] —Es… interesante —su sonrisa crece como un filo—. Me muero de ganas de ver qué ocurrirá ahora.
+
+Una risita breve, traviesa, se escapa de su garganta.
+Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbe lentamente. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
+El silencio ocupa el lugar que deja tras de sí.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
