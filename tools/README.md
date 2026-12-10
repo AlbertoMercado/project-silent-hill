@@ -33,7 +33,7 @@
 | `test_juego.py` | HUD, cordura y Game Over (`docs/JUEGO.md`) |
 | `test_verdad.py` | lector de la Verdad (`docs/VERDAD.md`) |
 | `test_aviso.py` | aviso de contenido |
-| `test_comprobar_*.py`, `test_pendientes.py`, `test_revisar_texto.py` | pruebas de las propias herramientas |
+| `test_comprobar_*.py`, `test_pendientes.py`, `test_revisar_texto.py`, `test_rellenar_ficha.py` | pruebas de las propias herramientas |
 
 ## Flujo con la IA
 | script | qué hace |
@@ -42,3 +42,4 @@
 | `prompt.py` | genera el prompt completo de una tarea, listo para pegar |
 | `contexto.py` | paquete de contexto de la Biblia para una IA |
 | `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar |
+| `rellenar_ficha.py <ficha> <carpeta>` | escribe «Narración enriquecida», AÑADIDOS y DUDAS desde `<carpeta>/<ficha>.txt`, `.add` y `.dud`; con `--salida` monta el borrador en una copia (para `revisar_texto.py`) y con `--estado enriquecida` lo aplica a la ficha aprobada (generacion-pasaje) |
