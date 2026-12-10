@@ -1,7 +1,7 @@
 ---
 id: cap3/salida-patio
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -66,10 +66,34 @@ Samantha traga saliva, se da la vuelta y termina de cruzar.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común de apertura**
+
+Samantha se agacha frente al hueco de la valla, sobre la tierra blanda. Los alambres rotos, fríos, le rozan el pelo cuando mete primero un brazo, luego el hombro.
+Antes de pasar del todo, algo la obliga a detenerse y mirar atrás.
+El patio sigue igual: los pacientes caminando en círculos, los enfermeros vigilando, los bancos de hierro. Los arbustos, a su lado, están vacíos. Cheshire ya no está.
+Por encima de los muros se alza la fachada gris del hospital, con sus hileras de ventanas. Sin querer, sus ojos suben hasta las de la tercera planta.
+
+**Caso 1. Con la mujer (`encuentro` del cap. 2 es si)**
+
+Entonces la ve. En una de las ventanas de la planta 3 hay una figura asomada, pegada al cristal. Una melena rubia y apagada le cae sobre la cara, pero entre los mechones brilla un destello azul, inconfundible. Dos ojos desorbitados la miran fijamente, sin parpadear.
+Samantha se queda helada, a medio cruzar, incapaz de apartar la vista. La figura no se mueve. Solo mira.
+
+**Caso 2. Sin la mujer (`encuentro` no es si; también UNKNOWN, D-33)**
+
+Las ventanas están vacías, oscuras, como ojos cerrados. Nada se mueve tras ellas. Aun así, le cuesta apartar la vista, como si el edificio pudiera llamarla de vuelta.
+
+**Texto común de cierre**
+
+Samantha traga saliva, se da la vuelta y termina de cruzar.
+
+**Enlace**
+- «Cruzar la valla»: afinidad +10 (`_frag/afinidad/cambiar`, D-26, D-36) y va a `Epílogo`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «sobre la tierra blanda», al agacharse frente al hueco (tacto; la tierra de los arbustos, HOS-04).
+- «fríos», en los alambres que le rozan el pelo (temperatura).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap3/salida-puerta
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -62,10 +62,28 @@ Nada se mueve. Solo el zumbido de los fluorescentes y el eco de su propia respir
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se planta frente al portón doble con la llave apretada en el puño, tan fuerte que el metal se le clava en la palma. La etiqueta cuelga de la anilla y tiembla con ella: «Puerta Principal».
+Mete la llave en la cerradura. Entra con un roce áspero, como si llevara mucho tiempo sin usarse. La gira despacio, conteniendo el aliento.
+
+Clac.
+
+Esta vez el sonido no es una negativa. El cerrojo cede y la puerta se abre unos centímetros con un quejido largo de bisagras. Por la rendija entra un aire distinto, más frío, que no huele a desinfectante.
+Samantha se queda quieta un instante, con la mano en el pomo helado. Algo la obliga a girarse y mirar el hall por última vez: la estatua de mármol, la recepción vacía, la escalera central perdiéndose en la penumbra de los pisos superiores.
+
+(if: $estado's heredado's cap2's encuentro is "si")[
+Entonces lo ve. En lo alto de la escalera, un destello azulado. Después, una figura que baja los escalones a cuatro patas, despacio, con los codos y las rodillas doblados en ángulos que un cuerpo no debería tener. Se detiene a mitad de camino. Dos ojos azules, desorbitados, se clavan en ella sin parpadear.
+Samantha retrocede hasta el umbral con el corazón golpeándole el pecho, incapaz de apartar la vista de esos ojos que parecen seguirla.
+]
+(else:)[
+Nada se mueve. Solo el zumbido de los fluorescentes y el eco de su propia respiración. Aun así, le cuesta apartar la vista, como si el edificio pudiera llamarla de vuelta.
+]
+
+(link: "Cruzar la puerta")[(go-to: "Epílogo")]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «helado», en el pomo (temperatura; el aire más frío que entra por la rendija ya estaba).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
