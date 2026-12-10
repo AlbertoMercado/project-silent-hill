@@ -1,7 +1,7 @@
 ---
 id: cap3/patio/deportista
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -53,10 +53,21 @@ Repite las palabras entre dientes, como una letanía, mientras intenta incorpora
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se acerca despacio, con precaución, sin apartar la vista del chico. Nadie más parece haberse dado cuenta de la caída.
+Él sigue en el suelo, a cuatro patas, con la cabeza colgando entre los hombros. Respira a bocanadas, con un silbido ronco que le sale del pecho. Huele a sudor. Tiene las palmas raspadas contra el cemento, y el sudor le gotea de la frente y se pierde en el suelo gris.
+—¿Estás bien? —pregunta Samantha, en voz baja.
+Él no parece oírla. Golpea el suelo con el puño, una vez, sin fuerza.
+—Maldita sea… —jadea—. Otra vez… No es suficiente… Tengo que mejorar el rendimiento… Tengo que mejorar…
+Repite las palabras entre dientes, como una letanía, mientras intenta incorporarse y los brazos le tiemblan. Samantha se detiene a un paso de él, sin saber muy bien qué hacer.
+
+**Enlaces**
+- «Ofrecerle el sándwich»: solo si «Sándwich» está en el inventario. Lo saca del inventario, pasa `deportista` a sandwich y va a `Patio Sándwich`.
+- «Ayudarle a levantarse»: pasa `deportista` a levantado y va a `Patio Levantarse`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Huele a sudor» (olor; el sudor ya estaba en la frase siguiente).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap3/patio
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -64,10 +64,30 @@ El chico se queda en el suelo, jadeando. Entre los arbustos, Cheshire sigue haci
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha empuja la pequeña puerta escondida bajo la escalera. Las bisagras ceden con un gemido oxidado y una bocanada de aire frío le golpea la cara.
+Por un instante, la luz la ciega.
+Cuando sus ojos se acostumbran, ve un patio de cemento gris encerrado entre muros altos. Sobre ellos, un cielo blanquecino, sin sol, que no da calor.
+Detrás de ella, la puerta se cierra con un golpe seco. Samantha se gira y tira del picaporte: no cede. Ya no hay vuelta atrás.
+El aire libre debería aliviarla, pero no lo hace. El patio está lleno de gente y, aun así, apenas se oye nada. Solo el roce de los pies contra el cemento.
+Varias personas caminan en círculos, despacio, arrastrando los pies. Visten largas batas que les cubren hasta los tobillos y llevan la cabeza gacha, la mirada clavada en el suelo, como seres sin alma que vagan sin rumbo. Otras permanecen sentadas en los bancos de hierro, inmóviles, con las manos en el regazo.
+Entre ellas se mueven algunos enfermeros con trajes azul claro. Uno sostiene del brazo a un paciente que apenas puede andar; otra se agacha junto a un banco y le habla en voz baja a alguien que no responde.
+Samantha intenta fijarse en sus caras, pero la mirada le resbala sobre ellas, como si no terminaran de estar ahí.
+Solo alguien rompe ese ritmo lento: un chico que corre alrededor del patio, pegado a los muros. Corre con los puños apretados y la respiración entrecortada, vuelta tras vuelta, como si lo persiguiera algo que solo él puede ver. A él sí puede verle la cara: roja por el esfuerzo, empapada en sudor.
+Entonces, un movimiento entre los arbustos del fondo llama su atención. Entre las ramas asoma una melena negra de puntas descoloridas y una sonrisa que reconocería en cualquier parte. Cheshire. Agazapada, le hace señas con la mano para que se acerque.
+Samantha duda. El frío del suelo le sube por las piernas.
+Antes de que pueda moverse, el chico tropieza en plena carrera. Las piernas se le enredan y cae de bruces contra el cemento con un golpe sordo.
+Ninguno de los pacientes levanta la vista.
+El chico se queda en el suelo, jadeando. Entre los arbustos, Cheshire sigue haciéndole señas, cada vez con más impaciencia.
+
+**Enlaces**
+- «Ayudar al chico»: afinidad −10 (`_frag/afinidad/cambiar`, D-26) y va a `Patio Deportista`.
+- «Ir con Cheshire»: afinidad +10 (`_frag/afinidad/cambiar`, D-26) y va a `Patio Cheshire`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Solo el roce de los pies contra el cemento» (sonido; los pacientes que arrastran los pies, en la frase siguiente).
+- «El frío del suelo le sube por las piernas» (temperatura; el aire frío y el cielo sin sol ya estaban).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

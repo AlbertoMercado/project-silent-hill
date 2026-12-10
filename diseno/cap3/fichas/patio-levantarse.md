@@ -1,7 +1,7 @@
 ---
 id: cap3/patio/levantarse
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -52,10 +52,21 @@ Desde los arbustos, Cheshire sigue haciéndole señas.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha le tiende la mano.
+El chico la mira un instante, como si no entendiera de dónde ha salido. Luego se agarra a ella. Tiene la palma caliente, húmeda y áspera por el cemento.
+Samantha tira con fuerza y él se pone en pie con un gruñido, tambaleándose. Se sacude las rodillas y se seca la frente con el antebrazo.
+—Gracias —dice, todavía sin aliento.
+Por un momento, parece que va a añadir algo más. Pero solo asiente, se da la vuelta y echa a correr de nuevo, pegado a los muros, como si nada hubiera pasado. Sus pasos golpean el cemento, cada vez más lejos.
+Samantha se queda mirándolo, con la mano aún extendida. Es lo más normal que le ha pasado desde que despertó, y aun así le deja una sensación extraña.
+Desde los arbustos, Cheshire sigue haciéndole señas.
+
+**Enlace**
+- «Ir con Cheshire»: va a `Patio Cheshire` (la afinidad −10 de ayudar ya se aplicó en el enlace de `Patio`).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Sus pasos golpean el cemento, cada vez más lejos» (sonido).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

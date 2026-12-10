@@ -1,7 +1,7 @@
 ---
 id: cap3/patio/cheshire
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -78,10 +78,44 @@ Samantha mira el hueco. El corazón le late con fuerza. Después de todo, la sal
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Caso 1. Directa (`deportista` es sin_ayudar)**
+
+Samantha aparta la mirada del chico caído. Algo le tira por dentro, pero se obliga a seguir. Cruza el patio entre los pacientes, que no se apartan ni la miran, y se agacha junto a los arbustos.
+—Chica lista —susurra Cheshire, con una sonrisa de oreja a oreja—. Ya pensaba que no venías.
+
+**Caso 2. Lo ayudó a levantarse (`deportista` es levantado)**
+
+Samantha cruza el patio hasta los arbustos. A su espalda, los pasos del chico vuelven a marcar su ritmo sobre el cemento, vuelta tras vuelta.
+Cheshire la espera agazapada entre las ramas, con los brazos cruzados y una ceja alzada.
+—¿Se puede saber por qué haces eso?
+—¿El qué?
+—Eso. —Señala con la barbilla hacia el chico—. Ayudar a los demás. ¿Por qué te molestas? Nadie aquí va a hacer lo mismo por ti.
+Samantha no sabe qué contestar.
+
+**Caso 3. Le ofreció el sándwich (`deportista` es sandwich)**
+
+Samantha cruza el patio hasta los arbustos, todavía con el corazón desbocado. Los gritos del chico se han apagado tras alguna puerta, y los pacientes siguen caminando en círculos como si nada hubiera pasado.
+Cheshire la espera agazapada entre las ramas, con los brazos cruzados y una ceja alzada.
+—¿Se puede saber por qué haces eso?
+—¿El qué?
+—Ayudar a los demás. ¿Por qué te molestas? —Chasquea la lengua—. Y mira cómo te lo agradecen: le ofreces comida y casi te arranca la cabeza. —Se inclina hacia ella, con una sonrisa torcida—. Acostúmbrate. Eso es lo que te espera cada vez que ayudes a alguien: que te traten así.
+Samantha abre la boca para responder, pero no le sale nada.
+
+**Texto común (los tres casos)**
+
+Cheshire se da la vuelta y aparta unas ramas con ambas manos. Las hojas crujen y sueltan un olor a tierra húmeda.
+—Bueno, basta de charla. Mira.
+Detrás de los arbustos, el muro alto da paso a un tramo de valla metálica. Los alambres están retorcidos y rotos, y entre ellos se abre un hueco lo bastante grande para que pase una persona agachada.
+—Tu salida, señorita —canturrea Cheshire, con una reverencia exagerada—. ¿Ves? Te dije que había un modo de salir.
+Samantha mira el hueco. El corazón le late con fuerza. Después de todo, la salida estaba aquí, escondida entre unos arbustos.
+
+**Enlace**
+- «Salir por la valla»: va a `Salida Patio` (la afinidad +10 de la salida va en el enlace al epílogo, en `Salida Patio`).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Las hojas crujen y sueltan un olor a tierra húmeda» (sonido y olor; los arbustos de HOS-04), en el texto común.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
