@@ -1,7 +1,7 @@
 ---
 id: cap3/biblioteca/pasillos
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -78,10 +78,40 @@ Dobla el papel y se lo guarda.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se adentra en los pasillos. Uno lleva a otro, y ese a otro más, y pronto deja de saber por dónde ha entrado. No le importa. Recorre con la vista estantería tras estantería, rozando los lomos con la yema de los dedos, leyendo títulos en voz baja, solo con los labios. Huele a polvo y a cola de encuadernar.
+Y entonces los ve. *Alicia en el país de las maravillas.* *Los tres mosqueteros.* *El extraño caso del Dr. Jekyll y Mr. Hyde.* *Drácula.* Sus favoritos, uno detrás de otro, y muchos más a su alrededor. Saca uno a medias de la estantería solo para sentir su peso, y lo vuelve a dejar en su sitio con cuidado. Es como encontrarse con viejos amigos en un lugar donde no esperaba conocer a nadie.
+Tan absorta está que tarda en darse cuenta del susurro.
+Es apenas un siseo a su espalda, alguien que murmura para sí. Samantha se gira despacio.
+En la mesa más cercana hay una chica joven, pelirroja, con un vestido precioso, tan inmaculado que parece fuera de lugar en aquel sitio. Tiene un libro abierto delante y, al lado, una hoja de papel llena de anotaciones. Trabaja con el ceño fruncido, murmurando, tachando, volviendo a empezar. Se la nota frustrada. En un momento dado se lleva la mano al pelo, lacio y perfectamente cepillado, y lo aparta de la cara con un gesto impaciente.
+Samantha no puede dejar de mirarla.
+La chica lo nota. Levanta la vista de golpe, con el ceño todavía fruncido, y la encara.
+—¿Tengo monos en la cara o algo?
+El tono es tan desagradable que Samantha aparta la mirada de inmediato, sin decir nada, con las mejillas encendidas.
+La chica suelta un bufido. Cierra el libro de mala manera, de un golpe seco, recoge sus cosas, se levanta y se marcha entre las estanterías. Sus pasos se pierden enseguida entre los libros.
+Samantha no puede evitar seguirla con la mirada mientras se aleja. Por eso lo ve: del libro, al cerrarlo, se ha escapado un pequeño trozo de papel, que planea un instante y se posa en el suelo.
+—¡Oy…!
+Un carraspeo la corta en seco. Samantha se gira. Al fondo del pasillo, la recepcionista la mira con los labios apretados y una advertencia muy clara en los ojos.
+Samantha cierra la boca.
+Cuando vuelve a mirar, la chica ya ha desaparecido. Se acerca al trozo de papel, se agacha y lo recoge. Hay unas líneas escritas a mano:
+
+*Un círculo estrecho, triste y decaído, por un puente caminaba.*
+*Lo habían confundido con una letra y eso lo apenaba.*
+*Al final del puente con el infinito se topó.*
+*Parecía cansado y abatido, así que a ponerse en pie lo ayudó.*
+*Verse erguidos, uno junto al otro, a ambos animó.*
+*Así decidieron esperar, en aquel paraje otoñal, entre luces y campanas, la llegada de la Navidad.*
+
+Samantha lo lee una vez. Luego otra. No entiende nada. ¿Un círculo que camina? ¿Un infinito que se pone en pie? Frunce el ceño, igual que la chica hace un momento.
+Dobla el papel y se lo guarda.
+
+**Enlaces**
+- «Volver al hall»: va a `Hall`; marca la vuelta de sala (D-36).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Huele a polvo y a cola de encuadernar» (olor).
+- «Sus pasos se pierden enseguida entre los libros» (sonido, cuando se va la chica).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
