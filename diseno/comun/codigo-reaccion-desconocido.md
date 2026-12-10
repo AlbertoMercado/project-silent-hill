@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-desconocido
 capitulo: comun
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -56,6 +56,16 @@ Ninguna (DUDA-6 a).
 
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+Los ojos de Cheshire recorren el código una y otra vez, en silencio. No sonríe. Sus labios se tensan y una ceja se arquea con evidente desconcierto.
+
+(text-colour:purple)[Cheshire: ] —Es extraño. No consigo entenderlo… —levanta la mirada—. Tal vez deberías dar un repaso a lo que has hecho hasta ahora… —su voz suena más baja, más seria, carente de la habitual musicalidad traviesa.
+
+Un silencio espeso lo llena todo.
+La oscuridad comienza a extenderse a su alrededor, subiendo por sus piernas, envolviéndola como un velo líquido. Cheshire no se resiste: deja que la sombra la consuma poco a poco, como si se fundiera con ella.
+Y justo antes de desaparecer por completo… sus labios se curvan.
+Una sonrisa.
+Lenta. Inquietante.
+Lo último que queda en la penumbra es esa sonrisa suspendida en el aire… hasta desvanecerse también.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
