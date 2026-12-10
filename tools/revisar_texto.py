@@ -17,9 +17,13 @@ AVISO (nunca bloquea; lo decide el autor):
   encadenados, más de una comparación por párrafo, nombres de canon mal escritos,
   longitud fuera de ±20 % de «Narración», diálogos cambiados respecto a «Narración».
 NO se comprueba todavía: el tiempo verbal (depende de resolver P-03 en bible/pendientes.md).
-Ortografía: opcional con --ortografia; usa `spellchecker` (pip install pyspellchecker) si está
+Ortografía: opcional con --ortografia; usa `spellchecker` (pip install "pyspellchecker<0.8") si está
 instalado y `tools/diccionario-proyecto.txt` como lista de palabras propias del proyecto.
-Si no hay diccionario se avisa de que se ha omitido.
+Si no hay diccionario se avisa de que se ha omitido. Desde la 0.8, pyspellchecker trae un diccionario
+español solo con lemas (sin plurales ni conjugaciones: marca «padres», «había», «dijo»): si lo detecta,
+también se omite y se avisa (T-114). Límite conocido: no ve las tildes que faltan cuando la forma sin
+tilde también es palabra o está en el diccionario («esta», «mi», «observo», «habia»); esas las revisa
+quien lee. Es provisional: la solución es Hunspell es_ES (docs/informes/T-009-revision-texto.md, T-056).
 """
 import argparse
 import glob
@@ -280,18 +284,29 @@ def unidades(ruta):
     return [(os.path.basename(ruta), texto, None)]
 
 
-def corrector_ortografia():
-    try:
-        from spellchecker import SpellChecker
-    except ImportError:
-        return None
-    sc = SpellChecker(language='es')
+PRUEBA_FLEXIONES = ['había', 'padres', 'dijo']  # si falta alguna, el diccionario es solo de lemas (T-114)
+OMITIDA_SIN_PAQUETE = 'ORTOGRAFÍA OMITIDA: falta el diccionario (pip install "pyspellchecker<0.8").'
+OMITIDA_LEMAS = ('ORTOGRAFÍA OMITIDA: pyspellchecker ≥ 0.8 trae un diccionario español sin formas flexionadas '
+                 '(marcaría «padres» o «había»); instala "pyspellchecker<0.8".')
+
+
+def corrector_ortografia(clase=None):
+    """Devuelve (corrector, None) o (None, motivo por el que se omite). `clase` sustituye a SpellChecker en las pruebas."""
+    if clase is None:
+        try:
+            from spellchecker import SpellChecker as clase
+        except ImportError:
+            return None, OMITIDA_SIN_PAQUETE
+    sc = clase(language='es')
+    if sc.unknown(PRUEBA_FLEXIONES):
+        return None, OMITIDA_LEMAS
     propias = os.path.join(ROOT, 'tools', 'diccionario-proyecto.txt')
     if os.path.exists(propias):
         with open(propias, encoding='utf-8') as fh:
             sc.word_frequency.load_words([l.strip().lower() for l in fh if l.strip()])
     canon = {n.lower() for n in nombres_canon()}
-    return lambda frase: [w for w in sc.unknown(re.findall(r'[a-záéíóúñü]+', frase.lower())) if w not in canon and len(w) > 2]
+    return (lambda frase: [w for w in sc.unknown(re.findall(r'[a-záéíóúñü]+', frase.lower()))
+                           if w not in canon and len(w) > 2]), None
 
 
 def main():
@@ -302,9 +317,9 @@ def main():
     a = ap.parse_args()
     ortografia = None
     if a.ortografia:
-        ortografia = corrector_ortografia()
+        ortografia, motivo = corrector_ortografia()
         if ortografia is None:
-            print('ORTOGRAFÍA OMITIDA: falta el diccionario (pip install pyspellchecker).\n')
+            print(motivo + '\n')
     canon = nombres_canon()
     peor, contadores = OK, {OK: 0, AVISO: 0, BLOQUEA: 0}
     for ruta in a.rutas:

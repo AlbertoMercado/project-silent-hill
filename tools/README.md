@@ -21,7 +21,7 @@
 | `comprobar_grafo.py N` | el grafo de `diseno/capN/diseno.md` coincide con los enlaces del código |
 | `comprobar_ficha.py <ficha\|carpeta>` | campos obligatorios y puertas de estado de las fichas |
 | `comprobar_pasaje.py <carpeta>` | el pasaje implementado coincide con la «narración enriquecida» de su ficha |
-| `revisar_texto.py <ficha>` | revisión mecánica de texto narrativo (OK / AVISO / BLOQUEA) |
+| `revisar_texto.py <ficha>` | revisión mecánica de texto narrativo (OK / AVISO / BLOQUEA); `--ortografia` necesita `pip install "pyspellchecker<0.8"` y no ve las tildes que faltan cuando la forma sin tilde también es palabra («esta», «mi», «observo»); provisional hasta T-056 (Hunspell) |
 | `comprobar_contenido.py` | demuestra que mover ficheros de texto no cambió su contenido |
 | `capitulos_afectados.sh [base]` | capítulos cuyo test hay que ejecutar según lo cambiado |
 

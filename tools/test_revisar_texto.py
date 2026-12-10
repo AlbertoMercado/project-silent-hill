@@ -113,6 +113,41 @@ bien = any('presigues' in m for m in ms)
 print(('ok    ' if bien else 'FALLA ') + 'ortografía: se conecta un corrector y avisa de «presigues»', '' if bien else ms)
 fallos += 0 if bien else 1
 
+
+
+class FalsoCorrector:
+    """Sustituye a SpellChecker: conoce solo las palabras de `palabras` (T-114)."""
+    palabras = set()
+
+    def __init__(self, language):
+        self.word_frequency = self
+
+    def unknown(self, ws):
+        return {w for w in ws if w not in self.palabras}
+
+    def load_words(self, ws):
+        self.palabras = self.palabras | set(ws)
+
+
+class SoloLemas(FalsoCorrector):
+    palabras = {'padre', 'decir', 'haber', 'por', 'que', 'me'}
+
+
+class Completo(FalsoCorrector):
+    palabras = {'había', 'padres', 'dijo', 'por', 'qué', 'me'}
+
+
+corr, motivo = rt.corrector_ortografia(SoloLemas)
+bien = corr is None and motivo == rt.OMITIDA_LEMAS
+print(('ok    ' if bien else 'FALLA ') + 'ortografía: un diccionario solo de lemas (pyspellchecker ≥ 0.8) se omite con aviso',
+      '' if bien else motivo)
+fallos += 0 if bien else 1
+corr, motivo = rt.corrector_ortografia(Completo)
+bien = corr is not None and motivo is None and corr('¿Por qué me presigues?') == ['presigues']
+print(('ok    ' if bien else 'FALLA ') + 'ortografía: un diccionario con flexiones se usa y avisa de «presigues»',
+      '' if bien else motivo)
+fallos += 0 if bien else 1
+
 # --- Capítulos reales: nunca debe bloquear -------------------------------------------------------------
 bloqueos = []
 for n in (1, 2):
