@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-vacio
 capitulo: comun
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -83,9 +83,33 @@ No sonríe. Solo mira, y espera.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+(if:$codigo's intentos <= 1)[Cheshire espera. Nada rompe el silencio. Al cabo de un momento, ladea la cabeza y se lleva una mano a la oreja, exagerando el gesto.
+
+(text-colour:purple)[Cheshire: ] —¿Hola? ¿Hay alguien ahí? —canturrea—. Creo que se te ha olvidado algo… como decirme algo.
+
+Da un saltito y se balancea sobre los talones, sin dejar de sonreír.
+
+(text-colour:purple)[Cheshire: ] —Venga, que no muerdo… mucho.]
+(else-if:$codigo's intentos is 2)[El canturreo se corta de golpe. Cheshire se queda quieta, con la cabeza inclinada, y su sonrisa se estrecha.
+
+(text-colour:purple)[Cheshire: ] —¿Otra vez nada? —suelta una risa corta, sin ganas—. El silencio no me lleva a ninguna parte, ¿sabes? Y a ti tampoco.
+
+La oscuridad se arremolina a sus pies, inquieta, con un rumor apenas audible.
+
+(text-colour:purple)[Cheshire: ] —Dímelo. Ahora.]
+(else:)[Cheshire suelta un suspiro largo, teatral, y se deja caer sentada en la oscuridad, sin hacer ningún ruido, con la barbilla apoyada en las manos.
+
+(text-colour:purple)[Cheshire: ] —Está bien. Te lo pondré fácil, ya que tú no pones nada de tu parte —levanta un dedo—. Al terminar, apareció algo escrito. Justo al final, antes de llegar aquí. Eso es lo que quiero. Cópialo tal cual.
+
+No sonríe. Solo mira, y espera.
+
+(text-colour:purple)[Cheshire: ] —No me hagas esperar más.]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Nivel 1: «Nada rompe el silencio.» (sonido; la espera de Cheshire, ya en la narración).
+- Nivel 2: «con un rumor apenas audible» (sonido; la oscuridad que se arremolina, ya en la narración).
+- Nivel 3: «sin hacer ningún ruido» (sonido; al dejarse caer sentada en la oscuridad, ya en la narración).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
