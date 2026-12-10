@@ -1,7 +1,7 @@
 ---
 id: verdad/1/reaccion
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -47,7 +47,28 @@ Sobrio. Extrañeza ante el propio cuerpo: con marcas, reconocimiento sin recuerd
 - `_brazos` es `"limpios"`: la piel está limpia, sin cortes antiguos, cicatrices ni señales frescas; se queda mirándola largo rato, como si la ausencia fuera una anomalía; la contradicción con el expediente le hiela el pecho: «¿Estaba el doctor mintiendo?» y «¿O eran sus propios recuerdos los que estaban fallando?» (SAM-14).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-068): la frase «Temblando, baja la mirada…» de «Expediente Completo» del `.twee` (sin el espacio final), y después «Cicatriz» (caso 1, erratas «esta marcada» → «está marcada» y «aún esta sensible» → «aún está sensible») o «Sin Cicatriz» (caso 2, con las dos frases de la DUDA reescritas por el autor: sin «bajo la luz fría de la sala» y con «un corte» sin etiqueta). Aprobado por el autor (2026-12-10).
+Texto plano: la implementación lo traduce a Harlowe. -->
+**Texto común (los dos casos)**
+
+Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente.
+
+**Caso 1. Con marcas (`_brazos` es `"marcados"`)**
+
+La piel está marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
+Entonces ve una marca más fresca.
+En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún está sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.
+
+**Caso 2. Sin marcas (`_brazos` es `"limpios"`)**
+
+Pero su piel está limpia.
+Los antebrazos, pálidos, no muestran ninguna marca. Ni cortes antiguos, ni cicatrices, ni señales frescas. Solo la textura natural de la piel, suave y sin historias que contar.
+Se queda observándolos largo rato, como si la ausencia de heridas fuera en sí misma una anomalía.
+El expediente hablaba de un corte… pero allí no había nada.
+Solo vacío.
+La contradicción le hiela el pecho.
+¿Estaba el doctor mintiendo?
+¿O eran sus propios recuerdos los que estaban fallando?
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
@@ -57,4 +78,4 @@ Sobrio. Extrañeza ante el propio cuerpo: con marcas, reconocimiento sin recuerd
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-- DUDA (para preparacion-pasaje con el autor; decidido por el autor, T-049, DUDA-4 b: lo reescribe el autor al preparar): «Sin Cicatriz» dice «El expediente hablaba de cortes, de autolesiones…», pero el fragmento 1 cuenta un solo corte, y «autolesiones» es una etiqueta clínica (M-07). Además, «bajo la luz fría de la sala» presupone un lugar, y la reacción no puede presuponerlo. Opciones para el autor: (a) reescribir la frase con un solo corte y sin etiqueta; (b) quitarla; (c) otra redacción suya.
+- RESUELTA (autor, 2026-12-10, T-068: a y a; «Los antebrazos, pálidos, no muestran ninguna marca.» y «El expediente hablaba de un corte… pero allí no había nada.»). DUDA (para preparacion-pasaje con el autor; decidido por el autor, T-049, DUDA-4 b: lo reescribe el autor al preparar): «Sin Cicatriz» dice «El expediente hablaba de cortes, de autolesiones…», pero el fragmento 1 cuenta un solo corte, y «autolesiones» es una etiqueta clínica (M-07). Además, «bajo la luz fría de la sala» presupone un lugar, y la reacción no puede presuponerlo. Opciones para el autor: (a) reescribir la frase con un solo corte y sin etiqueta; (b) quitarla; (c) otra redacción suya.

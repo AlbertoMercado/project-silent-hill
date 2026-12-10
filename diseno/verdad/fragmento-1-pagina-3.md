@@ -1,7 +1,7 @@
 ---
 id: verdad/1/pagina/3
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -54,7 +54,34 @@ Voz de un psiquiatra joven que recuerda con calidez y sobriedad; desconcierto co
 Ninguna. Forma fija (M-11): el mismo texto en cualquier capítulo que muestre el fragmento 1.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (T-068): «Página 3» de `Capitulo 3/deployment/`, con su contenedor y su cabecera (DUDA-3 a de T-049), sin más cambios que las erratas de T-029: «Todo habia comenzado» → «Todo había comenzado» (D-18, M-11). `revisar_texto.py` no señala otras. Aprobado por el autor (2026-12-10).
+Texto plano: la implementación lo traduce a Harlowe. -->
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 3</h3></div>
+El teléfono retumbó en la madrugada. Con los ojos aún cerrados, respondí medio dormido. Al otro lado, la voz de la madre de Samantha estaba completamente alterada. Apenas podía articular palabra; cada frase era un tropiezo desesperado. Su angustia era tan evidente que decidí citarlos para la mañana siguiente, a primera hora.
+Cuando llegué al hospital, ya estaban allí. Mi secretaria, Marta, les atendía en la recepción. No había rastro de la niña. Marta me indicó que la había hecho pasar directamente a la sala de consultas. Le agradecí el gesto: necesitaba hablar primero con los padres.
+Lo que me relataron aún hoy me resulta difícil de procesar.
+
+Todo había comenzado en el viaje de vuelta a casa, la tarde anterior. Samantha iba en el asiento trasero jugando con un pequeño cubo de puzzles que yo mismo le había prestado. De repente, les preguntó con voz serena si había hecho //“algo malo”//. Sus padres, desconcertados, le respondieron que no, que por qué decía eso. Y la niña contestó algo que los dejó helados: aseguró haber visto a su madre triste //“por todo lo que ocurría”//.
+
+Aquello me hizo reflexionar: Samantha no era ajena a las emociones. Era capaz de percibirlas en los demás. Lo que no podía —o no quería— era manifestarlas en sí misma.
+Pero lo que me contaron a continuación resultó aún más inquietante.
+
+Esa misma noche, mientras la madre preparaba la cena, se cortó con un cuchillo al pelar unas zanahorias. Fue al baño a desinfectarse con rapidez y, al regresar a la cocina, encontró a Samantha con el cuchillo en las manos. La niña lo hundía en su propio brazo.
+La herida era superficial, apenas un hilo rojo en la piel. La madre corrió a arrebatarle el cuchillo, temblando de miedo. Y entonces ocurrió lo más perturbador: Samantha no lloraba, no se quejaba. Sonreía.
+Le dijo con una calma desconcertante:
+
+—Estoy bien, mamá. Ahora soy como los demás.
+
+Escuchar ese relato me heló la sangre.
+Al entrar después a la sala de consultas, la encontré como siempre: sentada en el diván, mirando por la ventana. Al escuchar la puerta, se giró hacia mí. Durante un instante creí que vería el rostro inexpresivo de siempre. Pero no.
+En su cara había una amplia sonrisa.
+
+—Hola, doctor —me saludó antes de que pudiera decir palabra.
+
+No sé cómo describirlo.
+Algo dentro de Samantha había cambiado. Y lo cierto es que no sé si para bien.
+</div>
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
