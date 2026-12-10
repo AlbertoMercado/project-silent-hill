@@ -6,9 +6,9 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-10, al cerrar la sesión de preparacion-pasaje (T-070, T-072, T-075) y generacion-pasaje (T-116), todas hechas._
+_Actualizado: 2026-12-10, al cerrar la sesión de preparacion-pasaje (T-070, T-072, T-075) , generacion-pasaje (T-116) e implementacion (T-094; T-081 queda como condición de T-005), todas hechas._
 
-**Abre con:** revisión del autor (sin rol de IA): T-117, pasar a `aprobada` las 7 fichas comunes de `diseno/comun/`, que desbloquea T-051, T-053 y T-055; y las fichas del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112, que desbloquean T-005) y del fragmento 1 (T-115, que desbloquea T-029). Con IA, lo que recomiende `python3 tools/pendientes.py`.
+**Abre con:** revisión del autor (sin rol de IA): T-117, pasar a `aprobada` las 7 fichas comunes de `diseno/comun/`, que desbloquea T-051, T-053 y T-055; y las fichas del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112, que desbloquean T-005) y del fragmento 1 (T-115, que desbloquea T-029). Con IA, lo que recomiende `python3 tools/pendientes.py` (hoy, `Rol: implementacion. Tarea: T-035`, el `Final` del cap. 2).
 
 **Qué es:** el autor lee las fichas en `enriquecida` (narración enriquecida, AÑADIDOS y DUDAS) y, si está conforme, cambia `estado: enriquecida` por `estado: aprobada` (y rellena `aprobacion:`). Es la puerta que deja pasar a implementacion.
 
