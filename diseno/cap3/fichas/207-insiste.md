@@ -1,12 +1,12 @@
 ---
 id: cap3/207/insiste
 capitulo: 3
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [samantha, cheshire]
-lugares: [hospital]
+lugares: [hab207]
 lee_estado: []
 escribe_estado: []
 salidas: []
@@ -39,7 +39,10 @@ Insistencia juguetona.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor: el caso 2 de `207-cama` tal cual, aprobado por el autor (2026-12-05; T-088, T-091). Lo muestran `207 Cama`, `207 Escritorio` y `207 Baño` cuando `habitacion_207` es explorada.
+Texto plano: la implementación lo traduce a Harlowe. -->
+Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera.
+—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

@@ -8,7 +8,7 @@ tipo: escena
 personajes: [samantha, cheshire]
 lugares: [hab207]
 lee_estado: []
-escribe_estado: []
+escribe_estado: [$estado's cap3's cheshire_207 (en el enlace de volver al hall)]
 salidas: [cap3/hall]
 longitud: media
 ---

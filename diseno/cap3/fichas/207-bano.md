@@ -9,7 +9,7 @@ personajes: [samantha]
 lugares: [hab207]
 lee_estado: [$estado's cap3 (habitacion_207, escalera)]
 escribe_estado: [en los enlaces: $estado's cap3's habitacion_207, afinidad (puerta)]
-salidas: [cap3/207/cama, cap3/207/escritorio, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar]
+salidas: [cap3/207/cama, cap3/207/escritorio, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar, cap3/207/insiste]
 longitud: corta
 ---
 <!--
@@ -36,7 +36,7 @@ Respiro.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
 - `habitacion_207` sin_explorar (es la primera subescena que mira): Cheshire llama por primera vez, «¿Estás ahí?» (caso 1).
-- `habitacion_207` explorada (ya miró otra): Cheshire insiste, con el texto común a las tres subescenas (caso 2; T-088, redactado en `207-cama`).
+- `habitacion_207` explorada (ya miró otra): Cheshire insiste, con el texto común a las tres subescenas (caso 2; T-088, en `207-insiste`).
 - Sin variante por la herida del antebrazo, como la cama y el escritorio (decidido por el autor, 2026-12-09).
 
 ## Narración
@@ -66,10 +66,9 @@ Nada. Solo la penumbra y la cama vacía al fondo.
 Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
 —¿Estás ahí?
 
-**Caso 2. Cheshire insiste (`habitacion_207` es explorada; texto común a las tres subescenas, el de `207-cama`)**
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 
-Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera.
-—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
+Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Tumbarse en la cama»: va a `207 Cama`.

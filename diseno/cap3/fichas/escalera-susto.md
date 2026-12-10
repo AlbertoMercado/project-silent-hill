@@ -7,7 +7,7 @@ aprobacion:
 tipo: fragmento
 personajes: [samantha, cheshire]
 lugares: [hospital]
-lee_estado: [$estado's heredado's cap2's encuentro]
+lee_estado: [$estado's heredado's cap2's encuentro, $estado's cap3's cheshire_207]
 escribe_estado: []
 salidas: []
 longitud: media
@@ -40,7 +40,7 @@ Miedo súbito y luego culpa juguetona.
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
 - `encuentro` del cap. 2 es si: al pisar el peldaño tiene un pequeño recuerdo de la mujer de la planta 3 y un escalofrío (esquema).
 - Si no (también UNKNOWN, D-33): siente inquietud al ver la oscuridad de los pisos superiores (esquema).
-- Si ya se vio con Cheshire en la 207 antes de esta primera visita a la escalera: una línea de Cheshire que lo recuerda (DUDA de `escalera` resuelta por el autor el 2026-12-03, opción b). La clave que lo registra está pendiente (T-085); cuando exista, se añade a `lee_estado`.
+- Si ya se vio con Cheshire en la 207 antes de esta primera visita a la escalera: una línea de Cheshire que lo recuerda (DUDA de `escalera` resuelta por el autor el 2026-12-03, opción b). `cheshire_207` es vista (D-42).
 
 ## Narración
 <!-- Texto del autor (T-060): base, «Susto Escaleras» y «Susto Escaleras Version 2» del .twee, en presente, hasta que Samantha asiente; la revelación de la puerta del patio va en `_frag/cap3/escalera/patio` (D-09). Añadidos: la línea de la 207, mirarse los dedos tras el golpe (adelantado) y «a regañadientes». Aprobado por el autor (2026-12-03).
@@ -75,7 +75,7 @@ Cheshire está al pie de la escalera, con las manos tapándose la boca, como una
 Cheshire corre hacia ella y junta las manos frente a la cara, en un gesto teatral de disculpa.
 —¡Lo siento, lo siento! No pensé que te asustarías tanto…
 
-**Si ya se vieron en la 207 (clave pendiente, T-085)**
+**Si ya se vieron en la 207 (`cheshire_207` es vista)**
 
 —Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?
 

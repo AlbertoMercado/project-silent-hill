@@ -7,8 +7,8 @@ aprobacion:
 tipo: escena
 personajes: [samantha]
 lugares: [hospital]
-lee_estado: []
-escribe_estado: [$estado's inventario (Llave, en el enlace del acierto)]
+lee_estado: [$combinacion]
+escribe_estado: [$combinacion (el campo), $estado's inventario (Llave, en el enlace del acierto)]
 salidas: [cap3/vitrina-abierta, cap3/candado-fallido, cap3/recepcion]
 longitud: corta
 ---
@@ -41,13 +41,19 @@ Concentración.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor (T-060): sin base en el .twee; borrador desde el esquema (línea 109), aprobado por el autor sin la última frase. El campo, la comprobación de 0812 y la Llave en el inventario los escribe implementacion (D-38). -->
+<!-- Texto del autor (T-060): sin base en el .twee; borrador desde el esquema (línea 109), aprobado por el autor sin la última frase. El markup del campo, de la comprobación de 0812 y de la Llave en el inventario lo fija T-093 (T-081: `$combinacion` suelta, respuesta de arquitectura). -->
 Samantha se agacha frente a la vitrina y toma el candado entre los dedos. Es pequeño y pesado, de latón gastado, más frío de lo que debería. El arco de acero atraviesa las asas de las dos hojas de cristal sin dejar un milímetro de holgura.
 En el cuerpo del candado hay cuatro ruedecillas numeradas, del cero al nueve. Las hace girar con la yema del pulgar, una a una, y cada clic suena demasiado fuerte en el silencio de la recepción. No hay ninguna marca, ninguna muesca que delate cuál es la buena; solo el brillo de la llave al otro lado del cristal, a unos centímetros de su mano.
 Samantha contiene la respiración. Cuatro números. Diez mil combinaciones.
 
-(input: bind _combinacion)
-(link: "Probar la combinación")[(if: _combinacion is "0812")[(go-to: "Vitrina Abierta")](else:)[(go-to: "Candado Fallido")]]
+(input: bind $combinacion)
+(link: "Probar la combinación")[
+(if: $combinacion is "0812")[
+(set: $estado's inventario to it + (a: "Llave"))
+(go-to: "Vitrina Abierta")
+]
+(else:)[(go-to: "Candado Fallido")]
+]
 [[Soltar el candado->Recepción]]
 
 ## Narración enriquecida

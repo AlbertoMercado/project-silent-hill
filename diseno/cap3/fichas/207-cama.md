@@ -9,7 +9,7 @@ personajes: [samantha]
 lugares: [hab207]
 lee_estado: [$estado's cap3 (habitacion_207, escalera)]
 escribe_estado: [en los enlaces: $estado's cap3's habitacion_207, cordura +1 (baño), afinidad (puerta)]
-salidas: [cap3/207/escritorio, cap3/207/bano, _frag/cordura/cambiar, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar]
+salidas: [cap3/207/escritorio, cap3/207/bano, _frag/cordura/cambiar, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar, cap3/207/insiste]
 longitud: corta
 ---
 <!--
@@ -38,7 +38,7 @@ Agotamiento.
 - `habitacion_207` explorada (ya miró otra): Cheshire insiste, con el texto común a las tres subescenas (caso 2; T-088).
 
 ## Narración
-<!-- Texto del autor (T-060): base, «Cama» del .twee (diálogo con raya). Caso 2: borrador de la insistencia de Cheshire, común a `207 Cama`, `207 Escritorio` y `207 Baño` (un solo texto, regla 7), aprobado por el autor tal cual (2026-12-05). Enlace «Ignorar a Cheshire», como el .twee (decidido por el autor).
+<!-- Texto del autor (T-060): base, «Cama» del .twee (diálogo con raya). Caso 2: la insistencia de Cheshire, ahora en `207-insiste` (T-091), aprobada por el autor tal cual (2026-12-05). Enlace «Ignorar a Cheshire», como el .twee (decidido por el autor).
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Texto común (los dos casos)**
 
@@ -56,10 +56,9 @@ El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pa
 Una voz familiar, suave y burlona, atraviesa el silencio:
 —¿Estás ahí?
 
-**Caso 2. Cheshire insiste (`habitacion_207` es explorada; texto común a las tres subescenas)**
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 
-Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera.
-—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
+Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Inspeccionar el escritorio»: va a `207 Escritorio`.

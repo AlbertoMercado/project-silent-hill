@@ -9,7 +9,7 @@ personajes: [samantha]
 lugares: [hab207]
 lee_estado: [$estado's cap3 (habitacion_207, escalera)]
 escribe_estado: [en los enlaces: $estado's cap3's habitacion_207, cordura +1 (baño), afinidad (puerta)]
-salidas: [cap3/207/cama, cap3/207/bano, _frag/cordura/cambiar, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar]
+salidas: [cap3/207/cama, cap3/207/bano, _frag/cordura/cambiar, cap3/207/cheshire, cap3/207/ignorar, _frag/afinidad/cambiar, cap3/207/insiste]
 longitud: corta
 ---
 <!--
@@ -35,7 +35,7 @@ Repaso inquieto.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
 - `habitacion_207` sin_explorar (es la primera subescena que mira): Cheshire llama por primera vez, «¿Estás ahí?» (caso 1).
-- `habitacion_207` explorada (ya miró otra): Cheshire insiste, con el texto común a las tres subescenas (caso 2; T-088, redactado en `207-cama`).
+- `habitacion_207` explorada (ya miró otra): Cheshire insiste, con el texto común a las tres subescenas (caso 2; T-088, en `207-insiste`).
 
 ## Narración
 <!-- Texto del autor (T-060): base, «Escritorio 207» del .twee (diálogo con raya), ajustado a L207-01 (escritorio metálico: «el frío del metal, los pequeños arañazos» en lugar de la madera y sus grietas). Objetos de L207-02: opción b de la DUDA (los aparta y no abre el libro). Caso 2: insistencia común de `207-cama` (T-088). Aprobado por el autor (2026-12-09).
@@ -60,10 +60,9 @@ Nada. La puerta sigue igual, inmóvil, muda.
 Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
 —¿Estás ahí?
 
-**Caso 2. Cheshire insiste (`habitacion_207` es explorada; texto común a las tres subescenas, el de `207-cama`)**
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 
-Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera.
-—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
+Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Tumbarse en la cama»: va a `207 Cama`.
