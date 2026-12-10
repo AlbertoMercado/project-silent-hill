@@ -1,7 +1,7 @@
 ---
 id: cap3/escalera
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -53,9 +53,18 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Orden**
+1. Si Cheshire esperaba (`cheshire_hall` es esperando): `_frag/cap3/escalera/plan`. Si no: `_frag/cap3/escalera/susto`; dentro del susto, si ya se vieron en la 207, una línea de Cheshire que lo recuerda (DUDA resuelta, opción b; el texto va en la ficha `escalera-susto` y la clave que lo recuerda está pendiente: T-085).
+2. Siempre: `_frag/cap3/escalera/patio` (Cheshire revela la puerta del patio).
+3. Los enlaces.
+
+**Enlaces**
+- «Preguntarle por el acertijo»: solo si lleva el acertijo y no ha preguntado aún (`acertijo` es encontrado). Muestra en la misma escena `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41); después desaparece.
+- «Alejarse de la escalera»: vuelve a `Hall`. No dice «Volver al hall» porque Samantha no sale de ninguna sala: ya está en el hall.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->

@@ -1,7 +1,7 @@
 ---
 id: cap3/escalera/patio
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -50,10 +50,17 @@ Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser u
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+—Pues conozco un modo.
+La sonrisa de Cheshire se ensancha. Con un ademán amplio, cómplice, señala un rincón en sombra detrás de la escalera, donde Samantha no había reparado hasta ahora: una puerta pequeña, casi escondida, encajada bajo los peldaños. Del rincón llega un olor a humedad estancada.
+—Esa puerta da al patio. —Da un par de saltitos hasta ella y apoya la mano en el picaporte—. Y desde allí… bueno, digamos que hay un modo de salir al exterior. ¿O no te fías de mí?
+Le guiña un ojo, sin esperar respuesta.
+—Te espero fuera.
+Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser una salida tanto como una trampa.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Del rincón llega un olor a humedad estancada» (olor; olor recurrente de `bible/estilo.md`; no cuenta nada del patio).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
