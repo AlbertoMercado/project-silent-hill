@@ -54,6 +54,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Instalar Hunspell es_ES y spaCy (ortografía y tiempo verbal de revisar_texto.py, T-056)
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q hunspell-es
+          pip install "spylls==0.1.7" "spacy>=3.8,<3.9" https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl
       - name: Comprobaciones del flujo
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}

@@ -36,9 +36,10 @@ for d in diseno/cap*/diseno.md; do
   fi
 done
 
-# 4. Texto de los capítulos: solo falla si hay BLOQUEA (markup roto); los avisos se muestran
+# 4. Texto de los capítulos: solo falla si hay BLOQUEA (markup roto); los avisos se muestran.
+#    Ortografía y tiempo verbal (T-056) solo si están instalados Hunspell es_ES/spylls y spaCy; si no, se omiten con aviso.
 for f in Capitulo\ */fuente; do
-  [ -d "$f" ] && ejecutar python3 tools/revisar_texto.py "$f" --solo-resumen
+  [ -d "$f" ] && ejecutar python3 tools/revisar_texto.py "$f" --solo-resumen --ortografia --tiempo-verbal
 done
 
 echo

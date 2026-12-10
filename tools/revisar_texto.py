@@ -6,6 +6,7 @@ Uso:
   python3 tools/revisar_texto.py "Capitulo 2/fuente"              # revisa cada pasaje de los .twee
   python3 tools/revisar_texto.py texto.txt
   python3 tools/revisar_texto.py ficha.md --ortografia            # además, ortografía si hay diccionario (ver abajo)
+  python3 tools/revisar_texto.py "Capitulo 2/fuente" --tiempo-verbal   # además, narración en pasado (ver abajo)
 
 BLOQUEA (el código de salida es 1; rompe el juego):
   corchetes [ ] o paréntesis ( ) sin pareja, «<!--» sin cerrar, enlaces o macros distintos entre
@@ -16,14 +17,18 @@ AVISO (nunca bloquea; lo decide el autor):
   hablante según bible/estilo.md), comillas rectas, palabras comodín, adverbios en -mente
   encadenados, más de una comparación por párrafo, nombres de canon mal escritos,
   longitud fuera de ±20 % de «Narración», diálogos cambiados respecto a «Narración».
-NO se comprueba todavía: el tiempo verbal (depende de resolver P-03 en bible/pendientes.md).
-Ortografía: opcional con --ortografia; usa `spellchecker` (pip install "pyspellchecker<0.8") si está
-instalado y `tools/diccionario-proyecto.txt` como lista de palabras propias del proyecto.
-Si no hay diccionario se avisa de que se ha omitido. Desde la 0.8, pyspellchecker trae un diccionario
-español solo con lemas (sin plurales ni conjugaciones: marca «padres», «había», «dijo»): si lo detecta,
-también se omite y se avisa (T-114). Límite conocido: no ve las tildes que faltan cuando la forma sin
-tilde también es palabra o está en el diccionario («esta», «mi», «observo», «habia»); esas las revisa
-quien lee. Es provisional: la solución es Hunspell es_ES (docs/informes/T-009-revision-texto.md, T-056).
+Ortografía (opcional, --ortografia; T-056, docs/informes/T-009-revision-texto.md §1): Hunspell es_ES con
+`spylls` (pip install spylls; apt-get install hunspell-es, o la ruta del .dic/.aff en HUNSPELL_ES sin
+extensión) y `tools/diccionario-proyecto.txt` (una palabra por línea; «#» para comentarios). Acepta los
+pronombres pegados (comprenderla, dejémoslo) cuando la raíz es palabra y la tilde es la que toca, y salta
+nombres de canon y variables impresas ($codigo_final). No ve las erratas que forman otra palabra válida
+(«mi» por «mí», «centro» por «centró»): esas las revisa quien lee.
+Tiempo verbal (opcional, --tiempo-verbal; EST-01, informe de T-009 §2): spaCy con `es_core_news_sm`.
+Cuenta los verbos en indicativo de la narración (sin líneas de hablante, sin las que empiezan por raya y
+sin lo que va entre «»): AVISO si hay 3 o más en pasado y son más del 60 %. No se aplica a documentos ni
+recuerdos: pasajes `_frag/verdad/…`, pasajes con la etiqueta `documento` o `recuerdo` y fichas con
+`capitulo: verdad`.
+Las dos son solo AVISO. Si falta el paquete, el diccionario o el modelo, se dice y se omite la regla.
 """
 import argparse
 import glob
@@ -259,60 +264,177 @@ def semaforo(hallazgos):
 
 
 # ------------------------------------------------------------------ entrada
-def unidades(ruta):
-    """[(nombre, texto, texto_base|None)] a revisar."""
+def unidades_con_meta(ruta):
+    """[(nombre, texto, texto_base|None, meta)] a revisar; meta: nombre del pasaje, etiquetas o capítulo de la ficha."""
     if os.path.isdir(ruta):
         out = []
         for f in sorted(glob.glob(os.path.join(ruta, '**', '*.twee'), recursive=True)):
-            out += unidades(f)
+            out += unidades_con_meta(f)
         return out
     with open(ruta, encoding='utf-8') as fh:
         texto = fh.read()
     if ruta.endswith('.twee'):
         pasajes, _, _ = lt.parse(ruta)[0:3]
-        return [(f'{os.path.basename(ruta)}::{n}', p['text'], None) for n, p in pasajes.items()
-                if n not in ('StoryTitle', 'StoryData') and 'startup' not in p['tags']]
+        return [(f'{os.path.basename(ruta)}::{n}', p['text'], None, {'nombre': n, 'etiquetas': p['tags']})
+                for n, p in pasajes.items()
+                if n not in ('StoryTitle', 'StoryData') and not {'startup', 'stylesheet', 'script'} & set(p['tags'])]
     if ruta.endswith('.md'):
         meta, cuerpo = cf.partir(texto)
         if meta is not None:
+            info = {'capitulo': str(meta.get('capitulo', '')), 'nombre': str(meta.get('pasaje') or '')}
             sec = cf.secciones(cuerpo.replace('<!--', '<!--'))
             enr = sec.get('narracion enriquecida', '')
             if not enr.strip():
                 return [(os.path.basename(ruta) + ' (sin «Narración enriquecida»; se revisa «Narración»)',
-                         sec.get('narracion', ''), None)]
-            return [(os.path.basename(ruta), enr, sec.get('narracion', ''))]
-    return [(os.path.basename(ruta), texto, None)]
+                         sec.get('narracion', ''), None, info)]
+            return [(os.path.basename(ruta), enr, sec.get('narracion', ''), info)]
+    return [(os.path.basename(ruta), texto, None, {})]
 
 
-PRUEBA_FLEXIONES = ['había', 'padres', 'dijo']  # si falta alguna, el diccionario es solo de lemas (T-114)
-OMITIDA_SIN_PAQUETE = 'ORTOGRAFÍA OMITIDA: falta el diccionario (pip install "pyspellchecker<0.8").'
-OMITIDA_LEMAS = ('ORTOGRAFÍA OMITIDA: pyspellchecker ≥ 0.8 trae un diccionario español sin formas flexionadas '
-                 '(marcaría «padres» o «había»); instala "pyspellchecker<0.8".')
+def unidades(ruta):
+    """[(nombre, texto, texto_base|None)] a revisar."""
+    return [u[:3] for u in unidades_con_meta(ruta)]
 
 
-def corrector_ortografia(clase=None):
-    """Devuelve (corrector, None) o (None, motivo por el que se omite). `clase` sustituye a SpellChecker en las pruebas."""
-    if clase is None:
+# ------------------------------------------------------------------ ortografía (Hunspell)
+PRONOMBRES = ('nos', 'los', 'las', 'les', 'me', 'te', 'se', 'lo', 'la', 'le', 'os')
+SIN_TILDE = str.maketrans('áéíóú', 'aeiou')
+VOCALES = re.compile(r'[aeiouáéíóúü]+')
+DICCIONARIO_PROYECTO = os.path.join(ROOT, 'tools', 'diccionario-proyecto.txt')
+OMITIDA_SIN_SPYLLS = 'ORTOGRAFÍA OMITIDA: falta spylls (pip install spylls).'
+OMITIDA_SIN_DICCIONARIO = ('ORTOGRAFÍA OMITIDA: falta el diccionario Hunspell es_ES (apt-get install hunspell-es, '
+                           'o HUNSPELL_ES=<ruta sin .dic/.aff>).')
+RUTAS_HUNSPELL = ['/usr/share/hunspell/es_ES', '/usr/share/myspell/dicts/es_ES', '/usr/share/myspell/es_ES']
+
+
+def palabras_proyecto(ruta=DICCIONARIO_PROYECTO):
+    if not os.path.exists(ruta):
+        return set()
+    with open(ruta, encoding='utf-8') as fh:
+        return {l.split('#', 1)[0].strip().lower() for l in fh if l.split('#', 1)[0].strip()}
+
+
+def con_pronombres(palabra, conoce):
+    """¿Es `palabra` una forma con pronombres pegados (uno o dos) sobre una raíz válida, con la tilde que toca?"""
+    tiene_tilde = palabra != palabra.translate(SIN_TILDE)
+    raiz, n = palabra, 0
+    while n < 2:
+        p = next((p for p in PRONOMBRES if raiz.endswith(p) and len(raiz) > len(p) + 1), None)
+        if p is None:
+            return False
+        raiz, n = raiz[:-len(p)], n + 1
+        for cand in {raiz, raiz.translate(SIN_TILDE)}:
+            if not conoce(cand):
+                continue
+            if cand != cand.translate(SIN_TILDE):  # la raíz ya lleva tilde propia (dé, está): se conserva
+                return True
+            # Sin tilde propia: las agudas (infinitivos, monosílabos) la necesitan con dos pronombres
+            # (dármelo); las llanas (gerundios, imperativos) con uno (preguntándose, dejémoslo).
+            aguda = cand.endswith(('r', 'd')) or len(VOCALES.findall(cand)) == 1
+            return tiene_tilde == (n >= 2 if aguda else True)
+    return False
+
+
+def corrector_ortografia(diccionario=None, propias=None):
+    """Devuelve (corrector, None) o (None, motivo). `diccionario` (con .lookup) sustituye a Hunspell en las pruebas."""
+    if diccionario is None:
         try:
-            from spellchecker import SpellChecker as clase
+            from spylls.hunspell import Dictionary
         except ImportError:
-            return None, OMITIDA_SIN_PAQUETE
-    sc = clase(language='es')
-    if sc.unknown(PRUEBA_FLEXIONES):
-        return None, OMITIDA_LEMAS
-    propias = os.path.join(ROOT, 'tools', 'diccionario-proyecto.txt')
-    if os.path.exists(propias):
-        with open(propias, encoding='utf-8') as fh:
-            sc.word_frequency.load_words([l.strip().lower() for l in fh if l.strip()])
+            return None, OMITIDA_SIN_SPYLLS
+        rutas = [os.environ['HUNSPELL_ES']] if os.environ.get('HUNSPELL_ES') else RUTAS_HUNSPELL
+        ruta = next((r for r in rutas if os.path.exists(r + '.dic') and os.path.exists(r + '.aff')), None)
+        if ruta is None:
+            return None, OMITIDA_SIN_DICCIONARIO
+        diccionario = Dictionary.from_files(ruta)
+    propias = palabras_proyecto() if propias is None else propias
     canon = {n.lower() for n in nombres_canon()}
-    return (lambda frase: [w for w in sc.unknown(re.findall(r'[a-záéíóúñü]+', frase.lower()))
-                           if w not in canon and len(w) > 2]), None
+    cache = {}
+
+    def conoce(w):
+        if w not in cache:
+            cache[w] = w in propias or w in canon or bool(diccionario.lookup(w))
+        return cache[w]
+
+    def desconocidas(frase):
+        frase = re.sub(r'`[^`]*`', ' ', frase)  # código entre comillas invertidas (claves y rutas de las fichas)
+        frase = re.sub(r'[$_][\w\']+(?:\'s\s+\w+)*', ' ', frase)  # variables impresas: $codigo_final, _x
+        out = []
+        for w in re.findall(r'[A-Za-zÁÉÍÓÚáéíóúÑñÜü]+', frase):
+            if len(w) < 3 or w.isupper():  # siglas y rótulos (UNKNOWN, GAME OVER)
+                continue
+            for v in (w, w.lower(), w.capitalize()):
+                if conoce(v):
+                    break
+            else:
+                if not con_pronombres(w.lower(), conoce):
+                    out.append(w)
+        return out
+    return desconocidas, None
+
+
+# ------------------------------------------------------------------ tiempo verbal (spaCy)
+OMITIDO_SIN_SPACY = ('TIEMPO VERBAL OMITIDO: falta spaCy o su modelo (pip install spacy y el modelo es_core_news_sm 3.8.0, '
+                     'ver docs/informes/T-009-revision-texto.md §5).')
+UMBRAL_PASADO, MINIMO_PASADO = 0.60, 3
+ETIQUETAS_DOCUMENTO = {'documento', 'recuerdo'}
+
+
+def narracion(texto):
+    """Solo la narración: sin comentarios, macros, líneas de hablante, líneas que empiezan por raya ni «…»."""
+    out = []
+    for linea in sin_comentarios(texto).split('\n'):
+        if HABLANTE_RE.search(linea):
+            continue
+        p = re.sub(r'`[^`]*`', ' ', prosa(linea)).strip()
+        if not p or p.startswith(('—', '-', '–')):
+            continue
+        out.append(re.sub(r'«[^»]*»', ' ', p))
+    return '\n'.join(out)
+
+
+def analizador_tiempo(nlp=None):
+    """Devuelve (cuenta(texto) -> (pasado, presente), None) o (None, motivo)."""
+    if nlp is None:
+        try:
+            import spacy
+            nlp = spacy.load('es_core_news_sm')
+        except (ImportError, OSError):
+            return None, OMITIDO_SIN_SPACY
+
+    def cuenta(texto):
+        pasado = presente = 0
+        for tok in nlp(narracion(texto)):
+            if tok.pos_ not in ('VERB', 'AUX') or 'Ind' not in tok.morph.get('Mood'):
+                continue
+            tiempo = tok.morph.get('Tense')
+            if 'Pres' in tiempo:
+                presente += 1
+            elif 'Past' in tiempo or 'Imp' in tiempo:
+                pasado += 1
+        return pasado, presente
+    return cuenta, None
+
+
+def aviso_tiempo(cuenta, texto):
+    pasado, presente = cuenta(texto)
+    total = pasado + presente
+    if pasado >= MINIMO_PASADO and pasado / total > UMBRAL_PASADO:
+        return [(AVISO, 0, f'narración en pasado: {pasado} de {total} verbos en indicativo ({pasado / total:.0%}); '
+                           'EST-01 pide presente salvo en documentos y recuerdos (etiqueta `documento` o `recuerdo`)')]
+    return []
+
+
+def es_documento(meta):
+    return meta.get('nombre', '').startswith('_frag/verdad/') or bool(ETIQUETAS_DOCUMENTO & set(meta.get('etiquetas', []))) \
+        or meta.get('capitulo') == 'verdad'
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('rutas', nargs='+')
     ap.add_argument('--ortografia', action='store_true')
+    ap.add_argument('--tiempo-verbal', action='store_true', help='avisa de la narración en pasado (EST-01)')
     ap.add_argument('--solo-resumen', action='store_true', help='solo el semáforo de cada unidad')
     a = ap.parse_args()
     ortografia = None
@@ -320,11 +442,18 @@ def main():
         ortografia, motivo = corrector_ortografia()
         if ortografia is None:
             print(motivo + '\n')
+    tiempo = None
+    if a.tiempo_verbal:
+        tiempo, motivo = analizador_tiempo()
+        if tiempo is None:
+            print(motivo + '\n')
     canon = nombres_canon()
     peor, contadores = OK, {OK: 0, AVISO: 0, BLOQUEA: 0}
     for ruta in a.rutas:
-        for nombre, texto, base in unidades(ruta):
+        for nombre, texto, base, meta in unidades_con_meta(ruta):
             h = revisar(texto, canon, ortografia)
+            if tiempo is not None and not es_documento(meta):
+                h += aviso_tiempo(tiempo, texto)
             if base is not None:
                 h += comparar_con_base(base, texto)
             estado = semaforo(h)
@@ -337,7 +466,7 @@ def main():
                     print(f'    {nivel:<7} {"línea " + str(n) if n else "general":<10} {msg}')
             peor = BLOQUEA if BLOQUEA in (peor, estado) else AVISO if AVISO in (peor, estado) else OK
     print(f'\nResumen: {contadores[OK]} OK · {contadores[AVISO]} con avisos · {contadores[BLOQUEA]} que bloquean'
-          '   (tiempo verbal: no comprobado, pendiente de P-03)')
+          + ('' if tiempo is not None else '   (tiempo verbal: no comprobado; --tiempo-verbal)'))
     return 1 if peor == BLOQUEA else 0
 
 

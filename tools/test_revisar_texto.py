@@ -115,38 +115,66 @@ fallos += 0 if bien else 1
 
 
 
-class FalsoCorrector:
-    """Sustituye a SpellChecker: conoce solo las palabras de `palabras` (T-114)."""
-    palabras = set()
 
-    def __init__(self, language):
-        self.word_frequency = self
+# --- Ortografía con Hunspell y tiempo verbal (T-056), con diccionario y analizador simulados -----------
+class FalsoHunspell:
+    """Sustituye al Dictionary de spylls: conoce solo estas palabras."""
+    palabras = {'por', 'qué', 'me', 'comprender', 'preguntando', 'dejemos', 'dar', 'dé', 'está', 'código'}
 
-    def unknown(self, ws):
-        return {w for w in ws if w not in self.palabras}
-
-    def load_words(self, ws):
-        self.palabras = self.palabras | set(ws)
+    def lookup(self, w):
+        return w in self.palabras
 
 
-class SoloLemas(FalsoCorrector):
-    palabras = {'padre', 'decir', 'haber', 'por', 'que', 'me'}
+def ok(nombre, condicion, detalle=''):
+    global fallos
+    print(('ok    ' if condicion else 'FALLA ') + nombre, '' if condicion else detalle)
+    fallos += 0 if condicion else 1
 
 
-class Completo(FalsoCorrector):
-    palabras = {'había', 'padres', 'dijo', 'por', 'qué', 'me'}
+corr, motivo = rt.corrector_ortografia(FalsoHunspell(), propias={'mantra'})
+ok('ortografía: avisa de «presigues»', motivo is None and corr('¿Por qué me presigues?') == ['presigues'], motivo)
+ok('ortografía: la lista del proyecto y los nombres de canon no avisan', corr('Mantra de Samantha y Cheshire.') == [])
+ok('ortografía: no mira variables, código entre `` ni mayúsculas',
+   corr('El $codigo_final, `habitacion_207` y GAME OVER') == [])
+for palabra, valida in (('comprenderla', True), ('preguntándose', True), ('preguntandose', False),
+                        ('dejémoslo', True), ('dejemoslo', False), ('dármelo', True), ('darmelo', False),
+                        ('déme', True), ('estáte', True)):
+    ok(f'ortografía: pronombres pegados, «{palabra}» {"válida" if valida else "avisa"}', (corr(palabra) == []) == valida,
+       corr(palabra))
+ok('ortografía: sin spylls o sin diccionario se omite con un motivo',
+   rt.OMITIDA_SIN_SPYLLS.startswith('ORTOGRAFÍA OMITIDA') and rt.OMITIDA_SIN_DICCIONARIO.startswith('ORTOGRAFÍA OMITIDA'))
 
 
-corr, motivo = rt.corrector_ortografia(SoloLemas)
-bien = corr is None and motivo == rt.OMITIDA_LEMAS
-print(('ok    ' if bien else 'FALLA ') + 'ortografía: un diccionario solo de lemas (pyspellchecker ≥ 0.8) se omite con aviso',
-      '' if bien else motivo)
-fallos += 0 if bien else 1
-corr, motivo = rt.corrector_ortografia(Completo)
-bien = corr is not None and motivo is None and corr('¿Por qué me presigues?') == ['presigues']
-print(('ok    ' if bien else 'FALLA ') + 'ortografía: un diccionario con flexiones se usa y avisa de «presigues»',
-      '' if bien else motivo)
-fallos += 0 if bien else 1
+class Tok:
+    def __init__(self, pos, modo, tiempo):
+        self.pos_, self._m = pos, {'Mood': [modo], 'Tense': [tiempo]}
+        self.morph = self
+
+    def get(self, k):
+        return self._m.get(k, [])
+
+
+def falso_nlp(texto):
+    """Cada palabra que termina en «ó» o «aba» es un pasado; en «a», un presente (basta para probar la cuenta)."""
+    out = []
+    for w in re.findall(r'\w+', texto):
+        if w.endswith(('ó', 'aba')):
+            out.append(Tok('VERB', 'Ind', 'Past'))
+        elif w.endswith('a'):
+            out.append(Tok('VERB', 'Ind', 'Pres'))
+    return out
+
+
+cuenta, motivo = rt.analizador_tiempo(falso_nlp)
+pasado = 'Entró. Miró. Caminaba. Giró.'
+ok('tiempo verbal: avisa de una escena en pasado', bool(rt.aviso_tiempo(cuenta, pasado)))
+ok('tiempo verbal: no avisa con menos de 3 pasados', not rt.aviso_tiempo(cuenta, 'Entró. Mira. Camina. Gira.'))
+ok('tiempo verbal: no cuenta el diálogo (raya, hablante, «»)',
+   re.findall(r'\w+', rt.narracion('—Entró y miró.\n(text-colour:yellow)[Samantha:] —Giró.\nDijo «entró, miró».\nCamina.'))
+   == ['Dijo', 'Camina'])
+ok('tiempo verbal: documentos y recuerdos quedan fuera',
+   rt.es_documento({'nombre': '_frag/verdad/1/pagina/1'}) and rt.es_documento({'etiquetas': ['recuerdo']})
+   and rt.es_documento({'capitulo': 'verdad'}) and not rt.es_documento({'nombre': 'Hall', 'etiquetas': ['escena']}))
 
 # --- Capítulos reales: nunca debe bloquear -------------------------------------------------------------
 bloqueos = []

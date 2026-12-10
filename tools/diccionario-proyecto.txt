@@ -1,0 +1,39 @@
+# Palabras propias del proyecto para `tools/revisar_texto.py --ortografia` (Hunspell es_ES, T-056).
+# Una por línea, en minúscula; «#» empieza un comentario. Contenido inicial decidido por el autor (2026-12-10).
+
+# Correctas, pero no están en el diccionario es_ES
+aséptico
+mantra
+muchachita
+cantarina
+picardía
+saltarín
+saltitos
+dopantes
+autolesiva
+inquietantemente
+golpecitos
+empujoncito
+ruedecilla
+ruedecillas
+subescenas
+
+# Interjecciones y onomatopeyas
+tsk
+jiji
+boo
+buu
+toc
+
+# Balbuceos intencionados (cap. 2)
+déj
+devuélve
+
+# Nombres propios ajenos a la obra
+drácula
+hyde
+jekyll
+
+# Estilo: anglicismo aceptado (el fragmento 1 de la Verdad es canon, D-18)
+puzzle
+puzzles
