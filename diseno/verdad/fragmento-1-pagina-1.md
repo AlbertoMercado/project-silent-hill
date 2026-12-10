@@ -1,7 +1,7 @@
 ---
 id: verdad/1/pagina/1
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -75,9 +75,31 @@ En ese momento supe que la niña expresaba lo que podía, no lo que sentía. Su 
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+<div class="pagina-libro">
+<div class="normas-juego"><h3>Página 1</h3></div>
+La primera vez que vi a Samantha apenas tenía ocho años. Sus padres habían sido derivados a mí por su pediatra, preocupados por lo que describían como una //“incapacidad para mostrar emociones”// y su creciente aislamiento. Manifestaban miedo de no poder comprenderla ni saber cómo ayudar a su propia hija.
+La encontré sentada en el diván de la sala de consultas, observando por la ventana con una quietud poco común para su edad. Al oír la puerta abrirse, giró el rostro hacia mí, aunque su expresión permaneció inmutable.
+Me presenté de la forma más cálida posible:
+
+—Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
+
+No respondió. Me observaba en silencio, sin el menor rastro de incomodidad o de timidez. Ni confusión, ni miedo. Resultaba imposible determinar qué estaba pensando por su cabeza.
+Formulé varias preguntas sencillas sobre sus gustos o actividades cotidianas, sin obtener reacción. Estuve a punto de dar por terminada la sesión cuando, de improviso, abrió la boca.
+
+—Me gustan los puzzles —dijo.
+
+Su voz no mostraba emoción alguna. No había entusiasmo, ni timidez, ni simple cortesía. Solo un dato objetivo, entregado con la neutralidad de una respuesta mecánica.
+Añadió, tras un breve silencio:
+
+—Mamá siempre me regala puzzles.
+
+En ese momento supe que la niña expresaba lo que podía, no lo que sentía. Su lenguaje emocional estaba ahí, pero fragmentado… como las piezas de un puzzle que aún debía armar.
+</div>
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
+Ninguna.

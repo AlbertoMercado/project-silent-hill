@@ -1,7 +1,7 @@
 ---
 id: verdad/1/reaccion
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -72,9 +72,31 @@ La contradicción le hiela el pecho.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (los dos casos)**
+
+Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente. Nota el pulso golpeándole en las muñecas.
+
+**Caso 1. Con marcas (`_brazos` es `"marcados"`)**
+
+La piel está marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
+Entonces ve una marca más fresca.
+En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún está sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.
+
+**Caso 2. Sin marcas (`_brazos` es `"limpios"`)**
+
+Pero su piel está limpia.
+Los antebrazos, pálidos, no muestran ninguna marca. Ni cortes antiguos, ni cicatrices, ni señales frescas. Solo la textura natural de la piel, suave y sin historias que contar.
+Se queda observándolos largo rato, como si la ausencia de heridas fuera en sí misma una anomalía. Pasa los dedos por encima, despacio: nada interrumpe el tacto.
+El expediente hablaba de un corte… pero allí no había nada.
+Solo vacío.
+La contradicción le hiela el pecho.
+¿Estaba el doctor mintiendo?
+¿O eran sus propios recuerdos los que estaban fallando?
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Texto común: «Nota el pulso golpeándole en las muñecas» (tacto; las muñecas que gira, en la misma frase anterior). No presupone lugar (V-4).
+- Caso 2: «Pasa los dedos por encima, despacio: nada interrumpe el tacto» (tacto; la piel limpia). No presupone lugar (V-4).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
