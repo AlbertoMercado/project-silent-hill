@@ -34,7 +34,7 @@ Estado: `$estado's verdad` (fragmentos leídos completos, 0-6; no existe hasta q
 
 | fragmento | dónde se muestra | qué hace |
 |---|---|---|
-| `_frag/verdad/enlace_abrir` | en el soporte | Con `_texto`, `_destino` y `_sin_fragmento` definidos antes: si existe el siguiente fragmento, pinta el enlace `_texto`. El enlace abre la lectura y va a `_destino`. Si no queda fragmento (los 6 leídos o el siguiente sin escribir), pinta `_sin_fragmento`, que puede ser `""` |
+| `_frag/verdad/enlace_abrir` | en el soporte | Con `_texto`, `_destino` y `_sin_fragmento` definidos antes: si existe el siguiente fragmento, pinta el enlace `_texto`. El enlace abre la lectura y va a `_destino`, que se escribe **literal**, `(set:_destino to "Pasaje")`: así el lint y `comprobar_grafo.py` ven el enlace del soporte al pasaje de lectura (T-059). Si no queda fragmento (los 6 leídos o el siguiente sin escribir), pinta `_sin_fragmento`, que puede ser `""` |
 | `_frag/verdad/pagina` | en el pasaje de lectura del capítulo | la página actual |
 | `_frag/verdad/navegacion` | en el pasaje de lectura | «← Anterior» y «Siguiente →», que vuelven al mismo pasaje. El envoltorio (por ejemplo `<div class="nav-libro">`) y el enlace de cerrar son del capítulo |
 | `_frag/verdad/completar` | al cerrar (en el enlace o al principio del pasaje de cierre) | si la lectura fue completa, `$estado's verdad` + 1, acotado a 6, **una vez por lectura**. Se puede mostrar sin `(link:)` porque lleva la guarda `contado` (regla 4) |

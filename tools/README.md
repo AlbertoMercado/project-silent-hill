@@ -15,7 +15,7 @@
 | script | qué hace |
 |---|---|
 | `comprobar_flujo.sh` | todas las comprobaciones del flujo por roles; es lo que ejecuta la CI (trabajo `flujo`) |
-| `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe |
+| `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe; ve también `(set:_destino to "X")` y la clave `"pasaje"` de las tablas `datos` (T-059) |
 | `test_recorridos.py N` | juega el capítulo y compara con el dorado (`--actualizar` para regrabar); ver `docs/TESTS.md` |
 | `comprobar_rol.py <rol> --contra <rama>` | la sesión solo tocó rutas de su rol (`docs/roles.json`) |
 | `comprobar_grafo.py N` | el grafo de `diseno/capN/diseno.md` coincide con los enlaces del código |

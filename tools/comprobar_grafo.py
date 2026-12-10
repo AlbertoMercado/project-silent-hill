@@ -11,6 +11,8 @@ Qué se compara (la condición de cada transición es texto libre y no se compru
   - la tabla «Transiciones» contra el grafo Mermaid, si lo hay (que el dibujo no mienta)
 Se reconocen [[enlaces]] y (goto:/display:/link-goto:/go-to:/include:); un enlace dinámico
 con prefijo, p. ej. (goto: "Página " + ...), se expande a los pasajes que empiezan por él.
+También (T-059, los mismos que el lint): (set:_destino to "X") cuenta como enlace a X, y un pasaje que muestra una tabla
+con la etiqueta «datos» enlaza con cada valor de su clave "pasaje" (el menú del hall del cap. 3).
 Código de salida 0 = coinciden; 1 = diferencias.
 """
 import argparse
@@ -42,7 +44,7 @@ def extraer(carpeta):
     for nombre, p in pasajes.items():
         if nombre not in nav:
             continue
-        for destino in lt.targets(p['text']):
+        for destino in lt.all_targets(p['text'], pasajes):
             aristas.add((nombre, destino))
         for prefijo in lt.dyn_prefixes(p['text']):
             for destino in nav:

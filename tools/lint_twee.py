@@ -3,6 +3,10 @@
 Uso: python lint_twee.py "Capitulo N/fuente" shared/logic   (carpetas o ficheros .twee; se tratan como UN proyecto)
 Comprueba: enlaces rotos, pasajes vacios, pasajes inalcanzables (los de etiqueta «biblioteca» cuentan como raíz),
 variables leidas y nunca escritas / escritas y nunca leidas, nombres duplicados.
+Enlaces que se reconocen (T-059, docs/ROLES.md): [[ ]], (goto:/display:/link-goto:/go-to:/include:) con texto literal,
+prefijos dinámicos ("Página " + ...), (set:_destino to "X") (la temporal _destino es siempre un pasaje al que se va,
+p. ej. la de _frag/verdad/enlace_abrir) y, si un pasaje muestra con (display:) una tabla con la etiqueta «datos», los
+valores literales de la clave "pasaje" de esa tabla (p. ej. el menú del hall del cap. 3 y _datos/cap3/destinos).
 """
 import re, sys, json
 from collections import defaultdict
@@ -39,6 +43,22 @@ def targets(text):
         out.add(t.strip())
     for m in re.finditer(r'\((?:goto|display|link-goto|go-to|include):\s*(?:"[^"]*",\s*)?"([^"]+)"(?!\s*\+)', text):
         out.add(m.group(1))
+    out |= set(DESTINO.findall(text))
+    return out
+
+DESTINO = re.compile(r'\(set:\s*_destino\s+to\s+"([^"]+)"\s*\)')   # T-059: temporal _destino = pasaje al que se va
+PASAJE_DATOS = re.compile(r'"pasaje"\s*,\s*"([^"]+)"')               # T-059: columna "pasaje" de una tabla de datos
+
+def destinos_datos(p):
+    """Valores literales de la clave "pasaje" de una tabla de datos (etiqueta «datos»); vacío si no es tabla."""
+    return set(PASAJE_DATOS.findall(p['text'])) if 'datos' in p['tags'] else set()
+
+def all_targets(text, passages):
+    """targets() más los destinos de las tablas de datos que el pasaje muestra con (display:) (T-059)."""
+    out = targets(text)
+    for t in list(out):
+        if t in passages:
+            out |= destinos_datos(passages[t])
     return out
 
 VAR_SET = re.compile(r'\((?:set|put):\s*((?:\$\w+\s*,?\s*)+)\s*to', re.I)
@@ -71,7 +91,7 @@ def main(paths):
         start = 'Inicio' if 'Inicio' in passages else None
         m = re.search(r'"start":\s*"([^"]+)"', passages.get('StoryData', {}).get('text', ''))
         if m: start = m.group(1)
-        graph = {n: targets(p['text']) for n, p in passages.items()}
+        graph = {n: all_targets(p['text'], passages) for n, p in passages.items()}
         prefixes = set()
         for p in passages.values(): prefixes |= dyn_prefixes(p['text'])
         for n in passages:
