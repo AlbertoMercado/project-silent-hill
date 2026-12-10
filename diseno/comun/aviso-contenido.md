@@ -1,7 +1,7 @@
 ---
 id: comun/aviso-contenido
 capitulo: aviso
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -60,6 +60,14 @@ Ninguna: es el mismo texto en todos los capítulos (docs/JUEGO.md §6).
 
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<span class="titulo">Aviso</span>
+Esta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.
+
+La historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.
+
+Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.
+
+(display:"_frag/aviso/continuar")
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
