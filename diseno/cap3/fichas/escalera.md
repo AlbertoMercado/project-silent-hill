@@ -43,7 +43,7 @@ Ninguna.
 <!-- Escena contenedora (T-060): sin texto propio; el texto está en los fragmentos `plan`, `susto` y `patio`, con ficha propia. Orden y enlaces aprobados por el autor (2026-12-03).
 Texto plano: la implementación lo traduce a Harlowe. -->
 **Orden**
-1. Si Cheshire esperaba (`cheshire_hall` es esperando): `_frag/cap3/escalera/plan`. Si no: `_frag/cap3/escalera/susto`; dentro del susto, si ya se vieron en la 207, una línea de Cheshire que lo recuerda (DUDA resuelta, opción b; el texto va en la ficha `escalera-susto` y la clave que lo recuerda está pendiente: T-085).
+1. Si Cheshire esperaba (`cheshire_hall` es esperando): `_frag/cap3/escalera/plan`. Si no: `_frag/cap3/escalera/susto`; dentro del susto, si ya se vieron en la 207, una línea de Cheshire que lo recuerda (DUDA resuelta, opción b; el texto va en la ficha `escalera-susto` y la clave que lo recuerda es `cheshire_207`, D-34, D-42).
 2. Siempre: `_frag/cap3/escalera/patio` (Cheshire revela la puerta del patio).
 3. Los enlaces.
 
@@ -54,7 +54,7 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Orden**
-1. Si Cheshire esperaba (`cheshire_hall` es esperando): `_frag/cap3/escalera/plan`. Si no: `_frag/cap3/escalera/susto`; dentro del susto, si ya se vieron en la 207, una línea de Cheshire que lo recuerda (DUDA resuelta, opción b; el texto va en la ficha `escalera-susto` y la clave que lo recuerda está pendiente: T-085).
+1. Si Cheshire esperaba (`cheshire_hall` es esperando): `_frag/cap3/escalera/plan`. Si no: `_frag/cap3/escalera/susto`; dentro del susto, si ya se vieron en la 207, una línea de Cheshire que lo recuerda (DUDA resuelta, opción b; el texto va en la ficha `escalera-susto` y la clave que lo recuerda es `cheshire_207`, D-34, D-42).
 2. Siempre: `_frag/cap3/escalera/patio` (Cheshire revela la puerta del patio).
 3. Los enlaces.
 
@@ -68,4 +68,4 @@ Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-- RESUELTA (autor, 2026-12-03: opción b; clave pendiente en T-085). DUDA (texto): si el susto, cuando Samantha ya ha hablado con Cheshire en la 207, debe darse por enterado. Opciones: (a) igual, sin referencia (D-09); (b) una línea de Cheshire que lo recuerde.
+- RESUELTA (autor, 2026-12-03: opción b; clave `cheshire_207`, T-085, D-42). DUDA (texto): si el susto, cuando Samantha ya ha hablado con Cheshire en la 207, debe darse por enterado. Opciones: (a) igual, sin referencia (D-09); (b) una línea de Cheshire que lo recuerde.
