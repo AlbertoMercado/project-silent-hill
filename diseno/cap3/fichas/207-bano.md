@@ -1,7 +1,7 @@
 ---
 id: cap3/207/bano
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -78,10 +78,45 @@ Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (los dos casos)**
+
+Samantha se acerca al pequeño baño y empuja la puerta con la palma.
+El chirrido de las bisagras resuena en el silencio, y una ráfaga de aire húmedo, con olor a óxido, la envuelve.
+El espacio es tan estrecho que casi puede tocar las paredes con ambos brazos.
+El lavabo, manchado por el óxido y el tiempo, la espera bajo el parpadeo errático de una bombilla amarillenta.
+Samantha se apoya sobre el borde frío del lavabo y baja la cabeza unos segundos.
+El agua atrapada en la tubería emite un gorgoteo sordo, como si algo respirara ahí dentro.
+Cuando levanta la vista, el espejo le devuelve un gesto agotado, los ojos sin brillo, el rostro resignado a quedarse allí para siempre.
+Aprieta el puño y golpea el lavabo; el leve impacto hace vibrar el espejo.
+El sonido se apaga rápido, absorbido por las paredes.
+Entonces abre el grifo: el agua sale tibia, sucia al principio, y se echa un poco en la cara.
+El contacto la despierta. Las gotas le resbalan por el cuello, frías ya.
+Se incorpora, respira hondo y vuelve a mirarse en el reflejo. Esta vez, hay algo distinto en su mirada: determinación.
+
+**Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
+
+De repente, un ruido a su espalda la hace tensarse.
+Un leve crujido, como si algo rozara el suelo en la habitación.
+Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
+Nada. Solo la penumbra y la cama vacía al fondo.
+Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
+—¿Estás ahí?
+
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
+
+Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
+
+**Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
+- «Tumbarse en la cama»: va a `207 Cama`.
+- «Inspeccionar el escritorio»: va a `207 Escritorio`.
+- «Acercarse a la puerta»: afinidad +10 y, si `escalera` es visitada, −10 (`_frag/afinidad/cambiar`, D-26); va a `207 Cheshire`.
+- «Ignorar a Cheshire»: afinidad −10 y va a `207 Ignorar`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «con olor a óxido», en la ráfaga de aire húmedo (olor; L207-04 y el óxido del lavabo).
+- «Las gotas le resbalan por el cuello, frías ya» (tacto y temperatura).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

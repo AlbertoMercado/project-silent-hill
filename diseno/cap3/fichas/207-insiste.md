@@ -1,7 +1,7 @@
 ---
 id: cap3/207/insiste
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -46,9 +46,13 @@ Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien t
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera. El metal los devuelve amortiguados.
+—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El metal los devuelve amortiguados» (sonido; puerta de metal, L207-01).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
+Ninguna.

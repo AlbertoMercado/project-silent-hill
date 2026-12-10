@@ -1,7 +1,7 @@
 ---
 id: cap3/207/escritorio
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -72,10 +72,41 @@ Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (los dos casos)**
+
+Samantha se acerca al escritorio con pasos lentos, arrastrando el cansancio.
+Agarra la silla y la aparta con un leve chirrido de patas contra el suelo. El sonido rompe el silencio denso de la habitación.
+Deja el hueco justo para sentarse y lo hace despacio, como si cada movimiento pesara más que el anterior.
+Aparta a un lado el vaso de plástico y el cuaderno de esquinas dobladas. El libro de cuero sigue en el mismo sitio. No lo abre; recuerda demasiado bien lo que dice.
+Apoya los codos sobre el escritorio y se lleva las manos a la cabeza.
+El polvo que cubre la superficie, seco y fino, se adhiere a su piel, y bajo la yema de los dedos siente el frío del metal, los pequeños arañazos que recorren el mueble como venas secas.
+—Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
+Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes. Solo el zumbido del fluorescente llena el hueco entre una idea y otra.
+El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
+
+**Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
+
+De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
+Samantha levanta la vista y mira por encima del hombro.
+Nada. La puerta sigue igual, inmóvil, muda.
+Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
+—¿Estás ahí?
+
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
+
+Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
+
+**Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
+- «Tumbarse en la cama»: va a `207 Cama`.
+- «Ir al baño»: cordura +1 (`_frag/cordura/cambiar`) y va a `207 Baño`.
+- «Acercarse a la puerta»: afinidad +10 y, si `escalera` es visitada, −10 (`_frag/afinidad/cambiar`, D-26); va a `207 Cheshire`.
+- «Ignorar a Cheshire»: afinidad −10 y va a `207 Ignorar`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «seco y fino», en el polvo de la superficie (tacto).
+- «Solo el zumbido del fluorescente llena el hueco entre una idea y otra» (sonido; HOS-05, el fluorescente ya sale en `207 Cama` e `207 Ignorar`).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap3/cheshire/acertijo
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -60,9 +60,25 @@ Con un último bufido, Cheshire se aleja hasta que las sombras la cubren por com
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha saca de uno de sus bolsillos un pequeño trozo de papel. Cruje entre sus dedos al desdoblarlo.
+—He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
+Cheshire alza una ceja mientras mira el papel que Samantha sostiene. Lo coge entre las manos y le da varias vueltas, a la vez que gira la cabeza. Samantha puede leer en los labios de la joven gótica cómo murmura algunas palabras sueltas: «puente», «otoñal», «Navidad».
+—Diciembre… —susurra Cheshire, apenas un hilo de voz.
+Pero su cara pasa de la curiosidad a la frustración y, finalmente, a… ¿la rabia?
+—Demasiado engorroso… —dice al final, soltando la hoja con desdén.
+Samantha tiene que agacharse y estirar los brazos para que el trozo de papel no caiga al suelo. Lo atrapa a un palmo de las baldosas.
+—Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
+—¿De quién estás hablando?
+—¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
+Samantha alza la vista, tratando de encontrar a la persona invisible de la que habla la joven.
+—¿Pero qué te ocurre? ¿Con quién estás hablando?
+—¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
+Con un último bufido, Cheshire se aleja hasta que las sombras la cubren por completo.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Cruje entre sus dedos al desdoblarlo» (sonido y tacto del papel).
+- «Lo atrapa a un palmo de las baldosas» (consecuencia de agacharse a cogerlo; baldosas, HOS-05). Vale para la 207 y la escalera (D-41).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->

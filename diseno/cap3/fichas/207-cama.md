@@ -1,7 +1,7 @@
 ---
 id: cap3/207/cama
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -68,10 +68,37 @@ Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (los dos casos)**
+
+Samantha se acerca a la cama como si las piernas le pesaran. Cada paso arrastra la resignación de saber que está encerrada, sin salida posible.
+El colchón hundido la recibe con un crujido leve cuando se sienta en el borde. La tela áspera del colchón le roza las palmas. Por un instante, solo escucha su respiración y el golpeteo suave del corazón en las sienes.
+Al cabo de unos segundos, se deja caer hacia atrás, quedando boca arriba, mirando el techo gris.
+Coloca una mano sobre la frente y cierra los ojos. El aire estancado de la habitación, húmedo y pesado, parece aplastarla, y el silencio le recuerda el peso de todo lo que ha intentado negar.
+Las sombras del techo se deforman con la luz mortecina del fluorescente, dibujando formas que parecen moverse lentamente, casi con vida propia.
+Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, escuchando el leve zumbido eléctrico que llena el vacío.
+
+**Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
+
+Entonces, un pequeño ruido en la puerta la sobresalta.
+El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
+Una voz familiar, suave y burlona, atraviesa el silencio:
+—¿Estás ahí?
+
+**Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
+
+Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
+
+**Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
+- «Inspeccionar el escritorio»: va a `207 Escritorio`.
+- «Ir al baño»: cordura +1 (`_frag/cordura/cambiar`) y va a `207 Baño`.
+- «Acercarse a la puerta»: afinidad +10 y, si `escalera` es visitada, −10 (`_frag/afinidad/cambiar`, D-26); va a `207 Cheshire`.
+- «Ignorar a Cheshire»: afinidad −10 y va a `207 Ignorar`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «La tela áspera del colchón le roza las palmas» (tacto; el colchón de L207-01).
+- «húmedo y pesado», en el aire estancado (tacto; L207-04).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
