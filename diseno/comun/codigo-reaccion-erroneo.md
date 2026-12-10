@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-erroneo
 capitulo: comun
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -93,9 +93,39 @@ Se endereza. La sonrisa vuelve, fina y tensa como un hilo.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+(if:$codigo's intentos <= 1)[Cheshire se queda mirando en silencio. Un silencio que se estira, incómodo.
+Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desconcierto.
+
+(text-colour:purple)[Cheshire: ] —¿Eh? ¿Estás intentando hacerte la graciosa conmigo?
+
+Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.
+Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.
+
+(text-colour:purple)[Cheshire: ] —O tal vez… es que tienes demasiado miedo para continuar.]
+(else-if:$codigo's intentos is 2)[Cheshire chasquea la lengua; el sonido, seco, restalla en la oscuridad. Esta vez no hay desconcierto en su cara, solo una paciencia que se agota.
+
+(text-colour:purple)[Cheshire: ] —¿Otra vez? —ladea la cabeza, despacio—. Eso no lo conozco. No lo conocía antes y no lo voy a conocer ahora.
+
+La oscuridad que la rodea se espesa un poco, como si respirara con ella.
+
+(text-colour:purple)[Cheshire: ] —Vuelve a intentarlo… y esta vez, piensa.]
+(else:)[Cheshire ya no sonríe. Se cruza de brazos y tamborilea con los dedos sobre el codo, un golpeteo leve y constante, sin apartar la vista.
+
+(text-colour:purple)[Cheshire: ] —¿De verdad? ¿Esto otra vez?
+
+Suelta un bufido, y durante un instante la oscuridad tiembla a su alrededor. Luego se inclina hacia delante y baja la voz, casi en un susurro.
+
+(text-colour:purple)[Cheshire: ] —Te lo diré una sola vez. Lo que busco estaba escrito al final del camino que acabas de recorrer. Cópialo tal cual lo viste.
+
+Se endereza. La sonrisa vuelve, fina y tensa como un hilo.
+
+(text-colour:purple)[Cheshire: ] —Te espero.]
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- Nivel 1: «Un silencio que se estira, incómodo.» (sonido; el silencio con que mira, ya en la narración).
+- Nivel 2: «el sonido, seco, restalla en la oscuridad» (sonido; el chasquido de lengua, ya en la narración; la oscuridad de CHE-08).
+- Nivel 3: «un golpeteo leve y constante» (sonido; el tamborileo, ya en la narración).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
