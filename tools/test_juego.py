@@ -5,7 +5,8 @@ Compila con Tweego shared/juego + tests/juego/ (arnés con un Game Over de prueb
 el HUD con los cuatro niveles de cordura (nombre y color, M-05) y el inventario (M-12), que nunca enseña la afinidad
 (M-08), que respeta la etiqueta no-hud, que la cordura se acota de 0 a 4, que con cordura 0 el pasaje se ve entero
 pero cualquier enlace lleva a Game Over (D-05) sin ejecutar lo que hacía el enlace, también cuando la cordura baja a 0
-dentro del mismo pasaje sin cambiar de pasaje (T-086), y que «volver a empezar» reinicia.
+dentro del mismo pasaje sin cambiar de pasaje (T-086), que «volver a empezar» reinicia y que _frag/afinidad/cambiar
+acota la afinidad de 0 a 100 (M-08, T-057) sin enseñarla en el HUD (D-27).
 
 Uso: python3 tools/test_juego.py     (código de salida 0 = todo bien)
 """
@@ -111,6 +112,27 @@ def desvio_mismo_pasaje(pag_nueva, enlace):
     comprobar(f'T-086: en el mismo pasaje, «{enlace}» lleva a Game Over', 'GAME-OVER-PRUEBA' in p.texto(), p.texto())
 
 
+# T-057: los mismos casos (afinidad de partida, delta) que el pasaje «Afinidad» del arnés.
+CASOS_AFINIDAD = [(50, 5), (50, -10), (63, 10), (0, 0), (100, 0), (0, 5), (100, -5),
+                  (0, -5), (3, -5), (5, -10), (100, 10), (95, 10), (98, 5)]
+
+
+def afinidad(pag_nueva):
+    """T-057: _frag/afinidad/cambiar suma _delta y acota de 0 a 100; la afinidad sigue sin salir en el HUD."""
+    p = Partida(pag_nueva)
+    p.pulsar('Afinidad')
+    p.pag.locator('tw-passage').last.locator('tw-link', has_text='Probar afinidad').first.click()
+    p.pag.wait_for_function(f"() => {ULTIMO}.innerText.includes('PROBADA')", timeout=5000)
+    obtenidos = [tuple(int(x) for x in l.split(';')[1:4]) for l in p.texto().splitlines() if l.startswith('#AFINIDAD;')]
+    comprobar('afinidad: salen todos los casos', len(obtenidos) == len(CASOS_AFINIDAD), obtenidos)
+    for (inicio, delta), obtenido in zip(CASOS_AFINIDAD, obtenidos):
+        esperado = (inicio, delta, min(100, max(0, inicio + delta)))
+        comprobar(f'afinidad: {inicio} {delta:+d} = {esperado[2]}', obtenido == esperado, obtenido)
+    texto, _ = p.hud()
+    comprobar('afinidad: el HUD sigue sin enseñarla (D-27)', texto and 'finidad' not in texto and 'Cordura: Tranquila' in texto, texto)
+    comprobar('afinidad: sin errores de Harlowe', not p.errores(), p.errores()[:3])
+
+
 def main():
     from playwright.sync_api import sync_playwright
     env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
@@ -137,6 +159,10 @@ def main():
                 pag.goto('file://' + html)
                 pag.wait_for_selector('tw-passage')
                 desvio_mismo_pasaje(pag, enlace)
+            pag = nav.new_page()
+            pag.goto('file://' + html)
+            pag.wait_for_selector('tw-passage')
+            afinidad(pag)
         except Exception as e:  # un enlace que no aparece, por ejemplo
             comprobar('la partida de prueba llega al final', False, repr(e)[:300])
         nav.close()

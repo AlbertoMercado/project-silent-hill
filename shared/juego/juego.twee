@@ -38,6 +38,14 @@
 ]
 }
 
+:: _frag/afinidad/cambiar [biblioteca fragmento]
+<!-- lee: _delta (temporal de quien lo muestra), $estado's afinidad | escribe: $estado's afinidad
+     Suma _delta a la afinidad con Cheshire, acotada de 0 a 100 (M-08; pasos de D-26: ±5, ±10). Se muestra dentro de
+     un (link:) o con guarda de primera vez (regla 4). No pinta nada: la afinidad es oculta y nunca sale en el HUD (D-27).
+     $estado's afinidad la crea _frag/codigo/aplicar al empezar el capítulo. -->{
+(set:$estado's afinidad to (min:100, (max:0, $estado's afinidad + _delta)))
+}
+
 :: Desvio Game Over [footer]
 <!-- lee: $estado's cordura, nombre del pasaje | escribe: —
      D-05: con cordura < 1 el pasaje se muestra entero, pero cualquier enlace lleva a Game Over. Este pie pinta el

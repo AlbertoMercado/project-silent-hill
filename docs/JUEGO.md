@@ -14,7 +14,7 @@ Piezas de juego comunes a todos los capítulos desde el 3. Las decide **arquitec
 
 | qué | dónde | quién lo escribe |
 |---|---|---|
-| HUD, cambio de cordura, desvío al Game Over, enlace de reinicio y CSS del HUD | `shared/juego/` (`juego.twee`, `hud.css`) | **arquitectura** |
+| HUD, cambio de cordura y de afinidad, desvío al Game Over, enlace de reinicio y CSS del HUD | `shared/juego/` (`juego.twee`, `hud.css`) | **arquitectura** |
 | Pasaje `Comprobación del código` (reacción de Cheshire al código de entrada; reacciones comunes en `shared/comun/`) | `shared/juego/codigo_reaccion.twee` | **arquitectura** (contrato en `docs/CODIGO-ENCADENADO.md` §5 bis) |
 | Pasaje `Game Over`: escena de M-10, rótulo y `(display:"_frag/juego/reiniciar")` al final | `shared/comun/game_over.twee` | **implementacion**, desde su ficha aprobada |
 | Ficha del Game Over | `diseno/comun/game-over.md` (`capitulo: comun`) | diseno-capitulos (esqueleto), preparacion-pasaje, generacion-pasaje, implementacion |
@@ -26,12 +26,14 @@ Piezas de juego comunes a todos los capítulos desde el 3. Las decide **arquitec
 
 **Estado** (en `$estado`, regla 5):
 - `cordura`: número de **0 a 4**. 4 Tranquila, 3 Incómoda, 2 Nerviosa, 1 Pánico (M-05). El **0** es el Game Over pendiente: no tiene nombre ni se muestra.
+- `afinidad`: número de **0 a 100** con Cheshire (M-08). Es **oculta** (D-27): ninguna pieza la pinta. La crea `_frag/codigo/aplicar` al empezar el capítulo (`docs/CODIGO-ENCADENADO.md`).
 - `inventario`: lista de **nombres** de objeto tal como se ven en el HUD (por ejemplo `(a:"Cuchillo")`), en el orden en que se recogen. No son enlaces (regla 6). Si no existe, el inventario sale vacío.
 
 | pieza | cómo se usa | qué hace |
 |---|---|---|
 | `HUD` (`[header]`) | nada: sale sola | Si `$estado` tiene `cordura` y el pasaje **no** lleva la etiqueta `no-hud`, pinta la barra fija `#hud`: cordura con su nombre y color (verde, amarillo, naranja, rojo) e inventario. **Nunca** la afinidad (M-08). Los caps. 1 y 2 no tienen `cordura` y no la ven |
 | `_frag/cordura/cambiar` | `(set:_delta to -1)` y `(display:"_frag/cordura/cambiar")`, **dentro de un `(link:)` o con guarda de primera vez** (regla 4). Es la **única** forma de cambiar la cordura: si se cambia a mano, el desvío no se entera hasta el siguiente pasaje | suma `_delta` y acota de 0 a 4. Si la deja en 0, pinta ahí mismo el enlace oculto del desvío (`_frag/juego/desvio`) |
+| `_frag/afinidad/cambiar` (T-057) | `(set:_delta to 5)` y `(display:"_frag/afinidad/cambiar")`, **dentro de un `(link:)` o con guarda de primera vez** (regla 4), con los pasos de M-08 (±5, ±10; cuáles, en el diseño de cada capítulo: cap. 3, D-26). Es la **única** forma de cambiar la afinidad. En el cap. 3 lo muestran los once pasajes de D-36: menú del hall, `Escalera`, `207 Cama`, `207 Escritorio`, `207 Baño`, `207 Cheshire`, opciones de Marta, `Expediente`, `Patio`, `Salida Puerta` y `Salida Patio` | suma `_delta` y acota de 0 a 100. **No pinta nada**: ni texto ni HUD (D-27) |
 | `Desvio Game Over` (`[footer]`) y `Desvio Game Over JS` (`[script]`) | nada: actúan solos | Con cordura 0, el pasaje se ve entero (D-05) y **cualquier** enlace (`[[ ]]`, `(link-goto:)`, `(link:)`) lleva a `Game Over`. Lo que hiciera el enlace (por ejemplo un `(set:)`) **no** se ejecuta. No actúa en el propio `Game Over`. *Decidido por el autor (2026-12-05, T-086):* si un `(link:)` baja la cordura a 0 **sin cambiar de pasaje**, el desvío actúa ya en el **siguiente clic dentro del mismo pasaje** |
 | `_frag/juego/reiniciar` | al final del pasaje `Game Over` | enlace «Volver a empezar el capítulo»: `(restart:)` recarga la página y vuelve a la primera pantalla del capítulo, que pide la clave. No queda estado |
 
@@ -54,7 +56,8 @@ El pie pinta un enlace oculto de Harlowe a `Game Over` (`_frag/juego/desvio`) so
 - el tope de 4;
 - con cordura 0, el texto completo, que los tres tipos de enlace llevan a `Game Over` y que el HUD no enseña nivel;
 - que si un `(link:)` baja la cordura a 0 sin cambiar de pasaje, el siguiente clic de cualquiera de los tres tipos ya lleva a `Game Over` (T-086);
-- el reinicio.
+- el reinicio;
+- `_frag/afinidad/cambiar` (T-057, pasaje `Afinidad` del arnés): valores en el medio, que se quedan en los bordes 0 y 100 y que se salen por arriba y por abajo; el HUD sigue sin enseñarla.
 
 Va en el trabajo `codigo` de la CI.
 
@@ -62,7 +65,7 @@ Va en el trabajo `codigo` de la CI.
 
 - **diseno-capitulos:** esqueleto de `diseno/comun/game-over.md` (M-10).
 - **implementacion:** el pasaje `Game Over` en `shared/comun/game_over.twee`, con su ficha aprobada.
-- **T-005:** el cap. 3 usa estas piezas. Sus `$cordura`, `$cordura_maxima`, `$mostrar_hud`, `$inventario` y el pasaje `HUD` del `deployment` pasan a `$estado's cordura`, `$estado's inventario` y la etiqueta `no-hud`.
+- **T-005:** el cap. 3 usa estas piezas. Sus `$cordura`, `$cordura_maxima`, `$mostrar_hud`, `$inventario` y el pasaje `HUD` del `deployment` pasan a `$estado's cordura`, `$estado's inventario` y la etiqueta `no-hud`. La afinidad se cambia siempre con `_frag/afinidad/cambiar` (D-36).
 
 ## 6. Aviso de contenido (T-039)
 

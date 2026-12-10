@@ -36,6 +36,7 @@ Pruebas del HUD, la cordura y el Game Over
 }HUNDIDA]
 [[Sin HUD]]
 (link-goto:"Otra", "Otra")
+[[Afinidad]]
 
 
 :: Sin HUD [no-hud]
@@ -45,6 +46,22 @@ Pruebas del HUD, la cordura y el Game Over
 
 :: Otra
 <!-- lee: — | escribe: — -->OTRA
+[[Volver|Inicio]]
+
+
+:: Afinidad
+<!-- lee: $estado's afinidad | escribe: $estado's afinidad (en el enlace)
+     T-057: para cada caso (afinidad de partida, delta), fija la afinidad, muestra _frag/afinidad/cambiar e imprime
+     #AFINIDAD;inicio;delta;resultado. tools/test_juego.py comprueba el acotado de 0 a 100. -->AFINIDAD-PRUEBA
+{(set:_casos to (a:(a:50, 5), (a:50, -10), (a:63, 10), (a:0, 0), (a:100, 0), (a:0, 5), (a:100, -5), (a:0, -5), (a:3, -5), (a:5, -10), (a:100, 10), (a:95, 10), (a:98, 5)))}
+(link:"Probar afinidad")[{
+(for:each _caso, ..._casos)[
+(set:$estado's afinidad to _caso's 1st)
+(set:_delta to _caso's 2nd)
+(display:"_frag/afinidad/cambiar")
+(verbatim-print:"#AFINIDAD;" + (str:_caso's 1st) + ";" + (str:_delta) + ";" + (str:$estado's afinidad))<br>
+]
+}PROBADA]
 [[Volver|Inicio]]
 
 
