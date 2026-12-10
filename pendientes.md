@@ -8,20 +8,21 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 _Actualizado: 2026-12-10, al cerrar la sesión de arquitectura sobre T-057 y T-059 (subidas a `origin/capitulo-3`)._
 
-**Abre con:** `Rol: implementacion. Tarea: T-081` (la que el autor dejó para después de T-057 y T-059: es la última de las tres que bloquean T-005, la migración del cap. 3). `python3 tools/pendientes.py` recomienda T-092 (diseno-capitulos, quitar de `diseno/cap3/diseno.md` el «no existe» de `_frag/afinidad/cambiar`), que es corta y no está en la cadena.
+**Abre con:** `Rol: preparacion-pasaje. Tarea: T-090` (y en la misma sesión T-091). *Por qué no T-081:* ninguna ficha del cap. 3 está aprobada (50 `preparada`, 1 `esqueleto`) y `Candado` no existe ni en `fuente/` ni en el `deployment`, así que implementacion no puede hacer nada con ella. *Por qué no T-092*, que es la que recomienda `python3 tools/pendientes.py`: es una corrección de dos frases en `diseno/cap3/diseno.md` que no desbloquea nada.
 
-**Qué es:** T-081 pide que el pasaje `Candado` use `$combinacion` (suelta, fuera de `$estado`: respuesta de arquitectura en la propia fila) en lugar de `_combinacion`, y que separe el `(if:)`/`(else:)` en líneas (regla 3). **Ojo:** la fila dice «al implementar el pasaje (T-005)», y `Candado` aún no existe en `Capitulo 3/fuente/`. Antes de nada, decidir con el autor si T-081 se hace ya (¿dónde?: la «Narración» de la ficha es de preparacion-pasaje) o si deja de bloquear T-005 y se aplica dentro de la migración; en ese caso, implementacion cambia su «bloquea a» y T-005 queda libre de esta cadena.
+**Qué es:** dejar las fichas del cap. 3 listas para el siguiente paso del flujo (generacion-pasaje). T-090: la clave `cheshire_207` en `escalera-susto.md`, `207-cheshire.md` y `207-ignorar.md`. T-091: la ficha `207-insiste.md` (de `esqueleto` a `preparada`) con el texto del caso 2 de `207-cama.md`, ya aprobado, y las tres fichas de la 207 apuntando al fragmento en vez de copiarlo. Además, la misma sesión anota y hace el ajuste del markup de `Candado` que pide T-081: la «Narración» de `candado.md` debe usar `$combinacion` y el `(if:)`/`(else:)` en líneas separadas, sin tocar el texto narrativo.
 
 **Proceso:**
-1. Leer `docs/ROLES.md`, `prompts/roles/implementacion.md`, las filas T-081 y T-005 de `pendientes.md`, `diseno/cap3/fichas/candado.md` y `docs/CODIGO-ENCADENADO.md` §5 (precedente de `(input: bind $codigo_capitulo_anterior)`).
-2. Resolver con el autor el «Ojo» de arriba; hacer solo lo que quede en implementacion y anotar en `pendientes.md` lo de otros roles (cambio de la «Narración» de `candado.md`: preparacion-pasaje).
-3. Al terminar: `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py implementacion --contra origin/capitulo-3`.
+1. Leer `docs/ROLES.md`, `prompts/roles/preparacion-pasaje.md`, las filas T-090, T-091 y T-081 de `pendientes.md` y, en `diseno/cap3/diseno.md`, D-34, D-38, D-40 y D-42.
+2. Hacer T-090, T-091 y el ajuste de `Candado` enseñando cada cambio al autor antes de escribirlo. `python3 tools/comprobar_ficha.py diseno` sin errores.
+3. Anotar en `pendientes.md`: (a) para implementacion, que T-081 deja de bloquear T-005 (el markup ya estará en la ficha; queda como condición al implementar `Candado`); (b) que **no hay ninguna tarea de generacion-pasaje** para las 50 fichas preparadas del cap. 3: sin ella ninguna llega a `aprobada` y T-005 no avanza. Preguntar al autor el orden (por zonas del diseño).
+4. Al terminar: `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py preparacion-pasaje --contra origin/capitulo-3`.
 
-**Convenciones nuevas para T-005 (de esta sesión):** la afinidad se cambia siempre con `(set:_delta to N)` + `(display:"_frag/afinidad/cambiar")` dentro de un `(link:)` o con guarda (`docs/JUEGO.md` §2); la tabla `_datos/cap3/destinos` guarda el destino en la clave `"pasaje"` y `Consulta Archivador`/`Expediente Incompleto` escriben `(set:_destino to "Expediente")` literal, para que el lint y `comprobar_grafo.py` los vean (T-059, `docs/ROLES.md`).
+**Convenciones nuevas para T-005 (de la sesión de arquitectura):** la afinidad se cambia siempre con `(set:_delta to N)` + `(display:"_frag/afinidad/cambiar")` dentro de un `(link:)` o con guarda (`docs/JUEGO.md` §2); la tabla `_datos/cap3/destinos` guarda el destino en la clave `"pasaje"` y `Consulta Archivador`/`Expediente Incompleto` escriben `(set:_destino to "Expediente")` literal, para que el lint y `comprobar_grafo.py` los vean (T-059, `docs/ROLES.md`).
 
-**Alternativa:** `Rol: diseno-capitulos. Tarea: T-092`; o `Rol: preparacion-pasaje. Tarea: T-090` / T-091 / T-068.
+**Alternativa:** `Rol: diseno-capitulos. Tarea: T-092` (corta), o `Rol: preparacion-pasaje. Tarea: T-068` (fragmento 1 de la Verdad).
 
-**Dónde se quedó:** rama `capitulo-3`, al día con `origin/capitulo-3` salvo el commit de este cierre. T-057 (`_frag/afinidad/cambiar` en `shared/juego/juego.twee`) y T-059 (reglas en `tools/lint_twee.py`) hechas; T-092 nueva. En el contenedor de la nube, `test_juego.py` necesitó `pip install playwright==1.63.0` (la versión del Chromium preinstalado; `docs/TESTS.md`).
+**Dónde se quedó:** rama `capitulo-3`. T-057 (`_frag/afinidad/cambiar` en `shared/juego/juego.twee`) y T-059 (reglas en `tools/lint_twee.py`) hechas y subidas; T-092 nueva. T-005 sigue figurando como «espera a T-081» hasta que implementacion cambie esa fila. En el contenedor de la nube, `test_juego.py` necesitó `pip install playwright==1.63.0` (`docs/TESTS.md`).
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
