@@ -1,7 +1,7 @@
 ---
 id: cap3/cafeteria/dibujo
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -56,10 +56,22 @@ No encuentra respuesta. Dobla la hoja con cuidado, por la misma esquina que ya e
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha coge la hoja y le da la vuelta. El papel es fino y cruje un poco entre sus dedos.
+Lo reconoce al instante. Es un dibujo, y la figura que la mira desde el papel no podría ser de nadie más: una chica gótica con una camiseta sin mangas, un pantalón vaquero corto, medias de rayas y unos guantes que le cubren los antebrazos. Cheshire.
+Pero no es exactamente ella. Hay algo en el dibujo que la convierte en otra cosa. Entre el pelo le asoman unas orejas puntiagudas, los ojos son rasgados, con las pupilas finas como rendijas, y la sonrisa es un poco demasiado ancha. Es Cheshire, y a la vez es un gato.
+Samantha levanta la vista hacia la sala. La gente sigue con sus bandejas, sus colas y sus mesas, sin mirarla. El ruido de la sala vuelve a llenarle los oídos. El chico no está por ninguna parte.
+Vuelve a mirar el dibujo. ¿De qué conoce él a Cheshire?
+No encuentra respuesta. Dobla la hoja con cuidado, por la misma esquina que ya estaba doblada, y la guarda.
+
+**Enlaces**
+- «Ir a la barra»: solo si aún no ha hecho la cola; va a `Cafetería Cola`.
+- «Volver al hall»: va a `Hall`; marca la vuelta de sala (D-36).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El papel es fino y cruje un poco entre sus dedos» (tacto y sonido de la hoja; no califica el dibujo, D-31).
+- «El ruido de la sala vuelve a llenarle los oídos» (sonido).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

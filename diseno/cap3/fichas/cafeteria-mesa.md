@@ -1,7 +1,7 @@
 ---
 id: cap3/cafeteria/mesa
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -53,10 +53,20 @@ Samantha se queda mirándola. Es la hoja sobre la que él estaba inclinado, est�
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se abre paso entre las mesas hacia el fondo de la sala. Esquiva una bandeja, una silla mal colocada, un codo que se mueve sin que nadie la mire. Nadie se aparta para dejarla pasar, pero tampoco nadie se lo impide. A su alrededor, el murmullo no baja ni un tono.
+La mesa está tal como la vio en ese último instante: vacía. No hay ni rastro del chico. Ni la silla apartada, ni una taza a medio terminar, ni el calor de alguien que acaba de levantarse. Es como si nunca hubiera estado allí.
+Solo queda una cosa sobre el tablero: una hoja de papel, boca abajo, con una esquina doblada.
+Samantha se queda mirándola. Es la hoja sobre la que él estaba inclinado, está segura. Algo en ella le pide que la coja, y algo en ella le dice que no es suya.
+
+**Enlaces**
+- «Coger la hoja»: va a `Cafetería Dibujo`; en el enlace, «Dibujo» entra en el inventario.
+- «Ir a la barra»: solo si aún no ha hecho la cola; va a `Cafetería Cola`.
+- «Volver al hall»: va a `Hall`; marca la vuelta de sala (D-36).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «A su alrededor, el murmullo no baja ni un tono» (sonido).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

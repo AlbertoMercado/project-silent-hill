@@ -1,7 +1,7 @@
 ---
 id: cap3/cafeteria/cola
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -72,10 +72,34 @@ Cuando vuelve a buscarlo con la mirada, el chico ya no está.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha coge una bandeja de la pila. Está húmeda y un poco pegajosa, y la sostiene con la punta de los dedos mientras se pone a la cola.
+La fila avanza despacio a lo largo de la barra. Samantha va mirando lo que hay detrás del cristal: bandejas de puré con una costra seca por encima, fruta con manchas oscuras, filetes grisáceos que llevan demasiado tiempo bajo la lámpara. El cristal de la barra está tibio por el calor de las lámparas. Nada parece apetecible. Todo tiene un aspecto pasado, como si llevara allí días esperando a que alguien se decidiera. En la fila de los sándwiches, a uno de ellos le asoma una mancha verdosa de moho entre las rebanadas.
+Aun así, el estómago le ruge. No recuerda cuándo comió por última vez.
+Se queda parada delante de los sándwiches, dudando, hasta que alguien carraspea detrás de ella. Un empujoncito de bandeja contra su espalda. Prisa. Samantha coge uno al azar, sin mirarlo bien, y sigue avanzando.
+Al final de la barra la espera la cajera, una mujer de mediana edad con el pelo recogido en una redecilla y cara de haber visto pasar a demasiada gente. Mira el sándwich, teclea algo en la caja, que suelta un pitido seco, y le dice el precio sin levantar la vista.
+Samantha se lleva las manos a los bolsillos del pantalón. Nada. Prueba en el otro. Nada. Ni una moneda, ni un billete. No tiene dinero. Claro que no tiene dinero.
+La cajera levanta por fin la mirada y espera. Detrás, la fila espera también. Samantha nota el calor subiéndole por el cuello, las palabras atascadas en la garganta, la bandeja de repente demasiado pesada entre las manos…
+—Yo lo pago.
+La voz suena a su espalda. Samantha se gira.
+Es él. El chico de la mesa del fondo, con su sudadera negra. Le sonríe, y le tiende un billete a la cajera por encima del hombro de Samantha como si fuera lo más normal del mundo.
+Samantha vuelve a sentir que las mejillas le arden. Pero esta vez no aparta la mirada. La pregunta se le escapa antes de pensarla:
+—¿Quién eres?
+La sonrisa del chico se apaga. No de golpe, sino poco a poco, como una luz que alguien baja con cuidado, y en su lugar queda un gesto triste. Hondo. Algo que Samantha no sabe leer.
+No dice nada. Se ajusta la capucha, que le cubre el pelo y los ojos, se da la vuelta y se aleja entre las mesas.
+Samantha se queda mirándolo, confundida, con la boca todavía entreabierta. Quiere decir algo más, ir tras él…
+—¿Lo vas a coger o no? —La cajera le pone el cambio sobre el mostrador. Detrás, alguien resopla. Otro se queja en voz alta.
+Samantha agarra el sándwich, lo guarda y se aparta de la fila.
+Cuando vuelve a buscarlo con la mirada, el chico ya no está.
+
+**Enlaces**
+- «Acercarse a la mesa»: solo si no tiene el Dibujo; va a `Cafetería Mesa`.
+- «Volver al hall»: va a `Hall`; marca la vuelta de sala (D-36).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El cristal de la barra está tibio por el calor de las lámparas» (temperatura; las lámparas salen del texto base).
+- «que suelta un pitido seco» (sonido de la caja).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.
