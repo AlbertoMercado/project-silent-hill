@@ -5,13 +5,13 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 ## Qué se comprueba
 | Nivel | Qué | Dónde |
 |---|---|---|
-| Estático | Enlaces rotos, variables sin asignar, pasajes vacíos | `tools/lint_twee.py` |
+| Estático | Enlaces rotos, variables sin asignar, pasajes vacíos; también los destinos indirectos `_destino` y la clave `"pasaje"` de las tablas `datos` (T-059) | `tools/lint_twee.py` |
 | Compilación | Tweego compila con Harlowe 3.3.9 | `tools/build.sh N` |
 | Flujo por roles | Fichas, pendientes, diseño de capítulo vs. enlaces, pasaje vs. ficha, revisión mecánica de texto (markup roto) | `tools/comprobar_flujo.sh` (trabajo `flujo` de la CI) |
 | **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
 | Código encadenado | Lógica y tablas de `shared/logic/codigo*.twee`: códigos válidos, erróneos, incompletos, con eslabones de más, antiguos del cap. 2, normalización e ida y vuelta (ver `docs/CODIGO-ENCADENADO.md`) | `tools/test_codigo.py` (trabajo `codigo` de la CI; `--estatico`, sin navegador, va en `comprobar_flujo.sh`) |
 | Lector de la Verdad | `shared/logic/verdad.twee`: siguiente fragmento, paginación, «completo», la Verdad suma una vez, reacción (ver `docs/VERDAD.md`) | `tools/test_verdad.py` (trabajo `codigo` de la CI) |
-| HUD, cordura y Game Over | `shared/juego/`: niveles y colores del HUD, sin afinidad, `no-hud`, cordura de 0 a 4, con cordura 0 todo enlace lleva a `Game Over` (D-05), reinicio (ver `docs/JUEGO.md`) | `tools/test_juego.py` (trabajo `codigo` de la CI) |
+| HUD, cordura y Game Over | `shared/juego/`: niveles y colores del HUD, sin afinidad, `no-hud`, cordura de 0 a 4, con cordura 0 todo enlace lleva a `Game Over` (D-05), reinicio, afinidad de 0 a 100 con `_frag/afinidad/cambiar` (T-057) (ver `docs/JUEGO.md`) | `tools/test_juego.py` (trabajo `codigo` de la CI) |
 | Reacciones al código | `Comprobación del código`: reacción común por resultado (con saltos de línea y nivel por intentos), añadido del capítulo, reintentar o empezar el capítulo con el código aplicado, error si falta una reacción (ver `docs/CODIGO-ENCADENADO.md` §5 bis) | `tools/test_codigo_reaccion.py` (trabajo `codigo` de la CI) |
 | Aviso de contenido | `_frag/aviso/continuar`: cada capítulo empieza en el aviso común y «Continuar» lleva a su pasaje `inicio-capitulo`; error visible si falta (ver `docs/JUEGO.md` §6) | `tools/test_aviso.py` (trabajo `codigo` de la CI) |
 | Combinaciones alcanzables | Qué combinaciones de decisiones alcanza un capítulo al terminar y qué palabra escribe para cada una; avisa si aparece una nueva (cota inferior: paseos aleatorios). Guarda la lista en `tests/combinaciones/`, que usa `test_codigo.py --estatico` | `tools/contar_combinaciones.py N [--paseos 3000] [--guardar]` (a mano; lento, fuera de la CI) |
@@ -30,6 +30,8 @@ Un párrafo pegado, una variable que cambia, una opción que desaparece o un có
 ## Uso
 ```
 pip install playwright --break-system-packages && playwright install chromium   # una vez
+# Si ya hay un Chromium de Playwright instalado (p. ej. en /opt/pw-browsers), sin «playwright install»: instalar el
+# playwright de pip en la MISMA versión que ese navegador (p. ej. la del playwright de Node: pip install playwright==1.63.0)
 python3 tools/test_recorridos.py 2                 # compara Capitulo 2/build/index.html con el dorado
 python3 tools/test_recorridos.py 2 --html /ruta/otro.html
 python3 tools/test_recorridos.py 2 --actualizar    # graba el dorado nuevo
