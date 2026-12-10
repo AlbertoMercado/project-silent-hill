@@ -1,7 +1,7 @@
 ---
 id: cap3/marta/defensa
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -67,10 +67,31 @@ El filo sigue manchado. Y ahora, también, lo está ella.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de fastidio.
+Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
+Saca el cuchillo.
+El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+—¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+—No sabes lo que estás haciendo… —murmura, avanzando un paso más.
+De pronto, la enfermera se abalanza sobre ella.
+El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el antebrazo.
+El grito de la enfermera resuena por la estancia.
+Samantha, con los ojos muy abiertos, no espera a ver más. Sale corriendo. El eco de sus pasos se mezcla con la respiración agitada y el sonido distante de la maldición de Marta.
+Cuando llega al hall principal, se detiene, apoyándose contra la pared. Huele a desinfectante. Se lleva la mano al brazo derecho, y entonces siente un dolor punzante que no había estado ahí antes.
+Mira.
+Una línea roja, idéntica a la herida que le ha hecho a Marta, se abre en su propia piel.
+Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+—¿Qué… qué me está pasando…?
+El filo sigue manchado. Y ahora, también, lo está ella.
+
+**Enlaces**
+- «Apartarse de la pared»: va a `Hall` (ya está en el hall; no marca vuelta de sala, D-06).
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Huele a desinfectante» (olor del hall; HOS-05).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap3/marta/opciones
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -51,10 +51,18 @@ Texto plano por casos: la implementación lo traduce a Harlowe. Todos los cambio
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Enlace «Esquivar a Marta»** (sale siempre, D-14; mismo texto aunque vaya a fallar)
+- Caso A. `esquive` es disponible: pasa a gastado y va a `Marta Huida`.
+- Caso B. `esquive` es gastado: cordura −1 (`_frag/cordura/cambiar`) y va a `Marta Atrapada`.
+
+**Enlace «Defenderse con el cuchillo»** (solo si «Cuchillo» está en el inventario, es decir, con `cuchillo` guardado o usado; con nunca o perdido no sale)
+- Caso C. `cuchillo` es guardado: pasa a usado, afinidad +10 (`_frag/afinidad/cambiar`) y va a `Marta Defensa`.
+- Caso D. `cuchillo` es usado: pasa a perdido, «Cuchillo» sale del inventario, cordura −1, afinidad +10 y va a `Marta Desarme`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

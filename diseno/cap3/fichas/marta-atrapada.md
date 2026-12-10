@@ -1,7 +1,7 @@
 ---
 id: cap3/marta/atrapada
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -60,10 +60,25 @@ Está atrapada de nuevo.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar por uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta, una mano dura se cierra sobre su muñeca.
+—¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
+Samantha intenta zafarse, pero el apretón es como una garra.
+—Vas a dejar de dar problemas de una vez…
+Sin darle oportunidad de responder, Marta la arrastra con brusquedad. Las zapatillas de Samantha rechinan contra las baldosas. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
+Llegan a una habitación. La misma en la que había despertado. Su *“celda disfrazada”*.
+Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hace trastabillar, y cierra tras ella con un portazo.
+Samantha se lleva la mano a la muñeca. El lugar donde la ha sujetado arde, enrojecido, palpitante por la presión. Afuera, el sonido metálico de una llave girando retumba como una sentencia.
+Clac.
+Silencio.
+Está atrapada de nuevo.
+
+**Enlaces**
+- «Mirar a su alrededor»: va a `Habitación 207`.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Las zapatillas de Samantha rechinan contra las baldosas» (sonido; zapatillas de SAM-08, baldosas de HOS-05).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+- Comillas rectas en `*"celda disfrazada"*` (AVISO de `revisar_texto.py`). Opciones: a) dejarlas; b) comillas tipográficas, `*“celda disfrazada”*`, como decidió el autor para `inicio` y `consulta-archivador` (2026-12-10); c) quitarlas y dejar solo la cursiva. **Resuelta por el autor (2026-12-10): b**, aplicada en la narración enriquecida.
