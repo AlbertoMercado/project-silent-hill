@@ -1,7 +1,7 @@
 ---
 id: comun/aviso-contenido
 capitulo: aviso
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -71,9 +71,18 @@ Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no ti
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+<span class="titulo">Aviso</span>
+Esta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.
+
+La historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.
+
+Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.
+
+(display:"_frag/aviso/continuar")
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno: el aviso habla fuera de la ficción y su ficha no admite detalles sensoriales, de ambientación ni de lugar.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
