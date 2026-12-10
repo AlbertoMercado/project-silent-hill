@@ -39,14 +39,14 @@ Observación sigilosa.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor (T-060): el bloque de Hartmann de «Salir» del .twee, en presente, con «a mitad del hall». Va en `Hall` después del texto de vuelta y antes del menú. -->
-Samantha se detiene a mitad del hall cuando escucha el crujido de una bisagra.
+<!-- Texto del autor (T-060): el bloque de Hartmann de «Salir» del .twee, en presente, con «a mitad del hall». Entrada cambiada por el autor (2026-12-10, T-099, opción b): «Ha llegado a mitad del hall…», porque `Hall` ya dice «Se detiene» y «Solo… sigue adelante» justo antes; el mismo cambio, en la «Narración enriquecida». Va en `Hall` después del texto de vuelta y antes del menú. -->
+Ha llegado a mitad del hall cuando escucha el crujido de una bisagra.
 El doctor Hartmann sale de la sala de consultas, cerrándose la bata mientras avanza con paso firme. No la ve, o finge no hacerlo. Sus zapatos resuenan sobre el suelo encerado hasta perderse en la penumbra de otro pasillo.
 Samantha gira la cabeza. La puerta de la consulta ha quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
-Samantha se detiene a mitad del hall cuando escucha el crujido de una bisagra.
+Ha llegado a mitad del hall cuando escucha el crujido de una bisagra.
 El doctor Hartmann sale de la sala de consultas, cerrándose la bata mientras avanza con paso firme. No la ve, o finge no hacerlo. Sus zapatos resuenan sobre el suelo encerado hasta perderse en la penumbra de otro pasillo. El silencio vuelve a cerrarse sobre el hall.
 Samantha gira la cabeza. La puerta de la consulta ha quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta que se estira sobre las baldosas.
 
