@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-erroneo
 capitulo: comun
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -63,6 +63,33 @@ Ironía que se agria: burla al principio, impaciencia después, enfado contenido
 
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+(if:$codigo's intentos <= 1)[Cheshire se queda mirando en silencio.
+Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desconcierto.
+
+(text-colour:purple)[Cheshire: ] —¿Eh? ¿Estás intentando hacerte la graciosa conmigo?
+
+Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.
+Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.
+
+(text-colour:purple)[Cheshire: ] —O tal vez… es que tienes demasiado miedo para continuar.]
+(else-if:$codigo's intentos is 2)[Cheshire chasquea la lengua. Esta vez no hay desconcierto en su cara, solo una paciencia que se agota.
+
+(text-colour:purple)[Cheshire: ] —¿Otra vez? —ladea la cabeza, despacio—. Eso no lo conozco. No lo conocía antes y no lo voy a conocer ahora.
+
+La oscuridad que la rodea se espesa un poco, como si respirara con ella.
+
+(text-colour:purple)[Cheshire: ] —Vuelve a intentarlo… y esta vez, piensa.]
+(else:)[Cheshire ya no sonríe. Se cruza de brazos y tamborilea con los dedos sobre el codo, sin apartar la vista.
+
+(text-colour:purple)[Cheshire: ] —¿De verdad? ¿Esto otra vez?
+
+Suelta un bufido, y durante un instante la oscuridad tiembla a su alrededor. Luego se inclina hacia delante y baja la voz, casi en un susurro.
+
+(text-colour:purple)[Cheshire: ] —Te lo diré una sola vez. Lo que busco estaba escrito al final del camino que acabas de recorrer. Cópialo tal cual lo viste.
+
+Se endereza. La sonrisa vuelve, fina y tensa como un hilo.
+
+(text-colour:purple)[Cheshire: ] —Te espero.]
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
