@@ -1,7 +1,7 @@
 ---
 id: cap3/estado-inicial
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -47,10 +47,12 @@ Sin texto visible: fragmento de datos. Crea `$estado's cap3` con los valores ini
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Sin texto visible: fragmento de datos. Crea `$estado's cap3` con los valores iniciales de D-34 y, si `cuchillo` es guardado, añade «Cuchillo» a `$estado's inventario`. Nombres del inventario: «Cuchillo», «Dibujo», «Sándwich», «Acertijo», «Llave».
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

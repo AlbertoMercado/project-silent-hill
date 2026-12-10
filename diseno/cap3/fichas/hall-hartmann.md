@@ -1,7 +1,7 @@
 ---
 id: cap3/hall/hartmann
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -46,9 +46,15 @@ Samantha gira la cabeza. La puerta de la consulta ha quedado entornada, apenas u
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se detiene a mitad del hall cuando escucha el crujido de una bisagra.
+El doctor Hartmann sale de la sala de consultas, cerrándose la bata mientras avanza con paso firme. No la ve, o finge no hacerlo. Sus zapatos resuenan sobre el suelo encerado hasta perderse en la penumbra de otro pasillo. El silencio vuelve a cerrarse sobre el hall.
+Samantha gira la cabeza. La puerta de la consulta ha quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta que se estira sobre las baldosas.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «El silencio vuelve a cerrarse sobre el hall» (sonido).
+- «que se estira sobre las baldosas» (luz; HOS-05).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap3/hall
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: hub
@@ -53,9 +53,19 @@ Se detiene. Mira en todas direcciones. Puertas cerradas, pasillos que se pierden
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha vuelve al hall principal. Sus pasos resuenan demasiado fuerte. Cada movimiento reverbera contra las paredes como si el lugar entero estuviera escuchando.
+Se detiene. Huele a desinfectante; sobre su cabeza, un fluorescente parpadea con un zumbido débil. Mira en todas direcciones. Puertas cerradas, pasillos que se pierden en la oscuridad, una recepción en penumbra al fondo. Nadie. Nada. Y aun así, no puede sacudirse la sensación de que alguien —o algo— la observa desde lo alto.
+
+(text-colour:yellow)[Samantha:] —Solo… sigue adelante.
+
+(if: $estado's cap3's consulta is "hartmann_sale")[(display: "_frag/cap3/hall/hartmann")]
+(display: "_frag/cap3/hall/menu")
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «Huele a desinfectante» (olor; HOS-05).
+- «sobre su cabeza, un fluorescente parpadea con un zumbido débil» (luz y sonido; HOS-05).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
+- «Sus pasos resuenan demasiado fuertes»: con el verbo, lo normal es el adverbio. Opciones: a) dejarlo así; b) «resuenan demasiado fuerte»; c) «suenan demasiado fuertes en el silencio». **Resuelta por el autor (2026-12-10): b**, aplicada en la narración enriquecida.

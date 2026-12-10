@@ -1,7 +1,7 @@
 ---
 id: cap3/hall/menu
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -44,10 +44,12 @@ Sin texto propio: solo los enlaces de `_datos/cap3/destinos` (ficha `destinos`),
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Sin texto propio: solo los enlaces de `_datos/cap3/destinos` (ficha `destinos`), en el orden de esa tabla, filtrados por la disponibilidad de los hechos obligatorios.
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-
+Ninguna.

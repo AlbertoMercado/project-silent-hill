@@ -1,7 +1,7 @@
 ---
 id: cap3/destinos
 capitulo: 3
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: datos
@@ -55,9 +55,23 @@ Ninguna.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+| destino | pasaje | texto del enlace |
+|---|---|---|
+| puerta principal (sin la llave) | Puerta Principal | Ir a la puerta principal |
+| puerta principal (con la llave) | Salida Puerta | Abrir la puerta principal con la llave |
+| recepción | Recepción | Asomarse a la recepción |
+| aseos | Aseos | Ir a los aseos |
+| cafetería | Cafetería | Ir a la cafetería |
+| biblioteca | Biblioteca | Ir a la biblioteca |
+| escalera (normal) | Escalera | Subir las escaleras |
+| escalera (Cheshire espera) | Escalera | Acercarse a Cheshire |
+| sala de consultas | Sala de Consulta | Entrar en la sala de consultas |
+| patio | Patio | Salir al patio |
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+Ninguno.
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
+Ninguna.
