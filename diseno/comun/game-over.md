@@ -1,7 +1,7 @@
 ---
 id: comun/game-over
 capitulo: comun
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -70,9 +70,27 @@ Samantha no se mueve.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+En un rincón de la habitación, sentada en el suelo, con la espalda contra la pared fría, está Samantha. La camisa de fuerza le sujeta los brazos cruzados sobre el pecho; la tela, gruesa y áspera, apenas cede cuando respira. Tiene el pelo desordenado y la mirada perdida en algún punto de las baldosas. De vez en cuando, un parpadeo que no controla le cruza la cara.
+
+En lo alto de la pared, la ventana pequeña con sus tres barrotes. Debajo, el escritorio metálico y su silla, la cama individual con el colchón hundido y, a un lado, la puerta del baño. Huele a desinfectante, a metal oxidado y a humedad.
+
+Al otro lado de la puerta de metal gris, en el pasillo, el Dr. Samuel Hartmann mira por la mirilla. Se queda así un momento. Da un pequeño suspiro y se aparta de la puerta.
+
+(text-colour:navy)[Dr. Hartmann:] —Lo siento, Sam…
+
+Sus pasos se alejan por el pasillo, cada vez más débiles, hasta que dejan de oírse.
+
+Samantha no se mueve.
+
+<span class="titulo">GAME OVER</span>
+(display:"_frag/juego/reiniciar")
 
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
+- «con la espalda contra la pared fría» (temperatura; la pared del rincón, ya en la narración).
+- «la tela, gruesa y áspera, apenas cede cuando respira» (tacto; la camisa de fuerza, ya en la narración). Sobrio, sin regodeo (N8).
+- «a metal oxidado» (olor; L207-04: desinfectante, metal oxidado, humedad; la ficha permite metal).
+- «cada vez más débiles» (sonido; los pasos que se alejan, permitido por la ficha).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
