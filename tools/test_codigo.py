@@ -19,7 +19,7 @@ import tempfile
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, 'shared', 'logic', 'codigo_datos.twee')
 LOGICA = os.path.join(RAIZ, 'shared', 'logic', 'codigo.twee')
-FINAL_CAP2 = os.path.join(RAIZ, 'Capitulo 2', 'fuente', 'final.twee')
+COMBINACIONES_CAP2 = os.path.join(RAIZ, 'tests', 'combinaciones', 'capitulo-2.json')
 fallos = 0
 
 
@@ -55,8 +55,9 @@ def tablas():
 
 
 def palabras_final_cap2():
-    """Palabras que puede escribir hoy el Final del cap. 2 (los strings en mayúsculas de su (cond:))."""
-    return set(re.findall(r'"([A-Z][A-Z-]+)"', open(FINAL_CAP2, encoding='utf-8').read()))
+    """Palabras que escribe hoy el Final del cap. 2: las de tests/combinaciones/capitulo-2.json, que
+    tools/contar_combinaciones.py saca jugando el Final (desde T-035 genera la palabra con _frag/codigo/generar)."""
+    return set(json.load(open(COMBINACIONES_CAP2, encoding='utf-8'))['combinaciones'].values())
 
 
 def decisiones(texto_dm):

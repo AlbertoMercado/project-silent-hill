@@ -896,7 +896,9 @@
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
 "cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"SPEED\")",
 "codigo_final": "the string \"SPEED\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
 "correr_puerta_principal": "the boolean value 'false'",
 "encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
@@ -1648,7 +1650,7 @@
 "b69595030764",
 "d08edc2b6cae",
 "9f980edbd823",
-"1befcafded9c"
+"307eb7b34f95"
 ],
 [
 "4969948cfe16",
@@ -1656,7 +1658,7 @@
 "482ceaa8831c",
 "2a0bf039b148",
 "6263c36a171a",
-"fdc6ded7f6ad"
+"2f544c7945b2"
 ],
 [
 "4969948cfe16",
@@ -1665,7 +1667,7 @@
 "f057b12f1a9d",
 "bd31d7345df7",
 "73a7c8fa6589",
-"f22ef36a98a4"
+"c8381ed0de42"
 ],
 [
 "4969948cfe16",
@@ -1676,7 +1678,7 @@
 "8835076fd365",
 "5ddf8737f6f4",
 "53b4959e6125",
-"7b4fe0703cb1"
+"defc42389ed1"
 ],
 [
 "4969948cfe16",
@@ -1687,7 +1689,7 @@
 "1be7bd24506e",
 "c5cc83e7d11b",
 "ceaccfb6d164",
-"8a86a08a9a50"
+"88cf95e30569"
 ],
 [
 "4969948cfe16",
@@ -1698,7 +1700,7 @@
 "81974fecfc3b",
 "991ea80b9db8",
 "c95fc8cf73f1",
-"db9f57d0b620"
+"4fcd0ba7625c"
 ],
 [
 "4969948cfe16",
@@ -1713,7 +1715,7 @@
 "31807cb8e4a3",
 "5e5273f4183e",
 "a13495ac3869",
-"cd819d0ce2b8"
+"56f23aa93610"
 ],
 [
 "4969948cfe16",
@@ -1726,7 +1728,7 @@
 "aeb6b856626b",
 "9beac282683d",
 "6f20c4587abb",
-"2a9204a8f351"
+"f5f2fe8732c9"
 ],
 [
 "4969948cfe16",
@@ -1737,7 +1739,7 @@
 "b8f458379394",
 "0a82bb9ec55b",
 "fbcb941b9435",
-"873e54904613"
+"39d22b134047"
 ],
 [
 "4969948cfe16",
@@ -1747,7 +1749,7 @@
 "13ea32ef8d32",
 "54274ac966a8",
 "3b679fdd7948",
-"0887a72c3d66"
+"f1aa35bb45ed"
 ],
 [
 "4969948cfe16",
@@ -1757,7 +1759,7 @@
 "0e2d178a8205",
 "14fffcb06df8",
 "8bec40c6a4e4",
-"1fc2ca283b85"
+"eec4345f5a27"
 ],
 [
 "4969948cfe16",
@@ -1770,7 +1772,7 @@
 "f4fc4394508f",
 "d8114d1b054a",
 "05e05b92b4d6",
-"199f29ebd81a"
+"571799b9727f"
 ],
 [
 "4969948cfe16",
@@ -1782,7 +1784,7 @@
 "9809130a8d23",
 "ee4661b1ee15",
 "f6f18dd96876",
-"7451acf055c4"
+"4865ab4b20ae"
 ],
 [
 "4969948cfe16",
@@ -1806,7 +1808,7 @@
 "dc445c5af292",
 "0fcbe604efe6",
 "50174ebda97b",
-"f041dd54da32"
+"d8dc169b52b7"
 ],
 [
 "4969948cfe16",
@@ -1816,7 +1818,7 @@
 "3cfd5e3ec3b2",
 "d78273bf809a",
 "143b91e60f61",
-"2565e89744b0"
+"05ac19d4d977"
 ],
 [
 "4969948cfe16",
@@ -1843,7 +1845,7 @@
 "1ee13446bc28",
 "b61b8c147400",
 "882076286fd4",
-"85e9ba5b00c3"
+"d15e3ddeea2d"
 ],
 [
 "4969948cfe16",
@@ -1855,7 +1857,7 @@
 "a40bc9cf3dd5",
 "cf1d8a4376bb",
 "8f8dcd408155",
-"00d88747f435"
+"5276b447941c"
 ],
 [
 "4969948cfe16",
@@ -1866,7 +1868,7 @@
 "faee1b998fd5",
 "76913c6a464e",
 "ebb67ae75299",
-"2fd61ce3129a"
+"af47f20b7d41"
 ],
 [
 "4969948cfe16",
@@ -1880,7 +1882,7 @@
 "5fbe18d894f1",
 "eaa8f8ba3f6b",
 "31fbf3ada2b7",
-"da15b3531c8c"
+"7fd6bb4ce2b1"
 ],
 [
 "4969948cfe16",
@@ -1895,7 +1897,7 @@
 "0c5acbe556ea",
 "4aceb6493fc2",
 "3063d8dd0b6a",
-"ca4adf1b9b35"
+"c1145c3c5a85"
 ],
 [
 "4969948cfe16",
@@ -1913,40 +1915,10 @@
 "690a0299ab86",
 "f96210745231",
 "9ab64a495084",
-"d35f0198abdd"
+"83ab87d6bdbc"
 ]
 ],
 "pasos": {
-"00d88747f435": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nGRATEFUL\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"GRATEFUL\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"aceptado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"total_paginas": "the number 5"
-}
-},
 "011a9fef2dfc": {
 "enlaces": [
 "Bajar a la Planta 1",
@@ -2005,6 +1977,36 @@
 "pagina_libro": "the number 1",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
+"05ac19d4d977": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSCARE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"SCARE\")",
+"codigo_final": "the string \"SCARE\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -2096,33 +2098,6 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"0887a72c3d66": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nANGRY\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "the string \"ANGRY\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'true'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
 }
 },
@@ -2393,35 +2368,6 @@
 "total_paginas": "the number 5"
 }
 },
-"199f29ebd81a": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nREJECT\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"REJECT\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'true'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"rechazado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "1be7bd24506e": {
 "enlaces": [
 "Ignorar a Cheshire y entrar en la Sala de Consultas",
@@ -2449,34 +2395,6 @@
 "pagina_libro": "the number 1",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"1befcafded9c": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"SPEED\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -2541,34 +2459,6 @@
 "total_paginas": "the number 5"
 }
 },
-"1fc2ca283b85": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHELP\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "the string \"HELP\"",
-"correr_puerta_principal": "the boolean value 'true'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'true'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
 "21e41fe1f5c7": {
 "enlaces": [
 "Bajar a la Planta 1",
@@ -2600,34 +2490,6 @@
 "total_paginas": "the number 5"
 }
 },
-"2565e89744b0": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSCARE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"SCARE\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "2a0bf039b148": {
 "enlaces": [
 "Sala de Consultas"
@@ -2656,62 +2518,32 @@
 "total_paginas": "the number 5"
 }
 },
-"2a9204a8f351": {
+"2f544c7945b2": {
 "enlaces": [],
 "errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHIDDEN\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"HIDDEN\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"aceptado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"2fd61ce3129a": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nNOTHING\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nIGNORE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
 "vars": {
 "ataque_planta_3": "the boolean value 'false'",
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"NOTHING\"",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"IGNORE\")",
+"codigo_final": "the string \"IGNORE\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
 "correr_puerta_principal": "the boolean value 'false'",
 "encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
 "enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"rechazado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
 "herida": "the boolean value 'false'",
 "huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'true'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -2771,6 +2603,36 @@
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"307eb7b34f95": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"SPEED\")",
+"codigo_final": "the string \"SPEED\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -2864,6 +2726,36 @@
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
+"39d22b134047": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nBLOOD\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"BLOOD\")",
+"codigo_final": "the string \"BLOOD\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -3136,6 +3028,37 @@
 "total_paginas": "the number 5"
 }
 },
+"4865ab4b20ae": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nFEAR\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"FEAR\")",
+"codigo_final": "the string \"FEAR\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"rechazado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
 "4969948cfe16": {
 "enlaces": [
 "Bajar a la Planta 1",
@@ -3260,6 +3183,36 @@
 "total_paginas": "the number 5"
 }
 },
+"4fcd0ba7625c": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nIGNORE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"IGNORE\")",
+"codigo_final": "the string \"IGNORE\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'true'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
 "50174ebda97b": {
 "enlaces": [
 "Fin capítulo 2"
@@ -3288,6 +3241,38 @@
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
+"5276b447941c": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nGRATEFUL\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"GRATEFUL\")",
+"codigo_final": "the string \"GRATEFUL\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"aceptado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
@@ -3376,6 +3361,66 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
+"56f23aa93610": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"SPEED\")",
+"codigo_final": "the string \"SPEED\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
+"571799b9727f": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nREJECT\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"REJECT\")",
+"codigo_final": "the string \"REJECT\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'true'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"rechazado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -3679,35 +3724,6 @@
 "total_paginas": "the number 5"
 }
 },
-"7451acf055c4": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nFEAR\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"FEAR\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"rechazado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
 "76913c6a464e": {
 "enlaces": [
 "Sala de consultas"
@@ -3735,34 +3751,6 @@
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"total_paginas": "the number 5"
-}
-},
-"7b4fe0703cb1": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"SPEED\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
 }
 },
@@ -3821,6 +3809,38 @@
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
+"total_paginas": "the number 5"
+}
+},
+"7fd6bb4ce2b1": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHIDDEN\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"HIDDEN\")",
+"codigo_final": "the string \"HIDDEN\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'true'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"aceptado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -3886,59 +3906,33 @@
 "total_paginas": "the number 5"
 }
 },
-"85e9ba5b00c3": {
+"83ab87d6bdbc": {
 "enlaces": [],
 "errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nANGRY\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nCHANGE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
 "vars": {
 "ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "the string \"ANGRY\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'true'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"total_paginas": "the number 5"
-}
-},
-"873e54904613": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nBLOOD\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"BLOOD\"",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"CHANGE\")",
+"codigo_final": "the string \"CHANGE\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
 "correr_puerta_principal": "the boolean value 'false'",
 "encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
 "enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
+"estado.cuchillo": "the string \"aceptado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'true'",
 "intento_huir_puerta_principal": "the boolean value 'false'",
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
@@ -4005,7 +3999,7 @@
 "total_paginas": "the number 5"
 }
 },
-"8a86a08a9a50": {
+"88cf95e30569": {
 "enlaces": [],
 "errores": [],
 "texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nIGNORE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
@@ -4014,7 +4008,9 @@
 "charla_cheshire_207": "the boolean value 'false'",
 "cheshire_207": "the boolean value 'false'",
 "cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"IGNORE\")",
 "codigo_final": "the string \"IGNORE\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
 "correr_puerta_principal": "the boolean value 'false'",
 "encuentro_samantha_pasillo": "the boolean value 'false'",
 "enfado_cheshire": "the boolean value 'false'",
@@ -4519,6 +4515,37 @@
 "total_paginas": "the number 5"
 }
 },
+"af47f20b7d41": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nNOTHING\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"NOTHING\")",
+"codigo_final": "the string \"NOTHING\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"rechazado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'true'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
 "b61b8c147400": {
 "enlaces": [
 "Sala de consultas"
@@ -4786,6 +4813,37 @@
 "total_paginas": "the number 5"
 }
 },
+"c1145c3c5a85": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHOPE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"HOPE\")",
+"codigo_final": "the string \"HOPE\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"entregado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Entregar cuchillo|Entregar]]\", and 1 other item)",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
 "c5cc83e7d11b": {
 "enlaces": [
 "Sala de Consultas"
@@ -4845,6 +4903,35 @@
 "total_paginas": "the number 5"
 }
 },
+"c8381ed0de42": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"SPEED\")",
+"codigo_final": "the string \"SPEED\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'true'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
 "c8cffc596a70": {
 "enlaces": [
 "Correr a la planta 1",
@@ -4900,62 +4987,6 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
-"ca4adf1b9b35": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHOPE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"HOPE\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"entregado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Entregar cuchillo|Entregar]]\", and 1 other item)",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"cd819d0ce2b8": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"SPEED\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
 "rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
@@ -5082,6 +5113,37 @@
 "total_paginas": "the number 5"
 }
 },
+"d15e3ddeea2d": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nANGRY\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"ANGRY\")",
+"codigo_final": "the string \"ANGRY\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'true'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
 "d1814a491ee0": {
 "enlaces": [
 "Inspeccionar Cama",
@@ -5109,35 +5171,6 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"d35f0198abdd": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nCHANGE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "the string \"CHANGE\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"aceptado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'true'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
 },
@@ -5231,6 +5264,38 @@
 "total_paginas": "the number 5"
 }
 },
+"d8dc169b52b7": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nREJECT\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"REJECT\")",
+"codigo_final": "the string \"REJECT\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"rechazado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'true'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
 "d94eb48663b0": {
 "enlaces": [
 "Bajar Planta 1",
@@ -5261,64 +5326,6 @@
 "total_paginas": "the number 5"
 }
 },
-"da15b3531c8c": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHIDDEN\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"HIDDEN\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'true'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"aceptado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"db9f57d0b620": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nIGNORE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "the string \"IGNORE\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'true'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
 "dc445c5af292": {
 "enlaces": [
 "Correr a la planta 1"
@@ -5346,6 +5353,36 @@
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"total_paginas": "the number 5"
+}
+},
+"defc42389ed1": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"SPEED\")",
+"codigo_final": "the string \"SPEED\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
 }
 },
@@ -5470,6 +5507,36 @@
 "total_paginas": "the number 5"
 }
 },
+"eec4345f5a27": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHELP\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"HELP\")",
+"codigo_final": "the string \"HELP\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'true'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'true'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
 "ef7edc500305": {
 "enlaces": [
 "← Anterior",
@@ -5497,36 +5564,6 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 2",
 "rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"f041dd54da32": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nREJECT\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'true'",
-"charla_cheshire_207": "the boolean value 'true'",
-"cheshire_207": "the boolean value 'true'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"REJECT\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"rechazado\"",
-"habitacion_207_planta_3": "the boolean value 'true'",
-"herida": "the boolean value 'true'",
-"huyendo_planta_3": "the boolean value 'true'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
-"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
-"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
 "total_paginas": "the number 5"
 }
 },
@@ -5591,6 +5628,35 @@
 "total_paginas": "the number 5"
 }
 },
+"f1aa35bb45ed": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nANGRY\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'false'",
+"charla_cheshire_207": "the boolean value 'false'",
+"cheshire_207": "the boolean value 'false'",
+"cheshire_planta_1": "the boolean value 'true'",
+"codigo_cadena": "an array (with the string \"ANGRY\")",
+"codigo_final": "the string \"ANGRY\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'true'",
+"enfermera": "the boolean value 'false'",
+"estado.cuchillo": "the string \"sin_ofrecer\"",
+"habitacion_207_planta_3": "the boolean value 'false'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'false'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_planta_1": "an array (with 3 items)",
+"total_paginas": "the number 5"
+}
+},
 "f1fe68b87936": {
 "enlaces": [
 "Siguiente →",
@@ -5649,33 +5715,6 @@
 "total_paginas": "the number 5"
 }
 },
-"f22ef36a98a4": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nSPEED\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'false'",
-"codigo_final": "the string \"SPEED\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'true'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'false'",
-"intento_huir_puerta_principal": "the boolean value 'true'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
-"total_paginas": "the number 5"
-}
-},
 "f4fc4394508f": {
 "enlaces": [
 "Correr a la planta 1"
@@ -5701,6 +5740,38 @@
 "libro_207_planta_2": "the boolean value 'false'",
 "pagina_libro": "the number 1",
 "rutas_disponibles_pasillo": "an array (with the string \"[[Correr a la planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"total_paginas": "the number 5"
+}
+},
+"f5f2fe8732c9": {
+"enlaces": [],
+"errores": [],
+"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nHIDDEN\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
+"vars": {
+"ataque_planta_3": "the boolean value 'true'",
+"charla_cheshire_207": "the boolean value 'true'",
+"cheshire_207": "the boolean value 'true'",
+"cheshire_planta_1": "the boolean value 'false'",
+"codigo_cadena": "an array (with the string \"HIDDEN\")",
+"codigo_final": "the string \"HIDDEN\"",
+"codigo_tablas": "a datamap (with \"cordura\", \"afinidad\", \"tramo_inicio\", \"limites\", )",
+"correr_puerta_principal": "the boolean value 'false'",
+"encuentro_samantha_pasillo": "the boolean value 'false'",
+"enfado_cheshire": "the boolean value 'false'",
+"enfermera": "the boolean value 'true'",
+"estado.cuchillo": "the string \"aceptado\"",
+"habitacion_207_planta_3": "the boolean value 'true'",
+"herida": "the boolean value 'false'",
+"huyendo_planta_3": "the boolean value 'true'",
+"ignora_cheshire": "the boolean value 'false'",
+"intento_huir_puerta_principal": "the boolean value 'false'",
+"libro_207_planta_2": "the boolean value 'false'",
+"pagina_libro": "the number 1",
+"rutas_disponibles": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
+"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
+"rutas_disponibles_pasillo": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 1 other item)",
+"rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
 "total_paginas": "the number 5"
 }
@@ -5825,33 +5896,6 @@
 "rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
 "rutas_disponibles_planta_1": "an array (with the string \"[[Sala de Consultas|Consulta]]\")",
 "rutas_disponibles_planta_3": "an array (with the string \"[[Bajar Planta 1|Planta 1]]\", and 2 other items)",
-"total_paginas": "the number 5"
-}
-},
-"fdc6ded7f6ad": {
-"enlaces": [],
-"errores": [],
-"texto": "Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.\nEn el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.\nCuando termina, deja el bolígrafo con cuidado, levanta la mirada y sonríe suavemente. Se quita las gafas, frotándose un instante el puente de la nariz antes de dirigirse a ti.\nDr. Hartmann: —La sesión de hoy ha sido muy… reveladora. Estoy deseando saber qué harás a continuación.\nCon un movimiento lento, se pone en pie, acomoda la bata blanca sobre sus hombros y deja la carpeta a un lado. Da unos pasos hacia el centro de la sala, pero se detiene, como recordando algo que casi había olvidado.\nSe palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo contempla un segundo, con expresión pensativa, y luego lo sostiene frente a ti, como si quisiera depositarlo directamente en tus manos.\nDr. Hartmann: —Vas a necesitar esto si quieres continuar.\nEl papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:\n\nIGNORE\n\nEl doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.\n\nFIN CAPÍTULO 2",
-"vars": {
-"ataque_planta_3": "the boolean value 'false'",
-"charla_cheshire_207": "the boolean value 'false'",
-"cheshire_207": "the boolean value 'false'",
-"cheshire_planta_1": "the boolean value 'true'",
-"codigo_final": "the string \"IGNORE\"",
-"correr_puerta_principal": "the boolean value 'false'",
-"encuentro_samantha_pasillo": "the boolean value 'false'",
-"enfado_cheshire": "the boolean value 'false'",
-"enfermera": "the boolean value 'false'",
-"estado.cuchillo": "the string \"sin_ofrecer\"",
-"habitacion_207_planta_3": "the boolean value 'false'",
-"herida": "the boolean value 'false'",
-"huyendo_planta_3": "the boolean value 'false'",
-"ignora_cheshire": "the boolean value 'true'",
-"intento_huir_puerta_principal": "the boolean value 'false'",
-"libro_207_planta_2": "the boolean value 'false'",
-"pagina_libro": "the number 1",
-"rutas_disponibles_consulta": "an array (with the string \"[[Fin capítulo 2|Final]]\")",
-"rutas_disponibles_planta_1": "an array (with 3 items)",
 "total_paginas": "the number 5"
 }
 }

@@ -1,28 +1,18 @@
 :: Final [escena-sin-titulo] {"position":"2700,300","size":"100,100"}
-<!-- lee: $habitacion_207_planta_3, $ataque_planta_3, $cheshire_planta_1, $ignora_cheshire, $enfado_cheshire, $correr_puerta_principal, $herida, $estado's cuchillo | escribe: $codigo_final -->{
-(set:_cuchillo to $estado's cuchillo)
-(set:_acepto_cuchillo to _cuchillo is in (a:"aceptado", "utilizado", "entregado"))
-(set:$codigo_final to (cond:
-(not $habitacion_207_planta_3) and (not $ataque_planta_3) and (not $cheshire_planta_1), "SPEED",
-(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $ignora_cheshire, "IGNORE",
-(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $enfado_cheshire, "ANGRY",
-(not $habitacion_207_planta_3) and (not $ataque_planta_3) and $correr_puerta_principal, "HELP",
-(not $habitacion_207_planta_3) and (not $herida) and $ataque_planta_3, "SCARE",
-(not $habitacion_207_planta_3) and $herida, "BLOOD",
-(_cuchillo is "rechazado") and $herida, "REJECT",
-(_cuchillo is "rechazado") and $ataque_planta_3 and (not $herida), "FEAR",
-(_cuchillo is "rechazado") and (not $ataque_planta_3) and $ignora_cheshire, "MY-WAY",
-(_cuchillo is "rechazado") and (not $ataque_planta_3) and $enfado_cheshire, "MAD",
-(_cuchillo is "rechazado") and (not $ataque_planta_3) and $correr_puerta_principal, "OUR-WAY",
-(_cuchillo is "rechazado") and (not $ataque_planta_3) and (not $herida), "NOTHING",
-(_cuchillo is "aceptado") and $ataque_planta_3, "HIDDEN",
-_acepto_cuchillo and (not $ataque_planta_3) and $ignora_cheshire, "CHANGE",
-_acepto_cuchillo and (not $ataque_planta_3) and $enfado_cheshire, "CRAZY",
-_acepto_cuchillo and (not $ataque_planta_3) and $correr_puerta_principal, "NO-ESCAPE",
-(_cuchillo is "aceptado") and (not $ataque_planta_3), "GRATEFUL",
-(_cuchillo is "utilizado"), "KNIFE",
-(_cuchillo is "entregado"), "HOPE",
-true, "UNKNOWN"))
+<!-- lee: $ataque_planta_3, $herida, $estado's cuchillo, $cheshire_planta_1, $ignora_cheshire, $enfado_cheshire, $correr_puerta_principal | escribe: $codigo_final, $codigo_cadena, $codigo_tablas
+     Palabra del cap. 2 con _frag/codigo/generar (docs/CODIGO-ENCADENADO.md §5; T-035): las decisiones con los mismos valores que _datos/codigo/cap2
+     y tools/contar_combinaciones.py. «sin_eleccion» no debería darse: si aparece, no está en la tabla y $codigo_final queda vacío. -->{
+(set:_cheshire to (cond:
+(not $cheshire_planta_1), "sin_encuentro",
+$ignora_cheshire, "ignorada",
+$enfado_cheshire, "enfadada",
+$correr_puerta_principal, "plan",
+true, "sin_eleccion"))
+(set:_encuentro to (cond:$ataque_planta_3, "si", "no"))
+(set:_herida to (cond:$herida, "si", "no"))
+(set:_capitulo to 2)
+(set:_decisiones to (dm:"encuentro", _encuentro, "herida", _herida, "cuchillo", $estado's cuchillo, "cheshire", _cheshire, "fragmentos", 0))
+(display:"_frag/codigo/generar")
 }
 Una amplia habitación blanca. No hay sombras, ni murmullos… solo un silencio aséptico, iluminado por una claridad que hiere los ojos.
 En el centro de esa blancura, el doctor Samuel Hartmann permanece sentado en su sillón. Una pierna cruzada sobre la otra, una carpeta en su regazo. El bolígrafo rasga el papel con calma metódica; cada trazo parece pesar más de lo que debería.
@@ -37,7 +27,7 @@ Se palmea el bolsillo de la bata y extrae un pequeño trozo de papel doblado. Lo
 
 El papel se despliega. Su caligrafía firme y precisa revela un mensaje escrito con tinta negra:
 
-<div class="pagina-libro normas-juego"><h3>$codigo_final</h3></div>
+<div class="pagina-libro normas-juego"><h3>(verbatim-print:$codigo_final)</h3></div>
 
 El doctor sonríe con un aire casi paternal, aunque sus ojos, cansados, parecen guardar un peso más oscuro.
 
