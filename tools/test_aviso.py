@@ -4,8 +4,8 @@
 Compila con Tweego shared/logic + tests/aviso/comun (un «Aviso de contenido» de relleno) + cada capítulo de prueba de
 tests/aviso/, lo juega en Chromium y comprueba: que el capítulo empieza en el aviso, que «Continuar» lleva a su primera
 pantalla (la de la etiqueta inicio-capitulo, se llame como se llame) y que, sin esa etiqueta, el error se ve en pantalla.
-Si existe shared/aviso/ (el texto de verdad), comprueba además que define el pasaje «Aviso de contenido» y que termina
-con el enlace común.
+Si existe shared/aviso/ (el texto de verdad), comprueba además que define el pasaje «Aviso de contenido», con las etiquetas
+no-hud y escena-sin-titulo (T-073), y que termina con el enlace común.
 
 Uso: python3 tools/test_aviso.py     (código de salida 0 = todo bien)
 """
@@ -18,6 +18,7 @@ import tempfile
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ULTIMO = "[...document.querySelectorAll('tw-passage')].pop()"
 fallos = 0
+ETIQUETAS_AVISO = {'no-hud', 'escena-sin-titulo'}   # docs/JUEGO.md §6 (T-052, T-073)
 
 
 def comprobar(nombre, condicion, detalle=''):
@@ -59,11 +60,15 @@ def estatico():
         return
     todo = ''.join(open(os.path.join(carpeta, f), encoding='utf-8').read()
                    for f in sorted(os.listdir(carpeta)) if f.endswith('.twee'))
-    m = re.search(r'^:: Aviso de contenido\b[^\n]*\n(.*?)(?=^:: |\Z)', todo, re.M | re.S)
+    m = re.search(r'^:: Aviso de contenido\b([^\n]*)\n(.*?)(?=^:: |\Z)', todo, re.M | re.S)
     comprobar('shared/aviso/ define el pasaje «Aviso de contenido»', m is not None)
     if m:
+        cabecera = re.search(r'\[([^\]]*)\]', m.group(1))
+        etiquetas = set(cabecera.group(1).split()) if cabecera else set()
+        comprobar('«Aviso de contenido» lleva las etiquetas no-hud y escena-sin-titulo (T-073)',
+                  ETIQUETAS_AVISO <= etiquetas, sorted(etiquetas))
         comprobar('«Aviso de contenido» termina con (display:"_frag/aviso/continuar")',
-                  m.group(1).rstrip().endswith('(display:"_frag/aviso/continuar")'), m.group(1)[-120:])
+                  m.group(2).rstrip().endswith('(display:"_frag/aviso/continuar")'), m.group(2)[-120:])
 
 
 def main():
@@ -81,6 +86,9 @@ def main():
                 pag.goto('file://' + html)
                 pag.wait_for_selector('tw-passage')
                 comprobar(f'{cap}: empieza en el aviso', 'AVISO-RELLENO' in texto(pag), texto(pag))
+                etiquetas = set((pag.evaluate(f"() => {ULTIMO}.getAttribute('tags')") or '').split())
+                comprobar(f'{cap}: el aviso lleva no-hud y escena-sin-titulo (T-073)', ETIQUETAS_AVISO <= etiquetas,
+                          sorted(etiquetas))
                 pulsar(pag, 'Continuar')
                 comprobar(f'{cap}: «Continuar» lleva a la pantalla con inicio-capitulo', primera in texto(pag), texto(pag))
                 comprobar(f'{cap}: sin errores de Harlowe', not errores(pag), errores(pag)[:3])
