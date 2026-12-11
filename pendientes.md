@@ -6,9 +6,9 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-10, al cerrar la sesión de preparacion-pasaje (T-070, T-072, T-075) , generacion-pasaje (T-116) e implementacion (T-094, con T-081 como condición de T-005; T-035; T-046) y arquitectura (T-069), todas hechas. Actualizado el 2026-12-11._
+_Actualizado: 2026-12-10, al cerrar la sesión de preparacion-pasaje (T-070, T-072, T-075) , generacion-pasaje (T-116) e implementacion (T-094, con T-081 como condición de T-005; T-035; T-046) y arquitectura (T-069, T-067), todas hechas. Actualizado el 2026-12-11._
 
-**Abre con:** revisión del autor (sin rol de IA): T-117, pasar a `aprobada` las 7 fichas comunes de `diseno/comun/`, que desbloquea T-051, T-053 y T-055; y las fichas del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112, que desbloquean T-005) y del fragmento 1 (T-115, que desbloquea T-029). Con IA, lo que recomiende `python3 tools/pendientes.py` (hoy, `Rol: arquitectura. Tarea: T-067`).
+**Abre con:** revisión del autor (sin rol de IA): T-117, pasar a `aprobada` las 7 fichas comunes de `diseno/comun/`, que desbloquea T-051, T-053 y T-055; y las fichas del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112, que desbloquean T-005) y del fragmento 1 (T-115, que desbloquea T-029). Con IA, lo que recomiende `python3 tools/pendientes.py` (hoy, `Rol: arquitectura. Tarea: T-071`; T-118, del mismo rol, toca `docs/CODIGO-ENCADENADO.md` y es corta).
 
 **Qué es:** el autor lee las fichas en `enriquecida` (narración enriquecida, AÑADIDOS y DUDAS) y, si está conforme, cambia `estado: enriquecida` por `estado: aprobada` (y rellena `aprobacion:`). Es la puerta que deja pasar a implementacion.
 
