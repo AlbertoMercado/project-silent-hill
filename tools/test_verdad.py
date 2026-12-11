@@ -4,7 +4,7 @@
 Compila con Tweego shared/logic + tests/verdad/ (arnés y fragmentos de prueba), lo juega en Chromium (Playwright)
 pulsando enlaces y comprueba: el siguiente fragmento sin leer, la paginación, «completo» = llegar a la última página
 en una misma lectura (V-2), que leer a medias no cuenta, que la Verdad suma una sola vez por lectura, la reacción
-del fragmento y qué pasa cuando no queda fragmento.
+del fragmento (con la temporal _brazos que le pasa el cierre, T-069) y qué pasa cuando no queda fragmento.
 
 Uso: python3 tools/test_verdad.py     (código de salida 0 = todo bien)
 """
@@ -75,8 +75,14 @@ def jugar(p):
     p.pulsar('Cerrar')
     comprobar('completo aunque se retroceda: Verdad 1', p.estado() == ['1', 'true'], p.estado())
     comprobar('reacción del fragmento 1', 'REACCION-1' in p.texto(), p.texto())
+    comprobar('la reacción lee la temporal del cierre: _brazos «marcados» (T-069)', 'REACCION-1;marcados' in p.texto(),
+              p.texto())
     p.pulsar('Recargar')
     comprobar('volver a mostrar el cierre no suma otra vez', p.estado() == ['1', 'true'], p.estado())
+    p.pulsar('Recargar limpios')
+    comprobar('la reacción lee la temporal del cierre: _brazos «limpios» (T-069)', 'REACCION-1;limpios' in p.texto(),
+              p.texto())
+    comprobar('cambiar _brazos tampoco suma otra vez', p.estado() == ['1', 'true'], p.estado())
     p.pulsar('Volver')
     p.pulsar('Abrir')
     comprobar('siguiente fragmento sin leer: el 2', 'F2P1' in p.texto(), p.texto())

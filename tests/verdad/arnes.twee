@@ -12,8 +12,10 @@ Pruebas del lector de la Verdad
 
 
 :: Estado inicial [startup]
-<!-- Arnés de tools/test_verdad.py (T-043). $estado sin «verdad», como en un capítulo que aún no la ha tocado. -->{
+<!-- Arnés de tools/test_verdad.py (T-043). $estado sin «verdad», como en un capítulo que aún no la ha tocado.
+     $brazos solo sirve para que el cierre pruebe los dos valores de _brazos (T-069). -->{
 (set:$estado to (dm:))
+(set:$brazos to "marcados")
 }
 
 
@@ -33,8 +35,10 @@ Pruebas del lector de la Verdad
 
 
 :: Cerrado
-<!-- lee: $lectura | escribe: $estado's verdad (con la guarda de _frag/verdad/completar) -->(display:"_frag/verdad/completar")
-(display:"_frag/verdad/reaccion")
+<!-- lee: $lectura, $brazos | escribe: $estado's verdad (con la guarda de _frag/verdad/completar); $brazos (en su enlace) -->(display:"_frag/verdad/completar")
+{
+(set:_brazos to $brazos)
+}(display:"_frag/verdad/reaccion")
 {
 (set:_v to "-")
 (if:$estado contains "verdad")[
@@ -42,4 +46,8 @@ Pruebas del lector de la Verdad
 ]
 }#ESTADO;(print:_v);(print:(str:$lectura's completo))
 (link-goto:"Recargar", "Cerrado")
+(link:"Recargar limpios")[
+(set:$brazos to "limpios")
+(goto:"Cerrado")
+]
 (link-goto:"Volver", "Soporte")

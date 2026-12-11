@@ -11,7 +11,7 @@ F1P3
 
 
 :: _frag/verdad/1/reaccion [biblioteca fragmento]
-REACCION-1
+REACCION-1;(print:_brazos)
 
 
 :: _frag/verdad/2/pagina/1 [biblioteca fragmento]

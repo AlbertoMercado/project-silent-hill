@@ -38,7 +38,15 @@ Estado: `$estado's verdad` (fragmentos leídos completos, 0-6; no existe hasta q
 | `_frag/verdad/pagina` | en el pasaje de lectura del capítulo | la página actual |
 | `_frag/verdad/navegacion` | en el pasaje de lectura | «← Anterior» y «Siguiente →», que vuelven al mismo pasaje. El envoltorio (por ejemplo `<div class="nav-libro">`) y el enlace de cerrar son del capítulo |
 | `_frag/verdad/completar` | al cerrar (en el enlace o al principio del pasaje de cierre) | si la lectura fue completa, `$estado's verdad` + 1, acotado a 6, **una vez por lectura**. Se puede mostrar sin `(link:)` porque lleva la guarda `contado` (regla 4) |
-| `_frag/verdad/reaccion` | en el pasaje de cierre, si el capítulo quiere | la reacción del fragmento leído, si existe y la lectura fue completa |
+| `_frag/verdad/reaccion` | en el pasaje de cierre, si el capítulo quiere | la reacción del fragmento leído, si existe y la lectura fue completa. Antes hay que definir las temporales que pida esa reacción (tabla de abajo) |
+
+**Temporales que pide cada reacción** (T-069, decidido por el autor: opción a). La reacción de un fragmento no lee claves de ningún capítulo: lo que dependa del capítulo se lo pasa quien la muestra en una temporal, igual que `_texto`/`_destino` a `enlace_abrir`. Solo la piden las reacciones que la usan:
+
+| fragmento | temporal | valores | quién la define |
+|---|---|---|---|
+| 1 | `_brazos` | `"marcados"` o `"limpios"` (V-4; ficha `diseno/verdad/fragmento-1-reaccion.md`) | en el cap. 3, «Expediente Completo», según D-15 |
+
+Regla para el capítulo: **el pasaje de cierre define, antes de `(display:"_frag/verdad/reaccion")`, las temporales de todo fragmento que se pueda leer en ese capítulo.** Si falta una, Harlowe pinta un error en pantalla (§3). Un fragmento nuevo cuya reacción pida otra temporal se añade a esta tabla, y los capítulos donde se pueda leer la definen.
 
 Lo que cuelga de leer completo **en cada capítulo** (en el cap. 3: cerrar la consulta, que aparezca Marta, afinidad −5; V-3) lo decide el capítulo con `$lectura's completo`, no el lector.
 
@@ -67,6 +75,7 @@ Ejemplo de soporte en un capítulo:
 - `(passages: where its name contains _prefijo)` cuenta las páginas. `starts with` **no existe** en 3.3.9. `contains` sobre el prefijo completo (`_frag/verdad/1/pagina/`) no se confunde con el fragmento 11, que no hay.
 - `(goto:(passage:)'s name)` dentro de un enlace de un pasaje mostrado con `(display:)` vuelve al pasaje **visitado**, no al mostrado.
 - Las variables temporales que crea un pasaje mostrado **no** vuelven al que lo muestra. Por eso las salidas del lector van en `$lectura` y los parámetros de entrada en temporales de quien lo muestra, como en el código encadenado. Leer una temporal no definida es un error: `_sin_fragmento` es obligatoria.
+- Un pasaje mostrado con `(display:)` dentro de otro (cierre → `_frag/verdad/reaccion` → `_frag/verdad/N/reaccion`) **sí lee** las temporales del pasaje visitado. Si no están definidas, el error sale en pantalla («There isn't a temp variable named _brazos in this place.») y un `(if:)`/`(else:)` que la lea se rompe y pinta las dos ramas (comprobado para T-069).
 
 ## 4. Prueba
 
