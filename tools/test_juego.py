@@ -86,6 +86,9 @@ def jugar(p):
     p.pulsar('Subir')
     comprobar('cordura 0: un (link:) lleva a Game Over', 'GAME-OVER-PRUEBA' in p.texto(), p.texto())
     comprobar('Game Over: sin HUD (no-hud)', p.hud()[0] is None)
+    etiquetas = p.pag.evaluate(f"() => {ULTIMO}.getAttribute('tags')") or ''
+    comprobar('Game Over: etiqueta escena-sin-titulo, para el formato de .titulo (T-071)',
+              'escena-sin-titulo' in etiquetas.split(), etiquetas)
     comprobar('sin errores de Harlowe antes de reiniciar', not p.errores(), p.errores()[:3])
     p.pulsar('Volver a empezar')
     comprobar('«Volver a empezar el capítulo» reinicia: primera pantalla con el estado inicial',

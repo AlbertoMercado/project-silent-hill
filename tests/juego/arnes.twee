@@ -65,8 +65,8 @@ Pruebas del HUD, la cordura y el Game Over
 [[Volver|Inicio]]
 
 
-:: Game Over [no-hud]
-<!-- lee: — | escribe: — (de prueba: el de verdad lo escribe implementacion en shared/comun/) -->GAME-OVER-PRUEBA
+:: Game Over [no-hud escena-sin-titulo]
+<!-- lee: — | escribe: — (de prueba: el de verdad lo escribe implementacion en shared/comun/; mismas etiquetas, T-071) -->GAME-OVER-PRUEBA
 (display:"_frag/juego/reiniciar")
 
 

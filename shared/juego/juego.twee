@@ -85,8 +85,9 @@ document.addEventListener('click', function (e) {
 
 :: _frag/juego/reiniciar [biblioteca fragmento]
 <!-- lee: — | escribe: — (reinicia la historia)
-     Enlace del Game Over (M-10): vuelve a empezar el capítulo desde su primera pantalla, que pide la clave de entrada
-     (decidido por el autor, 2026-11-17). (restart:) recarga la página: no queda nada del estado. -->{
+     Enlace del Game Over (M-10): vuelve a empezar el capítulo desde su pasaje de arranque ("start" de _historia.twee):
+     el aviso de contenido y, tras «Continuar», la pantalla que pide la clave de entrada (decidido por el autor, 2026-11-17;
+     docs/JUEGO.md §2 y §6, T-071). (restart:) recarga la página: no queda nada del estado. -->{
 (link:"Volver a empezar el capítulo")[
 (restart:)
 ]
