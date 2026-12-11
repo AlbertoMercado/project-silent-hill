@@ -12,7 +12,7 @@ Las decisiones del autor de este documento son del 2026-11-10. Lo que dice cada 
 
 ```
 Código para empezar el cap. 3:   P2                    KNIFE
-Código para empezar el cap. 4:   P2_P3_C_A             KNIFE_PRINCIPAL_2_GATO
+Código para empezar el cap. 4:   P2_P3_C_A             KNIFE_MARKS_2_WIND
 Código para empezar el cap. 5:   P2_P3_P4_C_A
 ```
 
@@ -29,7 +29,7 @@ Código para empezar el cap. 5:   P2_P3_P4_C_A
 ## 2. Normalización y validación
 
 Lo hace `_frag/codigo/comprobar`:
-1. **Normalizar.** Se quitan **todos** los espacios (`(str-replaced: whitespace, "", …)`) y se pasa a mayúsculas (`(uppercase:)`). Así, ` knife _ Principal ` vale. Una palabra escrita con un espacio dentro (`MY WAY`) queda como `MYWAY`, que es otra palabra, y sale como error.
+1. **Normalizar.** Se quitan **todos** los espacios (`(str-replaced: whitespace, "", …)`) y se pasa a mayúsculas (`(uppercase:)`). Así, ` knife _ Marks ` vale. Una palabra escrita con un espacio dentro (`MY WAY`) queda como `MYWAY`, que es otra palabra, y sale como error.
 2. **Partir.** Se usa `(split: "_", texto + "_")`. El «_» extra es necesario porque `(split:)` descarta el último trozo vacío: sin él, `KNIFE_` daría solo `KNIFE`. Con el truco, `KNIFE_` da dos eslabones (el segundo vacío), `_` da dos vacíos y `A__B` da tres.
 3. **Orden esperado.** Para el capítulo N es `cap2 … cap(N−1)`, y además `cordura` y `afinidad` si N ≥ 4.
 4. **Comprobar cada eslabón.** Cada uno se busca en su tabla, por posición: `$codigo_tablas's (tabla) contains eslabón`.
@@ -38,10 +38,10 @@ Lo hace `_frag/codigo/comprobar`:
 | `$codigo's resultado` | cuándo | ejemplo (empezando el cap. 4) |
 |---|---|---|
 | `vacio` | no se ha escrito nada (o solo espacios) | `""` |
-| `incompleto` | faltan eslabones | `KNIFE` (código antiguo), `KNIFE_PRINCIPAL_2` |
-| `sobrante` | sobran eslabones | `KNIFE_PRINCIPAL_2_GATO_X`; en el cap. 3, el código del cap. 4 |
-| `erroneo` | el número cuadra, pero algún eslabón no está en su tabla | `KNIFE_PRINCIPAL_5_GATO` (posición 3) |
-| `valido` | todo está bien | `KNIFE_PRINCIPAL_2_GATO` |
+| `incompleto` | faltan eslabones | `KNIFE` (código antiguo), `KNIFE_MARKS_2` |
+| `sobrante` | sobran eslabones | `KNIFE_MARKS_2_WIND_X`; en el cap. 3, el código del cap. 4 |
+| `erroneo` | el número cuadra, pero algún eslabón no está en su tabla | `KNIFE_MARKS_5_WIND` (posición 3) |
+| `valido` | todo está bien | `KNIFE_MARKS_2_WIND` |
 
 Si el número de eslabones no cuadra, se responde `incompleto` o `sobrante` antes de mirar las palabras: las posiciones están desalineadas y señalar «el eslabón 3 está mal» engañaría.
 
@@ -87,7 +87,7 @@ Al terminar un capítulo, `_frag/codigo/generar` hace el camino inverso:
 
 | opción | palabras | código | problema |
 |---|---|---|---|
-| **A. Dos eslabones: cordura en número y palabra de tramo** (elegida) | 4 de tramo (la cordura son números) | P2_P3_2_GATO | un eslabón más que B. Ninguno más |
+| **A. Dos eslabones: cordura en número y palabra de tramo** (elegida) | 4 de tramo (la cordura son números) | P2_P3_2_WIND | un eslabón más que B. Ninguno más |
 | B. Un eslabón de estado (16 palabras: tramo × cordura) | 16 | P2_P3_LUNA | 16 palabras que inventar y que «se lean»; la cordura no se reconoce a simple vista |
 | C. Afinidad en número exacto (0-100) | 0 | P2_P3_2_63 | contradice M-08 (viaja el tramo) y D-27 (la afinidad es oculta) |
 | D. Meterlas en la palabra de cada capítulo | ×16 cada tabla | P2_P3 | cientos de palabras: justo lo que M-04 quería evitar |
@@ -124,7 +124,7 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
 <h3>(verbatim-print:$codigo_final)</h3>
 ```
 
-- **Enseñar el código con `(verbatim-print:)`, nunca con `(print:)` ni con `$codigo_final` suelto en el texto.** Harlowe toma `_PRINCIPAL` por una variable temporal y rompe la pantalla. Lo he comprobado en el navegador.
+- **Enseñar el código con `(verbatim-print:)`, nunca con `(print:)` ni con `$codigo_final` suelto en el texto.** Harlowe toma `_MARKS` por una variable temporal y rompe la pantalla. Lo he comprobado en el navegador.
 - **Un código no válido no cambia `$estado`.** Solo cambia `$codigo`:
   - `resultado`;
   - `erroneos`: posiciones (1 = cap. 2) de los eslabones que no están en su tabla, solo cuando el resultado es `erroneo`;
