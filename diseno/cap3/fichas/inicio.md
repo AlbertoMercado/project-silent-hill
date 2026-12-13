@@ -1,8 +1,8 @@
 ---
 id: cap3/inicio
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Inicio
 aprobacion: 2026-12-13
 tipo: hub
 personajes: [samantha, marta, cheshire, hartmann]

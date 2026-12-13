@@ -1,8 +1,8 @@
 ---
 id: verdad/1/pagina/3
 capitulo: verdad
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/verdad/1/pagina/3
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [samantha, hartmann, marta]

@@ -1,8 +1,8 @@
 ---
 id: cap3/estado-inicial
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/cap3/estado_inicial
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [samantha]

@@ -1,0 +1,8 @@
+:: Estado inicial [startup]
+<!-- lee: — | escribe: $estado, $codigo_capitulo_anterior, $combinacion
+     Al abrir el capítulo: $estado vacío (lo llenan _frag/codigo/aplicar y _frag/cap3/estado_inicial, D-45) y los campos de
+     texto vacíos: la clave de Recapitulación y la combinación de Candado (T-081: suelta, fuera de $estado). -->{
+(set:$estado to (dm:))
+(set:$codigo_capitulo_anterior to "")
+(set:$combinacion to "")
+}

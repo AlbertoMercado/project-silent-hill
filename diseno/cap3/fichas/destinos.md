@@ -1,8 +1,8 @@
 ---
 id: cap3/destinos
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _datos/cap3/destinos
 aprobacion: 2026-12-13
 tipo: datos
 personajes: [samantha]

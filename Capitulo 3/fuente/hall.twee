@@ -1,0 +1,69 @@
+:: Hall [escena-sin-titulo]
+<!-- lee: $estado's cap3's consulta | escribe: $estado's cap3's consulta (hartmann_sale a abierta, con guarda: solo pasa una vez)
+     Hub único del capítulo (D-06): todas las salas vuelven aquí. Ficha: diseno/cap3/fichas/hall.md. -->Samantha vuelve al hall principal. Sus pasos resuenan demasiado fuerte. Cada movimiento reverbera contra las paredes como si el lugar entero estuviera escuchando.
+Se detiene. Huele a desinfectante; sobre su cabeza, un fluorescente parpadea con un zumbido débil. Mira en todas direcciones. Puertas cerradas, pasillos que se pierden en la oscuridad, una recepción en penumbra al fondo. Nadie. Nada. Y aun así, no puede sacudirse la sensación de que alguien —o algo— la observa desde lo alto.
+
+(text-colour:yellow)[Samantha:] —Solo… sigue adelante.
+
+(if: $estado's cap3's consulta is "hartmann_sale")[(display: "_frag/cap3/hall/hartmann")\
+(set:$estado's cap3's consulta to "abierta")]
+(display: "_frag/cap3/hall/menu")
+
+
+:: _frag/cap3/hall/hartmann [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Hartmann sale de la consulta (S-3). Lo muestra Hall una vez. Ficha: diseno/cap3/fichas/hall-hartmann.md. -->Ha llegado a mitad del hall cuando escucha el crujido de una bisagra.
+El doctor Hartmann sale de la sala de consultas, cerrándose la bata mientras avanza con paso firme. No la ve, o finge no hacerlo. Sus zapatos resuenan sobre el suelo encerado hasta perderse en la penumbra de otro pasillo. El silencio vuelve a cerrarse sobre el hall.
+Samantha gira la cabeza. La puerta de la consulta ha quedado entornada, apenas unos centímetros, pero lo suficiente para dejar escapar un hilo de luz amarillenta que se estira sobre las baldosas.
+
+
+:: _datos/cap3/destinos [biblioteca datos]
+<!-- lee: — | escribe: $cap3_destinos (solo datos)
+     Destinos del menú del hall (D-35, regla 6), en el orden de la ficha: id, pasaje y texto del enlace. La disponibilidad
+     la decide _frag/cap3/hall/menu. Ficha: diseno/cap3/fichas/destinos.md. -->{
+(set:$cap3_destinos to (a:
+(dm:"id", "puerta", "pasaje", "Puerta Principal", "texto", "Ir a la puerta principal"),
+(dm:"id", "salida", "pasaje", "Salida Puerta", "texto", "Abrir la puerta principal con la llave"),
+(dm:"id", "recepcion", "pasaje", "Recepción", "texto", "Asomarse a la recepción"),
+(dm:"id", "aseos", "pasaje", "Aseos", "texto", "Ir a los aseos"),
+(dm:"id", "cafeteria", "pasaje", "Cafetería", "texto", "Ir a la cafetería"),
+(dm:"id", "biblioteca", "pasaje", "Biblioteca", "texto", "Ir a la biblioteca"),
+(dm:"id", "escalera", "pasaje", "Escalera", "texto", "Subir las escaleras"),
+(dm:"id", "escalera_cheshire", "pasaje", "Escalera", "texto", "Acercarse a Cheshire"),
+(dm:"id", "consulta", "pasaje", "Sala de Consulta", "texto", "Entrar en la sala de consultas"),
+(dm:"id", "patio", "pasaje", "Patio", "texto", "Salir al patio")))
+}
+
+
+:: _frag/cap3/hall/menu [biblioteca fragmento]
+<!-- lee: $estado's cap3 (puerta, aseos, escalera, consulta, cheshire_hall), $estado's inventario (Llave) | escribe: en el enlace: $estado's cap3's cheshire_hall, afinidad +10 (con _frag/afinidad/cambiar)
+     Menú único del hall (D-35), que muestran Inicio y Hall: un enlace por destino disponible de _datos/cap3/destinos, en el
+     orden de la tabla (disponibilidad: tabla «Transiciones» del diseño). Con Cheshire esperando, la escalera suma +10 (D-26)
+     y cualquier otro destino la hace irse (D-07); con (cond:) para no pasar de dos niveles (regla 3).
+     Ficha: diseno/cap3/fichas/hall-menu.md. -->{
+(display:"_datos/cap3/destinos")
+(set:_c3 to $estado's cap3)
+(set:_llave to $estado's inventario contains "Llave")
+(set:_espera to _c3's cheshire_hall is "esperando")
+(set:_escalera to _c3's escalera is "sin_visitar")
+(set:_ok to (dm:
+"puerta", not _llave,
+"salida", _llave,
+"recepcion", (_c3's puerta is "visitada") and (not _llave),
+"aseos", _c3's aseos is "sin_visitar",
+"cafeteria", true,
+"biblioteca", true,
+"escalera", _escalera and (not _espera),
+"escalera_cheshire", _escalera and _espera,
+"consulta", _c3's consulta is "abierta",
+"patio", not _escalera))
+(set:_filas to (find: _f where _ok's (_f's id), ...$cap3_destinos))
+(for: each _fila, ..._filas)[
+(link: _fila's texto)[
+(set:_delta to (cond:_fila's id is "escalera_cheshire", 10, 0))
+(display:"_frag/afinidad/cambiar")
+(set:$estado's cap3's cheshire_hall to (cond:_espera and (_fila's id is not "escalera_cheshire"), "se_fue", $estado's cap3's cheshire_hall))
+(goto:_fila's pasaje)
+]<br>
+]
+}

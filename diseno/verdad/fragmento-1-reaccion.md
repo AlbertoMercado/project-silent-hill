@@ -1,8 +1,8 @@
 ---
 id: verdad/1/reaccion
 capitulo: verdad
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/verdad/1/reaccion
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [samantha]

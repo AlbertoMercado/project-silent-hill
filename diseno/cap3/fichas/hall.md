@@ -1,8 +1,8 @@
 ---
 id: cap3/hall
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Hall
 aprobacion: 2026-12-13
 tipo: hub
 personajes: [samantha, hartmann]
