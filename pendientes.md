@@ -6,7 +6,7 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-13, al cerrar T-125 y T-126: el cap. 3 está entero en `fuente/` y T-005 queda cerrada (con T-041, y T-014 y T-011 absorbidas). Pendiente de subir a `origin/capitulo-3` lo que no esté ya subido (ver `git status -sb`)._
+_Actualizado: 2026-12-13, al cerrar T-125 y T-126: el cap. 3 está entero en `fuente/` y T-005 queda cerrada (con T-041, y T-014 y T-011 absorbidas). Todo subido a `origin/capitulo-3` salvo el commit de este cierre._
 
 **Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). No quedan tareas de los roles sin bloquear: todas esperan a la estructura del cap. 4.
 
