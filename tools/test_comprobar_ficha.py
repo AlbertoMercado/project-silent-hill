@@ -90,8 +90,20 @@ def main():
         bien = recogidas == ['hall.md']
         print(('ok    ' if bien else 'FALLA ') + 'carpeta: se saltan diseno.md, esquema-autor.md y _*' + ('' if bien else f'  -> {recogidas}'))
         fallos += 0 if bien else 1
-    print(f'\n{len(CASOS) + 1 - fallos}/{len(CASOS) + 1} casos correctos')
+    fallos += 0 if test_avisos_de_forma() else 1
+    print(f'\n{len(CASOS) + 2 - fallos}/{len(CASOS) + 2} casos correctos')
     return 1 if fallos else 0
+
+
+def test_avisos_de_forma():
+    """T-130: avisos de formato desde `enriquecida`; antes, nada."""
+    mala = '**Bloque A**\nEntra.\n- Si tiene el cuchillo, lo saca.'
+    ok = bool(cf.avisos_de_forma(ficha('enriquecida', narracion='x', enriquecida=mala, anadidos='Ninguno', dudas='Ninguna')))
+    ok &= not cf.avisos_de_forma(ficha('preparada', narracion='x', enriquecida=mala))
+    ok &= not cf.avisos_de_forma(ficha('enriquecida', narracion='x', enriquecida='Entra.\n\n—Hola.',
+                                       anadidos='Ninguno', dudas='Ninguna'))
+    print(('ok    ' if ok else 'FALLA ') + 'avisos de forma solo desde enriquecida y solo si hay formas dudosas')
+    return ok
 
 
 if __name__ == '__main__':
