@@ -43,11 +43,15 @@ import lint_twee as lt  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OK, AVISO, BLOQUEA = 'OK', 'AVISO', 'BLOQUEA'
 
-HABLANTES = [(r'samantha', 'yellow'), (r'cheshire|chica', 'purple'), (r'hartmann|voz', 'navy'), (r'marta|enfermera', 'red')]
+# Colores admitidos por hablante (bible/estilo.md). La primera que encaja manda: «Chica pelirroja» antes que «chica».
+# Samantha va en ocre #7a5c00 sobre el papel de los fragmentos de la Verdad (el amarillo no se lee allí).
+HABLANTES = [(r'pelirroja|valerie', ('#ff69b4',)), (r'deportista|derek', ('green',)), (r'chico|justin', ('#c0803a',)),
+             (r'cajera|recepcionista', ('grey',)), (r'mujer', ('#cece3b',)), (r'samantha', ('yellow', '#7a5c00')),
+             (r'cheshire|chica', ('purple',)), (r'hartmann|voz', ('navy',)), (r'marta|enfermera', ('red',))]
 COMODIN = [r'extra[ñn]\w*', r'inquietante\w*', r'de repente', r'de pronto', r'misterios[oa]\w*']
 EXTRAS_CANON = ['Sam', 'Samuel', 'Blackwood']
 NO_SON_NOMBRES = {'mujer'}  # ids de bible/personajes que son nombres comunes
-HABLANTE_RE = re.compile(r'\(text-colour:\s*(\w+)\)\[([^\]]*)\]')
+HABLANTE_RE = re.compile(r'\(text-colour:\s*(#?\w+)\)\[([^\]]*)\]')
 
 
 # ------------------------------------------------------------------ utilidades
@@ -171,8 +175,8 @@ def revisar(texto, nombre_canon=None, ortografia=None):
         for color, etiqueta in HABLANTE_RE.findall(linea):
             quien = etiqueta.lower()
             esperado = next((c for patron, c in HABLANTES if re.search(patron, quien)), None)
-            if esperado and color != esperado:
-                add(AVISO, n, f'hablante «{etiqueta.strip()}» con color {color} (el canon de estilo usa {esperado})')
+            if esperado and color.lower() not in esperado:
+                add(AVISO, n, f'hablante «{etiqueta.strip()}» con color {color} (el canon de estilo usa {" o ".join(esperado)})')
             resto = linea.split(']', 1)[1] if ']' in linea else ''
             # Se admite una acotación entre la etiqueta y la raya: «[Samantha] (nerviosa): —...»
             antes_raya = resto.split('—', 1)[0]

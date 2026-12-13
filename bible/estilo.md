@@ -7,7 +7,9 @@
 - Comparaciones sobrias y siniestras ("como cicatrices antiguas en la piel de un edificio"); una por párrafo como máximo.
 
 ## Diálogo
-- Formato (el de los caps. 1-2; el cap. 3 se ajustará al rehacerse): `(text-colour:yellow)[Samantha:] —...` · `(text-colour:purple)[Cheshire: ] —...` · `(text-colour:navy)[Dr. Hartmann:]` · `(text-colour:red)[Enfermera Marta:]`.
+- Formato: **toda** línea de diálogo empieza por la etiqueta de quien habla, con su color (también cuando Samantha habla sola y en los fragmentos de la Verdad): `(text-colour:yellow)[Samantha:] —...` · `(text-colour:purple)[Cheshire: ] —...` (`Chica:` antes de presentarse) · `(text-colour:navy)[Dr. Hartmann:]` · `(text-colour:red)[Enfermera Marta:]` · `(text-colour:#cece3b)[Mujer]` (la mujer extraña).
+- Personajes nuevos (decisión del autor, 2026-12-13): Valerie rosa `#ff69b4`, Derek verde `green`, Justin marrón `#c0803a`. Mientras su nombre no aparezca (VAL-04, DER-03, JUS-02), la etiqueta los describe: `[Chica pelirroja:]`, `[Deportista:]`, `[Chico:]`. Figurantes sin nombre, en gris: `(text-colour:grey)[Cajera:]`, `[Recepcionista:]`. Harlowe 3.3.9 no tiene `pink` ni `brown` con nombre: van en hex.
+- En los fragmentos de la Verdad (papel claro, `.pagina-libro`) Samantha va en ocre `(text-colour:#7a5c00)`: el amarillo no se lee sobre el papel.
 - Raya larga `—`; acotaciones entre rayas. Samantha: dudas, preguntas cortas. Cheshire: ironía y frases abiertas. Hartmann: calma clínica. Marta: órdenes secas.
 
 ## Reglas para la IA que enriquece texto
