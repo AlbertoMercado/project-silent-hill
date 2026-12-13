@@ -15,14 +15,16 @@ Primero se comparan el texto y el markup completos, línea a línea. No cuentan:
 principio y del final. Sí cuentan las palabras, las líneas vacías interiores y los saltos de párrafo.
 
 Si no coinciden, se comprueba **por líneas** (T-005), quitando de los dos el markup de Harlowe (macros, corchetes, llaves,
-«\\» de continuación, <br>). Sale «OK (por líneas)».
+«\\» de continuación), las etiquetas HTML y el «> » de las citas de la ficha (Harlowe 3.3.9 no tiene cita: en el pasaje
+van en <blockquote>). Sale «OK (por líneas)».
   - Ficha con el pasaje literal: el texto y los saltos de párrafo tienen que ser los mismos y en el mismo orden; solo se
     perdonan las líneas que son únicamente markup (el enlace de enviar de Recapitulación que pide el contrato, la guarda
     de Hall).
   - Ficha por bloques («**Bloque A. …**», «*Si …:*», «**Enlace:** «…»»), con una tabla o que solo describe («Sin texto
-    visible…», «Sin texto propio…»): cada línea de texto tiene que estar en el pasaje, sin contar las etiquetas; los textos
-    «…» de las líneas «**Enlace…:**», el primer «…» de las listas de enlaces («- «Hacer cola»: solo si…») y las celdas
-    de la tabla (menos la primera columna) también.
+    visible…», líneas con `código`): cada línea de texto tiene que estar en el pasaje, sin contar las etiquetas (líneas
+    que empiezan por «**») ni las descripciones (líneas con `código`); los textos «…» de las líneas «**Enlace…**», el
+    primer «…» de las listas de enlaces («- «Hacer cola»: solo si…») y las celdas de la tabla (menos la primera columna)
+    también.
 Código de salida 0 = coinciden; 1 = diferencias.
 """
 import argparse
@@ -65,7 +67,10 @@ def quitar_macros(linea):
     return ''.join(out)
 
 
-ETIQUETA = re.compile(r'^(\*\*[^*].*\*\*\.?|\*\*Enlaces?\b[^*]*:\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*)$')
+# Etiquetas y descripciones de una ficha por bloques (no son texto del pasaje): líneas que empiezan por «**», listas de
+# enlaces «- «…»», condiciones en cursiva «*Si …:*», «Sin texto…» y cualquier línea con `código` (el texto narrativo
+# nunca lleva comillas invertidas).
+ETIQUETA = re.compile(r'^(\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*|.*`.*)$')
 
 
 def lineas_de_texto(texto):
@@ -76,8 +81,8 @@ def lineas_de_texto(texto):
         linea = linea.strip()
         if not linea or ETIQUETA.match(linea) or linea.startswith('|'):
             continue
-        linea = quitar_macros(linea)
-        linea = re.sub(r'<br\s*/?>|[\[\]{}]|\\$', ' ', linea)
+        linea = quitar_macros(re.sub(r'^> ', '', linea))   # «> »: cita de la ficha (en el pasaje, <blockquote>)
+        linea = re.sub(r'<[^>]+>|[\[\]{}]|\\$', ' ', linea)   # etiquetas HTML (<br>, <blockquote>, <span>…)
         linea = ' '.join(linea.split())
         if re.search(r'\w', linea):
             salida.append(linea)
@@ -110,7 +115,7 @@ def por_lineas(enriquecida, real):
     """Faltas de la comprobación por líneas (ver el docstring); [] si todo está en el pasaje."""
     faltan = [l for l in lineas_de_texto(enriquecida) if l not in set(lineas_de_texto(real))]
     for linea in enriquecida.split('\n'):
-        if re.match(r'^\*\*Enlaces?\b[^*]*:\*\*', linea.strip()):
+        if re.match(r'^\*\*Enlaces?\b', linea.strip()):
             faltan += [f'enlace «{t}»' for t in re.findall(r'«([^»]+)»', linea) if t not in real]
         elif re.match(r'^- «[^»]+»', linea.strip()):   # lista de enlaces: «texto»: condición y destino (texto libre)
             t = re.match(r'^- «([^»]+)»', linea.strip()).group(1)

@@ -54,6 +54,9 @@ caso('lista de enlaces: están', cp.comparar(ficha(narracion_enriquecida=LISTA),
      pasajes('Entra.\n(link-goto: "Hacer cola", "Cola")\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
 caso('lista de enlaces: falta uno', cp.comparar(ficha(narracion_enriquecida=LISTA),
      pasajes('Entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'enlace «Hacer cola»')
+CITA = 'Lee:\n\n> *Primera línea.*\n> *Segunda.*\n\n**Enlaces**\n- «Volver al hall»: siempre.'
+caso('cita «> » de la ficha en <blockquote>', cp.comparar(ficha(narracion_enriquecida=CITA),
+     pasajes('Lee:\n\n<blockquote>*Primera línea.*\n*Segunda.*</blockquote>\n\n(link-goto: "Volver al hall", "Hall")')), True)
 TABLA = '| destino | pasaje | texto |\n|---|---|---|\n| sala | Sala | Ir a la sala |'
 caso('tabla: las celdas están', cp.comparar(ficha(narracion_enriquecida=TABLA),
      pasajes('(set:$t to (a:(dm:"pasaje", "Sala", "texto", "Ir a la sala")))')), True)
