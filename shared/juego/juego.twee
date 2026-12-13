@@ -16,7 +16,8 @@
 :: _frag/juego/hud [biblioteca fragmento]
 <!-- lee: $estado's cordura, $estado's inventario | escribe: —
      Niveles de M-05. Con cordura 0 (Game Over pendiente, D-05) no se muestra el nivel: el 0 no tiene nombre.
-     $estado's inventario: lista de nombres de objeto, en el orden en que se recogen. -->{
+     $estado's inventario: lista de nombres de objeto, en el orden en que se recogen, en una sola línea separados por « · »
+     (T-121: con un objeto por línea, la barra crecía y tapaba el texto). -->{
 (set:_niveles to (dm:4, (dm:"nombre", "Tranquila", "color", "green"), 3, (dm:"nombre", "Incómoda", "color", "yellow"), 2, (dm:"nombre", "Nerviosa", "color", "orange"), 1, (dm:"nombre", "Pánico", "color", "red")))
 (set:_inventario to (a:))
 (if:$estado contains "inventario")[
@@ -25,7 +26,7 @@
 }{<div id="hud">
   <div class="hud-row">
     (if:_niveles contains $estado's cordura)[<span>Cordura: (text-colour:_niveles's ($estado's cordura)'s color)[''(print:_niveles's ($estado's cordura)'s nombre)'']</span>]
-    <span>Inventario: (for:each _o, ..._inventario)[(print:_o) <br>]</span>
+    <span>Inventario: (for:each _o, ..._inventario)[(unless:_o is _inventario's 1st)[ · ](print:_o)]</span>
   </div>
 </div>}
 
@@ -69,6 +70,21 @@
 <!-- lee: — | escribe: —
      Enlace oculto a Game Over que busca «Desvio Game Over JS». Lo muestran el pie «Desvio Game Over» y
      _frag/cordura/cambiar, solo con cordura < 1 y fuera del propio Game Over (D-05, T-086). --><span class="desvio-game-over" hidden>(link-goto:"game-over", "Game Over")</span>
+
+:: HUD JS [script]
+/* T-121 (docs/JUEGO.md §2): la barra del HUD es fija y su altura cambia (el inventario puede ocupar dos filas en un
+   móvil). Este script guarda su altura en la variable CSS --alto-hud, que usa el CSS de cada capítulo para dejarle
+   hueco arriba. Sin HUD (pasajes no-hud, caps. 1 y 2) vale 0px. */
+(function () {
+  function medir() {
+    var hud = document.getElementById('hud');
+    var alto = hud ? hud.getBoundingClientRect().height : 0;
+    document.documentElement.style.setProperty('--alto-hud', Math.ceil(alto) + 'px');
+  }
+  new MutationObserver(medir).observe(document.documentElement, { childList: true, subtree: true });
+  window.addEventListener('resize', medir);
+  medir();
+})();
 
 :: Desvio Game Over JS [script]
 /* D-05 (T-022, T-086, docs/JUEGO.md): si el pasaje actual tiene el enlace oculto de _frag/juego/desvio, cualquier clic en
