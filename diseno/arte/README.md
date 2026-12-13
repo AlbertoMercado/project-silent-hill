@@ -32,7 +32,7 @@ Cómo se hacen con Gemini las imágenes de la parte narrativa (personajes, escen
 
 ## Reglas
 - **El texto manda.** Si una imagen buena contradice el canon, se queda como referencia de estilo, pero la ficha visual sigue el canon (es el caso del dibujo de Justin).
-- **«Solo arte»:** los rasgos que no están en el texto (los guantes rojos de Marta, la carpeta de Hartmann…) los decide el autor. Si alguno debe aparecer en el texto, pasa a `bible/` por el camino normal (diseno-narrativo).
+- **«Solo arte»:** los rasgos que no están en el texto (los guantes rojos y las llaves de Marta, que se quedan; la carpeta de Hartmann…) los decide el autor. Si alguno debe aparecer en el texto, pasa a `bible/` por el camino normal (diseno-narrativo).
 - **Spoilers:** una imagen pública (póster, portada) no puede enseñar nada marcado `SPOILER-NO-REVELAR`. Por ejemplo, que Cheshire y Samantha son la misma persona, o las cicatrices bajo los guantes.
 - **El título del póster** se pone después, en un editor, con la misma tipografía en todos los capítulos.
 
