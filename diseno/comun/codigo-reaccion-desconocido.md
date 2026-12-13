@@ -1,8 +1,8 @@
 ---
 id: comun/codigo-reaccion-desconocido
 capitulo: comun
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/codigo/reaccion/desconocido
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [cheshire]

@@ -1,8 +1,8 @@
 ---
 id: comun/codigo-reaccion-erroneo
 capitulo: comun
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/codigo/reaccion/erroneo
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [cheshire]
@@ -101,14 +101,14 @@ Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desco
 Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.
 Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.
 
-(text-colour:purple)[Cheshire: ] —O tal vez… es que tienes demasiado miedo para continuar.]
+(text-colour:purple)[Cheshire: ] —O tal vez… es que tienes demasiado miedo para continuar.]\
 (else-if:$codigo's intentos is 2)[Cheshire chasquea la lengua; el sonido, seco, restalla en la oscuridad. Esta vez no hay desconcierto en su cara, solo una paciencia que se agota.
 
 (text-colour:purple)[Cheshire: ] —¿Otra vez? —ladea la cabeza, despacio—. Eso no lo conozco. No lo conocía antes y no lo voy a conocer ahora.
 
 La oscuridad que la rodea se espesa un poco, como si respirara con ella.
 
-(text-colour:purple)[Cheshire: ] —Vuelve a intentarlo… y esta vez, piensa.]
+(text-colour:purple)[Cheshire: ] —Vuelve a intentarlo… y esta vez, piensa.]\
 (else:)[Cheshire ya no sonríe. Se cruza de brazos y tamborilea con los dedos sobre el codo, un golpeteo leve y constante, sin apartar la vista.
 
 (text-colour:purple)[Cheshire: ] —¿De verdad? ¿Esto otra vez?

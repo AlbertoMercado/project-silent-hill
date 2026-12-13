@@ -1,0 +1,114 @@
+:: _frag/codigo/reaccion/vacio [biblioteca fragmento]
+<!-- lee: $codigo's intentos (nivel: 1, 2, 3 o más; D-32, T-080) | escribe: —
+     Reacción común de Cheshire (código vacio). La muestra _frag/codigo/reaccion (shared/juego/codigo_reaccion.twee,
+     docs/CODIGO-ENCADENADO.md §5 bis); la salida va justo debajo. Ficha: diseno/comun/codigo-reaccion-vacio.md (T-054, T-075; T-055). -->(if:$codigo's intentos <= 1)[Cheshire espera. Nada rompe el silencio. Al cabo de un momento, ladea la cabeza y se lleva una mano a la oreja, exagerando el gesto.
+
+(text-colour:purple)[Cheshire: ] —¿Hola? ¿Hay alguien ahí? —canturrea—. Creo que se te ha olvidado algo… como decirme algo.
+
+Da un saltito y se balancea sobre los talones, sin dejar de sonreír.
+
+(text-colour:purple)[Cheshire: ] —Venga, que no muerdo… mucho.]\
+(else-if:$codigo's intentos is 2)[El canturreo se corta de golpe. Cheshire se queda quieta, con la cabeza inclinada, y su sonrisa se estrecha.
+
+(text-colour:purple)[Cheshire: ] —¿Otra vez nada? —suelta una risa corta, sin ganas—. El silencio no me lleva a ninguna parte, ¿sabes? Y a ti tampoco.
+
+La oscuridad se arremolina a sus pies, inquieta, con un rumor apenas audible.
+
+(text-colour:purple)[Cheshire: ] —Dímelo. Ahora.]\
+(else:)[Cheshire suelta un suspiro largo, teatral, y se deja caer sentada en la oscuridad, sin hacer ningún ruido, con la barbilla apoyada en las manos.
+
+(text-colour:purple)[Cheshire: ] —Está bien. Te lo pondré fácil, ya que tú no pones nada de tu parte —levanta un dedo—. Al terminar, apareció algo escrito. Justo al final, antes de llegar aquí. Eso es lo que quiero. Cópialo tal cual.
+
+No sonríe. Solo mira, y espera.
+
+(text-colour:purple)[Cheshire: ] —No me hagas esperar más.]
+
+
+:: _frag/codigo/reaccion/sobrante [biblioteca fragmento]
+<!-- lee: $codigo's intentos (nivel: 1, 2, 3 o más; D-32, T-080) | escribe: —
+     Reacción común de Cheshire (código sobrante). La muestra _frag/codigo/reaccion (shared/juego/codigo_reaccion.twee,
+     docs/CODIGO-ENCADENADO.md §5 bis); la salida va justo debajo. Ficha: diseno/comun/codigo-reaccion-sobrante.md (T-054, T-075; T-055). -->(if:$codigo's intentos <= 1)[Cheshire arquea las cejas y suelta una risita, aguda y breve.
+
+(text-colour:purple)[Cheshire: ] —Vaya, vaya… ¿y todo esto? —recorre el código con la mirada, de un extremo a otro—. Te pedí lo que tenías, no todo lo que se te ocurriera por el camino.
+
+Se inclina hacia delante, con los ojos entornados y la sonrisa intacta.
+
+(text-colour:purple)[Cheshire: ] —¿O es que vienes de más adelante y no me lo has contado?]\
+(else-if:$codigo's intentos is 2)[Esta vez la risita no llega; solo un resoplido por la nariz. Cheshire aparta la mirada del código como quien aparta un plato que no ha pedido.
+
+(text-colour:purple)[Cheshire: ] —Otra vez de más. ¿Qué es todo esto? ¿Te lo has inventado?
+
+La oscuridad se encoge a su alrededor, apretada, como si contuviera el aliento.
+
+(text-colour:purple)[Cheshire: ] —Lo que te pedí. Nada más. ¿Tan difícil es?]\
+(else:)[Cheshire da un paso hacia delante, y con ella avanza un frío que antes no estaba. Sus ojos brillan en la oscuridad, sin rastro de juego.
+
+(text-colour:purple)[Cheshire: ] —Basta de adornos. Quiero lo último que leíste antes de venir. Lo último, ¿entiendes? Tal cual estaba escrito —hace una pausa—. Ni más… ni menos.
+
+Se queda inmóvil, con los brazos caídos a los costados, esperando.
+
+(text-colour:purple)[Cheshire: ] —Cuando quieras.]
+
+
+:: _frag/codigo/reaccion/erroneo [biblioteca fragmento]
+<!-- lee: $codigo's intentos (nivel: 1, 2, 3 o más; D-32, T-080) | escribe: —
+     Reacción común de Cheshire (código erroneo). La muestra _frag/codigo/reaccion (shared/juego/codigo_reaccion.twee,
+     docs/CODIGO-ENCADENADO.md §5 bis); la salida va justo debajo. Ficha: diseno/comun/codigo-reaccion-erroneo.md (T-054, T-075; T-055). -->(if:$codigo's intentos <= 1)[Cheshire se queda mirando en silencio. Un silencio que se estira, incómodo.
+Su sonrisa habitual se desvanece poco a poco, reemplazada por una mueca de desconcierto.
+
+(text-colour:purple)[Cheshire: ] —¿Eh? ¿Estás intentando hacerte la graciosa conmigo?
+
+Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera conteniendo la frustración.
+Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.
+
+(text-colour:purple)[Cheshire: ] —O tal vez… es que tienes demasiado miedo para continuar.]\
+(else-if:$codigo's intentos is 2)[Cheshire chasquea la lengua; el sonido, seco, restalla en la oscuridad. Esta vez no hay desconcierto en su cara, solo una paciencia que se agota.
+
+(text-colour:purple)[Cheshire: ] —¿Otra vez? —ladea la cabeza, despacio—. Eso no lo conozco. No lo conocía antes y no lo voy a conocer ahora.
+
+La oscuridad que la rodea se espesa un poco, como si respirara con ella.
+
+(text-colour:purple)[Cheshire: ] —Vuelve a intentarlo… y esta vez, piensa.]\
+(else:)[Cheshire ya no sonríe. Se cruza de brazos y tamborilea con los dedos sobre el codo, un golpeteo leve y constante, sin apartar la vista.
+
+(text-colour:purple)[Cheshire: ] —¿De verdad? ¿Esto otra vez?
+
+Suelta un bufido, y durante un instante la oscuridad tiembla a su alrededor. Luego se inclina hacia delante y baja la voz, casi en un susurro.
+
+(text-colour:purple)[Cheshire: ] —Te lo diré una sola vez. Lo que busco estaba escrito al final del camino que acabas de recorrer. Cópialo tal cual lo viste.
+
+Se endereza. La sonrisa vuelve, fina y tensa como un hilo.
+
+(text-colour:purple)[Cheshire: ] —Te espero.]
+
+
+:: _frag/codigo/reaccion/valido [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Reacción común de Cheshire (código válido con estado). La muestra _frag/codigo/reaccion (shared/juego/codigo_reaccion.twee,
+     docs/CODIGO-ENCADENADO.md §5 bis); la salida va justo debajo. Ficha: diseno/comun/codigo-reaccion-valido.md (T-054, T-075; T-055). -->Cheshire ladea la cabeza como si degustara cada letra, cada número, como si el código fuera más un acertijo que una simple clave.
+Sus labios se curvan lentamente en una sonrisa que le ilumina el rostro.
+
+(text-colour:purple)[Cheshire: ] —Ya veo… —su voz mezcla sorpresa y satisfacción—. Así que este ha sido tu camino por ahora…
+
+Levanta la vista, y sus ojos centellean de expectación.
+
+(text-colour:purple)[Cheshire: ] —Es… interesante —su sonrisa crece como un filo—. Me muero de ganas de ver qué ocurrirá ahora.
+
+Una risita breve, traviesa, se escapa de su garganta y se pierde en la oscuridad.
+Entonces, la oscuridad empieza a ondular a su alrededor, como si fuera un charco de tinta que la absorbe lentamente. El aire se enfría. Su figura se funde en las sombras, primero los pies, luego el torso, hasta que solo queda suspendida en el aire esa sonrisa juguetona, flotando un instante más antes de desvanecerse también.
+El silencio ocupa el lugar que deja tras de sí.
+
+
+:: _frag/codigo/reaccion/desconocido [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Reacción común de Cheshire (UNKNOWN: válido sin estado (D-02)). La muestra _frag/codigo/reaccion (shared/juego/codigo_reaccion.twee,
+     docs/CODIGO-ENCADENADO.md §5 bis); la salida va justo debajo. Ficha: diseno/comun/codigo-reaccion-desconocido.md (T-054, T-075; T-055). -->Los ojos de Cheshire recorren el código una y otra vez, en silencio. No sonríe. Sus labios se tensan y una ceja se arquea con evidente desconcierto.
+
+(text-colour:purple)[Cheshire: ] —Es extraño. No consigo entenderlo… —levanta la mirada—. Tal vez deberías dar un repaso a lo que has hecho hasta ahora… —su voz suena más baja, más seria, carente de la habitual musicalidad traviesa.
+
+Un silencio espeso lo llena todo, tan denso que casi se puede tocar.
+La oscuridad comienza a extenderse a su alrededor, subiendo por sus piernas, envolviéndola como un velo líquido y frío. Cheshire no se resiste: deja que la sombra la consuma poco a poco, como si se fundiera con ella.
+Y justo antes de desaparecer por completo… sus labios se curvan.
+Una sonrisa.
+Lenta. Inquietante.
+Lo último que queda en la penumbra es esa sonrisa suspendida en el aire… hasta desvanecerse también.

@@ -1,8 +1,8 @@
 ---
 id: comun/codigo-reaccion-valido
 capitulo: comun
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/codigo/reaccion/valido
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [cheshire]

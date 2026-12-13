@@ -1,8 +1,8 @@
 ---
 id: comun/codigo-reaccion-sobrante
 capitulo: comun
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/codigo/reaccion/sobrante
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [cheshire]
@@ -91,14 +91,14 @@ Se queda inmóvil, con los brazos caídos a los costados, esperando.
 
 Se inclina hacia delante, con los ojos entornados y la sonrisa intacta.
 
-(text-colour:purple)[Cheshire: ] —¿O es que vienes de más adelante y no me lo has contado?]
+(text-colour:purple)[Cheshire: ] —¿O es que vienes de más adelante y no me lo has contado?]\
 (else-if:$codigo's intentos is 2)[Esta vez la risita no llega; solo un resoplido por la nariz. Cheshire aparta la mirada del código como quien aparta un plato que no ha pedido.
 
 (text-colour:purple)[Cheshire: ] —Otra vez de más. ¿Qué es todo esto? ¿Te lo has inventado?
 
 La oscuridad se encoge a su alrededor, apretada, como si contuviera el aliento.
 
-(text-colour:purple)[Cheshire: ] —Lo que te pedí. Nada más. ¿Tan difícil es?]
+(text-colour:purple)[Cheshire: ] —Lo que te pedí. Nada más. ¿Tan difícil es?]\
 (else:)[Cheshire da un paso hacia delante, y con ella avanza un frío que antes no estaba. Sus ojos brillan en la oscuridad, sin rastro de juego.
 
 (text-colour:purple)[Cheshire: ] —Basta de adornos. Quiero lo último que leíste antes de venir. Lo último, ¿entiendes? Tal cual estaba escrito —hace una pausa—. Ni más… ni menos.

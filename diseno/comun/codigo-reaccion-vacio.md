@@ -1,8 +1,8 @@
 ---
 id: comun/codigo-reaccion-vacio
 capitulo: comun
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/codigo/reaccion/vacio
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [cheshire]
@@ -89,14 +89,14 @@ No sonríe. Solo mira, y espera.
 
 Da un saltito y se balancea sobre los talones, sin dejar de sonreír.
 
-(text-colour:purple)[Cheshire: ] —Venga, que no muerdo… mucho.]
+(text-colour:purple)[Cheshire: ] —Venga, que no muerdo… mucho.]\
 (else-if:$codigo's intentos is 2)[El canturreo se corta de golpe. Cheshire se queda quieta, con la cabeza inclinada, y su sonrisa se estrecha.
 
 (text-colour:purple)[Cheshire: ] —¿Otra vez nada? —suelta una risa corta, sin ganas—. El silencio no me lleva a ninguna parte, ¿sabes? Y a ti tampoco.
 
 La oscuridad se arremolina a sus pies, inquieta, con un rumor apenas audible.
 
-(text-colour:purple)[Cheshire: ] —Dímelo. Ahora.]
+(text-colour:purple)[Cheshire: ] —Dímelo. Ahora.]\
 (else:)[Cheshire suelta un suspiro largo, teatral, y se deja caer sentada en la oscuridad, sin hacer ningún ruido, con la barbilla apoyada en las manos.
 
 (text-colour:purple)[Cheshire: ] —Está bien. Te lo pondré fácil, ya que tú no pones nada de tu parte —levanta un dedo—. Al terminar, apareció algo escrito. Justo al final, antes de llegar aquí. Eso es lo que quiero. Cópialo tal cual.
