@@ -6,10 +6,15 @@ Chromium y comprueba: la reacción común de cada resultado (vacio, erroneo, sob
 «desconocido»), que conserva sus saltos de línea, que el nivel sube con los intentos, el añadido opcional del capítulo,
 que con un código no válido solo se puede reintentar (vuelve a pedir-codigo), que con uno válido «Comenzar capítulo N»
 aplica el código y va a primera-escena, y que si falta una reacción común el error se ve en pantalla.
+T-077: si shared/comun/ (el texto de verdad, T-055) define alguna _frag/codigo/reaccion/<r>, comprueba que están todas
+las que puede producir un capítulo: vacio, sobrante, erroneo, valido y desconocido; incompleto solo si hay un
+«Capitulo N/fuente» con N >= 4 (en el cap. 3 el código tiene un eslabón y no puede quedarse corto sin estar vacío).
 
 Uso: python3 tools/test_codigo_reaccion.py     (código de salida 0 = todo bien)
 """
+import glob
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -79,8 +84,35 @@ def validos(nav, html):
         comprobar(f'{r}: sin errores de Harlowe', not p.errores(), p.errores()[:3])
 
 
+REACCIONES = ('vacio', 'sobrante', 'erroneo', 'valido', 'desconocido')   # las que produce el cap. 3
+
+
+def reacciones_necesarias(raiz=RAIZ):
+    """Las reacciones comunes que hacen falta según los capítulos migrados (incompleto, desde el cap. 4)."""
+    caps = [int(m.group(1)) for d in glob.glob(os.path.join(raiz, 'Capitulo *', 'fuente'))
+            if (m := re.search(r'Capitulo (\d+)', d))]
+    return set(REACCIONES) | ({'incompleto'} if any(n >= 4 for n in caps) else set())
+
+
+def estatico(carpeta=os.path.join(RAIZ, 'shared', 'comun'), raiz=RAIZ):
+    """Con texto de verdad en shared/comun/, que estén todas las reacciones comunes (T-077)."""
+    nombres = set()
+    if os.path.isdir(carpeta):
+        for f in sorted(os.listdir(carpeta)):
+            if f.endswith('.twee'):
+                texto = open(os.path.join(carpeta, f), encoding='utf-8').read()
+                nombres |= set(re.findall(r'^:: _frag/codigo/reaccion/(\w+)', texto, re.M))
+    if not nombres:
+        print('·     shared/comun/ aún no tiene reacciones al código (llegan con T-055): solo se prueba el mecanismo')
+        return
+    faltan = sorted(reacciones_necesarias(raiz) - nombres)
+    comprobar('shared/comun/ tiene todas las reacciones comunes que puede producir un capítulo (T-077)', not faltan,
+              'faltan ' + ', '.join(faltan))
+
+
 def main():
     from playwright.sync_api import sync_playwright
+    estatico()
     env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
     base = [os.path.join(RAIZ, 'shared', 'logic'), os.path.join(RAIZ, 'shared', 'juego')]
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:

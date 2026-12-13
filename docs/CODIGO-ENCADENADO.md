@@ -98,24 +98,20 @@ Al terminar un capítulo, `_frag/codigo/generar` hace el camino inverso:
 Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fragmentos leen las variables temporales del pasaje que los muestra (un `(display:)` puede leerlas, pero **no escribirlas**), y devuelven el resultado en variables globales.
 
 ```
-:: Recapitulación                     <- pide el código (el texto de Cheshire es del capítulo)
+:: Recapitulación [inicio-capitulo pedir-codigo no-hud]   <- pide el código (el texto de Cheshire es del capítulo)
+<!-- lee: $codigo_capitulo_anterior | escribe: $codigo (en el enlace, con _frag/codigo/comprobar) -->
 (input: bind $codigo_capitulo_anterior)
-(link: "Inicio")[
+(link:"Entregar la clave")[
 (set:_capitulo to 3)
 (set:_entrada to $codigo_capitulo_anterior)
 (display:"_frag/codigo/comprobar")
 (go-to:"Comprobación del código")
 ]
 
-:: Comprobación del código            <- elige la reacción según $codigo's resultado
-<!-- lee: $codigo | escribe: — -->
-(display:"Código " + $codigo's resultado)
-(if:$codigo's resultado is "valido")[
-(link:"Comenzar capítulo 3")[(display:"_frag/codigo/aplicar")(go-to:"Inicio")]
-]
-(else:)[
-[[Introducir el código de nuevo|Recapitulación]]
-]
+:: Comprobación del código [no-hud]   <- común (shared/juego/codigo_reaccion.twee): el capítulo NO lo escribe
+<!-- muestra _frag/codigo/reaccion/<r> (shared/comun/), el añadido _frag/capN/codigo/<r> si existe, y la salida:
+     válido -> «Comenzar capítulo N» (aplica el código y va a primera-escena);
+     no válido -> «Introducir código de nuevo» (vuelve a pedir-codigo). Ver §5 bis. -->
 
 :: Final                              <- al terminar el capítulo N (N >= 3)
 (set:_capitulo to 3)
@@ -132,7 +128,7 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
   - `intentos`: cuántos códigos no válidos se han introducido. Se acumula durante la partida y Cheshire puede reaccionar distinto la segunda vez;
   - `sin_estado`: si el código empieza por UNKNOWN.
 - *Decidido por el autor (2026-11-10):* con un código erróneo, incompleto o sobrante **solo se puede reintentar**. No hay forma de empezar sin código ni de aprovechar la parte válida.
-- **Lo que dice Cheshire no es de arquitectura.** Hacen falta pasajes de reacción para `vacio`, `incompleto`, `sobrante` y `erroneo` (que puede usar `erroneos` y `orden` para señalar qué capítulo falla), y para UNKNOWN. Pendiente para diseno-capitulos (T-034). Dónde viven: §5 bis.
+- **Lo que dice Cheshire no es de arquitectura.** Hacen falta pasajes de reacción para `vacio`, `incompleto`, `sobrante` y `erroneo` (que puede usar `erroneos` y `orden` para señalar qué capítulo falla), y para UNKNOWN (`desconocido`). Sus fichas están en `diseno/comun/codigo-reaccion-<r>.md` (T-054); el texto lo escribe implementacion en T-055. Dónde viven y cómo se eligen: §5 bis.
 
 ### 5 bis. Reacciones de Cheshire: comunes, con un añadido por capítulo (T-044)
 
@@ -157,7 +153,7 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
 
 Si falta una reacción común o una de las dos etiquetas, se ve «ERROR DE MONTAJE» en pantalla.
 
-Los `(display:)` de las reacciones van **fuera** de las llaves `{}`, que colapsan los espacios: así el texto conserva sus saltos de línea. Prueba: `python3 tools/test_codigo_reaccion.py` (CI, trabajo `codigo`).
+Los `(display:)` de las reacciones van **fuera** de las llaves `{}`, que colapsan los espacios: así el texto conserva sus saltos de línea. Prueba: `python3 tools/test_codigo_reaccion.py` (CI, trabajo `codigo`). Juega reacciones de prueba (`tests/codigo_reaccion/`) y, en cuanto `shared/comun/` tenga alguna `_frag/codigo/reaccion/<r>`, comprueba que están todas las que puede producir un capítulo: `vacio`, `sobrante`, `erroneo`, `valido` y `desconocido`, y además `incompleto` si hay un capítulo 4 o posterior (en el cap. 3 el código tiene un solo eslabón, así que no puede faltar ninguno sin estar vacío) (T-077).
 
 ## 6. Compatibilidad con los códigos antiguos
 
