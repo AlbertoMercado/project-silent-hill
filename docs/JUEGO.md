@@ -94,7 +94,7 @@ Si un capítulo no tiene exactamente un pasaje `inicio-capitulo`, el aviso muest
 - Al pulsarlo, guarda `project-silent-hill/aviso-oculto = 1` en `localStorage`. La clave es la misma en todos los capítulos: son HTML distintos, pero del mismo sitio, y sobrevive a `(restart:)`, que recarga la página (Game Over, §2).
 - Al arrancar, con la preferencia guardada, el script oculta el pasaje que tiene el «Continuar» del aviso y lo pulsa en cuanto aparece. El `start` sigue siendo `Aviso de contenido`, porque Harlowe 3.3.9 elige el pasaje de arranque **antes** de ejecutar los scripts y no hay forma de cambiarlo desde ellos. El aviso queda en el historial: con el icono de deshacer desde la primera pantalla, el jugador lo vuelve a ver.
 - Sin `localStorage` (bloqueado por el navegador), el aviso sale siempre. Con un error de montaje, el error se sigue viendo.
-- No hay opción para que el aviso vuelva a salir: solo borrando los datos del sitio en el navegador.
+- No hay opción para que el aviso vuelva a salir: solo borrando los datos del sitio en el navegador. *Decidido por el autor (2026-12-13), igual que el texto del enlace.*
 - Solo funciona con el HTML de Tweego: el lector de `web/` tiene su propio aviso (`web/game.json`).
 
 El contrato del pasaje `Aviso de contenido` no cambia: la ficha no tiene que añadir nada.
