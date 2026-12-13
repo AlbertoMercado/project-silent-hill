@@ -5,7 +5,8 @@ Compila con Tweego shared/logic + shared/juego + tests/codigo_reaccion/ (arnés 
 Chromium y comprueba: la reacción común de cada resultado (vacio, erroneo, sobrante, incompleto, valido y UNKNOWN =
 «desconocido»), que conserva sus saltos de línea, que el nivel sube con los intentos, el añadido opcional del capítulo,
 que con un código no válido solo se puede reintentar (vuelve a pedir-codigo), que con uno válido «Comenzar capítulo N»
-aplica el código y va a primera-escena, y que si falta una reacción común el error se ve en pantalla.
+aplica el código y va a primera-escena, que no quedan líneas en blanco antes de la salida (T-120), y que si falta una
+reacción común el error se ve en pantalla.
 T-077: si shared/comun/ (el texto de verdad, T-055) define alguna _frag/codigo/reaccion/<r>, comprueba que están todas
 las que puede producir un capítulo: vacio, sobrante, erroneo, valido y desconocido; incompleto solo si hay un
 «Capitulo N/fuente» con N >= 4 (en el cap. 3 el código tiene un eslabón y no puede quedarse corto sin estar vacío).
@@ -64,6 +65,8 @@ def errores_y_reintento(p):
         comprobar(f'{r}: añadido del cap. 3 {"presente" if extra else "ausente (no existe)"}',
                   ('EXTRA-CAP3-ERRONEO' in t) == extra, t)
         comprobar(f'{r}: solo se puede reintentar', p.enlaces() == ['Introducir código de nuevo'], p.enlaces())
+        antes = t.split('Introducir código de nuevo')[0]
+        comprobar(f'{r}: sin líneas en blanco antes de la salida (T-120)', not antes.endswith('\n\n'), repr(antes[-40:]))
         p.pulsar('Introducir código de nuevo')
         comprobar(f'{r}: reintentar vuelve a pedir-codigo', 'PEDIR' in p.texto(), p.texto())
     p.pulsar('Incompleto cap4')
@@ -77,6 +80,8 @@ def validos(nav, html):
         p.pulsar(enlace)
         comprobar(f'{r}: reacción común', f'REACCION-{r}' in p.texto(), p.texto())
         comprobar(f'{r}: sale «Comenzar capítulo 3»', p.enlaces() == ['Comenzar capítulo 3'], p.enlaces())
+        antes = p.texto().split('Comenzar capítulo 3')[0]
+        comprobar(f'{r}: sin líneas en blanco antes de la salida (T-120)', not antes.endswith('\n\n'), repr(antes[-40:]))
         p.pulsar('Comenzar capítulo 3')
         linea = next((l for l in p.texto().splitlines() if l.startswith('ESTADO;')), '')
         comprobar(f'{r}: va a primera-escena con el código aplicado (afinidad {afinidad}, cordura 4)',
