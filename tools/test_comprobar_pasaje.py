@@ -60,6 +60,13 @@ caso('lista de enlaces: texto citado en una línea sangrada, está', cp.comparar
      pasajes('Entra.\n(link: "Preguntar")[—¡Espera! —Se vuelve.]\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
 caso('lista de enlaces: texto citado en una línea sangrada, falta', cp.comparar(ficha(narracion_enriquecida=PUENTE),
      pasajes('Entra.\n(link: "Preguntar")[]\n(link: "Volver al hall")[(go-to: "Hall")]')), False, '—¡Espera! —Se vuelve.')
+COND = 'Entra.\n\n**Común**\n\n*Con la mujer:* —No…\n*Sin ella:* —¿Qué?\n\n**Orden**\n1. Primero, el susto.\n\nFIN (con el formato de título)'
+caso('condición en la línea, lista numerada y nota final: están', cp.comparar(ficha(narracion_enriquecida=COND),
+     pasajes('Entra.\n(if: _m)[—No…]\\\n(else:)[—¿Qué?]\n<span class="titulo">FIN</span>')), True)
+caso('condición en la línea: falta el texto', cp.comparar(ficha(narracion_enriquecida=COND),
+     pasajes('Entra.\n(if: _m)[—No…]\n<span class="titulo">FIN</span>')), False, '—¿Qué?')
+caso('nota final: falta lo de antes del paréntesis', cp.comparar(ficha(narracion_enriquecida=COND),
+     pasajes('Entra.\n(if: _m)[—No…]\\\n(else:)[—¿Qué?]')), False, 'FIN (con el formato de título)')
 CITA = 'Lee:\n\n> *Primera línea.*\n> *Segunda.*\n\n**Enlaces**\n- «Volver al hall»: siempre.'
 caso('cita «> » de la ficha en <blockquote>', cp.comparar(ficha(narracion_enriquecida=CITA),
      pasajes('Lee:\n\n<blockquote>*Primera línea.*\n*Segunda.*</blockquote>\n\n(link-goto: "Volver al hall", "Hall")')), True)

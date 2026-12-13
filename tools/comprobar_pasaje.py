@@ -25,7 +25,9 @@ van en <blockquote>). Sale «OK (por líneas)».
     que empiezan por «**») ni las descripciones (líneas con `código`); los textos «…» de las líneas «**Enlace…**», el
     primer «…» de las listas de enlaces («- «Hacer cola»: solo si…»), el texto «…» de una línea sangrada bajo ellas
     («  Puente (los dos casos): «…»») y las celdas de la tabla (menos la primera columna)
-    también.
+    también. Las listas numeradas («1. Si Cheshire esperaba…») son descripción; de «*Con la mujer:* —No…» solo cuenta el
+    texto tras la condición, y una línea con una nota final entre paréntesis («FIN CAPÍTULO 3 (con el formato…)») vale
+    si en el pasaje está lo de antes del paréntesis.
 Código de salida 0 = coinciden; 1 = diferencias.
 """
 import argparse
@@ -71,7 +73,13 @@ def quitar_macros(linea):
 # Etiquetas y descripciones de una ficha por bloques (no son texto del pasaje): líneas que empiezan por «**», listas de
 # enlaces «- «…»», condiciones en cursiva «*Si …:*», «Sin texto…» y cualquier línea con `código` (el texto narrativo
 # nunca lleva comillas invertidas).
-ETIQUETA = re.compile(r'^(\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*|.*`.*)$')
+ETIQUETA = re.compile(r'^(\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*|.*`.*|\d+\. .*)$')
+# Condición en cursiva seguida del texto en la misma línea («*Con la mujer:* —No…», escalera-susto, T-126): solo cuenta
+# el texto.
+CONDICION_EN_LINEA = re.compile(r'^\*[^*]+:\*\s+(?=\S)')
+# Nota final entre paréntesis sobre cómo se ve una línea («FIN CAPÍTULO 3 (con el formato de título…)», epilogo, T-126):
+# si falta la línea entera, basta con que esté lo de antes del paréntesis.
+NOTA_FINAL = re.compile(r'^(.*\S) \([^()]*\)$')
 # Texto citado en una línea sangrada bajo un elemento de una lista de enlaces («  Puente (los dos casos): «—¡Espera!…»»,
 # 207-cheshire, T-125): la etiqueta no es texto del pasaje, lo citado sí.
 CITA_SANGRADA = re.compile(r'^\s+[^«`]+:\s*«(.+)»\s*$')
@@ -84,6 +92,7 @@ def lineas_de_texto(texto):
     for linea in texto.split('\n'):
         cita = CITA_SANGRADA.match(linea)
         linea = cita.group(1).strip() if cita else linea.strip()
+        linea = CONDICION_EN_LINEA.sub('', linea)
         if not linea or ETIQUETA.match(linea) or linea.startswith('|'):
             continue
         linea = quitar_macros(re.sub(r'^> ', '', linea))   # «> »: cita de la ficha (en el pasaje, <blockquote>)
@@ -118,7 +127,9 @@ def por_bloques(enriquecida):
 
 def por_lineas(enriquecida, real):
     """Faltas de la comprobación por líneas (ver el docstring); [] si todo está en el pasaje."""
-    faltan = [l for l in lineas_de_texto(enriquecida) if l not in set(lineas_de_texto(real))]
+    reales = set(lineas_de_texto(real))
+    faltan = [l for l in lineas_de_texto(enriquecida)
+              if l not in reales and not (NOTA_FINAL.match(l) and NOTA_FINAL.match(l).group(1) in reales)]
     for linea in enriquecida.split('\n'):
         if re.match(r'^\*\*Enlaces?\b', linea.strip()):
             faltan += [f'enlace «{t}»' for t in re.findall(r'«([^»]+)»', linea) if t not in real]
