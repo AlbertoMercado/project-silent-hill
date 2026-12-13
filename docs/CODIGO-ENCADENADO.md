@@ -125,7 +125,7 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
   - `resultado`;
   - `erroneos`: posiciones (1 = cap. 2) de los eslabones que no están en su tabla, solo cuando el resultado es `erroneo`;
   - `orden`: qué tabla tocaba en cada posición (`cap3`, `cordura`, `afinidad`…);
-  - `intentos`: cuántos códigos no válidos se han introducido. Se acumula durante la partida y Cheshire puede reaccionar distinto la segunda vez;
+  - `intentos`: cuántos códigos no válidos se han introducido (también el vacío). Se acumula durante la partida y Cheshire puede reaccionar distinto la segunda vez. **Se queda en 3** con `(min:)` (T-080, regla 5): las reacciones solo distinguen 1, 2 y 3 o más (D-32), así que no cambia nada visible, el jugador puede seguir reintentando sin límite y el lector de `web/` puede recorrer todos los estados;
   - `sin_estado`: si el código empieza por UNKNOWN.
 - *Decidido por el autor (2026-11-10):* con un código erróneo, incompleto o sobrante **solo se puede reintentar**. No hay forma de empezar sin código ni de aprovechar la parte válida.
 - **Lo que dice Cheshire no es de arquitectura.** Hacen falta pasajes de reacción para `vacio`, `incompleto`, `sobrante` y `erroneo` (que puede usar `erroneos` y `orden` para señalar qué capítulo falla), y para UNKNOWN (`desconocido`). Sus fichas están en `diseno/comun/codigo-reaccion-<r>.md` (T-054); el texto lo escribe implementacion en T-055. Dónde viven y cómo se eligen: §5 bis.
@@ -186,7 +186,7 @@ Comportamientos que obligan a hacer las cosas de cierta manera:
 - La normalización (minúsculas, espacios).
 - Códigos vacíos, incompletos, con eslabones de más y erróneos en cada posición (cap. 2, cap. 3, cordura, afinidad, eslabón vacío, orden cambiado).
 - Cadenas de dos capítulos (cap. 5, con la tabla de relleno `tests/codigo/cap4_relleno.twee`).
-- El contador de intentos.
+- El contador de intentos, con el tope de 3 (T-080).
 - La ida y vuelta: generar el código del cap. 3 con cada palabra, cada borde de tramo y las 4 corduras, y volver a leerlo en el cap. 4 con el mismo estado.
 - Que unas decisiones que no están en la tabla dan un código vacío.
 - La generación en el cap. 2.

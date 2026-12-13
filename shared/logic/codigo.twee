@@ -12,7 +12,8 @@
 <!-- lee: _capitulo y _entrada (temporales de quien lo muestra), $codigo | escribe: $codigo, $codigo_tablas
      Se muestra SIEMPRE dentro del (link:) que envía el código (regla 4). No toca $estado.
      Cadena esperada para empezar el capítulo N: una palabra por capítulo 2..N-1 y, desde el cap. 4, cordura (1-4) y afinidad (palabra de tramo).
-     $codigo's resultado: valido, vacio, incompleto, sobrante o erroneo (por ese orden de prioridad; $codigo's erroneos = posiciones de los eslabones que no están en su tabla, solo con «erroneo»). -->{
+     $codigo's resultado: valido, vacio, incompleto, sobrante o erroneo (por ese orden de prioridad; $codigo's erroneos = posiciones de los eslabones que no están en su tabla, solo con «erroneo»).
+     $codigo's intentos: códigos no válidos enviados en la partida, acotado a 3 (T-080; las reacciones solo distinguen 1, 2 y 3 o más, D-32). -->{
 (set:_hasta to _capitulo - 1)
 (display:"_frag/codigo/cargar_tablas")
 (set:_texto to (uppercase:(str-replaced:whitespace, "", (str:_entrada))))
@@ -44,7 +45,7 @@ true, "valido"))
 (set:_intentos to $codigo's intentos)
 ]
 (if:_resultado is not "valido")[
-(set:_intentos to it + 1)
+(set:_intentos to (min:3, it + 1))
 ]
 (set:$codigo to (dm:
 "capitulo", _capitulo,

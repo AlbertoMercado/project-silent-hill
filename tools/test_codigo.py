@@ -168,7 +168,9 @@ CASOS = [
 for palabra, (afi, cor) in ESPERADO_CAP3.items():
     CASOS.append(('antiguo-' + palabra, 3, palabra, 'valido', '', afi, cor, 0))
 # Intentos: se acumulan con cada código no válido y no se reinician con uno válido
-SECUENCIA = [('int-1', 'FOO', 1), ('int-2', 'BAR', 2), ('int-3', 'KNIFE', 2)]
+# T-080: intentos se queda en 3 (las reacciones solo distinguen 1, 2 y 3 o más, D-32); el vacío también cuenta
+SECUENCIA = [('int-1', 'FOO', 1), ('int-2', 'BAR', 2), ('int-3', 'BAZ', 3), ('int-4', 'QUX', 3), ('int-5', '', 3),
+             ('int-6', 'KNIFE', 3)]
 
 FILAS_CAP3 = {}
 PALABRA_TRAMO = {}  # tramo -> palabra de afinidad (de _datos/codigo/comun)
