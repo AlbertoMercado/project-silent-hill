@@ -1,8 +1,8 @@
 ---
 id: comun/game-over
 capitulo: comun
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Game Over
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, hartmann]

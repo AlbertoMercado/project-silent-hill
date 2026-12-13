@@ -1,0 +1,17 @@
+:: Game Over [no-hud escena-sin-titulo]
+<!-- lee: — | escribe: — (el enlace final hace (restart:), que recarga la página y no deja estado)
+     Final común a todos los capítulos desde el 3 (M-10, D-04, D-05): se llega solo por el desvío de cordura 0
+     (shared/juego/, docs/JUEGO.md §2). Ficha: diseno/comun/game-over.md (T-050, T-070, T-116; T-051). -->En un rincón de la habitación, sentada en el suelo, con la espalda contra la pared fría, está Samantha. La camisa de fuerza le sujeta los brazos cruzados sobre el pecho; la tela, gruesa y áspera, apenas cede cuando respira. Tiene el pelo desordenado y la mirada perdida en algún punto de las baldosas. De vez en cuando, un parpadeo que no controla le cruza la cara.
+
+En lo alto de la pared, la ventana pequeña con sus tres barrotes. Debajo, el escritorio metálico y su silla, la cama individual con el colchón hundido y, a un lado, la puerta del baño. Huele a desinfectante, a metal oxidado y a humedad.
+
+Al otro lado de la puerta de metal gris, en el pasillo, el Dr. Samuel Hartmann mira por la mirilla. Se queda así un momento. Da un pequeño suspiro y se aparta de la puerta.
+
+(text-colour:navy)[Dr. Hartmann:] —Lo siento, Sam…
+
+Sus pasos se alejan por el pasillo, cada vez más débiles, hasta que dejan de oírse.
+
+Samantha no se mueve.
+
+<span class="titulo">GAME OVER</span>
+(display:"_frag/juego/reiniciar")
