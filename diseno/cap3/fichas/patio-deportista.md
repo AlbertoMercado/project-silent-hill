@@ -1,8 +1,8 @@
 ---
 id: cap3/patio/deportista
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Patio Deportista
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, derek]

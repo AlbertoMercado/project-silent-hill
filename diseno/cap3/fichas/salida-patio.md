@@ -1,8 +1,8 @@
 ---
 id: cap3/salida-patio
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Salida Patio
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, mujer]

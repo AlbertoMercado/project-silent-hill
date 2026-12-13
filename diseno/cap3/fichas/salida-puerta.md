@@ -1,8 +1,8 @@
 ---
 id: cap3/salida-puerta
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Salida Puerta
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, mujer]
