@@ -81,7 +81,7 @@ Va en el trabajo `codigo` de la CI.
 | Ficha | `diseno/comun/aviso-contenido.md`, con `capitulo: aviso` (así `comprobar_pasaje.py` busca el pasaje en `shared/aviso/`) | diseno-capitulos (esqueleto), preparacion-pasaje, generacion-pasaje, implementacion |
 | `_frag/aviso/continuar`: enlace «Continuar» al único pasaje del capítulo con la etiqueta `inicio-capitulo` | `shared/logic/aviso.twee` | **arquitectura** |
 
-*Etiquetas (decidido por el autor, T-052, DUDA-2 a; T-073):* `no-hud` para que no salga el HUD y `escena-sin-titulo` porque, sin ella, el texto ocupa todo el ancho sin margen y el título `<span class="titulo">Aviso</span>` no tiene formato (`shared/style/base.css`). `no-hud` no tiene regla de CSS propia. Igual que el `Game Over` (§2, T-071).
+*Etiquetas (decidido por el autor, T-052, DUDA-2 a; T-073):* `no-hud` para que no salga el HUD y `escena-sin-titulo` porque, sin ella, el texto ocupa todo el ancho sin margen y el título `<span class="titulo">Aviso</span>` no tiene formato (`shared/style/base.css`). `no-hud` no tiene regla de CSS propia. Igual que el `Game Over` (§2, T-071) y `Comprobación del código` (T-136).
 
 **Enganche en cada capítulo** (lo hace implementacion cuando el texto esté aprobado, porque cambia lo que se ve):
 1. En `_historia.twee`, `"start": "Aviso de contenido"`.

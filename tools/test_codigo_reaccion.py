@@ -5,7 +5,8 @@ Compila con Tweego shared/logic + shared/juego + tests/codigo_reaccion/ (arnés 
 Chromium y comprueba: la reacción común de cada resultado (vacio, erroneo, sobrante, incompleto, valido y UNKNOWN =
 «desconocido»), que conserva sus saltos de línea, que el nivel sube con los intentos, el añadido opcional del capítulo,
 que con un código no válido solo se puede reintentar (vuelve a pedir-codigo), que con uno válido «Comenzar capítulo N»
-aplica el código y va a primera-escena, que no quedan líneas en blanco antes de la salida (T-120), y que si falta una
+aplica el código y va a primera-escena, que el pasaje lleva no-hud y escena-sin-titulo (formato de escena, T-136),
+que no quedan líneas en blanco antes de la salida (T-120), y que si falta una
 reacción común el error se ve en pantalla.
 T-077: si shared/comun/ (el texto de verdad, T-055) define alguna _frag/codigo/reaccion/<r>, comprueba que están todas
 las que puede producir un capítulo: vacio, sobrante, erroneo, valido y desconocido; incompleto solo si hay un
@@ -55,6 +56,13 @@ class Partida:
                                    " return ps.length === 1 && !ps[0].dataset.visto; }", timeout=5000)
 
 
+def etiquetas_escena(p, r):
+    """La reacción se maqueta como escena (márgenes, justificado, hueco arriba) y sin HUD (T-136)."""
+    etiquetas = (p.pag.evaluate(f"() => {ULTIMO}.getAttribute('tags')") or '').split()
+    comprobar(f'{r}: «Comprobación del código» lleva no-hud y escena-sin-titulo (T-136)',
+              {'no-hud', 'escena-sin-titulo'} <= set(etiquetas), etiquetas)
+
+
 def errores_y_reintento(p):
     casos = (('Vacío', 'vacio', 1, False), ('Erróneo', 'erroneo', 2, True), ('Sobrante', 'sobrante', 3, False))
     for enlace, r, intentos, extra in casos:
@@ -65,6 +73,7 @@ def errores_y_reintento(p):
         comprobar(f'{r}: añadido del cap. 3 {"presente" if extra else "ausente (no existe)"}',
                   ('EXTRA-CAP3-ERRONEO' in t) == extra, t)
         comprobar(f'{r}: solo se puede reintentar', p.enlaces() == ['Introducir código de nuevo'], p.enlaces())
+        etiquetas_escena(p, r)
         antes = t.split('Introducir código de nuevo')[0]
         comprobar(f'{r}: sin líneas en blanco antes de la salida (T-120)', not antes.endswith('\n\n'), repr(antes[-40:]))
         p.pulsar('Introducir código de nuevo')
@@ -80,6 +89,7 @@ def validos(nav, html):
         p.pulsar(enlace)
         comprobar(f'{r}: reacción común', f'REACCION-{r}' in p.texto(), p.texto())
         comprobar(f'{r}: sale «Comenzar capítulo 3»', p.enlaces() == ['Comenzar capítulo 3'], p.enlaces())
+        etiquetas_escena(p, r)
         antes = p.texto().split('Comenzar capítulo 3')[0]
         comprobar(f'{r}: sin líneas en blanco antes de la salida (T-120)', not antes.endswith('\n\n'), repr(antes[-40:]))
         p.pulsar('Comenzar capítulo 3')

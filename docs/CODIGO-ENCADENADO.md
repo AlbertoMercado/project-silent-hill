@@ -108,7 +108,7 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
 (go-to:"Comprobación del código")
 ]
 
-:: Comprobación del código [no-hud]   <- común (shared/juego/codigo_reaccion.twee): el capítulo NO lo escribe
+:: Comprobación del código [no-hud escena-sin-titulo]   <- común (shared/juego/codigo_reaccion.twee): el capítulo NO lo escribe
 <!-- muestra _frag/codigo/reaccion/<r> (shared/comun/), el añadido _frag/capN/codigo/<r> si existe, y la salida:
      válido -> «Comenzar capítulo N» (aplica el código y va a primera-escena);
      no válido -> «Introducir código de nuevo» (vuelve a pedir-codigo). Ver §5 bis. -->
@@ -136,7 +136,7 @@ Todo cambio de estado va dentro de un `(link:)` (regla 4 de `AGENTS.md`). Los fr
 
 | qué | dónde | quién lo escribe |
 |---|---|---|
-| Pasaje `Comprobación del código` (`no-hud`), que elige la reacción y la salida | `shared/juego/codigo_reaccion.twee` | **arquitectura** |
+| Pasaje `Comprobación del código` (`no-hud` y `escena-sin-titulo`, como el `Game Over` y el aviso: sin la segunda el texto sale sin márgenes, T-136), que elige la reacción y la salida | `shared/juego/codigo_reaccion.twee` | **arquitectura** |
 | Reacción común de cada resultado: `_frag/codigo/reaccion/vacio`, `/incompleto`, `/sobrante`, `/erroneo`, `/valido` y `/desconocido` (UNKNOWN: válido sin estado, D-02). Los tres niveles según `$codigo's intentos` (D-32) van dentro, con `(if:)` | `shared/comun/codigo_reacciones.twee` | **implementacion**, desde fichas en `diseno/comun/` (`capitulo: comun`) |
 | Añadido opcional de un capítulo: `_frag/capN/codigo/<r>` (por ejemplo, el cap. 4 diciendo qué eslabón falla con `$codigo's erroneos`) | `Capitulo N/fuente/` | **implementacion** |
 

@@ -68,5 +68,5 @@ Harlowe no tiene forma de cambiar el destino de todos los enlaces de un pasaje: 
 
 ### Etiquetas que cambian la pantalla
 - `no-hud`: el pasaje no muestra el HUD (cordura e inventario).
-- `escena-sin-titulo`: margen y formato del rótulo (`<span class="titulo">`). Sin ella, el texto ocupa todo el ancho.
+- `escena-sin-titulo`: margen y formato del rótulo (`<span class="titulo">`). Sin ella, el texto ocupa todo el ancho. Todo pasaje que el lector vea, también los comunes de `shared/` (`Game Over`, `Aviso de contenido`, `Comprobación del código`), lleva `escena-sin-titulo` o `escena-principal`; `no-hud` sola no da formato (T-136).
 - `inicio-capitulo` y `pedir-codigo`: la pantalla que pide la clave del capítulo anterior (`docs/CODIGO-ENCADENADO.md` §5).

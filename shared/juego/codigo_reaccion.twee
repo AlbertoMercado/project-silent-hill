@@ -1,4 +1,4 @@
-:: Comprobación del código [no-hud]
+:: Comprobación del código [no-hud escena-sin-titulo]
 <!-- lee: $codigo | escribe: $estado (en el enlace «Comenzar capítulo N», con _frag/codigo/aplicar)
      Reacción de Cheshire al código de entrada (T-044, opción C; docs/CODIGO-ENCADENADO.md §5 bis; D-32). Se llega aquí
      desde el pasaje del capítulo con la etiqueta pedir-codigo, después de _frag/codigo/comprobar. Muestra la reacción
