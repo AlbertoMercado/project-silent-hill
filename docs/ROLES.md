@@ -32,7 +32,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `.claude/` (skills), `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |
 
-`diseno/_plantilla.md` es la plantilla de ficha y `diseno/ejemplo-cap1-bano.md` un ejemplo (las mantiene Arquitectura). `Capitulo 3/deployment/` guarda provisionalmente el capítulo 3 (un único `.twee`, sin build ni tests) hasta que se migre a `fuente/` (T-005); pueden tocarlo Arquitectura e Implementación.
+`diseno/_plantilla.md` es la plantilla de ficha y `diseno/ejemplo-cap1-bano.md` un ejemplo (las mantiene Arquitectura). `Capitulo 3/deployment/` guarda el capítulo 3 original como referencia mientras se migra a `fuente/` por fases (T-005); mientras exista, el cap. 3 no se publica ni tiene test de recorridos (`docs/TESTS.md`). Pueden tocarlo Arquitectura e Implementación.
 
 ## Contratos
 | Rol | Lee | Entrega | Se detiene y anota pendiente cuando… |
