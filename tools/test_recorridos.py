@@ -99,8 +99,15 @@ def _iniciar(ruta_html):
     _page.wait_for_selector("tw-passage")
 
 
-def _jugar(camino):
+def _recargar():
+    """Recarga desde cero. Borra antes localStorage: el aviso de contenido guarda ahí «no volver a mostrar» (T-074,
+    shared/logic/aviso.twee), y sin borrarlo un camino que lo pulse cambiaría el arranque de los siguientes (T-119)."""
+    _page.evaluate("() => { try { localStorage.clear(); } catch (e) {} }")
     _page.reload()
+
+
+def _jugar(camino):
+    _recargar()
     _page.wait_for_selector("tw-passage")
     _page.wait_for_selector("tw-debugger", state="attached")
     if not _page.evaluate(JS_CAMINO, {'camino': camino, 'final': True}):
@@ -111,7 +118,7 @@ def _jugar(camino):
 def _pasear(args):
     semilla, max_pasos = args
     rng = random.Random(semilla)
-    _page.reload()
+    _recargar()
     _page.wait_for_selector("tw-debugger", state="attached")
     pasos = []
     for _ in range(max_pasos):
