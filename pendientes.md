@@ -6,19 +6,25 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-13, al cerrar la sesión de arquitectura sobre T-074 (hecha y subida a `origin/capitulo-3`)._
+_Actualizado: 2026-12-13, al cerrar la sesión de arquitectura sobre T-074, T-077, T-118 y T-080 (todas hechas y subidas a `origin/capitulo-3`)._
 
-**Abre con:** revisión del autor (sin rol de IA): T-117, pasar a `aprobada` las 7 fichas comunes de `diseno/comun/`, que desbloquea T-051, T-053 y T-055; y las fichas del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112, que desbloquean T-005) y del fragmento 1 (T-115, que desbloquea T-029). Con IA, lo que recomiende `python3 tools/pendientes.py`: hoy, `Rol: arquitectura. Tarea: T-077` (`docs/CODIGO-ENCADENADO.md` §5 y la prueba de las reacciones). T-118, del mismo rol y el mismo documento, es corta y puede ir en la misma sesión.
+**Abre con:** revisión del autor (sin rol de IA). No queda ninguna tarea de IA disponible: todas esperan a una puerta del autor. `python3 tools/pendientes.py` recomienda T-078 (estructura del cap. 4, que desbloquea T-038, T-040 y T-076); T-117 (las 7 fichas comunes de `diseno/comun/`, que desbloquea T-051, T-053 y T-055) desbloquea lo mismo y es lo que antes deja trabajar a implementacion. Después, las fichas del cap. 3 (T-097, T-101 a T-108 y T-110 a T-112, que desbloquean T-005) y del fragmento 1 (T-115, que desbloquea T-029).
 
-**Qué es:** el autor lee las fichas en `enriquecida` (narración enriquecida, AÑADIDOS y DUDAS) y, si está conforme, cambia `estado: enriquecida` por `estado: aprobada` (y rellena `aprobacion:`). Es la puerta que deja pasar a implementacion.
+**Qué es:** para las fichas, el autor lee las que están en `enriquecida` (narración enriquecida, AÑADIDOS y DUDAS) y, si está conforme, cambia `estado: enriquecida` por `estado: aprobada` (y rellena `aprobacion:`). Es la puerta que deja pasar a implementacion. Para T-078, un esquema del cap. 4 como `diseno/cap3/esquema`, al menos formal.
 
 **Proceso:**
 1. `git status -sb`: rama `capitulo-3`. Antes de cada ficha o zona, `python3 tools/revisar_texto.py <ficha>` (con `--ortografia --tiempo-verbal` si están instalados); los AVISO de cada fila están explicados en ella.
-2. Con las fichas aprobadas, la implementación: `Rol: implementacion. Tarea: T-051` (Game Over), T-053 (aviso) o T-055 (reacciones), con `python3 tools/comprobar_pasaje.py diseno` y las pruebas de `AGENTS.md` que toquen (`test_juego.py`, `test_codigo_reaccion.py`, `test_aviso.py`). En T-053 no hay nada extra por T-074: la opción de no volver a mostrar el aviso vive en `_frag/aviso/continuar` y en su script, no en el texto del aviso.
-3. Con IA, para T-077: leer `docs/ROLES.md`, `prompts/roles/arquitectura.md`, `docs/CODIGO-ENCADENADO.md` y la fila de T-077 (y la de T-118); `python3 tools/test_codigo.py` y `python3 tools/test_codigo_reaccion.py` al terminar.
+2. Con las fichas comunes aprobadas: `Rol: implementacion. Tarea: T-051` (Game Over), T-053 (aviso) o T-055 (reacciones), con `python3 tools/comprobar_pasaje.py diseno` y las pruebas de `AGENTS.md` que toquen (`test_juego.py`, `test_codigo_reaccion.py`, `test_aviso.py`). En T-055, `test_codigo_reaccion.py` exige ya las cinco reacciones del cap. 3 en cuanto haya una en `shared/comun/` (T-077). En T-053 no hay nada extra por T-074: la opción de no volver a mostrar el aviso vive en `_frag/aviso/continuar` y en su script.
+3. Con T-078 hecha: `Rol: diseno-capitulos. Tarea: T-038` (o T-040, T-076).
 4. Al terminar cualquier sesión: `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py <rol> --contra origin/capitulo-3`; cerrar la fila, commit local y `/cierre-sesion`.
 
-**Dónde se quedó:** rama `capitulo-3`, al día con `origin/capitulo-3`. T-074 hecha: «Continuar y no volver a mostrar este aviso» en `_frag/aviso/continuar`; el script `Aviso de contenido JS` lo recuerda en `localStorage` para todos los capítulos y tras `(restart:)` (`docs/JUEGO.md` §6). El autor aprobó el texto del enlace y no quiere una forma de volver a ver el aviso. Al compilar los caps. 1 y 2, `tools/build.sh` reescribe `Capitulo N/build/`; esos cambios no se suben hasta que implementacion vuelva a publicar. Ninguna ficha del proyecto está aún en `aprobada`.
+**Dónde se quedó:** rama `capitulo-3`. En esta sesión, arquitectura hizo:
+- T-074: «Continuar y no volver a mostrar este aviso», recordado en `localStorage` (`docs/JUEGO.md` §6). El autor aprobó el texto del enlace y no quiere forma de volver a ver el aviso.
+- T-077: el ejemplo de `docs/CODIGO-ENCADENADO.md` §5 está al día, y la prueba estática de las reacciones comunes está en `tools/test_codigo_reaccion.py`.
+- T-118: `docs/CODIGO-ENCADENADO.md` al día tras T-035.
+- T-080: `$codigo's intentos` se queda en 3.
+
+Al compilar los caps. 1 y 2, `tools/build.sh` reescribe `Capitulo N/build/`; esos cambios no se suben hasta que implementacion vuelva a publicar. Ninguna ficha del proyecto está aún en `aprobada`.
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
