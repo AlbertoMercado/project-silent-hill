@@ -63,21 +63,21 @@ Le tiemblan las piernas.
 Alza la vista hacia la oscuridad que cubre los pisos superiores. Allí, en la penumbra, algo parece moverse. Una silueta.
 Se le agita la respiración.
 
-*Con la mujer:* —No… no puede ser…
-*Sin ella:* —¿Qué es eso…?
+*Con la mujer:* (text-colour:yellow)[Samantha:] —No… no puede ser…
+*Sin ella:* (text-colour:yellow)[Samantha:] —¿Qué es eso…?
 
 Entrecierra los ojos, intentando distinguir si de verdad hay alguien… o si su mente le está jugando otra mala pasada. Entonces, un destello azul. La figura se inclina y, de pronto, salta hacia ella.
-—¡Buu!
+(text-colour:purple)[Cheshire: ] —¡Buu!
 El grito retumba justo antes de que un cuerpo aterrice con agilidad frente a Samantha.
 La sorpresa es tan brutal que las piernas le fallan. Tropieza hacia atrás y la cabeza le choca contra la pared con un golpe seco. Samantha gime y se lleva una mano a la nuca. Se mira los dedos: no hay sangre. Cuando alza la mirada, la rabia le hierve en los ojos.
 Cheshire está al pie de la escalera, con las manos tapándose la boca, como una niña que ha llevado una broma demasiado lejos.
-—¿Qué demonios crees que estás haciendo?
+(text-colour:yellow)[Samantha:] —¿Qué demonios crees que estás haciendo?
 Cheshire corre hacia ella y junta las manos frente a la cara, en un gesto teatral de disculpa.
-—¡Lo siento, lo siento! No pensé que te asustarías tanto…
+(text-colour:purple)[Cheshire: ] —¡Lo siento, lo siento! No pensé que te asustarías tanto…
 
 **Si ya se vieron en la 207 (`cheshire_207` es vista)**
 
-—Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?
+(text-colour:purple)[Cheshire: ] —Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?
 
 **Común**
 
@@ -85,15 +85,15 @@ Samantha la fulmina con la mirada.
 
 **Con la mujer**
 
-—Creía que eras otra persona…
+(text-colour:yellow)[Samantha:] —Creía que eras otra persona…
 Cheshire arquea una ceja y ladea la cabeza, con genuina curiosidad.
-—¿Y quién iba a ser?
-—Olvídalo…
+(text-colour:purple)[Cheshire: ] —¿Y quién iba a ser?
+(text-colour:yellow)[Samantha:] —Olvídalo…
 
 **Final (todos los casos)**
 
 Una sonrisa traviesa vuelve a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
-—Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
+(text-colour:purple)[Cheshire: ] —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
 Samantha, todavía frotándose la nuca, asiente a regañadientes.
 
 ## Narración enriquecida
@@ -116,21 +116,21 @@ Le tiemblan las piernas. Desde arriba le llega un aire más frío.
 Alza la vista hacia la oscuridad que cubre los pisos superiores. Allí, en la penumbra, algo parece moverse. Una silueta.
 Se le agita la respiración.
 
-*Con la mujer:* —No… no puede ser…
-*Sin ella:* —¿Qué es eso…?
+*Con la mujer:* (text-colour:yellow)[Samantha:] —No… no puede ser…
+*Sin ella:* (text-colour:yellow)[Samantha:] —¿Qué es eso…?
 
 Entrecierra los ojos, intentando distinguir si de verdad hay alguien… o si su mente le está jugando otra mala pasada. Entonces, un destello azul. La figura se inclina y, de pronto, salta hacia ella.
-—¡Buu!
+(text-colour:purple)[Cheshire: ] —¡Buu!
 El grito retumba justo antes de que un cuerpo aterrice con agilidad frente a Samantha.
 La sorpresa es tan brutal que las piernas le fallan. Tropieza hacia atrás y la cabeza le choca contra la pared con un golpe seco. Samantha gime y se lleva una mano a la nuca. El golpe le deja un zumbido en los oídos. Se mira los dedos: no hay sangre. Cuando alza la mirada, la rabia le hierve en los ojos.
 Cheshire está al pie de la escalera, con las manos tapándose la boca, como una niña que ha llevado una broma demasiado lejos.
-—¿Qué demonios crees que estás haciendo?
+(text-colour:yellow)[Samantha:] —¿Qué demonios crees que estás haciendo?
 Cheshire corre hacia ella y junta las manos frente a la cara, en un gesto teatral de disculpa.
-—¡Lo siento, lo siento! No pensé que te asustarías tanto…
+(text-colour:purple)[Cheshire: ] —¡Lo siento, lo siento! No pensé que te asustarías tanto…
 
 **Si ya se vieron en la 207 (`cheshire_207` es vista)**
 
-—Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?
+(text-colour:purple)[Cheshire: ] —Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?
 
 **Común**
 
@@ -138,15 +138,15 @@ Samantha la fulmina con la mirada.
 
 **Con la mujer**
 
-—Creía que eras otra persona…
+(text-colour:yellow)[Samantha:] —Creía que eras otra persona…
 Cheshire arquea una ceja y ladea la cabeza, con genuina curiosidad.
-—¿Y quién iba a ser?
-—Olvídalo…
+(text-colour:purple)[Cheshire: ] —¿Y quién iba a ser?
+(text-colour:yellow)[Samantha:] —Olvídalo…
 
 **Final (todos los casos)**
 
 Una sonrisa traviesa vuelve a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
-—Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
+(text-colour:purple)[Cheshire: ] —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
 Samantha, todavía frotándose la nuca, asiente a regañadientes.
 
 ## AÑADIDOS

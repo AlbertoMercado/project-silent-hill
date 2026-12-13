@@ -45,7 +45,7 @@ Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, esc
 (if: $estado's cap3's habitacion_207 is "sin_explorar")[Entonces, un pequeño ruido en la puerta la sobresalta.
 El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
 Una voz familiar, suave y burlona, atraviesa el silencio:
-—¿Estás ahí?]\
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?]\
 (else:)[(display:"_frag/cap3/207/insiste")]
 
 (link: "Inspeccionar el escritorio")[
@@ -83,7 +83,7 @@ Deja el hueco justo para sentarse y lo hace despacio, como si cada movimiento pe
 Aparta a un lado el vaso de plástico y el cuaderno de esquinas dobladas. El libro de cuero sigue en el mismo sitio. No lo abre; recuerda demasiado bien lo que dice.
 Apoya los codos sobre el escritorio y se lleva las manos a la cabeza.
 El polvo que cubre la superficie, seco y fino, se adhiere a su piel, y bajo la yema de los dedos siente el frío del metal, los pequeños arañazos que recorren el mueble como venas secas.
-—Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
+(text-colour:yellow)[Samantha:] —Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
 Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes. Solo el zumbido del fluorescente llena el hueco entre una idea y otra.
 El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
 
@@ -91,7 +91,7 @@ El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hos
 Samantha levanta la vista y mira por encima del hombro.
 Nada. La puerta sigue igual, inmóvil, muda.
 Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
-—¿Estás ahí?]\
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?]\
 (else:)[(display:"_frag/cap3/207/insiste")]
 
 (link: "Tumbarse en la cama")[
@@ -142,7 +142,7 @@ Un leve crujido, como si algo rozara el suelo en la habitación.
 Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
 Nada. Solo la penumbra y la cama vacía al fondo.
 Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
-—¿Estás ahí?]\
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?]\
 (else:)[(display:"_frag/cap3/207/insiste")]
 
 (link: "Tumbarse en la cama")[
@@ -173,7 +173,7 @@ Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, m
 <!-- lee: — | escribe: —
      Cheshire insiste tras la puerta (D-40): lo muestran 207 Cama, 207 Escritorio y 207 Baño cuando habitacion_207 es
      explorada (regla 7). Ficha: diseno/cap3/fichas/207-insiste.md. -->Unos golpecitos vuelven a sonar en la puerta. Rítmicos, pacientes, como quien tamborilea con los dedos mientras espera. El metal los devuelve amortiguados.
-—¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
+(text-colour:purple)[Cheshire: ] —¿Sigues ahí? —canturrea Cheshire al otro lado—. Que no me pienso ir, ¿eh?
 
 
 :: 207 Ignorar [escena-sin-titulo]
@@ -182,13 +182,13 @@ Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, m
      se ve una vez, así que el enlace equivale a una guarda de primera vez (D-34). Ficha: diseno/cap3/fichas/207-ignorar.md. -->Samantha se gira hacia la puerta, de donde proviene aquella voz tan inconfundible.
 Durante un instante siente el impulso de acercarse, pero algo dentro de ella —cansancio, miedo o simple resignación— la detiene.
 Permanece inmóvil, observando la pintura desconchada del marco, como si esperara que la puerta respondiera por sí sola.
-—¿Hola?
+(text-colour:purple)[Cheshire: ] —¿Hola?
 La voz resuena otra vez, suave, casi juguetona, seguida de tres golpes secos.
 Samantha no contesta.
 El eco de los nudillos rebota en las paredes y se disuelve en el silencio.
 Por unos segundos, solo se oye el zumbido eléctrico del fluorescente, ese sonido que se clava en la cabeza cuando todo lo demás calla.
 Cheshire insiste, esta vez más cerca, como si hablara desde el otro lado del pensamiento.
-—Sé que me oyes…
+(text-colour:purple)[Cheshire: ] —Sé que me oyes…
 Samantha aprieta los labios. No se mueve. Nota el aire frío en la nuca.
 Durante un largo instante, nada. Luego, un suspiro al otro lado de la puerta, largo, exagerado.
 Unos pasos ligeros, amortiguados por el metal de la puerta, se alejan por el pasillo, hasta que el silencio vuelve a tragárselo todo.
@@ -210,28 +210,28 @@ Sea como sea, no piensa desaprovecharlo.
      Cheshire abre la puerta (D-40): burla si la escalera no es visitada; reproche si lo es (la afinidad de acercarse y del
      reproche ya va en el enlace que trae aquí, D-26). Con el acertijo encontrado, el enlace muestra el puente de la 207 y
      _frag/cap3/cheshire/acertijo, y desaparece (D-10, D-41). Ficha: diseno/cap3/fichas/207-cheshire.md. -->Samantha se acerca a la puerta despacio. Apoya la palma en el metal frío, a la altura de la mirilla, y contiene la respiración.
-—¿Cheshire?
+(text-colour:yellow)[Samantha:] —¿Cheshire?
 Al otro lado, alguien ahoga una risita.
 El cerrojo cede con un chasquido seco, el mismo que la encerró hace un rato, y la puerta se abre unos centímetros con un quejido de bisagras.
 Por el hueco asoma una melena negra de puntas descoloridas. Después, unos ojos azules, intensos, enmarcados en maquillaje oscuro, y una sonrisa que parece no caberle en la cara.
-—Toc, toc —canturrea Cheshire—. ¿Se puede?
+(text-colour:purple)[Cheshire: ] —Toc, toc —canturrea Cheshire—. ¿Se puede?
 
 (if: $estado's cap3's escalera is "sin_visitar")[Cheshire empuja la puerta del todo y se apoya en el marco, recorriendo la habitación con la mirada como quien visita un museo aburrido.
-—Vaya, vaya. Así que este es el gran plan de fuga. —Ladea la cabeza—. Corres por los pasillos, te escondes, husmeas por aquí y por allá… ¿y dónde acabas? En el mismo cuarto de siempre.
-—No ha sido culpa mía —protesta Samantha—. Marta…
-—Marta, Marta, Marta. —Cheshire pone los ojos en blanco—. Siempre hay una Marta, ¿no?
+(text-colour:purple)[Cheshire: ] —Vaya, vaya. Así que este es el gran plan de fuga. —Ladea la cabeza—. Corres por los pasillos, te escondes, husmeas por aquí y por allá… ¿y dónde acabas? En el mismo cuarto de siempre.
+(text-colour:yellow)[Samantha:] —No ha sido culpa mía —protesta Samantha—. Marta…
+(text-colour:purple)[Cheshire: ] —Marta, Marta, Marta. —Cheshire pone los ojos en blanco—. Siempre hay una Marta, ¿no?
 Da un par de saltitos hacia atrás, hasta el pasillo, y se lleva un dedo a los labios, como si fuera a contarle un secreto.
-—¿Y si te dijera que yo sé cómo salir de aquí? De verdad, quiero decir. No dando vueltas como un ratón en un laberinto.
-—¿Cómo?
-—Ah, ah. —Agita el índice—. Si yo fuera tú, dejaría de mirar las puertas que no se abren… y empezaría a buscar las que nadie ve.
+(text-colour:purple)[Cheshire: ] —¿Y si te dijera que yo sé cómo salir de aquí? De verdad, quiero decir. No dando vueltas como un ratón en un laberinto.
+(text-colour:yellow)[Samantha:] —¿Cómo?
+(text-colour:purple)[Cheshire: ] —Ah, ah. —Agita el índice—. Si yo fuera tú, dejaría de mirar las puertas que no se abren… y empezaría a buscar las que nadie ve.
 Le guiña un ojo, se da la vuelta y echa a andar por el pasillo, canturreando entre dientes. La melodía se pierde poco a poco bajo el zumbido de los fluorescentes.]\
 (else:)[Cheshire no entra. Se queda en el umbral, con los brazos cruzados y la sonrisa apagándose poco a poco.
-—Te enseñé la puerta del patio. Te dije que te esperaba fuera. —Golpea el suelo con la punta de la bota—. ¿Y qué haces tú? Volver a dejarte atrapar.
-—Yo… no podía irme sin más —murmura Samantha.
-—¿No podías? —la corta Cheshire—. ¿O no querías? Porque desde aquí parece que te gusta que Marta te arrastre de vuelta a tu jaula.
+(text-colour:purple)[Cheshire: ] —Te enseñé la puerta del patio. Te dije que te esperaba fuera. —Golpea el suelo con la punta de la bota—. ¿Y qué haces tú? Volver a dejarte atrapar.
+(text-colour:yellow)[Samantha:] —Yo… no podía irme sin más —murmura Samantha.
+(text-colour:purple)[Cheshire: ] —¿No podías? —la corta Cheshire—. ¿O no querías? Porque desde aquí parece que te gusta que Marta te arrastre de vuelta a tu jaula.
 Samantha baja la mirada. No encuentra respuesta.
 Cheshire suelta un suspiro largo y teatral, y se aparta del marco.
-—Pues nada. Haz lo que quieras, como siempre. Yo me voy al patio. Si algún día decides hacerme caso, ya sabes dónde estoy.
+(text-colour:purple)[Cheshire: ] —Pues nada. Haz lo que quieras, como siempre. Yo me voy al patio. Si algún día decides hacerme caso, ya sabes dónde estoy.
 Se da la vuelta y echa a andar por el pasillo sin mirar atrás. Sus botas resuenan sobre las baldosas hasta que el silencio se las traga.]
 
 (if: $estado's cap3's acertijo is "encontrado")[(link: "Preguntarle por el acertijo")[{
@@ -253,16 +253,16 @@ Se da la vuelta y echa a andar por el pasillo sin mirar atrás. Sus botas resuen
      Cheshire ojea el acertijo: pista («Diciembre…», M-13) y chiste de cuarta pared (D-41). Un solo texto para la escalera y
      la 207; el enlace que lo muestra lleva el +5 y pasa acertijo a preguntado (D-10). Termina con la marcha de Cheshire.
      Ficha: diseno/cap3/fichas/cheshire-acertijo.md. -->Samantha saca de uno de sus bolsillos un pequeño trozo de papel. Cruje entre sus dedos al desdoblarlo.
-—He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
+(text-colour:yellow)[Samantha:] —He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
 Cheshire alza una ceja mientras mira el papel que Samantha sostiene. Lo coge entre las manos y le da varias vueltas, a la vez que gira la cabeza. Samantha puede leer en los labios de la joven gótica cómo murmura algunas palabras sueltas: «puente», «otoñal», «Navidad».
-—Diciembre… —susurra Cheshire, apenas un hilo de voz.
+(text-colour:purple)[Cheshire: ] —Diciembre… —susurra Cheshire, apenas un hilo de voz.
 Pero su cara pasa de la curiosidad a la frustración y, finalmente, a… ¿la rabia?
-—Demasiado engorroso… —dice al final, soltando la hoja con desdén.
+(text-colour:purple)[Cheshire: ] —Demasiado engorroso… —dice al final, soltando la hoja con desdén.
 Samantha tiene que agacharse y estirar los brazos para que el trozo de papel no caiga al suelo. Lo atrapa a un palmo de las baldosas.
-—Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
-—¿De quién estás hablando?
-—¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
+(text-colour:purple)[Cheshire: ] —Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
+(text-colour:yellow)[Samantha:] —¿De quién estás hablando?
+(text-colour:purple)[Cheshire: ] —¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
 Samantha alza la vista, tratando de encontrar a la persona invisible de la que habla la joven.
-—¿Pero qué te ocurre? ¿Con quién estás hablando?
-—¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
+(text-colour:yellow)[Samantha:] —¿Pero qué te ocurre? ¿Con quién estás hablando?
+(text-colour:purple)[Cheshire: ] —¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
 Con un último bufido, Cheshire se aleja hasta que las sombras la cubren por completo.

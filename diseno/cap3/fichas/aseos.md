@@ -58,13 +58,13 @@ Se acerca al lavabo y abre el grifo. El agua sale primero marrón, después clar
 
 Al levantar la vista, el espejo le devuelve su imagen bajo la luz mortecina. Allí está, en su rostro: un pequeño arañazo, recuerdo del encuentro con aquella mujer en la tercera planta.
 Samantha levanta la mano y lo roza con la yema de los dedos.
-—¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
+(text-colour:yellow)[Samantha:] —¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
 Se moja los dedos y se limpia la herida con cuidado. El eco de las gotas repicando en la loza es lo único que suena en toda la estancia.
 
 **Bloque B. Herida del cap. 2 (cuchillo del cap. 2 `utilizado` o `entregado`)**
 
 Cuando se aparta el cabello del rostro con la palma mojada, descubre la marca en el antebrazo derecho. Es una línea fina, rojiza, apenas inflamada en los bordes, como el dibujo de algo que ha ocurrido hace poco. Samantha se queda inmóvil, y el sonido del agua parece quedarse en pausa. Busca en la memoria el instante en que pudo hacérsela. Recorre la última cadena de recuerdos (el ataque, la carrera, la puerta) y solo encuentra vértices borrosos, destellos sin continuidad.
-—¿Cuándo…? ¿Cuándo me he hecho esto?
+(text-colour:yellow)[Samantha:] —¿Cuándo…? ¿Cuándo me he hecho esto?
 Se pasa la mano por la piel, con cuidado, sin presionar. No hay dolor punzante, solo una ligera molestia que le recuerda que algo ha pasado y que, por alguna razón, su cabeza no lo guarda entero.
 
 **Bloque C. Herida por herir a Marta (cuchillo del cap. 3 `usado` o `perdido`)**
@@ -111,13 +111,13 @@ Se acerca al lavabo y abre el grifo. El metal, helado, cede con un quejido. El a
 
 Al levantar la vista, el espejo le devuelve su imagen bajo la luz mortecina. Allí está, en su rostro: un pequeño arañazo, recuerdo del encuentro con aquella mujer en la tercera planta.
 Samantha levanta la mano y lo roza con la yema de los dedos.
-—¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
+(text-colour:yellow)[Samantha:] —¿Qué demonios le pasaba a esa mujer…? Espero que no se infecte…
 Se moja los dedos y se limpia la herida con cuidado. Le escuece apenas un segundo. El eco de las gotas repicando en la loza es lo único que suena en toda la estancia.
 
 **Bloque B. Herida del cap. 2 (cuchillo del cap. 2 `utilizado` o `entregado`)**
 
 Cuando se aparta el cabello del rostro con la palma mojada, descubre la marca en el antebrazo derecho. Es una línea fina, rojiza, apenas inflamada en los bordes, como el dibujo de algo que ha ocurrido hace poco. Samantha se queda inmóvil, y el sonido del agua parece quedarse en pausa. Busca en la memoria el instante en que pudo hacérsela. Recorre la última cadena de recuerdos (el ataque, la carrera, la puerta) y solo encuentra vértices borrosos, destellos sin continuidad.
-—¿Cuándo…? ¿Cuándo me he hecho esto?
+(text-colour:yellow)[Samantha:] —¿Cuándo…? ¿Cuándo me he hecho esto?
 Se pasa la mano por la piel, con cuidado, sin presionar. No hay dolor punzante, solo una ligera molestia que le recuerda que algo ha pasado y que, por alguna razón, su cabeza no lo guarda entero.
 
 **Bloque C. Herida por herir a Marta (cuchillo del cap. 3 `usado` o `perdido`)**

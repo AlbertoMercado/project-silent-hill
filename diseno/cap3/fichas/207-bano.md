@@ -64,7 +64,7 @@ Un leve crujido, como si algo rozara el suelo en la habitación.
 Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
 Nada. Solo la penumbra y la cama vacía al fondo.
 Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
-—¿Estás ahí?
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 
@@ -100,7 +100,7 @@ Un leve crujido, como si algo rozara el suelo en la habitación.
 Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
 Nada. Solo la penumbra y la cama vacía al fondo.
 Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
-—¿Estás ahí?
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 

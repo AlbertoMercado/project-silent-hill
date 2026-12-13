@@ -54,11 +54,11 @@ Es apenas un siseo a su espalda, alguien que murmura para sí. Samantha se gira 
 En la mesa más cercana hay una chica joven, pelirroja, con un vestido precioso, tan inmaculado que parece fuera de lugar en aquel sitio. Tiene un libro abierto delante y, al lado, una hoja de papel llena de anotaciones. Trabaja con el ceño fruncido, murmurando, tachando, volviendo a empezar. Se la nota frustrada. En un momento dado se lleva la mano al pelo, lacio y perfectamente cepillado, y lo aparta de la cara con un gesto impaciente.
 Samantha no puede dejar de mirarla.
 La chica lo nota. Levanta la vista de golpe, con el ceño todavía fruncido, y la encara.
-—¿Tengo monos en la cara o algo?
+(text-colour:#ff69b4)[Chica pelirroja:] —¿Tengo monos en la cara o algo?
 El tono es tan desagradable que Samantha aparta la mirada de inmediato, sin decir nada, con las mejillas encendidas.
 La chica suelta un bufido. Cierra el libro de mala manera, de un golpe seco, recoge sus cosas, se levanta y se marcha entre las estanterías.
 Samantha no puede evitar seguirla con la mirada mientras se aleja. Por eso lo ve: del libro, al cerrarlo, se ha escapado un pequeño trozo de papel, que planea un instante y se posa en el suelo.
-—¡Oy…!
+(text-colour:yellow)[Samantha:] —¡Oy…!
 Un carraspeo la corta en seco. Samantha se gira. Al fondo del pasillo, la recepcionista la mira con los labios apretados y una advertencia muy clara en los ojos.
 Samantha cierra la boca.
 Cuando vuelve a mirar, la chica ya ha desaparecido. Se acerca al trozo de papel, se agacha y lo recoge. Hay unas líneas escritas a mano:
@@ -85,11 +85,11 @@ Es apenas un siseo a su espalda, alguien que murmura para sí. Samantha se gira 
 En la mesa más cercana hay una chica joven, pelirroja, con un vestido precioso, tan inmaculado que parece fuera de lugar en aquel sitio. Tiene un libro abierto delante y, al lado, una hoja de papel llena de anotaciones. Trabaja con el ceño fruncido, murmurando, tachando, volviendo a empezar. Se la nota frustrada. En un momento dado se lleva la mano al pelo, lacio y perfectamente cepillado, y lo aparta de la cara con un gesto impaciente.
 Samantha no puede dejar de mirarla.
 La chica lo nota. Levanta la vista de golpe, con el ceño todavía fruncido, y la encara.
-—¿Tengo monos en la cara o algo?
+(text-colour:#ff69b4)[Chica pelirroja:] —¿Tengo monos en la cara o algo?
 El tono es tan desagradable que Samantha aparta la mirada de inmediato, sin decir nada, con las mejillas encendidas.
 La chica suelta un bufido. Cierra el libro de mala manera, de un golpe seco, recoge sus cosas, se levanta y se marcha entre las estanterías. Sus pasos se pierden enseguida entre los libros.
 Samantha no puede evitar seguirla con la mirada mientras se aleja. Por eso lo ve: del libro, al cerrarlo, se ha escapado un pequeño trozo de papel, que planea un instante y se posa en el suelo.
-—¡Oy…!
+(text-colour:yellow)[Samantha:] —¡Oy…!
 Un carraspeo la corta en seco. Samantha se gira. Al fondo del pasillo, la recepcionista la mira con los labios apretados y una advertencia muy clara en los ojos.
 Samantha cierra la boca.
 Cuando vuelve a mirar, la chica ya ha desaparecido. Se acerca al trozo de papel, se agacha y lo recoge. Hay unas líneas escritas a mano:

@@ -43,7 +43,7 @@ Samantha retrocede un par de pasos, pero antes de poder reaccionar, Marta se aba
 Pero esta vez, Samantha no lo permite.
 Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
 El sonido de los tacones de Marta se escucha por la estancia, persiguiéndola como un depredador.
-—¡Ven aquí ahora mismo!
+(text-colour:red)[Enfermera Marta:] —¡Ven aquí ahora mismo!
 Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
 Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar.
 Samantha se apoya contra la pared, jadeante. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.
@@ -58,7 +58,7 @@ Samantha retrocede un par de pasos, pero antes de poder reaccionar, Marta se aba
 Pero esta vez, Samantha no lo permite.
 Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
 El sonido de los tacones de Marta se escucha por la estancia, persiguiéndola como un depredador.
-—¡Ven aquí ahora mismo!
+(text-colour:red)[Enfermera Marta:] —¡Ven aquí ahora mismo!
 Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
 Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar. Huele a humedad.
 Samantha se apoya contra la pared, jadeante. Está fría contra su espalda. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.

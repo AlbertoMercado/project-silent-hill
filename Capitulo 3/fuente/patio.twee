@@ -31,9 +31,9 @@ El chico se queda en el suelo, jadeando. Entre los arbustos, Cheshire sigue haci
 <!-- lee: $estado's inventario (Sándwich) | escribe: en los enlaces: $estado's cap3's deportista (sandwich o levantado), $estado's inventario (Sándwich sale)
      El chico, agotado (DER-01). El sándwich solo si lo lleva (D-23, D-43). Ficha: diseno/cap3/fichas/patio-deportista.md. -->Samantha se acerca despacio, con precaución, sin apartar la vista del chico. Nadie más parece haberse dado cuenta de la caída.
 Él sigue en el suelo, a cuatro patas, con la cabeza colgando entre los hombros. Respira a bocanadas, con un silbido ronco que le sale del pecho. Huele a sudor. Tiene las palmas raspadas contra el cemento, y el sudor le gotea de la frente y se pierde en el suelo gris.
-—¿Estás bien? —pregunta Samantha, en voz baja.
+(text-colour:yellow)[Samantha:] —¿Estás bien? —pregunta Samantha, en voz baja.
 Él no parece oírla. Golpea el suelo con el puño, una vez, sin fuerza.
-—Maldita sea… —jadea—. Otra vez… No es suficiente… Tengo que mejorar el rendimiento… Tengo que mejorar…
+(text-colour:green)[Deportista:] —Maldita sea… —jadea—. Otra vez… No es suficiente… Tengo que mejorar el rendimiento… Tengo que mejorar…
 Repite las palabras entre dientes, como una letanía, mientras intenta incorporarse y los brazos le tiemblan. Samantha se detiene a un paso de él, sin saber muy bien qué hacer.
 
 (if: $estado's inventario contains "Sándwich")[(link: "Ofrecerle el sándwich")[
@@ -51,15 +51,15 @@ Repite las palabras entre dientes, como una letanía, mientras intenta incorpora
 <!-- lee: — | escribe: —
      El chico tira el sándwich y se lo llevan (DER-01); el sándwich ya salió del inventario en el enlace.
      Ficha: diseno/cap3/fichas/patio-sandwich.md. -->Samantha recuerda el sándwich que lleva guardado. Lo saca y se agacha junto al chico.
-—Toma. Quizá te venga bien comer algo.
+(text-colour:yellow)[Samantha:] —Toma. Quizá te venga bien comer algo.
 El chico levanta la cabeza. Mira el sándwich durante un momento largo, inmóvil, con la respiración todavía agitada. Algo cambia en sus ojos.
 De un manotazo, se lo arranca de la mano y lo lanza a un lado. El sándwich rueda por el cemento hasta detenerse junto a un banco.
-—¿Qué es esto? —Se pone en pie de golpe, tambaleándose, con la cara roja de furia—. ¿Me estás ofreciendo drogas? ¿Eso es lo que es?
-—¿Qué? No, yo solo…
-—¿Quién te crees que eres? ¡Yo nunca he aceptado esas sustancias! ¡Nunca! —La voz se le quiebra—. ¿Me oyes? ¡Nunca!
+(text-colour:green)[Deportista:] —¿Qué es esto? —Se pone en pie de golpe, tambaleándose, con la cara roja de furia—. ¿Me estás ofreciendo drogas? ¿Eso es lo que es?
+(text-colour:yellow)[Samantha:] —¿Qué? No, yo solo…
+(text-colour:green)[Deportista:] —¿Quién te crees que eres? ¡Yo nunca he aceptado esas sustancias! ¡Nunca! —La voz se le quiebra—. ¿Me oyes? ¡Nunca!
 Grita tan fuerte que, por primera vez, algunos pacientes se detienen y giran la cabeza.
 Antes de que pueda hacer nada más, dos enfermeros aparecen a su lado y lo sujetan por los brazos. El chico se revuelve, patalea, intenta zafarse.
-—¡Soltadme! ¡No he tomado nada!
+(text-colour:green)[Deportista:] —¡Soltadme! ¡No he tomado nada!
 Los enfermeros no dicen una palabra. Lo arrastran hacia una puerta lateral del edificio, y sus gritos se apagan en cuanto se cierra tras ellos con un golpe seco.
 El silencio vuelve al patio como si nunca se hubiera ido. Los pacientes retoman sus círculos.
 Samantha se queda allí, con el corazón desbocado y la mano todavía temblando en el aire.
@@ -73,7 +73,7 @@ Desde los arbustos, Cheshire sigue haciéndole señas.
      El chico le da las gracias y sigue corriendo (DER-01). Ficha: diseno/cap3/fichas/patio-levantarse.md. -->Samantha le tiende la mano.
 El chico la mira un instante, como si no entendiera de dónde ha salido. Luego se agarra a ella. Tiene la palma caliente, húmeda y áspera por el cemento.
 Samantha tira con fuerza y él se pone en pie con un gruñido, tambaleándose. Se sacude las rodillas y se seca la frente con el antebrazo.
-—Gracias —dice, todavía sin aliento.
+(text-colour:green)[Deportista:] —Gracias —dice, todavía sin aliento.
 Por un momento, parece que va a añadir algo más. Pero solo asiente, se da la vuelta y echa a correr de nuevo, pegado a los muros, como si nada hubiera pasado. Sus pasos golpean el cemento, cada vez más lejos.
 Samantha se queda mirándolo, con la mano aún extendida. Es lo más normal que le ha pasado desde que despertó, y aun así le deja una sensación extraña.
 Desde los arbustos, Cheshire sigue haciéndole señas.
@@ -87,24 +87,24 @@ Desde los arbustos, Cheshire sigue haciéndole señas.
      Ficha: diseno/cap3/fichas/patio-cheshire.md. -->{
 (set:_deportista to $estado's cap3's deportista)
 }(if: _deportista is "sin_ayudar")[Samantha aparta la mirada del chico caído. Algo le tira por dentro, pero se obliga a seguir. Cruza el patio entre los pacientes, que no se apartan ni la miran, y se agacha junto a los arbustos.
-—Chica lista —susurra Cheshire, con una sonrisa de oreja a oreja—. Ya pensaba que no venías.]\
+(text-colour:purple)[Cheshire: ] —Chica lista —susurra Cheshire, con una sonrisa de oreja a oreja—. Ya pensaba que no venías.]\
 (else-if: _deportista is "levantado")[Samantha cruza el patio hasta los arbustos. A su espalda, los pasos del chico vuelven a marcar su ritmo sobre el cemento, vuelta tras vuelta.
 Cheshire la espera agazapada entre las ramas, con los brazos cruzados y una ceja alzada.
-—¿Se puede saber por qué haces eso?
-—¿El qué?
-—Eso. —Señala con la barbilla hacia el chico—. Ayudar a los demás. ¿Por qué te molestas? Nadie aquí va a hacer lo mismo por ti.
+(text-colour:purple)[Cheshire: ] —¿Se puede saber por qué haces eso?
+(text-colour:yellow)[Samantha:] —¿El qué?
+(text-colour:purple)[Cheshire: ] —Eso. —Señala con la barbilla hacia el chico—. Ayudar a los demás. ¿Por qué te molestas? Nadie aquí va a hacer lo mismo por ti.
 Samantha no sabe qué contestar.]\
 (else:)[Samantha cruza el patio hasta los arbustos, todavía con el corazón desbocado. Los gritos del chico se han apagado tras alguna puerta, y los pacientes siguen caminando en círculos como si nada hubiera pasado.
 Cheshire la espera agazapada entre las ramas, con los brazos cruzados y una ceja alzada.
-—¿Se puede saber por qué haces eso?
-—¿El qué?
-—Ayudar a los demás. ¿Por qué te molestas? —Chasquea la lengua—. Y mira cómo te lo agradecen: le ofreces comida y casi te arranca la cabeza. —Se inclina hacia ella, con una sonrisa torcida—. Acostúmbrate. Eso es lo que te espera cada vez que ayudes a alguien: que te traten así.
+(text-colour:purple)[Cheshire: ] —¿Se puede saber por qué haces eso?
+(text-colour:yellow)[Samantha:] —¿El qué?
+(text-colour:purple)[Cheshire: ] —Ayudar a los demás. ¿Por qué te molestas? —Chasquea la lengua—. Y mira cómo te lo agradecen: le ofreces comida y casi te arranca la cabeza. —Se inclina hacia ella, con una sonrisa torcida—. Acostúmbrate. Eso es lo que te espera cada vez que ayudes a alguien: que te traten así.
 Samantha abre la boca para responder, pero no le sale nada.]
 
 Cheshire se da la vuelta y aparta unas ramas con ambas manos. Las hojas crujen y sueltan un olor a tierra húmeda.
-—Bueno, basta de charla. Mira.
+(text-colour:purple)[Cheshire: ] —Bueno, basta de charla. Mira.
 Detrás de los arbustos, el muro alto da paso a un tramo de valla metálica. Los alambres están retorcidos y rotos, y entre ellos se abre un hueco lo bastante grande para que pase una persona agachada.
-—Tu salida, señorita —canturrea Cheshire, con una reverencia exagerada—. ¿Ves? Te dije que había un modo de salir.
+(text-colour:purple)[Cheshire: ] —Tu salida, señorita —canturrea Cheshire, con una reverencia exagerada—. ¿Ves? Te dije que había un modo de salir.
 Samantha mira el hueco. El corazón le late con fuerza. Después de todo, la salida estaba aquí, escondida entre unos arbustos.
 
 [[Salir por la valla->Salida Patio]]

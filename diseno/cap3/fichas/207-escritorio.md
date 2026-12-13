@@ -48,7 +48,7 @@ Deja el hueco justo para sentarse y lo hace despacio, como si cada movimiento pe
 Aparta a un lado el vaso de plástico y el cuaderno de esquinas dobladas. El libro de cuero sigue en el mismo sitio. No lo abre; recuerda demasiado bien lo que dice.
 Apoya los codos sobre el escritorio y se lleva las manos a la cabeza.
 El polvo que cubre la superficie se adhiere a su piel, y bajo la yema de los dedos siente el frío del metal, los pequeños arañazos que recorren el mueble como venas secas.
-—Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
+(text-colour:yellow)[Samantha:] —Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
 Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes.
 El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
 
@@ -58,7 +58,7 @@ De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
 Samantha levanta la vista y mira por encima del hombro.
 Nada. La puerta sigue igual, inmóvil, muda.
 Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
-—¿Estás ahí?
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 
@@ -80,7 +80,7 @@ Deja el hueco justo para sentarse y lo hace despacio, como si cada movimiento pe
 Aparta a un lado el vaso de plástico y el cuaderno de esquinas dobladas. El libro de cuero sigue en el mismo sitio. No lo abre; recuerda demasiado bien lo que dice.
 Apoya los codos sobre el escritorio y se lleva las manos a la cabeza.
 El polvo que cubre la superficie, seco y fino, se adhiere a su piel, y bajo la yema de los dedos siente el frío del metal, los pequeños arañazos que recorren el mueble como venas secas.
-—Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
+(text-colour:yellow)[Samantha:] —Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
 Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes. Solo el zumbido del fluorescente llena el hueco entre una idea y otra.
 El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
 
@@ -90,7 +90,7 @@ De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
 Samantha levanta la vista y mira por encima del hombro.
 Nada. La puerta sigue igual, inmóvil, muda.
 Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
-—¿Estás ahí?
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 

@@ -50,25 +50,25 @@ La hoja refleja la luz pálida de la estancia.
 Marta se detiene en seco.
 Su mirada pasa del rostro de Samantha al cuchillo, y un gesto de molestia, casi de cansancio, cruza su rostro.
 Con la mano derecha se toca el antebrazo izquierdo, cubierto por vendas frescas, justo donde Samantha la hirió antes.
-—Otra vez con eso…
+(text-colour:red)[Enfermera Marta:] —Otra vez con eso…
 Samantha retrocede un paso, sin bajar el arma.
-—No dejaré que me cojas…
+(text-colour:yellow)[Samantha:] —No dejaré que me cojas…
 Durante un segundo, ambas se observan, inmóviles.
 Entonces Marta se lanza hacia adelante.
 Samantha reacciona por instinto, girando el cuerpo y tratando de cortar en horizontal, pero la enfermera le agarra la muñeca antes de que logre completar el movimiento.
 El impacto es seco.
 Marta le retuerce el brazo con fuerza.
 Samantha suelta un pequeño quejido de dolor.
-—Me haces daño…
+(text-colour:yellow)[Samantha:] —Me haces daño…
 Marta la mira con una calma inquietante, como si disfrutara del control.
-—¿No te han enseñado que no se juega con cuchillos?
+(text-colour:red)[Enfermera Marta:] —¿No te han enseñado que no se juega con cuchillos?
 El dolor recorre el brazo de Samantha como una corriente eléctrica.
 Trata de liberarse, pero el agarre de Marta es firme, implacable.
 Su respiración se vuelve entrecortada; el cuchillo tiembla entre sus dedos.
 Finalmente, no puede resistir más: lo deja caer.
 El sonido metálico del arma al chocar con el suelo resuena por toda la estancia.
 Marta no la suelta. Aparta el cuchillo de una patada, lejos, fuera de su alcance, sin aflojar ni un ápice la presión sobre su muñeca.
-—Se acabó —dice, y su voz suena casi aliviada—. Se acabaron los juegos.
+(text-colour:red)[Enfermera Marta:] —Se acabó —dice, y su voz suena casi aliviada—. Se acabaron los juegos.
 La arrastra fuera de la estancia sin mirarla siquiera. Samantha tropieza, se resiste, clava los talones en el suelo, pero el brazo retorcido le arranca cualquier intento de lucha.
 No recuerda el camino. Solo el dolor en la muñeca y el taconeo implacable delante de ella.
 Hasta que reconoce la puerta. La de su habitación.
@@ -88,25 +88,25 @@ La hoja refleja la luz pálida de la estancia.
 Marta se detiene en seco.
 Su mirada pasa del rostro de Samantha al cuchillo, y un gesto de molestia, casi de cansancio, cruza su rostro.
 Con la mano derecha se toca el antebrazo izquierdo, cubierto por vendas frescas, justo donde Samantha la hirió antes.
-—Otra vez con eso…
+(text-colour:red)[Enfermera Marta:] —Otra vez con eso…
 Samantha retrocede un paso, sin bajar el arma.
-—No dejaré que me cojas…
+(text-colour:yellow)[Samantha:] —No dejaré que me cojas…
 Durante un segundo, ambas se observan, inmóviles.
 Entonces Marta se lanza hacia adelante.
 Samantha reacciona por instinto, girando el cuerpo y tratando de cortar en horizontal, pero la enfermera le agarra la muñeca antes de que logre completar el movimiento.
 El impacto es seco.
 Marta le retuerce el brazo con fuerza.
 Samantha suelta un pequeño quejido de dolor.
-—Me haces daño…
+(text-colour:yellow)[Samantha:] —Me haces daño…
 Marta la mira con una calma inquietante, como si disfrutara del control.
-—¿No te han enseñado que no se juega con cuchillos?
+(text-colour:red)[Enfermera Marta:] —¿No te han enseñado que no se juega con cuchillos?
 El dolor recorre el brazo de Samantha como una corriente eléctrica.
 Trata de liberarse, pero el agarre de Marta es firme, implacable.
 Su respiración se vuelve entrecortada; el cuchillo tiembla entre sus dedos.
 Finalmente, no puede resistir más: lo deja caer.
 El sonido metálico del arma al chocar con el suelo resuena por toda la estancia.
 Marta no la suelta. Aparta el cuchillo de una patada, lejos, fuera de su alcance, sin aflojar ni un ápice la presión sobre su muñeca. Samantha lo oye girar sobre las baldosas hasta detenerse.
-—Se acabó —dice, y su voz suena casi aliviada—. Se acabaron los juegos.
+(text-colour:red)[Enfermera Marta:] —Se acabó —dice, y su voz suena casi aliviada—. Se acabaron los juegos.
 La arrastra fuera de la estancia sin mirarla siquiera. Samantha tropieza, se resiste, clava los talones en el suelo, pero el brazo retorcido le arranca cualquier intento de lucha.
 No recuerda el camino. Solo el dolor en la muñeca y el taconeo implacable delante de ella. Y el olor a desinfectante de los pasillos.
 Hasta que reconoce la puerta. La de su habitación.

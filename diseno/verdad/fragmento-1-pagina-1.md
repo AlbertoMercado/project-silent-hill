@@ -58,17 +58,17 @@ La primera vez que vi a Samantha apenas tenía ocho años. Sus padres habían si
 La encontré sentada en el diván de la sala de consultas, observando por la ventana con una quietud poco común para su edad. Al oír la puerta abrirse, giró el rostro hacia mí, aunque su expresión permaneció inmutable.
 Me presenté de la forma más cálida posible:
 
-—Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
+(text-colour:navy)[Dr. Hartmann:] —Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
 
 No respondió. Me observaba en silencio, sin el menor rastro de incomodidad o de timidez. Ni confusión, ni miedo. Resultaba imposible determinar qué estaba pensando por su cabeza.
 Formulé varias preguntas sencillas sobre sus gustos o actividades cotidianas, sin obtener reacción. Estuve a punto de dar por terminada la sesión cuando, de improviso, abrió la boca.
 
-—Me gustan los puzzles —dijo.
+(text-colour:yellow)[Samantha:] —Me gustan los puzzles —dijo.
 
 Su voz no mostraba emoción alguna. No había entusiasmo, ni timidez, ni simple cortesía. Solo un dato objetivo, entregado con la neutralidad de una respuesta mecánica.
 Añadió, tras un breve silencio:
 
-—Mamá siempre me regala puzzles.
+(text-colour:yellow)[Samantha:] —Mamá siempre me regala puzzles.
 
 En ese momento supe que la niña expresaba lo que podía, no lo que sentía. Su lenguaje emocional estaba ahí, pero fragmentado… como las piezas de un puzzle que aún debía armar.
 </div>
@@ -81,17 +81,17 @@ La primera vez que vi a Samantha apenas tenía ocho años. Sus padres habían si
 La encontré sentada en el diván de la sala de consultas, observando por la ventana con una quietud poco común para su edad. Al oír la puerta abrirse, giró el rostro hacia mí, aunque su expresión permaneció inmutable.
 Me presenté de la forma más cálida posible:
 
-—Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
+(text-colour:navy)[Dr. Hartmann:] —Hola, Samantha. Me llamo Samuel, doctor Samuel Hartmann. ¿Puedo llamarte Sam?
 
 No respondió. Me observaba en silencio, sin el menor rastro de incomodidad o de timidez. Ni confusión, ni miedo. Resultaba imposible determinar qué estaba pensando por su cabeza.
 Formulé varias preguntas sencillas sobre sus gustos o actividades cotidianas, sin obtener reacción. Estuve a punto de dar por terminada la sesión cuando, de improviso, abrió la boca.
 
-—Me gustan los puzzles —dijo.
+(text-colour:yellow)[Samantha:] —Me gustan los puzzles —dijo.
 
 Su voz no mostraba emoción alguna. No había entusiasmo, ni timidez, ni simple cortesía. Solo un dato objetivo, entregado con la neutralidad de una respuesta mecánica.
 Añadió, tras un breve silencio:
 
-—Mamá siempre me regala puzzles.
+(text-colour:yellow)[Samantha:] —Mamá siempre me regala puzzles.
 
 En ese momento supe que la niña expresaba lo que podía, no lo que sentía. Su lenguaje emocional estaba ahí, pero fragmentado… como las piezas de un puzzle que aún debía armar.
 </div>

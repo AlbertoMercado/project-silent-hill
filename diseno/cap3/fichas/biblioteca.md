@@ -53,8 +53,8 @@ Tan absorta va que no ve el carrito.
 Se lo lleva por delante con la cadera. El carrito se tambalea, choca contra la estantería y los libros que lleva encima se desploman contra el suelo, uno tras otro, en una cascada de golpes secos. En aquel silencio, el estruendo es ensordecedor.
 Todas las cabezas se giran hacia ella a la vez.
 La recepcionista se levanta del escritorio. Sus pasos, cortos y rápidos, son lo único que se oye mientras se acerca. Se planta frente a Samantha con los labios apretados.
-—Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
-—Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
+(text-colour:grey)[Recepcionista:] —Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
+(text-colour:yellow)[Samantha:] —Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
 La mujer la sostiene con la mirada un segundo más. Luego vuelve a su escritorio. Una a una, las cabezas regresan a sus libros, y el silencio se cierra otra vez sobre la sala, como el agua sobre una piedra.
 
 **Segunda visita y siguientes**
@@ -78,8 +78,8 @@ Tan absorta va que no ve el carrito.
 Se lo lleva por delante con la cadera. El borde se le clava en el costado. El carrito se tambalea, choca contra la estantería y los libros que lleva encima se desploman contra el suelo, uno tras otro, en una cascada de golpes secos. Del suelo sube un olor a polvo y a papel. En aquel silencio, el estruendo es ensordecedor.
 Todas las cabezas se giran hacia ella a la vez.
 La recepcionista se levanta del escritorio. Sus pasos, cortos y rápidos, son lo único que se oye mientras se acerca. Se planta frente a Samantha con los labios apretados.
-—Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
-—Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
+(text-colour:grey)[Recepcionista:] —Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
+(text-colour:yellow)[Samantha:] —Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
 La mujer la sostiene con la mirada un segundo más. Luego vuelve a su escritorio. Una a una, las cabezas regresan a sus libros, y el silencio se cierra otra vez sobre la sala, como el agua sobre una piedra.
 
 **Segunda visita y siguientes**

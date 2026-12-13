@@ -44,35 +44,35 @@ Ninguna.
 <!-- Texto del autor (T-060): extracto del autor (2026-12-03), con erratas corregidas y diálogo con raya; añadido «Diciembre…» tras «Navidad» (pista, DUDA resuelta: c). Cheshire se marcha por las sombras, también en la escalera (autor). Si en `207 Cheshire` tiene que seguir hablando después, se ajusta al preparar esa ficha. Aprobado por el autor (2026-12-03).
 Texto plano: la implementación lo traduce a Harlowe. -->
 Samantha saca de uno de sus bolsillos un pequeño trozo de papel.
-—He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
+(text-colour:yellow)[Samantha:] —He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
 Cheshire alza una ceja mientras mira el papel que Samantha sostiene. Lo coge entre las manos y le da varias vueltas, a la vez que gira la cabeza. Samantha puede leer en los labios de la joven gótica cómo murmura algunas palabras sueltas: «puente», «otoñal», «Navidad».
-—Diciembre… —susurra Cheshire, apenas un hilo de voz.
+(text-colour:purple)[Cheshire: ] —Diciembre… —susurra Cheshire, apenas un hilo de voz.
 Pero su cara pasa de la curiosidad a la frustración y, finalmente, a… ¿la rabia?
-—Demasiado engorroso… —dice al final, soltando la hoja con desdén.
+(text-colour:purple)[Cheshire: ] —Demasiado engorroso… —dice al final, soltando la hoja con desdén.
 Samantha tiene que agacharse y estirar los brazos para que el trozo de papel no caiga al suelo.
-—Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
-—¿De quién estás hablando?
-—¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
+(text-colour:purple)[Cheshire: ] —Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
+(text-colour:yellow)[Samantha:] —¿De quién estás hablando?
+(text-colour:purple)[Cheshire: ] —¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
 Samantha alza la vista, tratando de encontrar a la persona invisible de la que habla la joven.
-—¿Pero qué te ocurre? ¿Con quién estás hablando?
-—¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
+(text-colour:yellow)[Samantha:] —¿Pero qué te ocurre? ¿Con quién estás hablando?
+(text-colour:purple)[Cheshire: ] —¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
 Con un último bufido, Cheshire se aleja hasta que las sombras la cubren por completo.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 Samantha saca de uno de sus bolsillos un pequeño trozo de papel. Cruje entre sus dedos al desdoblarlo.
-—He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
+(text-colour:yellow)[Samantha:] —He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.
 Cheshire alza una ceja mientras mira el papel que Samantha sostiene. Lo coge entre las manos y le da varias vueltas, a la vez que gira la cabeza. Samantha puede leer en los labios de la joven gótica cómo murmura algunas palabras sueltas: «puente», «otoñal», «Navidad».
-—Diciembre… —susurra Cheshire, apenas un hilo de voz.
+(text-colour:purple)[Cheshire: ] —Diciembre… —susurra Cheshire, apenas un hilo de voz.
 Pero su cara pasa de la curiosidad a la frustración y, finalmente, a… ¿la rabia?
-—Demasiado engorroso… —dice al final, soltando la hoja con desdén.
+(text-colour:purple)[Cheshire: ] —Demasiado engorroso… —dice al final, soltando la hoja con desdén.
 Samantha tiene que agacharse y estirar los brazos para que el trozo de papel no caiga al suelo. Lo atrapa a un palmo de las baldosas.
-—Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
-—¿De quién estás hablando?
-—¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
+(text-colour:purple)[Cheshire: ] —Ese «acertijo» es puro ego… Me sorprende que no haya incluido estúpidas referencias a calabazas, fantasmas o sustos baratos… En fin, para venir de alguien que repite constantemente que no le gusta ser el centro de atención, se muere de ganas de que la gente reconozca un dato suyo muy concreto…
+(text-colour:yellow)[Samantha:] —¿De quién estás hablando?
+(text-colour:purple)[Cheshire: ] —¡De nadie! —dice, furiosa, mirando al techo y levantando un dedo hacia la nada—. No pienso darle protagonismo… ¿Me has oído? ¡No pintas nada aquí!
 Samantha alza la vista, tratando de encontrar a la persona invisible de la que habla la joven.
-—¿Pero qué te ocurre? ¿Con quién estás hablando?
-—¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
+(text-colour:yellow)[Samantha:] —¿Pero qué te ocurre? ¿Con quién estás hablando?
+(text-colour:purple)[Cheshire: ] —¡Es suficiente! —dice Cheshire, cruzándose de brazos y dándole la espalda—. No quiero saber nada más de este tema. Me da igual lo que hagas: resuelve ese acertijo o no lo hagas, es cosa tuya… Solo te diré que la respuesta no está entre estas paredes…
 Con un último bufido, Cheshire se aleja hasta que las sombras la cubren por completo.
 
 ## AÑADIDOS

@@ -42,7 +42,7 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 Samantha le tiende la mano.
 El chico la mira un instante, como si no entendiera de dónde ha salido. Luego se agarra a ella. Tiene la palma caliente, húmeda y áspera por el cemento.
 Samantha tira con fuerza y él se pone en pie con un gruñido, tambaleándose. Se sacude las rodillas y se seca la frente con el antebrazo.
-—Gracias —dice, todavía sin aliento.
+(text-colour:green)[Deportista:] —Gracias —dice, todavía sin aliento.
 Por un momento, parece que va a añadir algo más. Pero solo asiente, se da la vuelta y echa a correr de nuevo, pegado a los muros, como si nada hubiera pasado.
 Samantha se queda mirándolo, con la mano aún extendida. Es lo más normal que le ha pasado desde que despertó, y aun así le deja una sensación extraña.
 Desde los arbustos, Cheshire sigue haciéndole señas.
@@ -55,7 +55,7 @@ Desde los arbustos, Cheshire sigue haciéndole señas.
 Samantha le tiende la mano.
 El chico la mira un instante, como si no entendiera de dónde ha salido. Luego se agarra a ella. Tiene la palma caliente, húmeda y áspera por el cemento.
 Samantha tira con fuerza y él se pone en pie con un gruñido, tambaleándose. Se sacude las rodillas y se seca la frente con el antebrazo.
-—Gracias —dice, todavía sin aliento.
+(text-colour:green)[Deportista:] —Gracias —dice, todavía sin aliento.
 Por un momento, parece que va a añadir algo más. Pero solo asiente, se da la vuelta y echa a correr de nuevo, pegado a los muros, como si nada hubiera pasado. Sus pasos golpean el cemento, cada vez más lejos.
 Samantha se queda mirándolo, con la mano aún extendida. Es lo más normal que le ha pasado desde que despertó, y aun así le deja una sensación extraña.
 Desde los arbustos, Cheshire sigue haciéndole señas.

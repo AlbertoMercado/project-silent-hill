@@ -47,33 +47,33 @@ Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Texto común de apertura (los dos casos)**
 
 Samantha se acerca a la puerta despacio. Apoya la palma en el metal frío, a la altura de la mirilla, y contiene la respiración.
-—¿Cheshire?
+(text-colour:yellow)[Samantha:] —¿Cheshire?
 Al otro lado, alguien ahoga una risita.
 El cerrojo cede con un chasquido seco, el mismo que la encerró hace un rato, y la puerta se abre unos centímetros con un quejido de bisagras.
 Por el hueco asoma una melena negra de puntas descoloridas. Después, unos ojos azules, intensos, enmarcados en maquillaje oscuro, y una sonrisa que parece no caberle en la cara.
-—Toc, toc —canturrea Cheshire—. ¿Se puede?
+(text-colour:purple)[Cheshire: ] —Toc, toc —canturrea Cheshire—. ¿Se puede?
 
 **Caso 1. Burla (`escalera` sin visitar)**
 
 Cheshire empuja la puerta del todo y se apoya en el marco, recorriendo la habitación con la mirada como quien visita un museo aburrido.
-—Vaya, vaya. Así que este es el gran plan de fuga. —Ladea la cabeza—. Corres por los pasillos, te escondes, husmeas por aquí y por allá… ¿y dónde acabas? En el mismo cuarto de siempre.
-—No ha sido culpa mía —protesta Samantha—. Marta…
-—Marta, Marta, Marta. —Cheshire pone los ojos en blanco—. Siempre hay una Marta, ¿no?
+(text-colour:purple)[Cheshire: ] —Vaya, vaya. Así que este es el gran plan de fuga. —Ladea la cabeza—. Corres por los pasillos, te escondes, husmeas por aquí y por allá… ¿y dónde acabas? En el mismo cuarto de siempre.
+(text-colour:yellow)[Samantha:] —No ha sido culpa mía —protesta Samantha—. Marta…
+(text-colour:purple)[Cheshire: ] —Marta, Marta, Marta. —Cheshire pone los ojos en blanco—. Siempre hay una Marta, ¿no?
 Da un par de saltitos hacia atrás, hasta el pasillo, y se lleva un dedo a los labios, como si fuera a contarle un secreto.
-—¿Y si te dijera que yo sé cómo salir de aquí? De verdad, quiero decir. No dando vueltas como un ratón en un laberinto.
-—¿Cómo?
-—Ah, ah. —Agita el índice—. Si yo fuera tú, dejaría de mirar las puertas que no se abren… y empezaría a buscar las que nadie ve.
+(text-colour:purple)[Cheshire: ] —¿Y si te dijera que yo sé cómo salir de aquí? De verdad, quiero decir. No dando vueltas como un ratón en un laberinto.
+(text-colour:yellow)[Samantha:] —¿Cómo?
+(text-colour:purple)[Cheshire: ] —Ah, ah. —Agita el índice—. Si yo fuera tú, dejaría de mirar las puertas que no se abren… y empezaría a buscar las que nadie ve.
 Le guiña un ojo, se da la vuelta y echa a andar por el pasillo, canturreando entre dientes.
 
 **Caso 2. Reproche (`escalera` visitada)**
 
 Cheshire no entra. Se queda en el umbral, con los brazos cruzados y la sonrisa apagándose poco a poco.
-—Te enseñé la puerta del patio. Te dije que te esperaba fuera. —Golpea el suelo con la punta de la bota—. ¿Y qué haces tú? Volver a dejarte atrapar.
-—Yo… no podía irme sin más —murmura Samantha.
-—¿No podías? —la corta Cheshire—. ¿O no querías? Porque desde aquí parece que te gusta que Marta te arrastre de vuelta a tu jaula.
+(text-colour:purple)[Cheshire: ] —Te enseñé la puerta del patio. Te dije que te esperaba fuera. —Golpea el suelo con la punta de la bota—. ¿Y qué haces tú? Volver a dejarte atrapar.
+(text-colour:yellow)[Samantha:] —Yo… no podía irme sin más —murmura Samantha.
+(text-colour:purple)[Cheshire: ] —¿No podías? —la corta Cheshire—. ¿O no querías? Porque desde aquí parece que te gusta que Marta te arrastre de vuelta a tu jaula.
 Samantha baja la mirada. No encuentra respuesta.
 Cheshire suelta un suspiro largo y teatral, y se aparta del marco.
-—Pues nada. Haz lo que quieras, como siempre. Yo me voy al patio. Si algún día decides hacerme caso, ya sabes dónde estoy.
+(text-colour:purple)[Cheshire: ] —Pues nada. Haz lo que quieras, como siempre. Yo me voy al patio. Si algún día decides hacerme caso, ya sabes dónde estoy.
 Se da la vuelta y echa a andar por el pasillo sin mirar atrás.
 
 **Enlaces**
@@ -86,33 +86,33 @@ Se da la vuelta y echa a andar por el pasillo sin mirar atrás.
 **Texto común de apertura (los dos casos)**
 
 Samantha se acerca a la puerta despacio. Apoya la palma en el metal frío, a la altura de la mirilla, y contiene la respiración.
-—¿Cheshire?
+(text-colour:yellow)[Samantha:] —¿Cheshire?
 Al otro lado, alguien ahoga una risita.
 El cerrojo cede con un chasquido seco, el mismo que la encerró hace un rato, y la puerta se abre unos centímetros con un quejido de bisagras.
 Por el hueco asoma una melena negra de puntas descoloridas. Después, unos ojos azules, intensos, enmarcados en maquillaje oscuro, y una sonrisa que parece no caberle en la cara.
-—Toc, toc —canturrea Cheshire—. ¿Se puede?
+(text-colour:purple)[Cheshire: ] —Toc, toc —canturrea Cheshire—. ¿Se puede?
 
 **Caso 1. Burla (`escalera` sin visitar)**
 
 Cheshire empuja la puerta del todo y se apoya en el marco, recorriendo la habitación con la mirada como quien visita un museo aburrido.
-—Vaya, vaya. Así que este es el gran plan de fuga. —Ladea la cabeza—. Corres por los pasillos, te escondes, husmeas por aquí y por allá… ¿y dónde acabas? En el mismo cuarto de siempre.
-—No ha sido culpa mía —protesta Samantha—. Marta…
-—Marta, Marta, Marta. —Cheshire pone los ojos en blanco—. Siempre hay una Marta, ¿no?
+(text-colour:purple)[Cheshire: ] —Vaya, vaya. Así que este es el gran plan de fuga. —Ladea la cabeza—. Corres por los pasillos, te escondes, husmeas por aquí y por allá… ¿y dónde acabas? En el mismo cuarto de siempre.
+(text-colour:yellow)[Samantha:] —No ha sido culpa mía —protesta Samantha—. Marta…
+(text-colour:purple)[Cheshire: ] —Marta, Marta, Marta. —Cheshire pone los ojos en blanco—. Siempre hay una Marta, ¿no?
 Da un par de saltitos hacia atrás, hasta el pasillo, y se lleva un dedo a los labios, como si fuera a contarle un secreto.
-—¿Y si te dijera que yo sé cómo salir de aquí? De verdad, quiero decir. No dando vueltas como un ratón en un laberinto.
-—¿Cómo?
-—Ah, ah. —Agita el índice—. Si yo fuera tú, dejaría de mirar las puertas que no se abren… y empezaría a buscar las que nadie ve.
+(text-colour:purple)[Cheshire: ] —¿Y si te dijera que yo sé cómo salir de aquí? De verdad, quiero decir. No dando vueltas como un ratón en un laberinto.
+(text-colour:yellow)[Samantha:] —¿Cómo?
+(text-colour:purple)[Cheshire: ] —Ah, ah. —Agita el índice—. Si yo fuera tú, dejaría de mirar las puertas que no se abren… y empezaría a buscar las que nadie ve.
 Le guiña un ojo, se da la vuelta y echa a andar por el pasillo, canturreando entre dientes. La melodía se pierde poco a poco bajo el zumbido de los fluorescentes.
 
 **Caso 2. Reproche (`escalera` visitada)**
 
 Cheshire no entra. Se queda en el umbral, con los brazos cruzados y la sonrisa apagándose poco a poco.
-—Te enseñé la puerta del patio. Te dije que te esperaba fuera. —Golpea el suelo con la punta de la bota—. ¿Y qué haces tú? Volver a dejarte atrapar.
-—Yo… no podía irme sin más —murmura Samantha.
-—¿No podías? —la corta Cheshire—. ¿O no querías? Porque desde aquí parece que te gusta que Marta te arrastre de vuelta a tu jaula.
+(text-colour:purple)[Cheshire: ] —Te enseñé la puerta del patio. Te dije que te esperaba fuera. —Golpea el suelo con la punta de la bota—. ¿Y qué haces tú? Volver a dejarte atrapar.
+(text-colour:yellow)[Samantha:] —Yo… no podía irme sin más —murmura Samantha.
+(text-colour:purple)[Cheshire: ] —¿No podías? —la corta Cheshire—. ¿O no querías? Porque desde aquí parece que te gusta que Marta te arrastre de vuelta a tu jaula.
 Samantha baja la mirada. No encuentra respuesta.
 Cheshire suelta un suspiro largo y teatral, y se aparta del marco.
-—Pues nada. Haz lo que quieras, como siempre. Yo me voy al patio. Si algún día decides hacerme caso, ya sabes dónde estoy.
+(text-colour:purple)[Cheshire: ] —Pues nada. Haz lo que quieras, como siempre. Yo me voy al patio. Si algún día decides hacerme caso, ya sabes dónde estoy.
 Se da la vuelta y echa a andar por el pasillo sin mirar atrás. Sus botas resuenan sobre las baldosas hasta que el silencio se las traga.
 
 **Enlaces**

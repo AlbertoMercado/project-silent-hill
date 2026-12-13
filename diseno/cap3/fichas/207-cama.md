@@ -54,7 +54,7 @@ Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, esc
 Entonces, un pequeño ruido en la puerta la sobresalta.
 El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
 Una voz familiar, suave y burlona, atraviesa el silencio:
-—¿Estás ahí?
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 
@@ -82,7 +82,7 @@ Por un momento, Samantha se permite no pensar. Solo existir allí, inmóvil, esc
 Entonces, un pequeño ruido en la puerta la sobresalta.
 El cerrojo no se mueve, pero algo al otro lado roza el metal, como si alguien pasara la uña sobre él.
 Una voz familiar, suave y burlona, atraviesa el silencio:
-—¿Estás ahí?
+(text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
 

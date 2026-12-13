@@ -63,26 +63,26 @@ Samantha levanta la cabeza.
 **Caso 1. Primer encuentro (no tiene la «Llave»)**
 
 Allí está Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
-—¡Tú! —Su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
+(text-colour:red)[Enfermera Marta:] —¡Tú! —Su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
 Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
-—Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
+(text-colour:red)[Enfermera Marta:] —Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
 Da otro paso, más rápido esta vez.
-—Ven conmigo. Ahora mismo.
+(text-colour:red)[Enfermera Marta:] —Ven conmigo. Ahora mismo.
 
 **Caso 2. Segundo encuentro, sin herida (tiene la «Llave» y `cuchillo` no es usado)**
 
 Allí está Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
-—Otra vez tú. —Su voz retumba en la estancia como un látigo—. No te bastó con la recepción, ¿verdad? Ahora te cuelas en la consulta del doctor como una ladrona. ¡Eres incorregible!
+(text-colour:red)[Enfermera Marta:] —Otra vez tú. —Su voz retumba en la estancia como un látigo—. No te bastó con la recepción, ¿verdad? Ahora te cuelas en la consulta del doctor como una ladrona. ¡Eres incorregible!
 Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
-—Esta vez no te me escapas. Ven conmigo. Ahora mismo.
+(text-colour:red)[Enfermera Marta:] —Esta vez no te me escapas. Ven conmigo. Ahora mismo.
 Da otro paso, más rápido esta vez.
 
 **Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
 
 Allí está Marta. En el umbral, con el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, pegado al cuerpo. La otra mano, cerrada en un puño. Los ojos entrecerrados como cuchillas de hielo.
-—Tú. —Su voz retumba en la estancia como un látigo—. Después de lo que me hiciste… ¿y todavía te atreves a colarte en la consulta del doctor?
+(text-colour:red)[Enfermera Marta:] —Tú. —Su voz retumba en la estancia como un látigo—. Después de lo que me hiciste… ¿y todavía te atreves a colarte en la consulta del doctor?
 Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
-—Esta vez no te me escapas. Ven conmigo. Ahora mismo.
+(text-colour:red)[Enfermera Marta:] —Esta vez no te me escapas. Ven conmigo. Ahora mismo.
 Da otro paso, más rápido esta vez.
 
 **Texto común, al final (todos los casos)**
@@ -113,26 +113,26 @@ Samantha levanta la cabeza.
 **Caso 1. Primer encuentro (no tiene la «Llave»)**
 
 Allí está Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
-—¡Tú! —Su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
+(text-colour:red)[Enfermera Marta:] —¡Tú! —Su voz retumba en la estancia como un látigo—. ¿Qué demonios estás haciendo aquí?
 Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
-—Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
+(text-colour:red)[Enfermera Marta:] —Primero te haces la remolona para entrar con el doctor, y ahora te cuelas en su consulta como una ladrona. ¡Eres de lo que no hay…!
 Da otro paso, más rápido esta vez.
-—Ven conmigo. Ahora mismo.
+(text-colour:red)[Enfermera Marta:] —Ven conmigo. Ahora mismo.
 
 **Caso 2. Segundo encuentro, sin herida (tiene la «Llave» y `cuchillo` no es usado)**
 
 Allí está Marta. En el umbral, con los brazos en jarras y los ojos entrecerrados como cuchillas de hielo.
-—Otra vez tú. —Su voz retumba en la estancia como un látigo—. No te bastó con la recepción, ¿verdad? Ahora te cuelas en la consulta del doctor como una ladrona. ¡Eres incorregible!
+(text-colour:red)[Enfermera Marta:] —Otra vez tú. —Su voz retumba en la estancia como un látigo—. No te bastó con la recepción, ¿verdad? Ahora te cuelas en la consulta del doctor como una ladrona. ¡Eres incorregible!
 Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
-—Esta vez no te me escapas. Ven conmigo. Ahora mismo.
+(text-colour:red)[Enfermera Marta:] —Esta vez no te me escapas. Ven conmigo. Ahora mismo.
 Da otro paso, más rápido esta vez.
 
 **Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
 
 Allí está Marta. En el umbral, con el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, pegado al cuerpo. La otra mano, cerrada en un puño. Los ojos entrecerrados como cuchillas de hielo.
-—Tú. —Su voz retumba en la estancia como un látigo—. Después de lo que me hiciste… ¿y todavía te atreves a colarte en la consulta del doctor?
+(text-colour:red)[Enfermera Marta:] —Tú. —Su voz retumba en la estancia como un látigo—. Después de lo que me hiciste… ¿y todavía te atreves a colarte en la consulta del doctor?
 Avanza un paso, y su silueta proyecta una sombra sobre el suelo.
-—Esta vez no te me escapas. Ven conmigo. Ahora mismo.
+(text-colour:red)[Enfermera Marta:] —Esta vez no te me escapas. Ven conmigo. Ahora mismo.
 Da otro paso, más rápido esta vez.
 
 **Texto común, al final (todos los casos)**

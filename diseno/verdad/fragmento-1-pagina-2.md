@@ -58,16 +58,16 @@ La niña me miró unos instantes en silencio, se levantó del diván y se acerc�
 Aproveché aquel momento para salir de la sala y conversar brevemente con sus padres. Les pregunté si habían observado algún comportamiento inusual en ella. Algo nerviosos, me confesaron que no: siempre había sido una niña //“buena”//, obediente, sin problemas. Hasta que una profesora del colegio pidió una tutoría. Les comentó que, en celebraciones o dinámicas grupales, Samantha parecía completamente ajena a la emoción compartida. No participaba en risas, juegos o festejos, simplemente observaba. Desde entonces habían comenzado a fijarse más… y descubrieron que era cierto: su hija nunca parecía transmitir emoción alguna.
 Al regresar a la consulta, encontré a Samantha a punto de terminar el puzzle. Me senté en el suelo junto a ella.
 
-—Ya casi lo has terminado. Es impresionante, Sam —le dije—. Dime, ¿qué sientes cuando acabas un puzzle? ¿Te hace feliz, quizá?
+(text-colour:navy)[Dr. Hartmann:] —Ya casi lo has terminado. Es impresionante, Sam —le dije—. Dime, ¿qué sientes cuando acabas un puzzle? ¿Te hace feliz, quizá?
 
 Ella giró el rostro hacia mí. Su expresión permaneció imperturbable. Parecía buscar una respuesta, pero sin mostrar gesto alguno que diera pista de lo que ocurría en su interior.
 Intenté afinar la pregunta:
 
-—¿Y qué haces cuando lo terminas? ¿Aplaudes? ¿Saltas? ¿Se lo enseñas a tus padres?
+(text-colour:navy)[Dr. Hartmann:] —¿Y qué haces cuando lo terminas? ¿Aplaudes? ¿Saltas? ¿Se lo enseñas a tus padres?
 
 En ese momento colocó la última pieza. Observó la imagen completa unos segundos, asegurándose de que todo encajaba. Luego se centró en el resto de cajas de puzzle, las observó un momento y eligió otra.
 
-—Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
+(text-colour:yellow)[Samantha:] —Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
 
 Ese fue, para mí, un indicio claro: Samantha comprendía la acción, la meta, el resultado… pero no parecía conectar con la experiencia emocional que se le atribuye a completar un logro.
 </div>
@@ -81,16 +81,16 @@ La niña me miró unos instantes en silencio, se levantó del diván y se acerc�
 Aproveché aquel momento para salir de la sala y conversar brevemente con sus padres. Les pregunté si habían observado algún comportamiento inusual en ella. Algo nerviosos, me confesaron que no: siempre había sido una niña //“buena”//, obediente, sin problemas. Hasta que una profesora del colegio pidió una tutoría. Les comentó que, en celebraciones o dinámicas grupales, Samantha parecía completamente ajena a la emoción compartida. No participaba en risas, juegos o festejos, simplemente observaba. Desde entonces habían comenzado a fijarse más… y descubrieron que era cierto: su hija nunca parecía transmitir emoción alguna.
 Al regresar a la consulta, encontré a Samantha a punto de terminar el puzzle. Me senté en el suelo junto a ella.
 
-—Ya casi lo has terminado. Es impresionante, Sam —le dije—. Dime, ¿qué sientes cuando acabas un puzzle? ¿Te hace feliz, quizá?
+(text-colour:navy)[Dr. Hartmann:] —Ya casi lo has terminado. Es impresionante, Sam —le dije—. Dime, ¿qué sientes cuando acabas un puzzle? ¿Te hace feliz, quizá?
 
 Ella giró el rostro hacia mí. Su expresión permaneció imperturbable. Parecía buscar una respuesta, pero sin mostrar gesto alguno que diera pista de lo que ocurría en su interior.
 Intenté afinar la pregunta:
 
-—¿Y qué haces cuando lo terminas? ¿Aplaudes? ¿Saltas? ¿Se lo enseñas a tus padres?
+(text-colour:navy)[Dr. Hartmann:] —¿Y qué haces cuando lo terminas? ¿Aplaudes? ¿Saltas? ¿Se lo enseñas a tus padres?
 
 En ese momento colocó la última pieza. Observó la imagen completa unos segundos, asegurándose de que todo encajaba. Luego se centró en el resto de cajas de puzzle, las observó un momento y eligió otra.
 
-—Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
+(text-colour:yellow)[Samantha:] —Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
 
 Ese fue, para mí, un indicio claro: Samantha comprendía la acción, la meta, el resultado… pero no parecía conectar con la experiencia emocional que se le atribuye a completar un logro.
 </div>

@@ -52,18 +52,18 @@ Una silueta blanca llena el umbral. El uniforme planchado, sin una arruga. El mo
 
 **Caso 1. Primer encuentro (`consulta` no es cerrada)**
 
-—¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
+(text-colour:red)[Enfermera Marta:] —¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. Marta se planta entre ella y la puerta. La única salida queda a su espalda.
 
 **Caso 2. Segundo encuentro, sin herida (`consulta` es cerrada y `cuchillo` no es usado)**
 
-—Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
+(text-colour:red)[Enfermera Marta:] —Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. Otra vez esos ojos encima. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
 
 **Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
 
 Lleva el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, con una mancha parda que ha traspasado la gasa. Lo mantiene pegado al cuerpo, un poco apartado, como si todavía le doliera.
-—Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
+(text-colour:red)[Enfermera Marta:] —Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. Otra vez esos ojos encima, ahora más fríos que nunca. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
 
 **Después, en todos los casos:** las opciones de Marta (`_frag/cap3/marta/opciones`), sin texto propio aquí.
@@ -79,18 +79,18 @@ Una silueta blanca llena el umbral. Con ella llega el olor a desinfectante. El u
 
 **Caso 1. Primer encuentro (`consulta` no es cerrada)**
 
-—¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
+(text-colour:red)[Enfermera Marta:] —¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Marta se planta entre ella y la puerta. La única salida queda a su espalda.
 
 **Caso 2. Segundo encuentro, sin herida (`consulta` es cerrada y `cuchillo` no es usado)**
 
-—Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
+(text-colour:red)[Enfermera Marta:] —Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
 
 **Caso 3. Segundo encuentro, Marta herida (`cuchillo` es usado)**
 
 Lleva el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, con una mancha parda que ha traspasado la gasa. Lo mantiene pegado al cuerpo, un poco apartado, como si todavía le doliera.
-—Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
+(text-colour:red)[Enfermera Marta:] —Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima, ahora más fríos que nunca. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.
 
 **Después, en todos los casos:** las opciones de Marta (`_frag/cap3/marta/opciones`), sin texto propio aquí.

@@ -44,9 +44,9 @@ Ninguna.
 Sin variantes: Marta nunca llega aquí vendada (atrapada exige `esquive` gastado, así que el primer encuentro fue una huida y `cuchillo` no puede ser usado).
 Texto plano: la implementación lo traduce a Harlowe. La cordura −1 ya va en el enlace de las opciones (D-36). -->
 El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar por uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta, una mano dura se cierra sobre su muñeca.
-—¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
+(text-colour:red)[Enfermera Marta:] —¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
 Samantha intenta zafarse, pero el apretón es como una garra.
-—Vas a dejar de dar problemas de una vez…
+(text-colour:red)[Enfermera Marta:] —Vas a dejar de dar problemas de una vez…
 Sin darle oportunidad de responder, Marta la arrastra con brusquedad. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
 Llegan a una habitación. La misma en la que había despertado. Su *"celda disfrazada"*.
 Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hace trastabillar, y cierra tras ella con un portazo.
@@ -61,9 +61,9 @@ Está atrapada de nuevo.
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar por uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta, una mano dura se cierra sobre su muñeca.
-—¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
+(text-colour:red)[Enfermera Marta:] —¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
 Samantha intenta zafarse, pero el apretón es como una garra.
-—Vas a dejar de dar problemas de una vez…
+(text-colour:red)[Enfermera Marta:] —Vas a dejar de dar problemas de una vez…
 Sin darle oportunidad de responder, Marta la arrastra con brusquedad. Las zapatillas de Samantha rechinan contra las baldosas. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
 Llegan a una habitación. La misma en la que había despertado. Su *“celda disfrazada”*.
 Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hace trastabillar, y cierra tras ella con un portazo.
