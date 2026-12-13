@@ -71,13 +71,13 @@ Esa misma noche, mientras la madre preparaba la cena, se cortó con un cuchillo 
 La herida era superficial, apenas un hilo rojo en la piel. La madre corrió a arrebatarle el cuchillo, temblando de miedo. Y entonces ocurrió lo más perturbador: Samantha no lloraba, no se quejaba. Sonreía.
 Le dijo con una calma desconcertante:
 
-(text-colour:yellow)[Samantha:] —Estoy bien, mamá. Ahora soy como los demás.
+(text-colour:#7a5c00)[Samantha:] —Estoy bien, mamá. Ahora soy como los demás.
 
 Escuchar ese relato me heló la sangre.
 Al entrar después a la sala de consultas, la encontré como siempre: sentada en el diván, mirando por la ventana. Al escuchar la puerta, se giró hacia mí. Durante un instante creí que vería el rostro inexpresivo de siempre. Pero no.
 En su cara había una amplia sonrisa.
 
-(text-colour:yellow)[Samantha:] —Hola, doctor —me saludó antes de que pudiera decir palabra.
+(text-colour:#7a5c00)[Samantha:] —Hola, doctor —me saludó antes de que pudiera decir palabra.
 
 No sé cómo describirlo.
 Algo dentro de Samantha había cambiado. Y lo cierto es que no sé si para bien.
@@ -100,13 +100,13 @@ Esa misma noche, mientras la madre preparaba la cena, se cortó con un cuchillo 
 La herida era superficial, apenas un hilo rojo en la piel. La madre corrió a arrebatarle el cuchillo, temblando de miedo. Y entonces ocurrió lo más perturbador: Samantha no lloraba, no se quejaba. Sonreía.
 Le dijo con una calma desconcertante:
 
-(text-colour:yellow)[Samantha:] —Estoy bien, mamá. Ahora soy como los demás.
+(text-colour:#7a5c00)[Samantha:] —Estoy bien, mamá. Ahora soy como los demás.
 
 Escuchar ese relato me heló la sangre.
 Al entrar después a la sala de consultas, la encontré como siempre: sentada en el diván, mirando por la ventana. Al escuchar la puerta, se giró hacia mí. Durante un instante creí que vería el rostro inexpresivo de siempre. Pero no.
 En su cara había una amplia sonrisa.
 
-(text-colour:yellow)[Samantha:] —Hola, doctor —me saludó antes de que pudiera decir palabra.
+(text-colour:#7a5c00)[Samantha:] —Hola, doctor —me saludó antes de que pudiera decir palabra.
 
 No sé cómo describirlo.
 Algo dentro de Samantha había cambiado. Y lo cierto es que no sé si para bien.

@@ -67,7 +67,7 @@ Intenté afinar la pregunta:
 
 En ese momento colocó la última pieza. Observó la imagen completa unos segundos, asegurándose de que todo encajaba. Luego se centró en el resto de cajas de puzzle, las observó un momento y eligió otra.
 
-(text-colour:yellow)[Samantha:] —Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
+(text-colour:#7a5c00)[Samantha:] —Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
 
 Ese fue, para mí, un indicio claro: Samantha comprendía la acción, la meta, el resultado… pero no parecía conectar con la experiencia emocional que se le atribuye a completar un logro.
 </div>
@@ -90,7 +90,7 @@ Intenté afinar la pregunta:
 
 En ese momento colocó la última pieza. Observó la imagen completa unos segundos, asegurándose de que todo encajaba. Luego se centró en el resto de cajas de puzzle, las observó un momento y eligió otra.
 
-(text-colour:yellow)[Samantha:] —Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
+(text-colour:#7a5c00)[Samantha:] —Simplemente cojo otro nuevo —respondió con un tono solemne, sin emoción alguna.
 
 Ese fue, para mí, un indicio claro: Samantha comprendía la acción, la meta, el resultado… pero no parecía conectar con la experiencia emocional que se le atribuye a completar un logro.
 </div>
