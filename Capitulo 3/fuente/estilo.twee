@@ -262,7 +262,8 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
   #hud{ background: rgba(245,245,245,.7); color:#111; }
 }
 
-/* T-005: hueco para la barra fija del HUD (shared/juego) en los pasajes que la muestran (sin la etiqueta no-hud). */
+/* T-005: hueco para la barra fija del HUD (shared/juego) en los pasajes que la muestran (sin la etiqueta no-hud).
+   --alto-hud la pone el script «HUD JS» con la altura real de la barra (T-121); 4.5rem si aún no la ha medido. */
 tw-story tw-passage:not([tags~="no-hud"]) {
-  padding-top: 4.5rem !important;
+  padding-top: calc(var(--alto-hud, 4.5rem) + 1rem) !important;
 }

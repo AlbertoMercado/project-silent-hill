@@ -1,8 +1,8 @@
 ---
 id: cap3/biblioteca/pasillos
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Biblioteca Pasillos
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, valerie]

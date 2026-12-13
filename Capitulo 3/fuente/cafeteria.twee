@@ -1,0 +1,101 @@
+:: Cafetería [escena-sin-titulo]
+<!-- lee: $estado's cap3 (cafeteria, cola), $estado's inventario (Dibujo) | escribe: $estado's cap3's cafeteria (con guarda de primera vez); en el enlace de volver: $estado's cap3's consulta (oculta a hartmann_sale)
+     Revisitable (D-20): primera visita y siguientes. La mesa, mientras no tenga el Dibujo; la cola, mientras sea pendiente;
+     «Volver al hall» marca la vuelta de sala (D-06, D-36). Ficha: diseno/cap3/fichas/cafeteria.md. -->{
+(set:_primera to $estado's cap3's cafeteria is "sin_visitar")
+(if: _primera)[
+(set:$estado's cap3's cafeteria to "visitada")
+]
+}(if: _primera)[Samantha empuja la puerta de la cafetería y el ruido la golpea de frente: el entrechocar de cubiertos, el arrastre de sillas, un murmullo de voces que se pisan unas a otras sin que pueda distinguir una sola palabra.
+Está llena. Extrañamente llena. Hay gente en todas las mesas, gente de pie, gente que va y viene con bandejas entre las manos. Samantha recorre la sala con la mirada, pero no consigue fijarla en ningún rostro. Cada vez que lo intenta, la cara se le escurre, como si la mirara de reojo aunque la tenga delante.
+Por lo demás, es una cafetería como cualquier otra: mesas alineadas y una barra de autoservicio a un lado. Huele a café recalentado y a aceite de freír. La gente se amontona en fila, coge una bandeja y la va empujando por la barra, recogiendo platos y envases, hasta llegar a la cajera que espera al final para cobrar. Nadie parece reparar en ella.
+Sin saber muy bien por qué, su mirada se detiene al fondo de la sala, en una mesa. Hay un chico joven con una sudadera negra, inclinado sobre una hoja. Escribe, o tal vez dibuja. Está tan concentrado que el resto de la sala parece no existir para él. Y, sin embargo, a él sí lo ve con claridad.
+Como si hubiera notado algo, el chico alza la vista.
+Sus miradas se cruzan.
+Samantha siente que las mejillas le arden y aparta los ojos de golpe, hacia cualquier sitio: la barra, el suelo. Al darse cuenta de lo que acaba de hacer, la vergüenza es aún mayor. Toma aire y vuelve a levantar la mirada hacia el fondo.
+La mesa está vacía.]\
+(else:)[Samantha vuelve a la cafetería. Nada ha cambiado: el mismo murmullo, el mismo ir y venir de bandejas, la misma fila arrastrándose a lo largo de la barra hasta la cajera. La gente se mueve de un lado a otro entre las mesas, compra comida y se la come sin prestar atención a nada más. La cafetería sigue ajena a todo, también a ella. Sigue oliendo a café recalentado.
+Sin poder evitarlo, sus ojos buscan la mesa del fondo.]
+
+(if: not ($estado's inventario contains "Dibujo"))[(link-goto: "Acercarse a la mesa", "Cafetería Mesa")<br>]\
+(if: $estado's cap3's cola is "pendiente")[(link-goto: "Hacer cola", "Cafetería Cola")<br>]\
+(link: "Volver al hall")[
+(if: $estado's cap3's consulta is "oculta")[
+(set:$estado's cap3's consulta to "hartmann_sale")
+]
+(go-to: "Hall")
+]
+
+
+:: Cafetería Mesa [escena-sin-titulo]
+<!-- lee: $estado's cap3's cola | escribe: en los enlaces: $estado's inventario (Dibujo, al coger la hoja), $estado's cap3's consulta (oculta a hartmann_sale, al volver)
+     La mesa vacía y la hoja (D-20, T-084: no vuelve a Cafetería). Solo se llega sin el Dibujo. Ficha: diseno/cap3/fichas/cafeteria-mesa.md. -->Samantha se abre paso entre las mesas hacia el fondo de la sala. Esquiva una bandeja, una silla mal colocada, un codo que se mueve sin que nadie la mire. Nadie se aparta para dejarla pasar, pero tampoco nadie se lo impide. A su alrededor, el murmullo no baja ni un tono.
+La mesa está tal como la vio en ese último instante: vacía. No hay ni rastro del chico. Ni la silla apartada, ni una taza a medio terminar, ni el calor de alguien que acaba de levantarse. Es como si nunca hubiera estado allí.
+Solo queda una cosa sobre el tablero: una hoja de papel, boca abajo, con una esquina doblada.
+Samantha se queda mirándola. Es la hoja sobre la que él estaba inclinado, está segura. Algo en ella le pide que la coja, y algo en ella le dice que no es suya.
+
+(link: "Coger la hoja")[
+(set:$estado's inventario to it + (a: "Dibujo"))
+(go-to: "Cafetería Dibujo")
+]<br>
+(if: $estado's cap3's cola is "pendiente")[(link-goto: "Ir a la barra", "Cafetería Cola")<br>]\
+(link: "Volver al hall")[
+(if: $estado's cap3's consulta is "oculta")[
+(set:$estado's cap3's consulta to "hartmann_sale")
+]
+(go-to: "Hall")
+]
+
+
+:: Cafetería Dibujo [escena-sin-titulo]
+<!-- lee: $estado's cap3's cola | escribe: en el enlace de volver: $estado's cap3's consulta (oculta a hartmann_sale)
+     El dibujo de Cheshire como gato (JUS-01; ya está en el inventario: entró al coger la hoja; D-22). Ficha: diseno/cap3/fichas/cafeteria-dibujo.md. -->Samantha coge la hoja y le da la vuelta. El papel es fino y cruje un poco entre sus dedos.
+Lo reconoce al instante. Es un dibujo, y la figura que la mira desde el papel no podría ser de nadie más: una chica gótica con una camiseta sin mangas, un pantalón vaquero corto, medias de rayas y unos guantes que le cubren los antebrazos. Cheshire.
+Pero no es exactamente ella. Hay algo en el dibujo que la convierte en otra cosa. Entre el pelo le asoman unas orejas puntiagudas, los ojos son rasgados, con las pupilas finas como rendijas, y la sonrisa es un poco demasiado ancha. Es Cheshire, y a la vez es un gato.
+Samantha levanta la vista hacia la sala. La gente sigue con sus bandejas, sus colas y sus mesas, sin mirarla. El ruido de la sala vuelve a llenarle los oídos. El chico no está por ninguna parte.
+Vuelve a mirar el dibujo. ¿De qué conoce él a Cheshire?
+No encuentra respuesta. Dobla la hoja con cuidado, por la misma esquina que ya estaba doblada, y la guarda.
+
+(if: $estado's cap3's cola is "pendiente")[(link-goto: "Ir a la barra", "Cafetería Cola")<br>]\
+(link: "Volver al hall")[
+(if: $estado's cap3's consulta is "oculta")[
+(set:$estado's cap3's consulta to "hartmann_sale")
+]
+(go-to: "Hall")
+]
+
+
+:: Cafetería Cola [escena-sin-titulo]
+<!-- lee: $estado's cap3's cola, $estado's inventario (Dibujo) | escribe: $estado's cap3's cola y $estado's inventario (Sándwich) (con guarda de primera vez); en el enlace de volver: $estado's cap3's consulta (oculta a hartmann_sale)
+     La cola, el chico que paga y el sándwich (JUS-01, SAM-12; D-23). Solo se llega con la cola pendiente.
+     Ficha: diseno/cap3/fichas/cafeteria-cola.md. -->{
+(if: $estado's cap3's cola is "pendiente")[
+(set:$estado's cap3's cola to "hecha")
+(set:$estado's inventario to it + (a: "Sándwich"))
+]
+}Samantha coge una bandeja de la pila. Está húmeda y un poco pegajosa, y la sostiene con la punta de los dedos mientras se pone a la cola.
+La fila avanza despacio a lo largo de la barra. Samantha va mirando lo que hay detrás del cristal: bandejas de puré con una costra seca por encima, fruta con manchas oscuras, filetes grisáceos que llevan demasiado tiempo bajo la lámpara. El cristal de la barra está tibio por el calor de las lámparas. Nada parece apetecible. Todo tiene un aspecto pasado, como si llevara allí días esperando a que alguien se decidiera. En la fila de los sándwiches, a uno de ellos le asoma una mancha verdosa de moho entre las rebanadas.
+Aun así, el estómago le ruge. No recuerda cuándo comió por última vez.
+Se queda parada delante de los sándwiches, dudando, hasta que alguien carraspea detrás de ella. Un empujoncito de bandeja contra su espalda. Prisa. Samantha coge uno al azar, sin mirarlo bien, y sigue avanzando.
+Al final de la barra la espera la cajera, una mujer de mediana edad con el pelo recogido en una redecilla y cara de haber visto pasar a demasiada gente. Mira el sándwich, teclea algo en la caja, que suelta un pitido seco, y le dice el precio sin levantar la vista.
+Samantha se lleva las manos a los bolsillos del pantalón. Nada. Prueba en el otro. Nada. Ni una moneda, ni un billete. No tiene dinero. Claro que no tiene dinero.
+La cajera levanta por fin la mirada y espera. Detrás, la fila espera también. Samantha nota el calor subiéndole por el cuello, las palabras atascadas en la garganta, la bandeja de repente demasiado pesada entre las manos…
+—Yo lo pago.
+La voz suena a su espalda. Samantha se gira.
+Es él. El chico de la mesa del fondo, con su sudadera negra. Le sonríe, y le tiende un billete a la cajera por encima del hombro de Samantha como si fuera lo más normal del mundo.
+Samantha vuelve a sentir que las mejillas le arden. Pero esta vez no aparta la mirada. La pregunta se le escapa antes de pensarla:
+—¿Quién eres?
+La sonrisa del chico se apaga. No de golpe, sino poco a poco, como una luz que alguien baja con cuidado, y en su lugar queda un gesto triste. Hondo. Algo que Samantha no sabe leer.
+No dice nada. Se ajusta la capucha, que le cubre el pelo y los ojos, se da la vuelta y se aleja entre las mesas.
+Samantha se queda mirándolo, confundida, con la boca todavía entreabierta. Quiere decir algo más, ir tras él…
+—¿Lo vas a coger o no? —La cajera le pone el cambio sobre el mostrador. Detrás, alguien resopla. Otro se queja en voz alta.
+Samantha agarra el sándwich, lo guarda y se aparta de la fila.
+Cuando vuelve a buscarlo con la mirada, el chico ya no está.
+
+(if: not ($estado's inventario contains "Dibujo"))[(link-goto: "Acercarse a la mesa", "Cafetería Mesa")<br>]\
+(link: "Volver al hall")[
+(if: $estado's cap3's consulta is "oculta")[
+(set:$estado's cap3's consulta to "hartmann_sale")
+]
+(go-to: "Hall")
+]

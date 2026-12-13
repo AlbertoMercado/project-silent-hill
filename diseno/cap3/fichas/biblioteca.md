@@ -1,8 +1,8 @@
 ---
 id: cap3/biblioteca
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Biblioteca
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha]

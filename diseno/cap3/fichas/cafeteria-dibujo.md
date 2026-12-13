@@ -1,8 +1,8 @@
 ---
 id: cap3/cafeteria/dibujo
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Cafetería Dibujo
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, cheshire]

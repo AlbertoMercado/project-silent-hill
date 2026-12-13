@@ -1,0 +1,70 @@
+:: Biblioteca [escena-sin-titulo]
+<!-- lee: $estado's cap3 (biblioteca, acertijo) | escribe: $estado's cap3's biblioteca (con guarda de primera vez); en el enlace de volver: $estado's cap3's consulta (oculta a hartmann_sale)
+     Revisitable (D-21): primera visita (el carrito) y siguientes. Los pasillos, mientras no tenga el acertijo;
+     «Volver al hall» marca la vuelta de sala (D-06, D-36). Ficha: diseno/cap3/fichas/biblioteca.md. -->{
+(set:_primera to $estado's cap3's biblioteca is "sin_visitar")
+(if: _primera)[
+(set:$estado's cap3's biblioteca to "visitada")
+]
+}(if: _primera)[La puerta se cierra a su espalda sin hacer ruido, y Samantha se queda quieta un momento en la entrada. El aire es más templado que en el hall.
+El silencio aquí es distinto. No es el silencio hueco de los pasillos del hospital, sino uno espeso y cuidado, como si alguien lo hubiera ido colocando con esmero, libro a libro. La sala se abre en varios pasillos largos, con mesas alargadas entre estanterías que suben casi hasta el techo, repletas de lomos de todos los colores y grosores. Junto a la entrada, tras un pequeño escritorio que hace de recepción, una mujer pasa las hojas de un registro sin levantar la vista.
+En las mesas hay gente leyendo. Inclinados sobre los libros, inmóviles, como si llevaran ahí desde siempre. Nadie habla. Nadie la mira.
+Samantha avanza despacio entre las estanterías, con la cabeza ladeada para leer los títulos. Algo se le afloja en el pecho sin que se dé cuenta. Siempre le gustó leer. Hay algo reconfortante en el olor a papel viejo, en las filas ordenadas de libros, en la promesa de todas esas historias esperando a que alguien las abra. Por un instante, el hospital, Marta y el doctor quedan muy lejos.
+Tan absorta va que no ve el carrito.
+Se lo lleva por delante con la cadera. El borde se le clava en el costado. El carrito se tambalea, choca contra la estantería y los libros que lleva encima se desploman contra el suelo, uno tras otro, en una cascada de golpes secos. Del suelo sube un olor a polvo y a papel. En aquel silencio, el estruendo es ensordecedor.
+Todas las cabezas se giran hacia ella a la vez.
+La recepcionista se levanta del escritorio. Sus pasos, cortos y rápidos, son lo único que se oye mientras se acerca. Se planta frente a Samantha con los labios apretados.
+—Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
+—Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
+La mujer la sostiene con la mirada un segundo más. Luego vuelve a su escritorio. Una a una, las cabezas regresan a sus libros, y el silencio se cierra otra vez sobre la sala, como el agua sobre una piedra.]\
+(else:)[Samantha vuelve a entrar en la biblioteca, esta vez con mucho cuidado de dónde pone los pies. Todo sigue igual: el silencio espeso, los pasillos de estanterías, los lectores inmóviles sobre sus libros. Huele a papel viejo.
+Desde su escritorio, la recepcionista levanta la vista y la sigue con la mirada, con los labios apretados, como si esperara el próximo estruendo. Samantha agacha la cabeza y procura no hacer ni un ruido.]
+
+(if: $estado's cap3's acertijo is "sin_encontrar")[(link-goto: "Explorar los pasillos", "Biblioteca Pasillos")<br>]\
+(link: "Volver al hall")[
+(if: $estado's cap3's consulta is "oculta")[
+(set:$estado's cap3's consulta to "hartmann_sale")
+]
+(go-to: "Hall")
+]
+
+
+:: Biblioteca Pasillos [escena-sin-titulo]
+<!-- lee: $estado's cap3's acertijo | escribe: $estado's cap3's acertijo y $estado's inventario (Acertijo) (con guarda de primera vez); en el enlace de volver: $estado's cap3's consulta (oculta a hartmann_sale)
+     Los favoritos, Valeria y el acertijo (VAL-01, M-13). Solo sale al hall (D-21). Ficha: diseno/cap3/fichas/biblioteca-pasillos.md. -->{
+(if: $estado's cap3's acertijo is "sin_encontrar")[
+(set:$estado's cap3's acertijo to "encontrado")
+(set:$estado's inventario to it + (a: "Acertijo"))
+]
+}Samantha se adentra en los pasillos. Uno lleva a otro, y ese a otro más, y pronto deja de saber por dónde ha entrado. No le importa. Recorre con la vista estantería tras estantería, rozando los lomos con la yema de los dedos, leyendo títulos en voz baja, solo con los labios. Huele a polvo y a cola de encuadernar.
+Y entonces los ve. *Alicia en el país de las maravillas.* *Los tres mosqueteros.* *El extraño caso del Dr. Jekyll y Mr. Hyde.* *Drácula.* Sus favoritos, uno detrás de otro, y muchos más a su alrededor. Saca uno a medias de la estantería solo para sentir su peso, y lo vuelve a dejar en su sitio con cuidado. Es como encontrarse con viejos amigos en un lugar donde no esperaba conocer a nadie.
+Tan absorta está que tarda en darse cuenta del susurro.
+Es apenas un siseo a su espalda, alguien que murmura para sí. Samantha se gira despacio.
+En la mesa más cercana hay una chica joven, pelirroja, con un vestido precioso, tan inmaculado que parece fuera de lugar en aquel sitio. Tiene un libro abierto delante y, al lado, una hoja de papel llena de anotaciones. Trabaja con el ceño fruncido, murmurando, tachando, volviendo a empezar. Se la nota frustrada. En un momento dado se lleva la mano al pelo, lacio y perfectamente cepillado, y lo aparta de la cara con un gesto impaciente.
+Samantha no puede dejar de mirarla.
+La chica lo nota. Levanta la vista de golpe, con el ceño todavía fruncido, y la encara.
+—¿Tengo monos en la cara o algo?
+El tono es tan desagradable que Samantha aparta la mirada de inmediato, sin decir nada, con las mejillas encendidas.
+La chica suelta un bufido. Cierra el libro de mala manera, de un golpe seco, recoge sus cosas, se levanta y se marcha entre las estanterías. Sus pasos se pierden enseguida entre los libros.
+Samantha no puede evitar seguirla con la mirada mientras se aleja. Por eso lo ve: del libro, al cerrarlo, se ha escapado un pequeño trozo de papel, que planea un instante y se posa en el suelo.
+—¡Oy…!
+Un carraspeo la corta en seco. Samantha se gira. Al fondo del pasillo, la recepcionista la mira con los labios apretados y una advertencia muy clara en los ojos.
+Samantha cierra la boca.
+Cuando vuelve a mirar, la chica ya ha desaparecido. Se acerca al trozo de papel, se agacha y lo recoge. Hay unas líneas escritas a mano:
+
+*Un círculo estrecho, triste y decaído, por un puente caminaba.*
+*Lo habían confundido con una letra y eso lo apenaba.*
+*Al final del puente con el infinito se topó.*
+*Parecía cansado y abatido, así que a ponerse en pie lo ayudó.*
+*Verse erguidos, uno junto al otro, a ambos animó.*
+*Así decidieron esperar, en aquel paraje otoñal, entre luces y campanas, la llegada de la Navidad.*
+
+Samantha lo lee una vez. Luego otra. No entiende nada. ¿Un círculo que camina? ¿Un infinito que se pone en pie? Frunce el ceño, igual que la chica hace un momento.
+Dobla el papel y se lo guarda.
+
+(link: "Volver al hall")[
+(if: $estado's cap3's consulta is "oculta")[
+(set:$estado's cap3's consulta to "hartmann_sale")
+]
+(go-to: "Hall")
+]
