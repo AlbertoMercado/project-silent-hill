@@ -1,9 +1,9 @@
 ---
 id: cap3/estado-inicial
 capitulo: 3
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [samantha]
 lugares: []

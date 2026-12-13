@@ -1,9 +1,9 @@
 ---
 id: cap3/207/cheshire
 capitulo: 3
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, cheshire]
 lugares: [hab207]

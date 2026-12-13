@@ -1,9 +1,9 @@
 ---
 id: cap3/hall
 capitulo: 3
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-13
 tipo: hub
 personajes: [samantha, hartmann]
 lugares: [hospital]

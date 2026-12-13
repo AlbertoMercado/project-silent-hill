@@ -1,9 +1,9 @@
 ---
 id: cap3/consulta/archivador
 capitulo: 3
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha]
 lugares: [hospital]
