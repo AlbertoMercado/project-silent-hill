@@ -86,9 +86,11 @@ def main():
     with tempfile.TemporaryDirectory() as d:
         for nombre in ('diseno.md', 'esquema-autor.md', 'hall.md', '_notas.md'):
             open(os.path.join(d, nombre), 'w').write('sin cabecera\n')
+        os.makedirs(os.path.join(d, 'arte', 'personajes'))
+        open(os.path.join(d, 'arte', 'personajes', 'samantha.md'), 'w').write('sin cabecera\n')
         recogidas = sorted(os.path.basename(f) for f in cf.recoger([d], False))
         bien = recogidas == ['hall.md']
-        print(('ok    ' if bien else 'FALLA ') + 'carpeta: se saltan diseno.md, esquema-autor.md y _*' + ('' if bien else f'  -> {recogidas}'))
+        print(('ok    ' if bien else 'FALLA ') + 'carpeta: se saltan diseno.md, esquema-autor.md, _* y arte/' + ('' if bien else f'  -> {recogidas}'))
         fallos += 0 if bien else 1
     fallos += 0 if test_avisos_de_forma() else 1
     print(f'\n{len(CASOS) + 2 - fallos}/{len(CASOS) + 2} casos correctos')

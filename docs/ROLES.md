@@ -28,6 +28,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | `diseno/comun/` | fichas del texto narrativo común a varios capítulos que no es de la Verdad, por ejemplo el Game Over (`capitulo: comun`, `docs/JUEGO.md`) | los mismos roles y pasos que `diseno/capN/fichas/` |
 | `shared/aviso/` | texto del aviso de contenido (pasaje `Aviso de contenido`, T-039), desde su ficha aprobada en `diseno/comun/` (`capitulo: aviso`); entra en **todos** los capítulos | **Implementación** (Arquitectura mantiene `_frag/aviso/continuar`) |
 | `shared/comun/` | ese texto común (pasaje `Game Over`…), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el HUD, la cordura y el desvío de `shared/juego/`) |
+| `diseno/arte/` | guía de arte del estilo narrativo: bloques de estilo, fichas visuales de los personajes y registro de imágenes (`diseno/arte/README.md`) | **Diseño narrativo** las fichas (`personajes/`) y el registro; **Arquitectura** `README.md`, `estilo.md` y `tools/prompt_arte.py`. Las imágenes van en `Concept Art/`, que solo toca el autor o quien él diga |
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
 | `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `.claude/` (skills), `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |

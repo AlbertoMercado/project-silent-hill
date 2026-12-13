@@ -1,0 +1,40 @@
+# Guía de arte (estilo narrativo)
+
+Cómo se hacen con Gemini las imágenes de la parte narrativa (personajes, escenas, pósters) sin perder coherencia. El lector 3D de Jorge tiene su propio estilo, más realista, y su propia guía en `web/art-bible.json`. Esta no la toca; las dos comparten el canon de `bible/`.
+
+## Por qué se pierde la coherencia
+1. **Lo que el prompt no dice, lo decide Gemini**, y cada vez de una forma distinta. Por eso cada personaje tiene una ficha con todo lo que no cambia.
+2. **Describir a un personaje con otras palabras da otra persona.** La descripción y el estilo se pegan siempre idénticos.
+3. **El texto solo no basta.** Lo que mantiene a un personaje igual es adjuntar sus imágenes de referencia aprobadas.
+4. **Cambiar varias cosas a la vez lo descoloca todo.** Se cambia una cosa por intento, editando la imagen buena en lugar de generar otra desde cero.
+
+## Qué hay aquí
+| fichero | qué es |
+|---|---|
+| `estilo.md` | los bloques de estilo fijos: `anime` (narrativa), `hoja` (hoja de personaje), `dibujo-justin`, `poster` y `siempre` (restricciones) |
+| `personajes/<id>.md` | una ficha visual por personaje: la descripción para el prompt, de dónde sale cada rasgo (id de canon o «solo arte»), las referencias que se adjuntan, lo que no puede salir nunca y las divergencias del arte actual |
+| `registro.md` | cada imagen aprobada: fichero, prompt exacto, referencias adjuntas y fecha. Para poder repetirla o variarla |
+
+## Cómo se hace una imagen
+1. **Personaje nuevo:** primero su ficha (si está en `preguntas`, el autor contesta y se escribe la descripción). Luego su **hoja de personaje**:
+   ```bash
+   python3 tools/prompt_arte.py --estilo hoja --personajes valerie --escena "second pose: working on a book, frustrated; third pose: turning with contempt"
+   ```
+   La hoja aprobada se guarda en `Concept Art/Personajes/<Nombre>/`, se añade a «Referencias» de su ficha, y la ficha pasa a `aprobada`.
+2. **Escena o póster:** con las fichas aprobadas.
+   ```bash
+   python3 tools/prompt_arte.py --estilo poster --personajes samantha,cheshire --escena "..."
+   ```
+   El script imprime el prompt completo y la lista de imágenes que hay que **adjuntar en Gemini** antes de enviarlo.
+   Si una referencia contradice la ficha (por ejemplo, la camiseta de Samantha sale crema en sus imágenes), dilo en la escena: «The reference image shows a cream t-shirt; draw it pure white.» Gemini hace más caso a la imagen que al texto.
+3. **Corregir:** sobre la imagen que más se acerque, se pide un solo cambio cada vez: «Change only X. Keep everything else exactly the same.»
+4. **Aprobar:** se guarda en `Concept Art/` con su versión (`v1.0`) y se apunta en `registro.md` con el prompt exacto.
+
+## Reglas
+- **El texto manda.** Si una imagen buena contradice el canon, se queda como referencia de estilo, pero la ficha visual sigue el canon (es el caso del dibujo de Justin).
+- **«Solo arte»:** los rasgos que no están en el texto (los guantes rojos de Marta, la carpeta de Hartmann…) los decide el autor. Si alguno debe aparecer en el texto, pasa a `bible/` por el camino normal (diseno-narrativo).
+- **Spoilers:** una imagen pública (póster, portada) no puede enseñar nada marcado `SPOILER-NO-REVELAR`. Por ejemplo, que Cheshire y Samantha son la misma persona, o las cicatrices bajo los guantes.
+- **El título del póster** se pone después, en un editor, con la misma tipografía en todos los capítulos.
+
+## Quién lo mantiene
+Las fichas visuales y el registro, **diseno-narrativo** (salen del canon), con la aprobación del autor. Los bloques de estilo y `tools/prompt_arte.py`, **arquitectura**.
