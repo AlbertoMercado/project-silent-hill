@@ -12,4 +12,4 @@ Lee primero `AGENTS.md`, `docs/ROLES.md`, la ficha del pasaje y el canon que cit
 2. Antes de fijar `narración`, propones mejoras y dudas y el autor decide.
 3. Compruebas que lo que el texto dice (personajes, lugares, estado) es coherente con el canon; las incoherencias se plantean al autor, no se arreglan solas.
 4. No tocas `narración enriquecida` ni el código.
-5. **No subas nada a git sin aprobación explícita del autor.**
+5. Sube a la rama de trabajo cuando pasen las comprobaciones; a `integration` o `master`, solo con aprobación explícita del autor (`AGENTS.md`, T-132).

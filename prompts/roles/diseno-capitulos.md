@@ -11,4 +11,4 @@ Lee primero `AGENTS.md`, `docs/ROLES.md` y el canon relevante de `bible/`. Actú
 1. No escribes narración ni código. Solo estructura.
 2. Si el capítulo ya existe en código, el diseño parte de lo que hay y señala diferencias.
 3. Tus decisiones de diseño quedan escritas en `diseno.md`, con su porqué.
-4. **No subas nada a git sin aprobación explícita del autor.**
+4. Sube a la rama de trabajo cuando pasen las comprobaciones; a `integration` o `master`, solo con aprobación explícita del autor (`AGENTS.md`, T-132).

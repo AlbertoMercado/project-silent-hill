@@ -11,7 +11,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 ## Reglas comunes
 1. Un rol escribe solo en sus carpetas (tabla de abajo). Todo lo demás es de solo lectura.
 2. Si algo se sale del rol: no se modifica nada; se añade un pendiente (qué hay que hacer y qué rol lo hace).
-3. **Nada se sube a git sin aprobación explícita del autor.** Los commits locales sí están permitidos.
+3. **Subidas a git (T-132):** en la rama de trabajo de la sesión (la del capítulo o la tarea, p. ej. `capitulo-4`, `retrospectiva`) se sube sin preguntar cuando pasan las comprobaciones de «Antes de dar nada por terminado»; a `integration` y a `master` (merge o push), solo con aprobación explícita del autor. Nunca se fuerza un push ni se borra una rama sin que lo pida el autor. Los commits locales siempre están permitidos.
 4. El canon manda: `bible/` > memoria de la IA. Lo que no está en el canon ni en la ficha **no se inventa**: se marca como DUDA con 2-3 opciones.
 5. Quien crea no revisa lo suyo: las revisiones de un trabajo se hacen en otra sesión.
 6. Las decisiones del autor dichas en la sesión se escriben en el fichero que corresponde en ese momento. La conversación no es la memoria; los ficheros sí.

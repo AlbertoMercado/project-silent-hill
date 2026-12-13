@@ -11,4 +11,4 @@ Lee primero `AGENTS.md` (reglas de Harlowe), `docs/HARLOWE-TRAMPAS.md`, `docs/RO
 1. Cumple las reglas de Harlowe de `AGENTS.md` (un pasaje = una responsabilidad, `(set:)`/`(if:)` en su línea, estado en enums, comentario `<!-- lee: ... | escribe: ... -->`).
 2. No cambies el texto narrativo: si ves un fallo, anótalo como pendiente para quien corresponda.
 3. Restaura `Capitulo N/build/index.html` si solo compilaste para probar.
-4. **No subas nada a git sin aprobación explícita del autor.**
+4. Sube a la rama de trabajo cuando pasen las comprobaciones; a `integration` o `master`, solo con aprobación explícita del autor (`AGENTS.md`, T-132).

@@ -94,7 +94,7 @@ Luego:
    python3 tools/comprobar_rol.py <rol> --contra <rama base>
    ```
    Si algo falla y no se puede arreglar dentro del rol: pendiente con «TEST ROTO» o «BUILD ROTO» en la descripción.
-2. Commit **local** con lo de la sesión (`T-xxx: …` o `cierre: …`). **No hagas push**: nada se sube a git sin aprobación explícita del autor. Pregunta al final si quiere subirlo.
+2. Commit con lo de la sesión (`T-xxx: …` o `cierre: …`) y **push a la rama de trabajo** si las comprobaciones pasan (T-132). Si la sesión trabajó directamente en `integration` o `master`, no subas: pregunta al final.
 
 ## 5. Limpiar la sesión (`/clear`)
 
@@ -103,5 +103,5 @@ La IA no puede ejecutar `/clear` (es un comando del propio Claude Code, no una h
 - qué documentación se actualizó, qué scripts se añadieron, qué pendientes se crearon o cerraron;
 - el resultado de las comprobaciones;
 - la línea de la siguiente sesión (`Rol: X. Tarea: Y`);
-- si quiere hacer push de los commits locales (pregunta aparte);
+- si la rama de trabajo se subió, y si quiere mergearla en `integration` (pregunta aparte: eso necesita su aprobación);
 - y la indicación final: **escribe `/clear` para limpiar el contexto** (o abre una sesión nueva) y empieza con la línea de arriba.
