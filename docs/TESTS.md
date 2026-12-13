@@ -14,9 +14,9 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | HUD, cordura y Game Over | `shared/juego/`: niveles y colores del HUD, sin afinidad, `no-hud`, cordura de 0 a 4, con cordura 0 todo enlace lleva a `Game Over` (D-05), reinicio, afinidad de 0 a 100 con `_frag/afinidad/cambiar` (T-057) (ver `docs/JUEGO.md`) | `tools/test_juego.py` (trabajo `codigo` de la CI) |
 | Reacciones al código | `Comprobación del código`: reacción común por resultado (con saltos de línea y nivel por intentos), añadido del capítulo, reintentar o empezar el capítulo con el código aplicado, error si falta una reacción; cuando `shared/comun/` tenga reacciones, que estén todas las que puede producir un capítulo (`incompleto`, desde el cap. 4; T-077) (ver `docs/CODIGO-ENCADENADO.md` §5 bis) | `tools/test_codigo_reaccion.py` (trabajo `codigo` de la CI) |
 | Aviso de contenido | `_frag/aviso/continuar`: cada capítulo empieza en el aviso común y «Continuar» lleva a su pasaje `inicio-capitulo`; error visible si falta; «no volver a mostrar este aviso» (T-074) lo salta en el otro capítulo, en una carga nueva y tras `(restart:)` (ver `docs/JUEGO.md` §6) | `tools/test_aviso.py` (trabajo `codigo` de la CI) |
-| Combinaciones alcanzables | Qué combinaciones de decisiones alcanza un capítulo al terminar y qué palabra escribe para cada una; avisa si aparece una nueva (cota inferior: paseos aleatorios). Guarda la lista en `tests/combinaciones/`, que usa `test_codigo.py --estatico` | `tools/contar_combinaciones.py N [--paseos 3000] [--guardar]` (a mano; lento, fuera de la CI) |
+| Combinaciones alcanzables | Qué combinaciones de decisiones alcanza un capítulo al terminar y qué palabra escribe para cada una; avisa si aparece una nueva (cota inferior: paseos aleatorios). Guarda la lista en `tests/combinaciones/`, que usa `test_codigo.py --estatico` | `tools/contar_combinaciones.py N [--paseos 3000] [--guardar]` (a mano; lento, fuera de la CI). En el cap. 3, `tools/confirmar_combinaciones.py` juega una ruta por cada una de las 14 (T-041) |
 
-Mientras exista `Capitulo 3/deployment/`, el cap. 3 está **a medio migrar** (T-005): `Capitulo 3/fuente/` ya compila, pero el capítulo no se publica (`deploy.yml`, `tools/portada.py`), no tiene test de recorridos (`tools/capitulos_afectados.sh`) y `comprobar_flujo.sh` compara su grafo con `comprobar_grafo.py 3 --parcial` (solo lo ya migrado). Al terminar la migración se borra el `deployment` y todo eso pasa a ser lo normal.
+Un capítulo **a medio migrar** (con `Capitulo N/deployment/`, como el 3 hasta T-126) no se publica (`deploy.yml`, `tools/portada.py`), no tiene test de recorridos (`tools/capitulos_afectados.sh`) y `comprobar_flujo.sh` compara su grafo con `comprobar_grafo.py N --parcial` (solo lo ya migrado). Al borrar el `deployment` todo eso pasa a ser lo normal.
 
 ## Cómo funcionan los recorridos
 1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).
@@ -24,6 +24,14 @@ Mientras exista `Capitulo 3/deployment/`, el cap. 3 está **a medio migrar** (T-
 3. Como el estado oculto (cuchillo, enfermera, etc.) multiplica las combinaciones, además se hacen **paseos aleatorios con semilla** completos. Las semillas no son al azar: `--seleccionar N` prueba N y guarda en `tests/semillas/` las que cubren más pantallas y más códigos finales.
 4. El resultado se compara, enlace a enlace y paso a paso, con el **dorado**: el último HTML aprobado, guardado en `tests/dorado/capitulo-N.json`.
 5. En cada pantalla también se busca: errores de Harlowe, `undefined`/`NaN`, macros sin interpretar y pantallas sin salida.
+
+**Campos de texto** (T-126). Una pantalla con un campo (`(input:)`) no se puede jugar solo pulsando enlaces. `entradas(N)` en `tools/test_recorridos.py` dice, por capítulo, qué valores se prueban en el enlace que envía el campo; cada valor es una opción distinta (se rellena el campo y se pulsa el enlace), y los demás enlaces siguen siendo una opción cada uno. En el cap. 3:
+- «Entregar la clave» (`Recapitulación`): vacío, una palabra errónea y las 20 palabras de la tabla del cap. 2 (las lee de `shared/logic/codigo_datos.twee`, UNKNOWN incluida).
+- «Probar la combinación» (`Candado`): `0812` (M-13) y una mala.
+
+Un capítulo sin campos (los caps. 1 y 2) tiene exactamente las mismas opciones que antes, así que sus dorados no cambian. `tools/contar_combinaciones.py` usa la misma tabla.
+
+**El cap. 3 no recorre el grafo entero** (`grafo_completo(N)`): cada clave multiplica el capítulo entero y cada pantalla se vuelve a jugar desde el principio, así que no acabaría. Su dorado es la pantalla inicial más los **paseos con semilla**, elegidos con `--seleccionar` por cobertura de pantallas y de códigos finales. Un paseo dura unos 15 s por proceso. Lo que los paseos no alcanzan (los encuentros con Marta tras leer el expediente, la 207) lo cubre el arnés de `tools/jugar_capitulo.py`, que se usa a mano al implementar.
 
 Un párrafo pegado, una variable que cambia, una opción que desaparece o un código final distinto hacen fallar el test y muestran exactamente dónde.
 

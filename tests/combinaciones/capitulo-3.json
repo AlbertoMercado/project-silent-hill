@@ -1,5 +1,5 @@
 {
- "_comentario": "Combinaciones del eslabón del cap. 3 y su palabra (elegidas por el autor en T-032). Origen: el diseño (diseno/cap3/diseno.md, D-25: 14 de 16; «perdido» exige fragmentos 1), no los recorridos: el cap. 3 aún no está en fuente/. Se confirma con tools/contar_combinaciones.py 3 en T-041. Lo usa tools/test_codigo.py para comprobar _datos/codigo/cap3.",
+ "_comentario": "Combinaciones del eslabón del cap. 3 y su palabra (elegidas por el autor en T-032). Origen: el diseño (diseno/cap3/diseno.md, D-25: 14 de 16; «perdido» exige fragmentos 1). Confirmadas en T-041 (2026-12-13) con tools/confirmar_combinaciones.py, que juega una ruta por combinación. Lo usa tools/test_codigo.py para comprobar _datos/codigo/cap3.",
  "dimensiones": [
   "fragmentos",
   "cuchillo",

@@ -40,13 +40,29 @@ def _cheshire_cap2(v):
     return 'sin_eleccion'      # no debería darse: si aparece, es una combinación nueva
 
 
-# Por capítulo: (texto que marca la pantalla final, variable con la palabra, dimensiones -> función de las variables)
+def _numero(v, k):
+    return v.get(k, '').replace('the number ', '')
+
+
+def _dibujo_cap3(v):
+    """«Dibujo» en el inventario al terminar (el panel enseña cada elemento como estado.inventario.1st, 2nd…)."""
+    return 'si' if any(k.startswith('estado.inventario.') and _S(v, k) == 'Dibujo' for k in v) else 'no'
+
+
+# Por capítulo: (texto que marca la pantalla final, variable con el código, dimensiones -> función de las variables).
+# La palabra del capítulo es el eslabón N-1 del código (desde el cap. 3 lleva delante los eslabones recibidos y
+# detrás la cordura y el tramo de afinidad; docs/CODIGO-ENCADENADO.md).
 CAPITULOS = {
     2: ('FIN CAPÍTULO 2', 'codigo_final', {
         'encuentro': lambda v: 'si' if _B(v, 'ataque_planta_3') else 'no',
         'herida': lambda v: 'si' if _B(v, 'herida') else 'no',
         'cuchillo': lambda v: _S(v, 'estado.cuchillo'),
         'cheshire': _cheshire_cap2,
+    }),
+    3: ('FIN CAPÍTULO 3', 'codigo_final', {   # eslabón del cap. 3 (_datos/codigo/cap3; D-25); T-041
+        'fragmentos': lambda v: _numero(v, 'estado.verdad'),
+        'cuchillo': lambda v: _S(v, 'estado.cap3.cuchillo'),
+        'dibujo': _dibujo_cap3,
     }),
 }
 
@@ -72,7 +88,9 @@ def compilar(n):
 def contar(html, n, paseos, procesos, desde):
     marca, var_palabra, dims = CAPITULOS[n]
     resultado, sin_final = {}, 0
-    for paseo in tr.explorar(html, procesos, semillas=list(range(desde, desde + paseos)), solo_paseos=True):
+    paseos_ = tr.explorar(html, procesos, semillas=list(range(desde, desde + paseos)), solo_paseos=True,
+                          entradas_=tr.entradas(n))   # la clave y el candado del cap. 3 (T-126)
+    for paseo in paseos_:
         fin = [s for s in paseo if marca in s['texto']]
         if not fin:
             sin_final += 1
@@ -80,7 +98,7 @@ def contar(html, n, paseos, procesos, desde):
         v = fin[-1]['vars']
         clave = '|'.join(f(v) for f in dims.values())
         r = resultado.setdefault(clave, {'palabras': set(), 'paseos': 0})
-        r['palabras'].add(_S(v, var_palabra))
+        r['palabras'].add(_S(v, var_palabra).split('_')[n - 2])
         r['paseos'] += 1
     return resultado, sin_final
 

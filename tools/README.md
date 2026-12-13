@@ -16,7 +16,7 @@
 |---|---|
 | `comprobar_flujo.sh` | todas las comprobaciones del flujo por roles; es lo que ejecuta la CI (trabajo `flujo`) |
 | `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe; ve también `(set:_destino to "X")` y la clave `"pasaje"` de las tablas `datos` (T-059) |
-| `test_recorridos.py N` | juega el capítulo y compara con el dorado (`--actualizar` para regrabar); ver `docs/TESTS.md` |
+| `test_recorridos.py N` | juega el capítulo y compara con el dorado (`--actualizar` para regrabar). Rellena los campos de texto con los valores de `entradas(N)` (la clave y el candado del cap. 3); en el cap. 3 el dorado son solo los paseos con semilla, sin el grafo entero; ver `docs/TESTS.md` |
 | `jugar_capitulo.py N CÓDIGO [enlaces…]` | juega el capítulo en Chromium a mano (también como módulo: `Partida`, con `empezar`, `pulsar`, `texto`, `enlaces`, `hud`, `variable` y `errores`). Para probar una fase o un pasaje nuevo antes de pasar su ficha a «implementada»; acepta carpetas de pasajes de prueba temporales. No es un test con dorado |
 | `comprobar_rol.py <rol> --contra <rama>` | la sesión solo tocó rutas de su rol (`docs/roles.json`) |
 | `comprobar_grafo.py N` | el grafo de `diseno/capN/diseno.md` coincide con los enlaces del código (`--parcial`: capítulo a medio migrar, solo lo ya migrado) |
@@ -43,5 +43,6 @@
 | `pendientes.py` | triaje de `pendientes.md`: lista priorizada y línea para abrir la siguiente sesión (`--comprobar` valida el formato) |
 | `prompt.py` | genera el prompt completo de una tarea, listo para pegar |
 | `contexto.py` | paquete de contexto de la Biblia para una IA |
-| `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar |
+| `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar (caps. 2 y 3; la palabra es el eslabón del capítulo dentro del código) |
+| `confirmar_combinaciones.py` | juega el cap. 3 por una ruta para cada una de las 14 combinaciones de su eslabón y comprueba la palabra con `tests/combinaciones/capitulo-3.json` (T-041; los paseos aleatorios casi nunca llegan a «perdido») |
 | `rellenar_ficha.py <ficha> <carpeta>` | escribe «Narración enriquecida», AÑADIDOS y DUDAS desde `<carpeta>/<ficha>.txt`, `.add` y `.dud`; con `--salida` monta el borrador en una copia (para `revisar_texto.py`) y con `--estado enriquecida` lo aplica a la ficha aprobada (generacion-pasaje) |
