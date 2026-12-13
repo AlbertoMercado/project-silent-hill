@@ -1,0 +1,26 @@
+/* HUD común desde el cap. 3 (T-022, docs/JUEGO.md). Trasladado tal cual de Capitulo 3/deployment (StoryStylesheet). */
+
+/* Barra fija arriba que sigue el scroll */
+#hud{
+  position: fixed;          /* clave para “seguir” el scroll */
+  top: 0; left: 0; right: 0;
+  z-index: 9999;
+  backdrop-filter: blur(6px);
+  background: rgba(15,15,15,.65);
+  color: #f0f0f0;
+  padding: .6rem 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,.35);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: .95rem;
+}
+
+/* Distribución del contenido */
+#hud .hud-row{
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  align-items: center; justify-content: center;
+}
+
+/* Modo claro/oscuro adaptable (opcional) */
+@media (prefers-color-scheme: light){
+  #hud{ background: rgba(245,245,245,.7); color:#111; }
+}

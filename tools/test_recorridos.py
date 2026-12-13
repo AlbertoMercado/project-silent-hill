@@ -10,6 +10,9 @@ Uso:
 Qué es una "pantalla": texto visible (con saltos de línea) + opciones + variables de Harlowe.
 Se lee el estado con el modo debug de Harlowe (se activa en una copia temporal; el HTML original no se toca).
 Comprueba también, en cada pantalla: sin errores de Harlowe, sin "undefined"/"NaN" ni macros sin interpretar.
+Campos de texto (T-126): en una pantalla con un campo, cada enlace que lo envía («Entregar la clave», «Probar la
+combinación») es una opción por cada valor de ENTRADAS (el campo se rellena y luego se pulsa el enlace); los demás
+enlaces son una opción cada uno. Un capítulo sin campos (caps. 1 y 2) tiene las mismas opciones que antes.
 Código de salida: 0 todo bien · 1 diferencias o errores.
 """
 import argparse, hashlib, json, multiprocessing as mp, os, random, re, sys, tempfile
@@ -26,15 +29,46 @@ _S = lambda v: 'the string "%s"' % v
 # Se aplican al dorado (y a cualquier pantalla) al normalizar; una combinación que no está en la
 # tabla se marca como NO MIGRABLE y hace fallar el test. Se quitan al regrabar el dorado.
 MIGRACIONES_VARIABLES = [
-    # T-004: cuchillo como enum en $estado's cuchillo (cuchillo, utilizado, aceptar, rechazar)
-    (("cuchillo", "cuchillo_utilizado", "aceptar_cuchillo", "rechazar_cuchillo"), "estado.cuchillo", {
-        (_B(0), _B(0), _B(0), _B(0)): _S("sin_ofrecer"),
-        (_B(0), _B(0), _B(0), _B(1)): _S("rechazado"),
-        (_B(1), _B(0), _B(1), _B(0)): _S("aceptado"),
-        (_B(1), _B(1), _B(1), _B(0)): _S("utilizado"),
-        (_B(0), _B(1), _B(1), _B(0)): _S("entregado"),
-    }),
+    # vacía: la de T-004 (cuchillo del cap. 2 como enum) se quitó al regrabar el dorado en T-013
 ]
+# Campos de texto (T-126): por capítulo, enlace que envía el campo -> valores que se prueban, en orden.
+def _palabras(tabla):
+    """Palabras de una tabla del código encadenado en shared/logic/codigo_datos.twee (p. ej. «cap2»)."""
+    s = open(os.path.join(RAIZ, "shared", "logic", "codigo_datos.twee"), encoding="utf8").read()
+    bloque = s.split(f"$codigo_tablas's {tabla} to (dm:", 1)[1].split("}", 1)[0]
+    return re.findall(r'^"([A-Z][A-Z-]*)", \(dm:', bloque, re.M)
+
+
+def entradas(capitulo):
+    if capitulo == 3:
+        # La clave: un vacío y una errónea (Cheshire reacciona y se reintenta) y todas las palabras del cap. 2,
+        # UNKNOWN incluida (D-02). La combinación del candado: la buena (M-13) y una mala (Candado Fallido).
+        return {"Entregar la clave": ["", "NADA"] + _palabras("cap2"), "Probar la combinación": ["0812", "1234"]}
+    return {}
+
+
+ENTRADAS = {}
+
+
+def grafo_completo(capitulo):
+    """Si se recorre el grafo entero de pantallas. En el cap. 3 no (T-126): cada una de las 22 claves multiplica todo
+    el capítulo y cada pantalla se vuelve a jugar desde el principio, así que el dorado son la pantalla inicial y los
+    paseos con semilla (tests/semillas/), que se eligen con --seleccionar por cobertura de pantallas y de códigos."""
+    return capitulo < 3
+
+
+def opciones(snap, entradas_=None):
+    """Lo que se puede hacer en una pantalla: el índice de un enlace o [valor del campo, índice del enlace]."""
+    tabla = ENTRADAS if entradas_ is None else entradas_
+    ops = []
+    for i, t in enumerate(snap["enlaces"]):
+        if snap.get("entrada") and t in tabla:
+            ops += [[v, i] for v in tabla[t]]
+        else:
+            ops.append(i)
+    return ops
+
+
 MAX_PANTALLAS = 5000
 PASEOS = 40          # paseos aleatorios con semilla (cubren combinaciones de estado)
 MAX_PASOS = 300
@@ -55,6 +89,7 @@ JS_SNAP = """() => {
     const v = r.querySelector('.variable-value'); vars[[...ruta, r.dataset.name].join('.')] = v ? v.innerText : '';
   });
   return { texto: texto, enlaces: [...p.querySelectorAll('tw-link')].map(x => x.innerText),
+           entrada: !!p.querySelector('input, textarea'),
            vars: vars, errores: [...document.querySelectorAll('tw-error')].map(e => e.innerText) };
 }"""
 JS_SNAP = JS_SNAP.replace("DATAMAPS_ESTADO", json.dumps(DATAMAPS_ESTADO))
@@ -78,7 +113,16 @@ JS_CAMINO = """async ({camino, final}) => {
     }
   };
   await estable(false);
-  for (const i of camino) {
+  for (const paso of camino) {
+    const i = Array.isArray(paso) ? paso[1] : paso;
+    if (Array.isArray(paso)) {   // [valor, índice]: se rellena el campo de texto y luego se pulsa el enlace (T-126)
+      const ps = document.querySelectorAll('tw-passage');
+      const campo = ps[ps.length - 1].querySelector('input, textarea');
+      if (!campo) return false;
+      campo.value = paso[0];
+      campo.dispatchEvent(new Event('input', { bubbles: true }));
+      await dormir(50);
+    }
     let l = null;
     for (let intento = 0; intento < 40 && !l; intento++) {   // si el enlace aún no está pintado, se espera hasta 2 s
       const ps = document.querySelectorAll('tw-passage'); const p = ps[ps.length - 1];
@@ -96,8 +140,9 @@ JS_CAMINO = """async ({camino, final}) => {
 _pw = _browser = _page = None
 
 
-def _iniciar(ruta_html):
-    global _pw, _browser, _page
+def _iniciar(ruta_html, entradas_=None):
+    global _pw, _browser, _page, ENTRADAS
+    ENTRADAS = entradas_ or {}
     from playwright.sync_api import sync_playwright
     _pw = sync_playwright().start()
     _browser = _pw.chromium.launch()
@@ -106,8 +151,15 @@ def _iniciar(ruta_html):
     _page.wait_for_selector("tw-passage")
 
 
-def _jugar(camino):
+def _recargar():
+    """Recarga desde cero. Borra antes localStorage: el aviso de contenido guarda ahí «no volver a mostrar» (T-074,
+    shared/logic/aviso.twee), y sin borrarlo un camino que lo pulse cambiaría el arranque de los siguientes (T-119)."""
+    _page.evaluate("() => { try { localStorage.clear(); } catch (e) {} }")
     _page.reload()
+
+
+def _jugar(camino):
+    _recargar()
     _page.wait_for_selector("tw-passage")
     _page.wait_for_selector("tw-debugger", state="attached")
     if not _page.evaluate(JS_CAMINO, {'camino': camino, 'final': True}):
@@ -118,7 +170,7 @@ def _jugar(camino):
 def _pasear(args):
     semilla, max_pasos = args
     rng = random.Random(semilla)
-    _page.reload()
+    _recargar()
     _page.wait_for_selector("tw-debugger", state="attached")
     pasos = []
     for _ in range(max_pasos):
@@ -127,7 +179,8 @@ def _pasear(args):
         pasos.append(snap)
         if not snap["enlaces"]:
             break
-        _page.evaluate(JS_CAMINO, {'camino': [rng.randrange(len(snap["enlaces"]))], 'final': False})
+        ops = opciones(snap)
+        _page.evaluate(JS_CAMINO, {'camino': [ops[rng.randrange(len(ops))]], 'final': False})
     return pasos
 
 
@@ -165,19 +218,20 @@ def preparar_html(ruta):
     return f.name
 
 
-def explorar(ruta_html, procesos, semillas=None, solo_paseos=False):
+def explorar(ruta_html, procesos, semillas=None, solo_paseos=False, entradas_=None, grafo=True):
     tmp = preparar_html(os.path.abspath(ruta_html))
+    entradas_ = ENTRADAS if entradas_ is None else entradas_
     pantallas, aristas = {}, {}      # id -> snap ; id -> [id hijo por enlace]
     try:
-        with mp.get_context("spawn").Pool(procesos, initializer=_iniciar, initargs=(tmp,)) as pool:
+        with mp.get_context("spawn").Pool(procesos, initializer=_iniciar, initargs=(tmp, entradas_)) as pool:
             if solo_paseos:
                 return pool.map(_pasear, [(sem, MAX_PASOS) for sem in semillas], chunksize=1)
             inicio = normalizar(pool.apply(_jugar, ([],)))
             ini_id = clave_pantalla(inicio)
             pantallas[ini_id] = inicio
-            frontera = [(ini_id, [])]       # (id, camino)
+            frontera = [(ini_id, [])] if grafo else []      # (id, camino)
             while frontera:
-                tareas = [(pid, camino + [i]) for pid, camino in frontera for i in range(len(pantallas[pid]["enlaces"]))]
+                tareas = [(pid, camino + [o]) for pid, camino in frontera for o in opciones(pantallas[pid], entradas_)]
                 resultados = pool.map(_jugar, [c for _, c in tareas], chunksize=4)
                 nueva = []
                 for (pid, camino), snap in zip(tareas, resultados):
@@ -215,17 +269,32 @@ def cobertura_paseo(pasos):
     return c
 
 
-def seleccionar_semillas(html, procesos, n, salida):
-    """Prueba las semillas 1..n y se queda con las que aportan cobertura nueva (voraz)."""
+def seleccionar_semillas(html, procesos, n, salida, maximo=None):
+    """Prueba las semillas 1..n y se queda con las que aportan cobertura nueva (voraz). Con `maximo` (T-126), como
+    mucho esas: en cada vuelta, la que más cobertura nueva aporta (en el cap. 3 casi todos los paseos aportan algo,
+    porque el HUD cambia el texto, y sin tope serían más de 150 paseos en cada CI)."""
     paseos = explorar(html, procesos, semillas=list(range(1, n + 1)), solo_paseos=True)
+    cobertura = {sem: cobertura_paseo([normalizar(x) for x in pas]) for sem, pas in zip(range(1, n + 1), paseos)}
     cubiertas, elegidas = set(), []
-    for sem, pas in zip(range(1, n + 1), paseos):
-        nuevo = cobertura_paseo([normalizar(x) for x in pas]) - cubiertas
-        if nuevo:
+    if maximo is None:
+        for sem in range(1, n + 1):
+            nuevo = cobertura[sem] - cubiertas
+            if nuevo:
+                elegidas.append(sem)
+                cubiertas |= nuevo
+    else:
+        while len(elegidas) < maximo:
+            sem = max((s for s in cobertura if s not in elegidas), key=lambda s: (len(cobertura[s] - cubiertas), -s), default=None)
+            if sem is None or not cobertura[sem] - cubiertas:
+                break
             elegidas.append(sem)
-            cubiertas |= nuevo
+            cubiertas |= cobertura[sem]
+        elegidas.sort()
     os.makedirs(os.path.dirname(salida), exist_ok=True)
-    json.dump({"semillas": elegidas, "cubierto": len(cubiertas), "probadas": n}, open(salida, "w"), indent=1)
+    datos = {"semillas": elegidas, "cubierto": len(cubiertas), "probadas": n}
+    if maximo is not None:
+        datos["maximo"] = maximo
+    json.dump(datos, open(salida, "w"), indent=1)
     print(f"Semillas elegidas: {elegidas} · pantallas y códigos cubiertos: {len(cubiertas)} (de {n} probadas)")
 
 
@@ -319,16 +388,19 @@ def main():
     ap.add_argument("--actualizar", action="store_true", help="grabar el dorado con este HTML")
     ap.add_argument("--procesos", type=int, default=2)
     ap.add_argument("--seleccionar", type=int, metavar="N", help="probar N semillas y guardar las que aportan cobertura (tests/semillas/capitulo-N.json)")
+    ap.add_argument("--maximo", type=int, metavar="K", help="con --seleccionar: como mucho K semillas, las que más cubren")
     a = ap.parse_args()
+    global ENTRADAS
+    ENTRADAS = entradas(a.capitulo)
     html = a.html or os.path.join(RAIZ, f"Capitulo {a.capitulo}", "build", "index.html")
     dorado = a.dorado or os.path.join(RAIZ, "tests", "dorado", f"capitulo-{a.capitulo}.json")
     fsem = os.path.join(RAIZ, "tests", "semillas", f"capitulo-{a.capitulo}.json")
     if a.seleccionar:
-        seleccionar_semillas(html, a.procesos, a.seleccionar, fsem)
+        seleccionar_semillas(html, a.procesos, a.seleccionar, fsem, a.maximo)
         return 0
     semillas = json.load(open(fsem))["semillas"] if os.path.exists(fsem) else list(range(1, PASEOS + 1))
     print(f"Explorando {os.path.relpath(html, RAIZ) if html.startswith(RAIZ) else html} ...", file=sys.stderr)
-    grafo = explorar(html, a.procesos, semillas)
+    grafo = explorar(html, a.procesos, semillas, grafo=grafo_completo(a.capitulo))
     print(f"Pantallas distintas: {len(grafo['pantallas'])} · enlaces recorridos: {sum(len(v) for v in grafo['aristas'].values())}")
     print(f"Paseos aleatorios: {len(grafo['paseos'])} · pasos distintos: {len(grafo['pasos'])}")
     codigos = sorted({s['vars'].get('codigo_final', '') for s in list(grafo['pantallas'].values()) + list(grafo['pasos'].values()) if s['vars'].get('codigo_final', '') not in ('', 'an empty string')})

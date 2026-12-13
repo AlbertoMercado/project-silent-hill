@@ -1,0 +1,75 @@
+:: StoryTitle
+Pruebas del HUD, la cordura y el Game Over
+
+
+:: StoryData
+{
+  "ifid": "5E7C0D1A-26C0-4D1E-9A26-C0D1E0000022",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Inicio"
+}
+
+
+:: Estado inicial [startup]
+<!-- Arnés de tools/test_juego.py (T-022). La afinidad está en $estado para comprobar que el HUD no la enseña. -->{
+(set:$estado to (dm:"cordura", 4, "afinidad", 63, "inventario", (a:"Cuchillo", "Dibujo")))
+}
+
+
+:: Inicio
+<!-- lee: $estado's cordura | escribe: $estado's cordura (en los enlaces) -->INICIO-TEXTO-COMPLETO
+{(set:_c to (str:$estado's cordura))}#CORDURA;(print:_c)
+(link:"Bajar")[{
+(set:_delta to -1)
+(display:"_frag/cordura/cambiar")
+(goto:"Inicio")
+}]
+(link:"Subir")[{
+(set:_delta to 1)
+(display:"_frag/cordura/cambiar")
+(goto:"Inicio")
+}]
+(link:"Hundir aquí")[{
+(set:_delta to -4)
+(display:"_frag/cordura/cambiar")
+}HUNDIDA]
+[[Sin HUD]]
+(link-goto:"Otra", "Otra")
+[[Afinidad]]
+
+
+:: Sin HUD [no-hud]
+<!-- lee: — | escribe: — -->SIN-HUD
+[[Volver|Inicio]]
+
+
+:: Otra
+<!-- lee: — | escribe: — -->OTRA
+[[Volver|Inicio]]
+
+
+:: Afinidad
+<!-- lee: $estado's afinidad | escribe: $estado's afinidad (en el enlace)
+     T-057: para cada caso (afinidad de partida, delta), fija la afinidad, muestra _frag/afinidad/cambiar e imprime
+     #AFINIDAD;inicio;delta;resultado. tools/test_juego.py comprueba el acotado de 0 a 100. -->AFINIDAD-PRUEBA
+{(set:_casos to (a:(a:50, 5), (a:50, -10), (a:63, 10), (a:0, 0), (a:100, 0), (a:0, 5), (a:100, -5), (a:0, -5), (a:3, -5), (a:5, -10), (a:100, 10), (a:95, 10), (a:98, 5)))}
+(link:"Probar afinidad")[{
+(for:each _caso, ..._casos)[
+(set:$estado's afinidad to _caso's 1st)
+(set:_delta to _caso's 2nd)
+(display:"_frag/afinidad/cambiar")
+(verbatim-print:"#AFINIDAD;" + (str:_caso's 1st) + ";" + (str:_delta) + ";" + (str:$estado's afinidad))<br>
+]
+}PROBADA]
+[[Volver|Inicio]]
+
+
+:: Game Over [no-hud escena-sin-titulo]
+<!-- lee: — | escribe: — (de prueba: el de verdad lo escribe implementacion en shared/comun/; mismas etiquetas, T-071) -->GAME-OVER-PRUEBA
+(display:"_frag/juego/reiniciar")
+
+
+:: Estilo de prueba [stylesheet]
+/* Como el padding-top de las etiquetas de escena del capítulo: el HUD es una barra fija que taparía los enlaces. */
+tw-passage { padding-top: 8em; }

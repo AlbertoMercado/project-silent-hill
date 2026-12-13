@@ -74,11 +74,86 @@ with tempfile.TemporaryDirectory() as d:
     dibujo = texto.replace('  p1 --> p2\n', '', 1)
     errs = cg.comparar(dibujo, nav, aristas)
     comprobar('el dibujo Mermaid no miente (arista quitada)', any('Mermaid' in e for e in errs), errs)
+    # T-005: parcial = capítulo a medio migrar. Un pasaje del diseño que aún falta (Fantasma) y su enlace no cuentan;
+    # lo que sobra en el código sigue contando.
+    fantasma = de_mas + '| Fantasma | A | — |\n'
+    errs = [e for e in cg.comparar(fantasma, nav, aristas, parcial=True) if 'Mermaid' not in e]
+    comprobar('parcial: no cuenta el pasaje que aún falta ni su enlace', errs == [], errs)
+    comprobar('sin parcial, sí cuenta', any('Fantasma' in e for e in cg.comparar(fantasma, nav, aristas)))
+    comprobar('parcial: lo que sobra en el código sí cuenta', any('código y no en el diseño: E' in e for e in cg.comparar(sin_pasaje, nav, aristas, parcial=True)))
     cond = texto.replace('| A | B | — |', '| A | B | si $llave es verdadera |')
     comprobar('la condición es texto libre', cg.comparar(cond, nav, aristas) == [])
     comprobar('sin tabla de transiciones', any('Transiciones' in e for e in cg.comparar('# nada', nav, aristas)))
     sin_mermaid = texto[:texto.index('## Grafo')] + texto[texto.index('## Transiciones'):]
     comprobar('el Mermaid es opcional', cg.comparar(sin_mermaid, nav, aristas) == [])
+
+# --- 1 bis. Transiciones indirectas (T-059): tabla de datos con "pasaje" y temporal _destino ---------
+TWEE_IND = """:: StoryData
+{"ifid": "X", "start": "Hall"}
+
+:: Hall
+(display:"_frag/menu") [[Archivador]] [[Usa numeros]]
+
+:: _frag/menu [biblioteca fragmento]
+(display:"_datos/destinos")(for:each _d, ...$destinos)[(link:_d's texto)[(goto:_d's pasaje)]]
+
+:: _datos/destinos [biblioteca datos]
+(set:$destinos to (a:(dm:"texto", "Ir a los aseos", "pasaje", "Aseos"), (dm:"texto", "Al patio", "pasaje", "Patio")))
+
+:: _datos/numeros [biblioteca datos]
+(set:$numeros to (dm:"texto", "nada", "otro", "Aseos"))
+
+:: Usa numeros
+(display:"_datos/numeros")
+
+:: Archivador
+(set:_destino to "Expediente")(display:"_frag/abrir")
+
+:: _frag/abrir [biblioteca fragmento]
+(link:"Abrir")[(goto:_destino)]
+
+:: Aseos
+x
+
+:: Patio
+y
+
+:: Expediente
+z
+"""
+with tempfile.TemporaryDirectory() as d:
+    open(os.path.join(d, 'a.twee'), 'w', encoding='utf-8').write(TWEE_IND)
+    _, nav, aristas = cg.extraer(d)
+    comprobar('T-059: el que muestra la tabla de datos enlaza con cada "pasaje"',
+              {('_frag/menu', 'Aseos'), ('_frag/menu', 'Patio'), ('_frag/menu', '_datos/destinos')} <= aristas, aristas)
+    comprobar('T-059: la tabla de datos no enlaza por sí misma', not any(de == '_datos/destinos' for de, _ in aristas), aristas)
+    comprobar('T-059: una tabla sin clave "pasaje" no da enlaces',
+              {a for de, a in aristas if de == 'Usa numeros'} == {'_datos/numeros'}, aristas)
+    comprobar('T-059: (set:_destino to "X") enlaza con X', ('Archivador', 'Expediente') in aristas, aristas)
+    comprobar('T-059: _frag/abrir no inventa destinos', not any(de == '_frag/abrir' for de, _ in aristas), aristas)
+
+    # El lint: Expediente, Aseos y Patio alcanzables; un destino de tabla o un _destino inexistentes, rotos
+    import contextlib
+    import io
+    import lint_twee as lt
+
+    def lint(texto):
+        open(os.path.join(d, 'a.twee'), 'w', encoding='utf-8').write(texto)
+        salida = io.StringIO()
+        with contextlib.redirect_stdout(salida):
+            lt.main([d])
+        t = salida.getvalue()
+        seccion = lambda nombre: t.split(f'[{nombre}]')[1].split('\n[')[0]
+        return seccion('Enlaces rotos'), seccion('Pasajes inalcanzables')
+
+    rotos, inalcanzables = lint(TWEE_IND)
+    comprobar('T-059 lint: sin enlaces rotos', not rotos.strip(), rotos)
+    comprobar('T-059 lint: destinos indirectos alcanzables',
+              not any(n in inalcanzables for n in ('Expediente', 'Aseos', 'Patio')), inalcanzables)
+    rotos, _ = lint(TWEE_IND.replace('"pasaje", "Patio"', '"pasaje", "Patiio"')
+                    .replace('_destino to "Expediente"', '_destino to "Expedient"'))
+    comprobar('T-059 lint: destino de tabla roto', "'_frag/menu' -> 'Patiio'" in rotos, rotos)
+    comprobar('T-059 lint: _destino roto', "'Archivador' -> 'Expedient'" in rotos, rotos)
 
 # --- 2. Capítulos reales 1 y 2: generar -> comprobar, y manipulaciones -----------------
 for n in (1, 2):

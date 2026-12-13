@@ -4,6 +4,7 @@
 Uso:
   python3 tools/comprobar_grafo.py N                         # comprueba diseno/capN/diseno.md contra "Capitulo N/fuente"
   python3 tools/comprobar_grafo.py N --generar -o ruta.md    # borrador de diseno.md sacado del código (no pisa un fichero existente salvo --forzar)
+  python3 tools/comprobar_grafo.py N --parcial               # capítulo a medio migrar: no cuenta lo que aún falta (T-005)
 
 Qué se compara (la condición de cada transición es texto libre y no se comprueba):
   - los pasajes navegables de `fuente/` (sin StoryTitle, StoryData ni pasajes `startup`) contra la tabla «Pasajes»
@@ -11,6 +12,8 @@ Qué se compara (la condición de cada transición es texto libre y no se compru
   - la tabla «Transiciones» contra el grafo Mermaid, si lo hay (que el dibujo no mienta)
 Se reconocen [[enlaces]] y (goto:/display:/link-goto:/go-to:/include:); un enlace dinámico
 con prefijo, p. ej. (goto: "Página " + ...), se expande a los pasajes que empiezan por él.
+También (T-059, los mismos que el lint): (set:_destino to "X") cuenta como enlace a X, y un pasaje que muestra una tabla
+con la etiqueta «datos» enlaza con cada valor de su clave "pasaje" (el menú del hall del cap. 3).
 Código de salida 0 = coinciden; 1 = diferencias.
 """
 import argparse
@@ -37,12 +40,13 @@ def extraer(carpeta):
     """(titulo, {pasaje: etiquetas}, {(de, a)}) a partir del código."""
     pasajes, _, _ = lt.collect([carpeta])
     titulo = pasajes.get('StoryTitle', {}).get('text', '').strip()
-    nav = {n: p['tags'] for n, p in pasajes.items() if n not in ESPECIALES and 'startup' not in p['tags']}
+    nav = {n: p['tags'] for n, p in pasajes.items()
+           if n not in ESPECIALES and not {'startup', 'stylesheet', 'script'} & set(p['tags'])}
     aristas = set()
     for nombre, p in pasajes.items():
         if nombre not in nav:
             continue
-        for destino in lt.targets(p['text']):
+        for destino in lt.all_targets(p['text'], pasajes):
             aristas.add((nombre, destino))
         for prefijo in lt.dyn_prefixes(p['text']):
             for destino in nav:
@@ -123,8 +127,9 @@ def leer_diseno(texto):
 
 
 # ---------------------------------------------------------------- comparar
-def comparar(texto_diseno, nav, aristas):
-    """Lista de diferencias (vacía = coinciden)."""
+def comparar(texto_diseno, nav, aristas, parcial=False):
+    """Lista de diferencias (vacía = coinciden). Con parcial (capítulo a medio migrar, T-005), no cuenta lo que falta:
+    los pasajes del diseño que aún no están en el código ni los enlaces que salen de ellos."""
     pasajes, trans, grafo = leer_diseno(texto_diseno)
     errores = []
     if pasajes is None:
@@ -132,7 +137,7 @@ def comparar(texto_diseno, nav, aristas):
     else:
         for p in sorted(set(nav) - pasajes):
             errores.append(f'pasaje en el código y no en el diseño: {p}')
-        for p in sorted(pasajes - set(nav)):
+        for p in sorted(pasajes - set(nav)) if not parcial else []:
             errores.append(f'pasaje en el diseño y no en el código: {p}')
     if trans is None:
         errores.append('el diseño no tiene la tabla «Transiciones»')
@@ -140,6 +145,8 @@ def comparar(texto_diseno, nav, aristas):
     for de, a in sorted(aristas - trans):
         errores.append(f'enlace en el código y no en el diseño: {de} -> {a}')
     for de, a in sorted(trans - aristas):
+        if parcial and de not in nav:
+            continue
         errores.append(f'enlace en el diseño y no en el código: {de} -> {a}')
     if grafo is not None:
         for de, a in sorted(trans - grafo):
@@ -155,6 +162,8 @@ def main():
     ap.add_argument('--generar', action='store_true')
     ap.add_argument('-o', '--salida', help='con --generar: fichero de salida (por defecto, escribe en pantalla)')
     ap.add_argument('--forzar', action='store_true')
+    ap.add_argument('--parcial', action='store_true',
+                    help='capítulo a medio migrar (T-005): no cuenta los pasajes del diseño que aún faltan ni sus enlaces')
     a = ap.parse_args()
     fuente = carpeta_fuente(a.capitulo)
     if not os.path.isdir(fuente):
@@ -179,13 +188,14 @@ def main():
         print(f'No existe {os.path.relpath(ruta, ROOT)}.')
         return 1
     with open(ruta, encoding='utf-8') as fh:
-        errores = comparar(fh.read(), nav, aristas)
+        errores = comparar(fh.read(), nav, aristas, a.parcial)
     if errores:
         print(f'El diseño del capítulo {a.capitulo} no coincide con el código:')
         for e in errores:
             print(f'   - {e}')
         return 1
-    print(f'OK: diseño del capítulo {a.capitulo} coincide con el código ({len(nav)} pasajes, {len(aristas)} transiciones).')
+    extra = ' (parcial: solo lo ya migrado)' if a.parcial else ''
+    print(f'OK: diseño del capítulo {a.capitulo} coincide con el código ({len(nav)} pasajes, {len(aristas)} transiciones){extra}.')
     return 0
 
 

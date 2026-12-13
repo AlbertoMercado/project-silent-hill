@@ -22,4 +22,4 @@ Todo lo que es canon vive aquí, en Markdown, versionado con git. Se edita con *
 5. La IA **nunca** edita la Biblia directamente: propone cambios y tú los aceptas.
 
 ## Primera pasada
-Los ficheros se extrajeron de los capítulos 1 y 2 (y del 3 solo en lo imprescindible) y se revisaron con el autor en T-001 (2026-11-03): cada hecho lleva su estado. Lo que sigue en `[PROPUESTO]` lleva escrito el motivo. Los hechos `[SPOILER-NO-REVELAR]` son canon para quien escribe, nunca texto para el lector, y no se copian a `contexto-minimo.md`.
+Los ficheros se extrajeron de los capítulos 1 y 2 (y del 3 solo en lo imprescindible) y se revisaron con el autor en T-001 (2026-11-03): cada hecho lleva su estado. Lo que sigue en `[PROPUESTO]` lleva escrito el motivo. Los hechos `[SPOILER HASTA EL FRAGMENTO 1]` se revelan al lector solo dentro del fragmento 1 de la Verdad (M-11). Los hechos `[SPOILER-NO-REVELAR]` son canon para quien escribe, nunca texto para el lector, y no se copian a `contexto-minimo.md`.

@@ -1,0 +1,53 @@
+:: StoryTitle
+Pruebas del lector de la Verdad
+
+
+:: StoryData
+{
+  "ifid": "5E7C0D1A-26C0-4D1E-9A26-C0D1E0000043",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Soporte"
+}
+
+
+:: Estado inicial [startup]
+<!-- Arnés de tools/test_verdad.py (T-043). $estado sin «verdad», como en un capítulo que aún no la ha tocado.
+     $brazos solo sirve para que el cierre pruebe los dos valores de _brazos (T-069). -->{
+(set:$estado to (dm:))
+(set:$brazos to "marcados")
+}
+
+
+:: Soporte
+<!-- lee: $estado | escribe: $lectura (en el enlace) -->{
+(set:_texto to "Abrir")
+(set:_destino to "Leer")
+(set:_sin_fragmento to "SIN-FRAGMENTO")
+}SOPORTE
+(display:"_frag/verdad/enlace_abrir")
+
+
+:: Leer
+<!-- lee: $lectura | escribe: $lectura (en los enlaces) -->(display:"_frag/verdad/pagina")
+(display:"_frag/verdad/navegacion")
+(link-goto:"Cerrar", "Cerrado")
+
+
+:: Cerrado
+<!-- lee: $lectura, $brazos | escribe: $estado's verdad (con la guarda de _frag/verdad/completar); $brazos (en su enlace) -->(display:"_frag/verdad/completar")
+{
+(set:_brazos to $brazos)
+}(display:"_frag/verdad/reaccion")
+{
+(set:_v to "-")
+(if:$estado contains "verdad")[
+(set:_v to (str:$estado's verdad))
+]
+}#ESTADO;(print:_v);(print:(str:$lectura's completo))
+(link-goto:"Recargar", "Cerrado")
+(link:"Recargar limpios")[
+(set:$brazos to "limpios")
+(goto:"Cerrado")
+]
+(link-goto:"Volver", "Soporte")

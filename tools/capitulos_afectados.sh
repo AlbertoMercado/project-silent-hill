@@ -7,8 +7,8 @@ set -uo pipefail
 cd "$(dirname "$0")/.."
 base="${1:-origin/master}"
 todos=$(ls -d Capitulo\ */ 2>/dev/null | sed 's/[^0-9]//g' | sort -n)
-# solo capítulos migrados (con fuente/_historia.twee) tienen test
-todos=$(for n in $todos; do [ -f "Capitulo $n/fuente/_historia.twee" ] && echo "$n"; done)
+# solo capítulos migrados (con fuente/_historia.twee) tienen test; uno a medio migrar (aún con deployment/, T-005), no
+todos=$(for n in $todos; do [ -f "Capitulo $n/fuente/_historia.twee" ] && [ ! -d "Capitulo $n/deployment" ] && echo "$n"; done)
 if [ -z "$base" ] || [[ "$base" =~ ^0+$ ]] || ! git cat-file -e "$base^{commit}" 2>/dev/null; then
   echo "$todos"; exit 0
 fi

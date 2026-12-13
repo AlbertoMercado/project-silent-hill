@@ -1,0 +1,72 @@
+:: _frag/verdad/enlace_abrir [biblioteca fragmento]
+<!-- lee: _texto, _destino y _sin_fragmento (temporales de quien lo muestra; _sin_fragmento puede ser ""), $estado's verdad | escribe: $lectura (dentro del enlace)
+     Soporte de verdad (M-11, docs/VERDAD.md): si existe el siguiente fragmento sin leer, pinta el enlace _texto, que abre
+     la lectura en la página 1 y lleva a _destino (el pasaje de lectura del capítulo). Si no existe (ya leídos los 6, o
+     aún sin escribir), pinta _sin_fragmento. -->{
+(set:_n to 1)
+(if:$estado contains "verdad")[
+(set:_n to $estado's verdad + 1)
+]
+(set:_prefijo to "_frag/verdad/" + (str:_n) + "/pagina/")
+(set:_paginas to (passages: where its name contains _prefijo)'s length)
+(if:_paginas > 0)[
+(link:_texto)[
+(set:$lectura to (dm:"fragmento", _n, "pagina", 1, "paginas", _paginas, "completo", _paginas is 1, "contado", false))
+(goto:_destino)
+]
+]
+(else:)[
+(print:_sin_fragmento)
+]
+}
+
+:: _frag/verdad/pagina [biblioteca fragmento]
+<!-- lee: $lectura | escribe: —
+     Muestra la página actual del fragmento abierto (_frag/verdad/N/pagina/P, en shared/verdad/). -->{
+(display:"_frag/verdad/" + (str:$lectura's fragmento) + "/pagina/" + (str:$lectura's pagina))
+}
+
+:: _frag/verdad/navegacion [biblioteca fragmento]
+<!-- lee: $lectura | escribe: $lectura (dentro de los enlaces)
+     Enlaces de página anterior y siguiente; vuelven al pasaje actual. «Completo» = llegar a la última página en una
+     misma lectura (diseno/cap3/diseno.md, V-2): se marca al pasar a ella y no se pierde al retroceder. -->{
+(if:$lectura's pagina > 1)[
+(link:"← Anterior")[
+(set:$lectura's pagina to (max:1, it - 1))
+(goto:(passage:)'s name)
+]
+]
+(if:$lectura's pagina < $lectura's paginas)[
+(link:"Siguiente →")[
+(set:$lectura's pagina to (min:$lectura's paginas, it + 1))
+(set:$lectura's completo to it or ($lectura's pagina is $lectura's paginas))
+(goto:(passage:)'s name)
+]
+]
+}
+
+:: _frag/verdad/completar [biblioteca fragmento]
+<!-- lee: $lectura, $estado's verdad | escribe: $estado's verdad, $lectura's contado
+     Al cerrar la lectura: si fue completa, suma 1 a la Verdad (acotada a 6, M-11) una sola vez por lectura (guarda
+     $lectura's contado), así que se puede mostrar sin (link:). Lo demás que cuelga de leer completo (V-3) lo decide
+     el capítulo leyendo $lectura's completo. -->{
+(set:_verdad to 0)
+(if:$estado contains "verdad")[
+(set:_verdad to $estado's verdad)
+]
+(if:$lectura's completo and not $lectura's contado)[
+(set:$estado's verdad to (min:6, _verdad + 1))
+(set:$lectura's contado to true)
+]
+}
+
+:: _frag/verdad/reaccion [biblioteca fragmento]
+<!-- lee: $lectura y las temporales que pida la reacción (de quien lo muestra; fragmento 1: _brazos) | escribe: —
+     Tras una lectura completa, la reacción que va con ese fragmento (por ejemplo V-4 con el fragmento 1), si existe
+     _frag/verdad/N/reaccion en shared/verdad/. Leer a medias no muestra nada. Las temporales por fragmento están en
+     docs/VERDAD.md §2 (T-069): sin definir, Harlowe pinta un error. -->{
+(set:_reaccion to "_frag/verdad/" + (str:$lectura's fragmento) + "/reaccion")
+(if:$lectura's completo and (passages: where its name is _reaccion)'s length > 0)[
+(display:_reaccion)
+]
+}

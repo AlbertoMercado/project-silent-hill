@@ -1,0 +1,20 @@
+:: StoryTitle
+Prueba del aviso, capítulo A
+
+
+:: StoryData
+{
+  "ifid": "5E7C0D1A-26C0-4D1E-9A26-C0D1E00039AA",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Aviso de contenido"
+}
+
+
+:: Primera pantalla A [inicio-capitulo]
+<!-- lee: — | escribe: — (el enlace de reinicio es para T-074: con la preferencia guardada, (restart:) no vuelve a enseñar el aviso) -->PRIMERA-A
+(link:"Reiniciar")[(restart:)]
+
+
+:: Otra pantalla A
+<!-- lee: — | escribe: — -->OTRA-A

@@ -24,7 +24,7 @@ Es tan discreto que, a primera vista, podría pasar por una libreta olvidada. Ca
 [[Inspeccionar Puerta Habitación|Puerta]] 
 
 
-:: Inicio [escena-principal] {"position":"400,200","size":"100,100"}
+:: Inicio [escena-principal inicio-capitulo] {"position":"400,200","size":"100,100"}
 <span class="titulo">CAPÍTULO 1 - EL DESPERTAR</span>
 
 La penumbra domina el lugar, apenas rota por la luz blanquecina que se filtra a través de una pequeña ventana con barrotes, situada demasiado alta para ver el exterior. Las paredes, de un gris pálido, muestran manchas difusas y grietas finas, como cicatrices antiguas en la piel de un edificio que ha visto demasiadas historias. Una bombilla colgante, apagada, se mece levemente, aunque el aire está quieto.

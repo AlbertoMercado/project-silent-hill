@@ -1,0 +1,29 @@
+:: Epílogo [escena-sin-titulo no-hud]
+<!-- lee: $estado's verdad, $estado's cap3's cuchillo, $estado's inventario (Dibujo) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas (con _frag/codigo/generar)
+     Final de las dos salidas: la mujer de la planta 3 araña el código de salida en la pared (MUJ-07, D-25). Decisiones del
+     eslabón del cap. 3 (_datos/codigo/cap3): fragmentos (la Verdad, que en el cap. 3 solo puede venir del fragmento 1: el
+     eslabón del cap. 2 siempre da 0), cuchillo al terminar y dibujo. El código se enseña una vez, con (verbatim-print:), en
+     el contenedor del papel del cap. 2 (docs/CODIGO-ENCADENADO.md §5). Ficha: diseno/cap3/fichas/epilogo.md. -->{
+(set:_capitulo to 3)
+(set:_dibujo to (cond:$estado's inventario contains "Dibujo", "si", "no"))
+(set:_decisiones to (dm:"fragmentos", $estado's verdad, "cuchillo", $estado's cap3's cuchillo, "dibujo", _dibujo))
+(display:"_frag/codigo/generar")
+}Oscuridad.
+Durante unos segundos no hay nada más. Solo un sonido.
+Un rascar lento, insistente. Algo duro arrastrándose contra una superficie lisa, una y otra vez, con la paciencia de quien no tiene otra cosa que hacer.
+Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación desnuda. El aire huele a polvo y a humedad.
+Y, en un rincón, una figura encorvada contra la pared.
+Es una mujer. Una bata blanca, grande y manchada, le cuelga de los hombros huesudos. El pelo, rubio y apagado, le cae en mechones enredados sobre la espalda. Tiene los brazos alzados y las uñas largas clavadas en la pintura, y las arrastra hacia abajo, una y otra vez, sin descanso. Cada trazo deja un surco blanquecino en la pared y un chirrido que eriza la piel.
+Rasca. Rasca. Rasca.
+De pronto, se detiene.
+El silencio cae de golpe, más pesado que el ruido.
+La mujer gira la cabeza despacio, por encima del hombro, en un ángulo que un cuello no debería permitir. Entre los mechones asoman dos ojos azules, desorbitados, que no miran a la habitación.
+Te miran a ti.
+Un segundo. Dos.
+Entonces se deja caer a cuatro patas y sale corriendo, con los codos y las rodillas doblados como una araña. El roce de las uñas contra el suelo se aleja hasta que la oscuridad se la traga.
+La pared queda a la vista.
+Los arañazos se cruzan y se superponen, profundos, torcidos, como trazados por una mano que no sabe escribir. Y, sin embargo, parecen formar una palabra:
+
+<div class="pagina-libro normas-juego"><h3>(verbatim-print:$codigo_final)</h3></div>
+
+<span class="titulo">FIN CAPÍTULO 3</span>

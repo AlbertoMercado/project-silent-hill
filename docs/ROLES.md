@@ -6,6 +6,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 - **Sabes qué quieres:** un mensaje de una línea: `Rol: diseno-narrativo. Tarea: T-001` (o la tarea en texto libre). La sesión lee este documento y `prompts/roles/<rol>.md`, y empieza.
 - **No lo sabes:** `Triaje`. La sesión lee `pendientes.md`, lista lo que bloquea avance por orden de prioridad, recomienda la primera tarea y, cuando el autor decide, prepara el mensaje de una línea para la sesión nueva.
 - Sin rol indicado, la IA **pregunta** qué rol toca antes de hacer nada.
+- **Al terminar:** `/cierre-sesion` (`.claude/skills/cierre-sesion/SKILL.md`) revisa la documentación, guarda en `tools/` los scripts útiles, deja en `pendientes.md` la sección «Siguiente sesión» con la línea para abrirla y su proceso, hace el commit local y pide `/clear`.
 
 ## Reglas comunes
 1. Un rol escribe solo en sus carpetas (tabla de abajo). Todo lo demás es de solo lectura.
@@ -20,12 +21,18 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 |---|---|---|
 | `bible/` (menos lo indicado abajo) | canon: personajes, lugares, estilo, mundo, cronología, hilos, resúmenes de capítulo, `pendientes.md` de dudas de canon (P-xx), propuestas | **Diseño narrativo** |
 | `diseno/capN/diseno.md` | estructura y grafo del capítulo | **Diseño de capítulos** |
+| `diseno/capN/esquema-autor.md` | esquema literal del autor para el capítulo (no es una ficha) | **Diseño de capítulos** |
 | `diseno/capN/fichas/` | una ficha por pasaje (esqueleto → completa) | Diseño de capítulos (esqueleto), Preparación (ficha y `narración`), Generación (`narración enriquecida`). Cada uno solo toca su campo |
+| `diseno/verdad/` | fichas de los fragmentos de la Verdad, una por página o reacción (`capitulo: verdad`; no pertenecen a ningún capítulo, `docs/VERDAD.md`) | los mismos roles y pasos que `diseno/capN/fichas/` |
+| `shared/verdad/` | texto de los fragmentos de la Verdad (`_frag/verdad/N/…`), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el lector, `shared/logic/verdad.twee`) |
+| `diseno/comun/` | fichas del texto narrativo común a varios capítulos que no es de la Verdad, por ejemplo el Game Over (`capitulo: comun`, `docs/JUEGO.md`) | los mismos roles y pasos que `diseno/capN/fichas/` |
+| `shared/aviso/` | texto del aviso de contenido (pasaje `Aviso de contenido`, T-039), desde su ficha aprobada en `diseno/comun/` (`capitulo: aviso`); entra en **todos** los capítulos | **Implementación** (Arquitectura mantiene `_frag/aviso/continuar`) |
+| `shared/comun/` | ese texto común (pasaje `Game Over`…), desde fichas aprobadas | **Implementación** (Arquitectura mantiene el HUD, la cordura y el desvío de `shared/juego/`) |
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
-| `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
+| `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `.claude/` (skills), `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |
 
-`diseno/_plantilla.md` es la plantilla de ficha y `diseno/ejemplo-cap1-bano.md` un ejemplo (las mantiene Arquitectura). `Capitulo 3/deployment/` guarda provisionalmente el capítulo 3 (un único `.twee`, sin build ni tests) hasta que se migre a `fuente/` (T-005); pueden tocarlo Arquitectura e Implementación.
+`diseno/_plantilla.md` es la plantilla de ficha y `diseno/ejemplo-cap1-bano.md` un ejemplo (las mantiene Arquitectura).
 
 ## Contratos
 | Rol | Lee | Entrega | Se detiene y anota pendiente cuando… |
@@ -39,11 +46,11 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 
 `docs/roles.json` es la versión legible por máquina de esta tabla. Al terminar una sesión: `python3 tools/comprobar_rol.py <rol>` (cambios sin commitear) o `--contra <rama base>` (incluye los commits). Falla si se tocó una ruta de otro rol. Prueba del propio comprobador: `python3 tools/test_comprobar_rol.py`.
 
-`python3 tools/comprobar_grafo.py N` compara `diseno/capN/diseno.md` (tablas «Pasajes» y «Transiciones» y el grafo Mermaid) con los enlaces reales de `Capitulo N/fuente/`; plantilla en `diseno/_plantilla-diseno.md`. Con `--generar` saca un borrador del diseño de un capítulo ya escrito. Prueba: `python3 tools/test_comprobar_grafo.py`.
+`python3 tools/comprobar_grafo.py N` compara `diseno/capN/diseno.md` (tablas «Pasajes» y «Transiciones» y el grafo Mermaid) con los enlaces reales de `Capitulo N/fuente/`; plantilla en `diseno/_plantilla-diseno.md`. Con `--generar` saca un borrador del diseño de un capítulo ya escrito. Además de los enlaces escritos, el lint y `comprobar_grafo.py` reconocen dos transiciones indirectas (T-059): `(set:_destino to "X")` es un enlace a X (la temporal `_destino` se reserva para «pasaje al que se va», como en `_frag/verdad/enlace_abrir`), y un pasaje que muestra con `(display:)` una tabla con la etiqueta `datos` enlaza con cada valor literal de su clave `"pasaje"` (el menú del hall del cap. 3 y `_datos/cap3/destinos`). Una tabla de destinos que use otro nombre de clave, o un destino que no sea texto literal, no se ve. Prueba: `python3 tools/test_comprobar_grafo.py`.
 
-`python3 tools/revisar_texto.py <ficha.md | carpeta fuente | texto>` es la revisión mecánica previa a la aprobación del autor: semáforo OK / AVISO / BLOQUEA por pasaje (markup roto, puntuación, diálogo, nombres de canon, palabras comodín, longitud ±20 % y enlaces/macros frente a «Narración»). Solo BLOQUEA (markup roto o enlaces/macros distintos de la base) devuelve error; los avisos los decide el autor. **Aún no comprueba** ortografía (opcional, necesita `pyspellchecker`) ni tiempo verbal (depende de P-03). Prueba: `python3 tools/test_revisar_texto.py`.
+`python3 tools/revisar_texto.py <ficha.md | carpeta fuente | texto>` es la revisión mecánica previa a la aprobación del autor: semáforo OK / AVISO / BLOQUEA por pasaje (markup roto, puntuación, diálogo, nombres de canon, palabras comodín, longitud ±20 % y enlaces/macros frente a «Narración»). Solo BLOQUEA (markup roto o enlaces/macros distintos de la base) devuelve error; los avisos los decide el autor. Dos reglas opcionales, solo AVISO (T-056, `docs/informes/T-009-revision-texto.md`): `--ortografia` (Hunspell es_ES con `spylls` y `tools/diccionario-proyecto.txt`, que decide el autor) y `--tiempo-verbal` (spaCy: narración con 3 o más verbos en pasado y más del 60 %, EST-01; no se aplica a `_frag/verdad/…`, a pasajes con etiqueta `documento` o `recuerdo` ni a fichas con `capitulo: verdad`). La CI las instala en el trabajo `flujo`; en local, si faltan, se omiten con aviso. No ven las erratas que forman otra palabra válida («mi» por «mí», «centro» por «centró»). Prueba: `python3 tools/test_revisar_texto.py`. Para montar el borrador de generacion-pasaje: `python3 tools/rellenar_ficha.py <ficha.md> <carpeta> --salida <copia.md>` (las tres secciones desde `.txt`, `.add` y `.dud`); se le pasa `revisar_texto.py` a la copia y, con la aprobación del autor, se aplica igual a la ficha con `--estado enriquecida`.
 
-`python3 tools/comprobar_pasaje.py <ficha|diseno>` comprueba que el pasaje de `fuente/` (campo `pasaje:` de la ficha, obligatorio desde «implementada») tiene exactamente el texto y el markup de «Narración enriquecida» (se ignoran los comentarios `<!-- -->` y los espacios finales). **`tools/comprobar_flujo.sh` ejecuta todas las comprobaciones de este documento** y es lo que corre el trabajo `flujo` de la CI (con `BASE=<rama base>` comprueba además que ninguna ficha salte de estado).
+`python3 tools/comprobar_pasaje.py <ficha|diseno>` comprueba que el pasaje de `fuente/` (campo `pasaje:` de la ficha, obligatorio desde «implementada») tiene exactamente el texto y el markup de «Narración enriquecida» o, si no, el mismo texto (por líneas, T-005: fichas por bloques o con markup que añade el contrato; ver el docstring) (se ignoran los comentarios `<!-- -->` y los espacios finales). **`tools/comprobar_flujo.sh` ejecuta todas las comprobaciones de este documento** y es lo que corre el trabajo `flujo` de la CI (con `BASE=<rama base>` comprueba además que ninguna ficha salte de estado).
 
 ## Estados de ficha
 `esqueleto → preparada → enriquecida → aprobada → implementada → verificada`

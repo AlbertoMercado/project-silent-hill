@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Genera la portada (index.html) con la lista de capítulos.
 Uso: python3 tools/portada.py <carpeta_publicar>
-Lee el título de cada 'Capitulo N/fuente/_historia.twee' y enlaza a capitulo-N/."""
+Lee el título de cada 'Capitulo N/fuente/_historia.twee' y enlaza a capitulo-N/, solo si se ha publicado (existe
+<carpeta_publicar>/capitulo-N/: un capítulo a medio migrar no se copia, T-005)."""
 import glob, html, os, re, sys
 
 salida = sys.argv[1] if len(sys.argv) > 1 else "publicar"
 caps = []
 for f in glob.glob("Capitulo */fuente/_historia.twee"):
     n = int(re.search(r"Capitulo (\d+)", f).group(1))
+    if not os.path.isdir(os.path.join(salida, f"capitulo-{n}")):
+        continue
     t = open(f, encoding="utf8").read().split("\n")
     titulo = next((t[i + 1] for i, l in enumerate(t) if l.startswith(":: StoryTitle")), f"Capítulo {n}").strip()
     nombre = titulo.split(" - ", 1)[1] if " - " in titulo else titulo

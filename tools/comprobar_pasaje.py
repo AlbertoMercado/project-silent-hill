@@ -6,10 +6,28 @@ Uso:
   python3 tools/comprobar_pasaje.py diseno/cap3/fichas/hall.md   # una ficha
 
 Solo se comprueban las fichas en estado `implementada` o `verificada` (las demás se saltan).
-Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en `Capitulo N/fuente/`.
-Se comparan el texto y el markup completos, línea a línea. No cuentan: los comentarios `<!-- ... -->`
+Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en `Capitulo N/fuente/`, o en
+`shared/verdad/` si la ficha es de un fragmento de la Verdad (`capitulo: verdad`, `diseno/verdad/`, docs/VERDAD.md), o en
+`shared/comun/` si es texto común (`capitulo: comun`, `diseno/comun/`, docs/JUEGO.md), o en `shared/aviso/` si es el
+aviso de contenido (`capitulo: aviso`, ficha en `diseno/comun/`).
+Primero se comparan el texto y el markup completos, línea a línea. No cuentan: los comentarios `<!-- ... -->`
 (cabecera «lee/escribe», marca final), los espacios al final de línea ni las líneas vacías del
 principio y del final. Sí cuentan las palabras, las líneas vacías interiores y los saltos de párrafo.
+
+Si no coinciden, se comprueba **por líneas** (T-005), quitando de los dos el markup de Harlowe (macros, corchetes, llaves,
+«\\» de continuación), las etiquetas HTML y el «> » de las citas de la ficha (Harlowe 3.3.9 no tiene cita: en el pasaje
+van en <blockquote>). Sale «OK (por líneas)».
+  - Ficha con el pasaje literal: el texto y los saltos de párrafo tienen que ser los mismos y en el mismo orden; solo se
+    perdonan las líneas que son únicamente markup (el enlace de enviar de Recapitulación que pide el contrato, la guarda
+    de Hall).
+  - Ficha por bloques («**Bloque A. …**», «*Si …:*», «**Enlace:** «…»»), con una tabla o que solo describe («Sin texto
+    visible…», líneas con `código`): cada línea de texto tiene que estar en el pasaje, sin contar las etiquetas (líneas
+    que empiezan por «**») ni las descripciones (líneas con `código`); los textos «…» de las líneas «**Enlace…**», el
+    primer «…» de las listas de enlaces («- «Hacer cola»: solo si…»), el texto «…» de una línea sangrada bajo ellas
+    («  Puente (los dos casos): «…»») y las celdas de la tabla (menos la primera columna)
+    también. Las listas numeradas («1. Si Cheshire esperaba…») son descripción; de «*Con la mujer:* —No…» solo cuenta el
+    texto tras la condición, y una línea con una nota final entre paréntesis («FIN CAPÍTULO 3 (con el formato…)») vale
+    si en el pasaje está lo de antes del paréntesis.
 Código de salida 0 = coinciden; 1 = diferencias.
 """
 import argparse
@@ -33,7 +51,102 @@ def normalizar(texto):
     return '\n'.join(lineas).strip('\n')
 
 
-def comparar(ficha_texto, pasajes):
+def quitar_macros(linea):
+    """Quita las llamadas a macros de Harlowe `(nombre: ...)` (con paréntesis anidados) y deja el resto."""
+    out, i = [], 0
+    while i < len(linea):
+        m = re.match(r'\([a-z][a-z0-9-]*:', linea[i:], re.I)
+        if not m:
+            out.append(linea[i])
+            i += 1
+            continue
+        nivel, j = 0, i
+        while j < len(linea):
+            nivel += {'(': 1, ')': -1}.get(linea[j], 0)
+            j += 1
+            if nivel == 0:
+                break
+        i = j
+    return ''.join(out)
+
+
+# Etiquetas y descripciones de una ficha por bloques (no son texto del pasaje): líneas que empiezan por «**», listas de
+# enlaces «- «…»», condiciones en cursiva «*Si …:*», «Sin texto…» y cualquier línea con `código` (el texto narrativo
+# nunca lleva comillas invertidas).
+ETIQUETA = re.compile(r'^(\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*|.*`.*|\d+\. .*)$')
+# Condición en cursiva seguida del texto en la misma línea («*Con la mujer:* —No…», escalera-susto, T-126): solo cuenta
+# el texto.
+CONDICION_EN_LINEA = re.compile(r'^\*[^*]+:\*\s+(?=\S)')
+# Nota final entre paréntesis sobre cómo se ve una línea («FIN CAPÍTULO 3 (con el formato de título…)», epilogo, T-126):
+# si falta la línea entera, basta con que esté lo de antes del paréntesis.
+NOTA_FINAL = re.compile(r'^(.*\S) \([^()]*\)$')
+# Texto citado en una línea sangrada bajo un elemento de una lista de enlaces («  Puente (los dos casos): «—¡Espera!…»»,
+# 207-cheshire, T-125): la etiqueta no es texto del pasaje, lo citado sí.
+CITA_SANGRADA = re.compile(r'^\s+[^«`]+:\s*«(.+)»\s*$')
+
+
+def lineas_de_texto(texto):
+    """Líneas con texto (sin markup de Harlowe ni etiquetas de bloque), con los espacios colapsados."""
+    texto = re.sub(r'<!--.*?-->', '', texto, flags=re.S)
+    salida = []
+    for linea in texto.split('\n'):
+        cita = CITA_SANGRADA.match(linea)
+        linea = cita.group(1).strip() if cita else linea.strip()
+        linea = CONDICION_EN_LINEA.sub('', linea)
+        if not linea or ETIQUETA.match(linea) or linea.startswith('|'):
+            continue
+        linea = quitar_macros(re.sub(r'^> ', '', linea))   # «> »: cita de la ficha (en el pasaje, <blockquote>)
+        linea = re.sub(r'<[^>]+>|[\[\]{}]|\\$', ' ', linea)   # etiquetas HTML (<br>, <blockquote>, <span>…)
+        linea = ' '.join(linea.split())
+        if re.search(r'\w', linea):
+            salida.append(linea)
+    return salida
+
+
+def secuencia_de_texto(texto):
+    """Las líneas con texto en orden, con '' por cada salto de párrafo; las líneas que solo tienen markup no cuentan."""
+    texto = re.sub(r'<!--.*?-->', '', texto, flags=re.S)
+    salida = []
+    for linea in texto.split('\n'):
+        if not linea.strip():
+            if salida and salida[-1] != '':
+                salida.append('')
+            continue
+        t = lineas_de_texto(linea)
+        if t:
+            salida.append(t[0])
+    while salida and salida[-1] == '':
+        salida.pop()
+    return salida
+
+
+def por_bloques(enriquecida):
+    """La ficha describe el pasaje por bloques, con una tabla o sin texto: se comprueba que cada línea esté."""
+    return any(ETIQUETA.match(l.strip()) or l.strip().startswith('|') for l in enriquecida.split('\n'))
+
+
+def por_lineas(enriquecida, real):
+    """Faltas de la comprobación por líneas (ver el docstring); [] si todo está en el pasaje."""
+    reales = set(lineas_de_texto(real))
+    faltan = [l for l in lineas_de_texto(enriquecida)
+              if l not in reales and not (NOTA_FINAL.match(l) and NOTA_FINAL.match(l).group(1) in reales)]
+    for linea in enriquecida.split('\n'):
+        if re.match(r'^\*\*Enlaces?\b', linea.strip()):
+            faltan += [f'enlace «{t}»' for t in re.findall(r'«([^»]+)»', linea) if t not in real]
+        elif re.match(r'^- «[^»]+»', linea.strip()):   # lista de enlaces: «texto»: condición y destino (texto libre)
+            t = re.match(r'^- «([^»]+)»', linea.strip()).group(1)
+            faltan += [f'enlace «{t}»'] if t not in real else []
+        elif linea.strip().startswith('|') and not re.match(r'^\|[\s|:-]+\|$', linea.strip()):
+            celdas = [c.strip() for c in linea.strip().strip('|').split('|')][1:]
+            faltan += [f'celda «{c}»' for c in celdas if c and c not in real]
+    cabecera = [l for l in enriquecida.split('\n') if l.strip().startswith('|')][:1]
+    if cabecera:   # la fila de cabecera de la tabla no es un dato
+        nombres = [c.strip() for c in cabecera[0].strip().strip('|').split('|')][1:]
+        faltan = [f for f in faltan if f not in [f'celda «{n}»' for n in nombres]]
+    return faltan
+
+
+def comparar(ficha_texto, pasajes, modo=None):
     """Lista de errores de una ficha frente a los pasajes ({nombre: {'text': ...}}); [] si coincide o no aplica."""
     meta, cuerpo = cf.partir(ficha_texto)
     if meta is None:
@@ -54,14 +167,32 @@ def comparar(ficha_texto, pasajes):
     real = normalizar(pasajes[nombre]['text'])
     if real == esperado:
         return []
+    bloques = por_bloques(esperado)
+    faltan = por_lineas(esperado, real) if bloques else []
+    if (bloques and not faltan) or (not bloques and secuencia_de_texto(esperado) == secuencia_de_texto(real)):
+        if modo is not None:
+            modo.append('por líneas')
+        return []
+    if bloques:
+        return ['al pasaje le falta texto de la ficha (comprobación por líneas):'] + \
+               [('      - ' + f)[:150] for f in faltan[:12]] + (['      …'] if len(faltan) > 12 else [])
     diff = list(difflib.unified_diff(esperado.split('\n'), real.split('\n'),
                                      'ficha (Narración enriquecida)', f'fuente ({nombre})', lineterm='', n=0))
     return ['el pasaje no coincide con la ficha:'] + [('      ' + l)[:150] for l in diff[:14]] + \
            (['      …'] if len(diff) > 14 else [])
 
 
+def carpeta_de(capitulo, raiz=ROOT):
+    """Dónde vive el pasaje de una ficha: `Capitulo N/fuente/` o, para `capitulo: verdad`, `shared/verdad/`."""
+    if capitulo in ('verdad', 'comun', 'aviso'):
+        return os.path.join(raiz, 'shared', capitulo)
+    return os.path.join(raiz, f'Capitulo {capitulo}', 'fuente') if capitulo.isdigit() else None
+
+
 def pasajes_del_capitulo(n, raiz=ROOT):
-    carpeta = os.path.join(raiz, f'Capitulo {n}', 'fuente')
+    carpeta = carpeta_de(str(n), raiz)
+    if carpeta is None:
+        return None
     if not os.path.isdir(carpeta):
         return None
     return lt.collect([carpeta])[0]
@@ -82,15 +213,18 @@ def main():
         comprobadas += 1
         cap = meta.get('capitulo', '')
         if cap not in cache:
-            cache[cap] = pasajes_del_capitulo(cap) if cap.isdigit() else None
-        errores = ['no se encuentra Capitulo %s/fuente/' % cap] if cache[cap] is None else comparar(texto, cache[cap])
+            cache[cap] = pasajes_del_capitulo(cap)
+        sitio = f'shared/{cap}/' if cap in ('verdad', 'comun', 'aviso') else 'Capitulo %s/fuente/' % cap
+        modo = []
+        errores = ['no se encuentra ' + sitio] if cache[cap] is None else comparar(texto, cache[cap], modo)
         if errores:
             total += 1
             print(f'ERROR {f}')
             for e in errores:
                 print(f'   - {e}' if not e.startswith('      ') else e)
         else:
-            print(f'OK    {f}  [{meta["estado"]}] = «{meta["pasaje"]}»')
+            extra = f' (por líneas)' if modo else ''
+            print(f'OK    {f}  [{meta["estado"]}] = «{meta["pasaje"]}»{extra}')
     print(f'{comprobadas} ficha(s) implementada(s) comprobada(s), {total} con diferencias.')
     return 1 if total else 0
 

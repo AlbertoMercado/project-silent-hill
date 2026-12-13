@@ -1,0 +1,67 @@
+:: _datos/codigo/comun [biblioteca datos]
+<!-- Datos del código encadenado comunes a todo el juego (docs/CODIGO-ENCADENADO.md, T-026). Solo datos; la lógica está en codigo.twee.
+     Palabras de tramo elegidas por el autor (T-032, 2026-12-02): tiempo atmosférico, sin orden ni valencia, para no delatar el tramo (D-27). -->{
+(set:$codigo_tablas's cordura to (dm:"1", 1, "2", 2, "3", 3, "4", 4))
+(set:$codigo_tablas's afinidad to (dm:
+"RAIN", "hostil",
+"FOG", "recelosa",
+"WIND", "complice",
+"SNOW", "aliada"))
+(set:$codigo_tablas's tramo_inicio to (dm:"hostil", 25, "recelosa", 40, "complice", 60, "aliada", 75))
+(set:$codigo_tablas's limites to (dm:"afinidad_inicial", 50, "hostil_max", 25, "recelosa_max", 50, "aliada_min", 75, "verdad_max", 6))
+}
+
+:: _datos/codigo/cap2 [biblioteca datos]
+<!-- Primer eslabón: palabra del cap. 2 -> decisiones del cap. 2 (T-023). Son las palabras que escribe el Final del cap. 2.
+     Las 19 que se pueden generar cubren, una a una, las 19 combinaciones alcanzables de encuentro × herida × cuchillo × cheshire
+     (tests/combinaciones/capitulo-2.json, tools/contar_combinaciones.py), con sus valores reales: tras ver a la mujer no hay
+     encuentro con Cheshire (sin_encuentro) y «entregado» exige haberla visto. UNKNOWN: código antiguo válido sin estado (D-02),
+     el único con «desconocido». -->{
+(set:$codigo_tablas's cap2 to (dm:
+"SPEED", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
+"IGNORE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "ignorada", "fragmentos", 0),
+"ANGRY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "enfadada", "fragmentos", 0),
+"HELP", (dm:"encuentro", "no", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "plan", "fragmentos", 0),
+"SCARE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
+"BLOOD", (dm:"encuentro", "si", "herida", "si", "cuchillo", "sin_ofrecer", "cheshire", "sin_encuentro", "fragmentos", 0),
+"REJECT", (dm:"encuentro", "si", "herida", "si", "cuchillo", "rechazado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"FEAR", (dm:"encuentro", "si", "herida", "no", "cuchillo", "rechazado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"MY-WAY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "ignorada", "fragmentos", 0),
+"MAD", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "enfadada", "fragmentos", 0),
+"OUR-WAY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "plan", "fragmentos", 0),
+"NOTHING", (dm:"encuentro", "no", "herida", "no", "cuchillo", "rechazado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"HIDDEN", (dm:"encuentro", "si", "herida", "no", "cuchillo", "aceptado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"CHANGE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "ignorada", "fragmentos", 0),
+"CRAZY", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "enfadada", "fragmentos", 0),
+"NO-ESCAPE", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "plan", "fragmentos", 0),
+"GRATEFUL", (dm:"encuentro", "no", "herida", "no", "cuchillo", "aceptado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"KNIFE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "utilizado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"HOPE", (dm:"encuentro", "si", "herida", "no", "cuchillo", "entregado", "cheshire", "sin_encuentro", "fragmentos", 0),
+"UNKNOWN", (dm:"encuentro", "desconocido", "herida", "desconocido", "cuchillo", "desconocido", "cheshire", "desconocido", "fragmentos", 0)))
+(set:$codigo_tablas's afinidad_cap2 to (dm:
+"cuchillo", (dm:"sin_ofrecer", 0, "rechazado", -5, "aceptado", 5, "utilizado", 5, "entregado", -5, "desconocido", 0),
+"cheshire", (dm:"sin_encuentro", 0, "ignorada", -5, "enfadada", -10, "plan", 10, "desconocido", 0)))
+(set:$codigo_tablas's cordura_cap2 to (dm:"no", 4, "si", 3, "desconocido", 4))
+}
+
+:: _datos/codigo/cap3 [biblioteca datos]
+<!-- Segundo eslabón: palabra del cap. 3 -> decisiones del cap. 3. Dimensiones de bible/decisiones.md, «Eslabón del cap. 3» (T-033):
+     fragmentos (0-1, Verdad, M-11), cuchillo al terminar el capítulo (nunca, guardado, usado, perdido; M-15) y dibujo (si, no).
+     Una palabra por cada una de las 14 combinaciones alcanzables (diseno/cap3/diseno.md, D-25; tests/combinaciones/capitulo-3.json):
+     «perdido» exige fragmentos 1. Palabras elegidas por el autor (T-032, 2026-12-02). -->{
+(set:$codigo_tablas's cap3 to (dm:
+"UNARMED", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
+"SKETCH", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),
+"RESTRAINT", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "no"),
+"KEEPSAKE", (dm:"fragmentos", 0, "cuchillo", "guardado", "dibujo", "si"),
+"RED-HANDED", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "no"),
+"STAINED", (dm:"fragmentos", 0, "cuchillo", "usado", "dibujo", "si"),
+"PAST", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "no"),
+"PORTRAIT", (dm:"fragmentos", 1, "cuchillo", "nunca", "dibujo", "si"),
+"SILENCE", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "no"),
+"SOUVENIRS", (dm:"fragmentos", 1, "cuchillo", "guardado", "dibujo", "si"),
+"DEFENSE", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "no"),
+"MARKS", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "si"),
+"DISARMED", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
+"TRADE", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
+}

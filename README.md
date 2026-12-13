@@ -23,18 +23,17 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | Ruta | Contenido |
 |---|---|
 | `Capitulo N/fuente` | pasajes, **un fichero por localización o escena** (`_historia.twee` tiene título e ifid). Es la fuente de verdad |
-| `Capitulo 3/deployment` | el capítulo 3, provisionalmente: un único `.twee`, sin build ni tests, hasta que se migre a `fuente/` (T-005) |
 | `Capitulo N/build` | HTML publicado (las versiones anteriores están en el historial de git) |
 | `shared/` | CSS y lógica comunes a los capítulos migrados |
 | `bible/` | canon: personajes, lugares, estilo, fichas de pasaje |
 | `prompts/` | un prompt por tarea de IA (A canon, B fichas, C redacción, D código, E cierre) |
 | `tests/` | `dorado/` (pantallas aprobadas de cada capítulo) y `semillas/` (paseos de prueba) |
-| `tools/` | build, lint, test de recorridos, portada del sitio, `prompt.py` (prompt listo para pegar), formato Harlowe |
+| `tools/` | build, lint, test de recorridos, portada del sitio, `prompt.py` (prompt listo para pegar), formato Harlowe; índice en `tools/README.md` |
 | `docs/` | metodología, guía de trabajo con la IA, tests y despliegue |
 | `Concept Art/` | bocetos de personajes; la web los usa como referencia para sus imágenes |
 | `web/` | lo que necesita la web point & click además de los capítulos: escenas, sonido, biblia de arte e imágenes (ver `web/README.md`) |
 
-Los capítulos 1 y 2 están migrados a `fuente/`. El capítulo 3 todavía no: vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee` con su CSS propio, sin build ni tests) hasta T-005 (en el repo es un esqueleto; el trabajo en curso no está aquí).
+Los capítulos 1, 2 y 3 están en `fuente/`. El 3 se migró por fases (T-005, de T-122 a T-126); su versión original sigue en el historial de git.
 
 ## La web point & click
 

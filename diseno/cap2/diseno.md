@@ -149,6 +149,7 @@ flowchart TD
   p60["Salir"]
   p61["Salir 207, Planta 3"]
   p62["Sin Cuchillo"]
+  p63["_frag/codigo/generar"]
   p1 --> p14
   p1 --> p15
   p1 --> p36
@@ -195,6 +196,7 @@ flowchart TD
   p36 --> p15
   p36 --> p41
   p36 --> p60
+  p37 --> p63
   p39 --> p20
   p40 --> p3
   p40 --> p44
@@ -304,6 +306,7 @@ flowchart TD
 | Escritorio | Cama | — |
 | Escritorio | Libro | — |
 | Escritorio | Salir | — |
+| Final | _frag/codigo/generar | palabra del cap. 2 (fragmento común de `shared/logic`, T-035) |
 | Ignorar Cheshire | Consulta | — |
 | Inicio | 207 | — |
 | Inicio | Pasillo Derecho | — |

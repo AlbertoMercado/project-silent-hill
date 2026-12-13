@@ -1,0 +1,112 @@
+:: HUD [footer]
+<!-- lee: $estado's cordura, etiquetas del pasaje | escribe: —
+     HUD común desde el cap. 3 (T-022, docs/JUEGO.md): cordura (M-05) e inventario (M-12). Nunca la afinidad (M-08).
+     Sale si $estado tiene cordura y el pasaje no lleva la etiqueta no-hud. Es un pie (footer) y no una cabecera: así se
+     pinta después del pasaje y enseña lo que el pasaje acaba de cambiar (p. ej. el inventario inicial de Inicio, T-121); la
+     barra es fija (#hud), así que se ve arriba igual. -->{
+(set:_hud to false)
+(if:$estado is a datamap)[
+(set:_hud to $estado contains "cordura" and not ((passage:)'s tags contains "no-hud"))
+]
+(if:_hud)[
+(display:"_frag/juego/hud")
+]
+}
+
+:: _frag/juego/hud [biblioteca fragmento]
+<!-- lee: $estado's cordura, $estado's inventario | escribe: —
+     Niveles de M-05. Con cordura 0 (Game Over pendiente, D-05) no se muestra el nivel: el 0 no tiene nombre.
+     $estado's inventario: lista de nombres de objeto, en el orden en que se recogen, en una sola línea separados por « · »
+     (T-121: con un objeto por línea, la barra crecía y tapaba el texto). -->{
+(set:_niveles to (dm:4, (dm:"nombre", "Tranquila", "color", "green"), 3, (dm:"nombre", "Incómoda", "color", "yellow"), 2, (dm:"nombre", "Nerviosa", "color", "orange"), 1, (dm:"nombre", "Pánico", "color", "red")))
+(set:_inventario to (a:))
+(if:$estado contains "inventario")[
+(set:_inventario to $estado's inventario)
+]
+}{<div id="hud">
+  <div class="hud-row">
+    (if:_niveles contains $estado's cordura)[<span>Cordura: (text-colour:_niveles's ($estado's cordura)'s color)[''(print:_niveles's ($estado's cordura)'s nombre)'']</span>]
+    <span>Inventario: (for:each _o, ..._inventario)[(unless:_o is _inventario's 1st)[ · ](print:_o)]</span>
+  </div>
+</div>}
+
+:: _frag/cordura/cambiar [biblioteca fragmento]
+<!-- lee: _delta (temporal de quien lo muestra), $estado's cordura | escribe: $estado's cordura
+     Suma _delta a la cordura, acotada de 0 a 4 (M-05). Se muestra dentro de un (link:) o con guarda de primera vez (regla 4).
+     0 = Game Over pendiente: el siguiente clic en un enlace lleva a Game Over, también sin salir del pasaje (D-05, T-086):
+     por eso pinta aquí mismo el enlace oculto del desvío, sin esperar al pie del siguiente pasaje. -->{
+(set:$estado's cordura to (min:4, (max:0, $estado's cordura + _delta)))
+(if:$estado's cordura < 1 and (passage:)'s name is not "Game Over")[
+(display:"_frag/juego/desvio")
+]
+}
+
+:: _frag/afinidad/cambiar [biblioteca fragmento]
+<!-- lee: _delta (temporal de quien lo muestra), $estado's afinidad | escribe: $estado's afinidad
+     Suma _delta a la afinidad con Cheshire, acotada de 0 a 100 (M-08; pasos de D-26: ±5, ±10). Se muestra dentro de
+     un (link:) o con guarda de primera vez (regla 4). No pinta nada: la afinidad es oculta y nunca sale en el HUD (D-27).
+     $estado's afinidad la crea _frag/codigo/aplicar al empezar el capítulo. -->{
+(set:$estado's afinidad to (min:100, (max:0, $estado's afinidad + _delta)))
+}
+
+:: Desvio Game Over [footer]
+<!-- lee: $estado's cordura, nombre del pasaje | escribe: —
+     D-05: con cordura < 1 el pasaje se muestra entero, pero cualquier enlace lleva a Game Over. Este pie pinta el
+     enlace oculto a Game Over al entrar en el pasaje; si la cordura baja dentro del pasaje, lo pinta
+     _frag/cordura/cambiar (T-086). El script «Desvio Game Over JS» redirige a él cualquier clic en otro enlace. -->{
+(set:_desviar to false)
+(if:$estado is a datamap)[
+(set:_desviar to $estado contains "cordura")
+]
+(if:_desviar)[
+(set:_desviar to $estado's cordura < 1 and (passage:)'s name is not "Game Over")
+]
+(if:_desviar)[
+(display:"_frag/juego/desvio")
+]
+}
+
+:: _frag/juego/desvio [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Enlace oculto a Game Over que busca «Desvio Game Over JS». Lo muestran el pie «Desvio Game Over» y
+     _frag/cordura/cambiar, solo con cordura < 1 y fuera del propio Game Over (D-05, T-086). --><span class="desvio-game-over" hidden>(link-goto:"game-over", "Game Over")</span>
+
+:: HUD JS [script]
+/* T-121 (docs/JUEGO.md §2): la barra del HUD es fija y su altura cambia (el inventario puede ocupar dos filas en un
+   móvil). Este script guarda su altura en la variable CSS --alto-hud, que usa el CSS de cada capítulo para dejarle
+   hueco arriba. Sin HUD (pasajes no-hud, caps. 1 y 2) vale 0px. */
+(function () {
+  function medir() {
+    var hud = document.getElementById('hud');
+    var alto = hud ? hud.getBoundingClientRect().height : 0;
+    document.documentElement.style.setProperty('--alto-hud', Math.ceil(alto) + 'px');
+  }
+  new MutationObserver(medir).observe(document.documentElement, { childList: true, subtree: true });
+  window.addEventListener('resize', medir);
+  medir();
+})();
+
+:: Desvio Game Over JS [script]
+/* D-05 (T-022, T-086, docs/JUEGO.md): si el pasaje actual tiene el enlace oculto de _frag/juego/desvio, cualquier clic en
+   otro enlace se cambia por un clic en él. Se escucha en fase de captura para adelantarse a Harlowe. */
+document.addEventListener('click', function (e) {
+  var enlace = e.target.closest && e.target.closest('tw-link');
+  if (!enlace || enlace.closest('.desvio-game-over')) return;
+  var pasajes = document.querySelectorAll('tw-passage');
+  var actual = pasajes[pasajes.length - 1];
+  var desvio = actual && actual.querySelector('.desvio-game-over tw-link');
+  if (!desvio) return;
+  e.stopPropagation();
+  e.preventDefault();
+  desvio.click();
+}, true);
+
+:: _frag/juego/reiniciar [biblioteca fragmento]
+<!-- lee: — | escribe: — (reinicia la historia)
+     Enlace del Game Over (M-10): vuelve a empezar el capítulo desde su pasaje de arranque ("start" de _historia.twee):
+     el aviso de contenido y, tras «Continuar», la pantalla que pide la clave de entrada (decidido por el autor, 2026-11-17;
+     docs/JUEGO.md §2 y §6, T-071). (restart:) recarga la página: no queda nada del estado. -->{
+(link:"Volver a empezar el capítulo")[
+(restart:)
+]
+}

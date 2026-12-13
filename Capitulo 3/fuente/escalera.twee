@@ -1,0 +1,87 @@
+:: Escalera [escena-sin-titulo]
+<!-- lee: $estado's cap3 (escalera, cheshire_hall, acertijo) | escribe: $estado's cap3's escalera y cordura −1 si es el susto (con guarda de primera vez, con _frag/cordura/cambiar); en el enlace: $estado's cap3's acertijo (preguntado) y afinidad +5 (con _frag/afinidad/cambiar)
+     Plan si Cheshire esperaba (viene de Inicio; el +10 ya va en el menú del hall) o susto si no (D-07, D-42), y siempre
+     la puerta del patio (D-09); desde ahora el menú ofrece el patio (D-08). Con el acertijo encontrado, un enlace muestra
+     _frag/cap3/cheshire/acertijo y desaparece (D-10, D-41). Ficha: diseno/cap3/fichas/escalera.md. -->{
+(set:_susto to $estado's cap3's cheshire_hall is not "esperando")
+(if: $estado's cap3's escalera is "sin_visitar")[
+(set:$estado's cap3's escalera to "visitada")
+(set:_delta to (cond:_susto, -1, 0))
+(display:"_frag/cordura/cambiar")
+]
+}(if: _susto)[(display:"_frag/cap3/escalera/susto")]\
+(else:)[(display:"_frag/cap3/escalera/plan")]
+
+(display:"_frag/cap3/escalera/patio")
+
+(if: $estado's cap3's acertijo is "encontrado")[(link: "Preguntarle por el acertijo")[{
+(set:$estado's cap3's acertijo to "preguntado")
+(set:_delta to 5)
+(display:"_frag/afinidad/cambiar")
+}(display:"_frag/cap3/cheshire/acertijo")
+
+]]\
+[[Alejarse de la escalera->Hall]]
+
+
+:: _frag/cap3/escalera/plan [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Cheshire esperaba tras la escalera (D-07): el plan fallido del cap. 2 (CHE-07). Lo muestra Escalera.
+     Ficha: diseno/cap3/fichas/escalera-plan.md. -->Samantha se acerca a la escalera con paso inseguro. El aire, junto a los peldaños, huele a polvo. Entre los barrotes de la barandilla, una silueta la observa. Cheshire.
+La chica gótica asoma medio rostro desde su escondite, con los ojos brillándole de picardía, y le hace señas con la mano para que se acerque más.
+—Espero que ese peñazo de doctor no te haya dado mucho la lata —dice, en un susurro que suena a canturreo—. Es una pena que el plan no saliera bien…
+Samantha suspira y baja la mirada un instante.
+—No fue culpa tuya. Esa enfermera… ¿por qué me tendrá tanta manía?
+Cheshire pone los ojos en blanco y sale un poco más de su escondite. Sobre ellas, un fluorescente parpadea.
+—¿Y quién sabe? Olvídate de esa amargada. —Se balancea sobre los talones, como si no pudiera estarse quieta—. Tengo otra idea. Si aún quieres salir de aquí, claro.
+Samantha entrecierra los ojos, dudando. Pero al final asiente.
+
+
+:: _frag/cap3/escalera/susto [biblioteca fragmento]
+<!-- lee: $estado's heredado's cap2's encuentro, $estado's cap3's cheshire_207 | escribe: —
+     El susto de Cheshire (D-42; el −1 de cordura lo pone Escalera con guarda). Variantes: la mujer de la planta 3 si
+     encuentro es si (con UNKNOWN no, D-33), y la línea de la 207 si cheshire_207 es vista (T-085). Los «]\» evitan huecos.
+     Ficha: diseno/cap3/fichas/escalera-susto.md. -->{
+(set:_mujer to $estado's heredado's cap2's encuentro is "si")
+}Samantha se acerca despacio a la escalera. Su pie se posa sobre el primer peldaño, y una punzada le recorre la espalda.
+(if: _mujer)[El recuerdo del tercer piso, de aquella mujer de movimientos antinaturales, todavía la persigue.]\
+(else:)[No sabría explicarlo, pero se siente observada por alguien en la oscuridad.]
+
+Le tiemblan las piernas. Desde arriba le llega un aire más frío.
+Alza la vista hacia la oscuridad que cubre los pisos superiores. Allí, en la penumbra, algo parece moverse. Una silueta.
+Se le agita la respiración.
+
+(if: _mujer)[—No… no puede ser…]\
+(else:)[—¿Qué es eso…?]
+
+Entrecierra los ojos, intentando distinguir si de verdad hay alguien… o si su mente le está jugando otra mala pasada. Entonces, un destello azul. La figura se inclina y, de pronto, salta hacia ella.
+—¡Buu!
+El grito retumba justo antes de que un cuerpo aterrice con agilidad frente a Samantha.
+La sorpresa es tan brutal que las piernas le fallan. Tropieza hacia atrás y la cabeza le choca contra la pared con un golpe seco. Samantha gime y se lleva una mano a la nuca. El golpe le deja un zumbido en los oídos. Se mira los dedos: no hay sangre. Cuando alza la mirada, la rabia le hierve en los ojos.
+Cheshire está al pie de la escalera, con las manos tapándose la boca, como una niña que ha llevado una broma demasiado lejos.
+—¿Qué demonios crees que estás haciendo?
+Cheshire corre hacia ella y junta las manos frente a la cara, en un gesto teatral de disculpa.
+—¡Lo siento, lo siento! No pensé que te asustarías tanto…\
+(if: $estado's cap3's cheshire_207 is "vista")[
+—Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?]
+Samantha la fulmina con la mirada.\
+(if: _mujer)[
+—Creía que eras otra persona…
+Cheshire arquea una ceja y ladea la cabeza, con genuina curiosidad.
+—¿Y quién iba a ser?
+—Olvídalo…]
+
+Una sonrisa traviesa vuelve a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+—Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
+Samantha, todavía frotándose la nuca, asiente a regañadientes.
+
+
+:: _frag/cap3/escalera/patio [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Cheshire revela la puerta del patio tras la escalera (D-08, D-09, HOS-08) y se queda junto a ella, para que se le
+     pueda preguntar por el acertijo (D-41). Lo muestra Escalera siempre. Ficha: diseno/cap3/fichas/escalera-patio.md. -->—Pues conozco un modo.
+La sonrisa de Cheshire se ensancha. Con un ademán amplio, cómplice, señala un rincón en sombra detrás de la escalera, donde Samantha no había reparado hasta ahora: una puerta pequeña, casi escondida, encajada bajo los peldaños. Del rincón llega un olor a humedad estancada.
+—Esa puerta da al patio. —Da un par de saltitos hasta ella y apoya la mano en el picaporte—. Y desde allí… bueno, digamos que hay un modo de salir al exterior. ¿O no te fías de mí?
+Le guiña un ojo, sin esperar respuesta.
+—Te espero fuera.
+Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser una salida tanto como una trampa.

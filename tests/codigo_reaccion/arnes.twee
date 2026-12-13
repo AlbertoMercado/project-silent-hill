@@ -1,0 +1,63 @@
+:: StoryTitle
+Pruebas de las reacciones al código
+
+
+:: StoryData
+{
+  "ifid": "5E7C0D1A-26C0-4D1E-9A26-C0D1E0000044",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Pedir"
+}
+
+
+:: Pedir [pedir-codigo no-hud]
+<!-- lee: — | escribe: $codigo (en los enlaces, con _frag/codigo/comprobar). Arnés de tools/test_codigo_reaccion.py (T-044):
+     cada enlace manda un código fijo, como haría el (input-box:) del capítulo. -->PEDIR
+(link:"Vacío")[{
+(set:_capitulo to 3)
+(set:_entrada to "")
+(display:"_frag/codigo/comprobar")
+(goto:"Comprobación del código")
+}]
+(link:"Erróneo")[{
+(set:_capitulo to 3)
+(set:_entrada to "FOO")
+(display:"_frag/codigo/comprobar")
+(goto:"Comprobación del código")
+}]
+(link:"Sobrante")[{
+(set:_capitulo to 3)
+(set:_entrada to "KNIFE_X")
+(display:"_frag/codigo/comprobar")
+(goto:"Comprobación del código")
+}]
+(link:"Incompleto cap4")[{
+(set:_capitulo to 4)
+(set:_entrada to "KNIFE")
+(display:"_frag/codigo/comprobar")
+(goto:"Comprobación del código")
+}]
+(link:"Desconocido")[{
+(set:_capitulo to 3)
+(set:_entrada to "UNKNOWN")
+(display:"_frag/codigo/comprobar")
+(goto:"Comprobación del código")
+}]
+(link:"Válido")[{
+(set:_capitulo to 3)
+(set:_entrada to "HELP")
+(display:"_frag/codigo/comprobar")
+(goto:"Comprobación del código")
+}]
+
+
+:: Primera escena [primera-escena]
+<!-- lee: $estado | escribe: — -->PRIMERA-ESCENA
+ESTADO;(print:(str:$estado's afinidad));(print:(str:$estado's cordura))
+
+
+:: Estado inicial [startup]
+<!-- $estado vacío, como al abrir un capítulo -->{
+(set:$estado to (dm:))
+}

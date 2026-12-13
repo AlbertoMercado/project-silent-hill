@@ -12,11 +12,12 @@ ejecutar() {
 }
 
 # 1. Pruebas de las propias herramientas
-for t in comprobar_ficha comprobar_rol comprobar_grafo comprobar_pasaje pendientes revisar_texto; do
+for t in comprobar_ficha comprobar_rol comprobar_grafo comprobar_pasaje pendientes revisar_texto rellenar_ficha; do
   ejecutar python3 "tools/test_$t.py"
 done
 
 # 2. Datos del repositorio
+ejecutar python3 tools/test_codigo.py --estatico   # tablas del código encadenado (la prueba con navegador es el trabajo «codigo» de la CI)
 ejecutar python3 tools/pendientes.py --comprobar
 ejecutar python3 tools/comprobar_ficha.py diseno
 if [ -n "${BASE:-}" ] && ! [[ "$BASE" =~ ^0+$ ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
@@ -28,16 +29,20 @@ ejecutar python3 tools/comprobar_pasaje.py diseno
 for d in diseno/cap*/diseno.md; do
   [ -e "$d" ] || continue
   n=$(echo "$d" | sed -E 's#diseno/cap([0-9]+)/.*#\1#')
-  if [ -d "Capitulo $n/fuente" ]; then
+  if [ -d "Capitulo $n/fuente" ] && [ -d "Capitulo $n/deployment" ]; then
+    # A medio migrar (T-005): mientras quede el deployment, solo se compara lo que ya está en fuente/.
+    ejecutar python3 tools/comprobar_grafo.py "$n" --parcial
+  elif [ -d "Capitulo $n/fuente" ]; then
     ejecutar python3 tools/comprobar_grafo.py "$n"
   else
     echo "== (se salta $d: Capitulo $n aún no tiene fuente/)"
   fi
 done
 
-# 4. Texto de los capítulos: solo falla si hay BLOQUEA (markup roto); los avisos se muestran
+# 4. Texto de los capítulos: solo falla si hay BLOQUEA (markup roto); los avisos se muestran.
+#    Ortografía y tiempo verbal (T-056) solo si están instalados Hunspell es_ES/spylls y spaCy; si no, se omiten con aviso.
 for f in Capitulo\ */fuente; do
-  [ -d "$f" ] && ejecutar python3 tools/revisar_texto.py "$f" --solo-resumen
+  [ -d "$f" ] && ejecutar python3 tools/revisar_texto.py "$f" --solo-resumen --ortografia --tiempo-verbal
 done
 
 echo

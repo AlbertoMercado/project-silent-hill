@@ -1,0 +1,24 @@
+{
+ "_comentario": "Combinaciones del eslabón del cap. 3 y su palabra (elegidas por el autor en T-032). Origen: el diseño (diseno/cap3/diseno.md, D-25: 14 de 16; «perdido» exige fragmentos 1). Confirmadas en T-041 (2026-12-13) con tools/confirmar_combinaciones.py, que juega una ruta por combinación. Lo usa tools/test_codigo.py para comprobar _datos/codigo/cap3.",
+ "dimensiones": [
+  "fragmentos",
+  "cuchillo",
+  "dibujo"
+ ],
+ "combinaciones": {
+  "0|guardado|no": "RESTRAINT",
+  "0|guardado|si": "KEEPSAKE",
+  "0|nunca|no": "UNARMED",
+  "0|nunca|si": "SKETCH",
+  "0|usado|no": "RED-HANDED",
+  "0|usado|si": "STAINED",
+  "1|guardado|no": "SILENCE",
+  "1|guardado|si": "SOUVENIRS",
+  "1|nunca|no": "PAST",
+  "1|nunca|si": "PORTRAIT",
+  "1|perdido|no": "DISARMED",
+  "1|perdido|si": "TRADE",
+  "1|usado|no": "DEFENSE",
+  "1|usado|si": "MARKS"
+ }
+}

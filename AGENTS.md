@@ -3,11 +3,11 @@
 Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idioma de la obra: español.
 
 ## Estructura
-- `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`)
-- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo 3/deployment/` el capítulo 3, provisionalmente en un único .twee sin build ni tests (hasta T-005) · `Capitulo N/build/` HTML publicados
+- `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`) · `shared/juego/` HUD, cordura y Game Over desde el cap. 3 (ver `docs/JUEGO.md`) · `shared/comun/` texto común a varios capítulos (Game Over) · `shared/aviso/` aviso de contenido, en todos los capítulos · `shared/verdad/` texto de los fragmentos de la Verdad, comunes a todos los capítulos desde el 3 (ver `docs/VERDAD.md`)
+- `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo N/build/` HTML publicados
 - `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo)
-- `diseno/` producción: `capN/diseno.md` y `capN/fichas/` (una ficha por pasaje); `_plantilla.md` y un ejemplo
-- `tools/` build, lint, generador de contexto · `web/` y `Concept Art/` no se tocan
+- `diseno/` producción: `capN/diseno.md` y `capN/fichas/` (una ficha por pasaje); `verdad/` fichas de los fragmentos de la Verdad; `comun/` fichas del texto común; `_plantilla.md` y un ejemplo
+- `tools/` build, lint, generador de contexto (índice en `tools/README.md`) · `.claude/skills/` skills de Claude Code (`cierre-sesion`) · `web/` y `Concept Art/` no se tocan
 
 ## Reglas de narrativa (ver `bible/estilo.md`)
 1. El canon manda: `bible/` > memoria de la IA. Si algo no está en el canon ni en la ficha, **no se inventa**; se marca como DUDA.
@@ -33,14 +33,18 @@ Contratos completos en `docs/ROLES.md`; plan de implantación en `docs/PLAN-ROLE
 - **Nada se sube a git sin aprobación explícita del autor.** Los commits locales sí. Sin instrucción del autor, el trabajo es de análisis y propuesta: no se modifica el repo.
 
 ## Flujo con la IA
-Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor decide. Nunca edites `bible/` sin una propuesta aceptada; quien revisa no es quien creó.
+Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor decide. Cada sesión se cierra con `/cierre-sesion`: documentación al día, scripts útiles en `tools/`, «Siguiente sesión» en `pendientes.md`, commit local y `/clear`. Nunca edites `bible/` sin una propuesta aceptada; quien revisa no es quien creó.
 
 ## Antes de dar nada por terminado
 - `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
 - `tools/build.sh N` compila y `python3 tools/test_recorridos.py N` pasa (ver `docs/TESTS.md`; si el cambio de texto es intencionado, regrabar con `--actualizar` en el mismo commit).
 - `tools/comprobar_flujo.sh` sin fallos (es lo que ejecuta la CI en el trabajo `flujo`).
+- Si tocaste el código entre capítulos (`shared/logic/codigo*.twee`): `python3 tools/test_codigo.py`.
+- Si tocaste el lector de la Verdad (`shared/logic/verdad.twee`): `python3 tools/test_verdad.py`.
+- Si tocaste `shared/juego/` (HUD, cordura, Game Over, reacciones al código): `python3 tools/test_juego.py` y `python3 tools/test_codigo_reaccion.py`.
+- Si tocaste el aviso de contenido (`shared/logic/aviso.twee`, `shared/aviso/`): `python3 tools/test_aviso.py`.
 - Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.
 - Si tocaste el diseño o los enlaces de un capítulo: `python3 tools/comprobar_grafo.py N` sin diferencias.
-- Antes de proponer una narración enriquecida al autor: `python3 tools/revisar_texto.py <ficha>` sin BLOQUEA.
+- Antes de proponer una narración enriquecida al autor: `python3 tools/revisar_texto.py <ficha>` sin BLOQUEA (con `--ortografia --tiempo-verbal` si están instalados Hunspell es_ES y spaCy; ver su docstring).
 - Si tocaste fichas: `python3 tools/comprobar_ficha.py diseno` sin errores; si una ficha está implementada, `python3 tools/comprobar_pasaje.py diseno`.
 - Cambios de canon → actualizar `bible/` en el mismo commit.

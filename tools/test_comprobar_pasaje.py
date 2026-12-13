@@ -35,12 +35,57 @@ caso('espacios al final de línea no cuentan', cp.comparar(ficha(), pasajes(TEXT
 caso('una palabra cambiada', cp.comparar(ficha(), pasajes(TEXTO.replace('empuja', 'abre'))), False, 'no coincide')
 caso('se pierde un enlace', cp.comparar(ficha(), pasajes(TEXTO.replace('[[Salir|Pasillo]]', ''))), False, 'no coincide')
 caso('párrafos pegados (falta una línea vacía)', cp.comparar(ficha(), pasajes(TEXTO.replace('puerta.\n\n', 'puerta.\n'))), False, 'no coincide')
+# Por líneas (T-005): solo markup añadido en una ficha literal; fichas por bloques y con tabla
+caso('ficha literal: una línea solo de markup añadida vale (por líneas)',
+     cp.comparar(ficha(), pasajes(TEXTO.replace('El eco', '(set:$x to 1)\nEl eco'))), True)
+caso('ficha literal: el markup de un hook cambia y el texto no (por líneas)',
+     cp.comparar(ficha(narracion_enriquecida='(if: $a)[Hola.]\n(link: "Ir")[(go-to: "X")]'),
+                 pasajes('(if: $a)[Hola.]\\\n(link: "Ir")[\n(set:_y to 2)\n(go-to: "X")\n]')), True)
+BLOQUES = ('**Entrada**\n\nSamantha entra.\n\n**Bloque A. Con llave**\n\n*Si ya la tiene:*\nLa llave pesa.\n\n'
+           '**Enlace:** «Volver al hall».')
+caso('por bloques: todo el texto y el enlace están', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
+     pasajes('Samantha entra.\n(if: $llave)[La llave pesa.]\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
+caso('por bloques: falta una línea', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
+     pasajes('Samantha entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'La llave pesa')
+caso('por bloques: falta el enlace', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
+     pasajes('Samantha entra.\nLa llave pesa.')), False, 'enlace «Volver al hall»')
+LISTA = 'Entra.\n\n**Enlaces**\n- «Hacer cola»: solo si aún no la ha hecho.\n- «Volver al hall»: siempre.'
+caso('lista de enlaces: están', cp.comparar(ficha(narracion_enriquecida=LISTA),
+     pasajes('Entra.\n(link-goto: "Hacer cola", "Cola")\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
+caso('lista de enlaces: falta uno', cp.comparar(ficha(narracion_enriquecida=LISTA),
+     pasajes('Entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'enlace «Hacer cola»')
+PUENTE = ('Entra.\n\n**Enlaces**\n- «Preguntar»: muestra el puente y el fragmento.\n'
+          '  Puente (los dos casos): «—¡Espera! —Se vuelve.»\n- «Volver al hall»: siempre.')
+caso('lista de enlaces: texto citado en una línea sangrada, está', cp.comparar(ficha(narracion_enriquecida=PUENTE),
+     pasajes('Entra.\n(link: "Preguntar")[—¡Espera! —Se vuelve.]\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
+caso('lista de enlaces: texto citado en una línea sangrada, falta', cp.comparar(ficha(narracion_enriquecida=PUENTE),
+     pasajes('Entra.\n(link: "Preguntar")[]\n(link: "Volver al hall")[(go-to: "Hall")]')), False, '—¡Espera! —Se vuelve.')
+COND = 'Entra.\n\n**Común**\n\n*Con la mujer:* —No…\n*Sin ella:* —¿Qué?\n\n**Orden**\n1. Primero, el susto.\n\nFIN (con el formato de título)'
+caso('condición en la línea, lista numerada y nota final: están', cp.comparar(ficha(narracion_enriquecida=COND),
+     pasajes('Entra.\n(if: _m)[—No…]\\\n(else:)[—¿Qué?]\n<span class="titulo">FIN</span>')), True)
+caso('condición en la línea: falta el texto', cp.comparar(ficha(narracion_enriquecida=COND),
+     pasajes('Entra.\n(if: _m)[—No…]\n<span class="titulo">FIN</span>')), False, '—¿Qué?')
+caso('nota final: falta lo de antes del paréntesis', cp.comparar(ficha(narracion_enriquecida=COND),
+     pasajes('Entra.\n(if: _m)[—No…]\\\n(else:)[—¿Qué?]')), False, 'FIN (con el formato de título)')
+CITA = 'Lee:\n\n> *Primera línea.*\n> *Segunda.*\n\n**Enlaces**\n- «Volver al hall»: siempre.'
+caso('cita «> » de la ficha en <blockquote>', cp.comparar(ficha(narracion_enriquecida=CITA),
+     pasajes('Lee:\n\n<blockquote>*Primera línea.*\n*Segunda.*</blockquote>\n\n(link-goto: "Volver al hall", "Hall")')), True)
+TABLA = '| destino | pasaje | texto |\n|---|---|---|\n| sala | Sala | Ir a la sala |'
+caso('tabla: las celdas están', cp.comparar(ficha(narracion_enriquecida=TABLA),
+     pasajes('(set:$t to (a:(dm:"pasaje", "Sala", "texto", "Ir a la sala")))')), True)
+caso('tabla: falta una celda', cp.comparar(ficha(narracion_enriquecida=TABLA),
+     pasajes('(set:$t to (a:(dm:"pasaje", "Sala", "texto", "Ir")))')), False, 'celda «Ir a la sala»')
 caso('el pasaje no existe', cp.comparar(ficha(pasaje='Otra'), pasajes(TEXTO)), False, 'no existe')
 caso('falta el campo pasaje', cp.comparar(ficha(pasaje=''), pasajes(TEXTO)), False, 'falta `pasaje')
 caso('verificada también se comprueba', cp.comparar(ficha('verificada'), pasajes('otro texto')), False, 'no coincide')
 caso('ficha aún no implementada: se salta', cp.comparar(ficha('aprobada'), pasajes('otro texto')), True)
 caso('sin narración enriquecida', cp.comparar(ficha(narracion_enriquecida=''), pasajes(TEXTO)), False, 'Narración enriquecida')
 caso('sin cabecera', cp.comparar('## Narración\nx', pasajes(TEXTO)), False, 'cabecera')
+caso('capitulo: verdad -> shared/verdad/ (T-043)', [] if cp.carpeta_de('verdad', '/r') == os.path.join('/r', 'shared', 'verdad') else [cp.carpeta_de('verdad', '/r')], True)
+caso('capitulo: 3 -> Capitulo 3/fuente/', [] if cp.carpeta_de('3', '/r') == os.path.join('/r', 'Capitulo 3', 'fuente') else [cp.carpeta_de('3', '/r')], True)
+caso('capitulo: comun -> shared/comun/ (T-022)', [] if cp.carpeta_de('comun', '/r') == os.path.join('/r', 'shared', 'comun') else [cp.carpeta_de('comun', '/r')], True)
+caso('capitulo: aviso -> shared/aviso/ (T-039)', [] if cp.carpeta_de('aviso', '/r') == os.path.join('/r', 'shared', 'aviso') else [cp.carpeta_de('aviso', '/r')], True)
+caso('capitulo desconocido -> sin carpeta', [] if cp.carpeta_de('x', '/r') is None else [cp.carpeta_de('x', '/r')], True)
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
 sys.exit(1 if fallos else 0)

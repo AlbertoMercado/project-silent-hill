@@ -15,8 +15,8 @@ Puertas (una ficha no puede declarar un estado si no cumple lo anterior):
   verificada    igual que aprobada
 Además, los ids de personajes/lugares deben existir en bible/.
 Con --contra-git REF: una ficha solo puede avanzar un paso respecto a REF.
-Se ignoran los ficheros que empiezan por "_" (plantilla y notas) salvo que se pasen sueltos
-con --incluir-plantillas. Código de salida 0 = todo bien; 1 = errores.
+Al recorrer carpetas se ignoran `diseno.md` y `esquema-autor.md` (no son fichas) y los ficheros
+que empiezan por "_" (plantilla y notas), estos salvo con --incluir-plantillas. Código de salida 0 = todo bien; 1 = errores.
 """
 import argparse
 import glob
@@ -27,6 +27,8 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# No son fichas: el diseño del capítulo (lo comprueba comprobar_grafo.py) y el esquema literal del autor.
+NO_FICHAS = {'diseno.md', 'esquema-autor.md'}
 ESTADOS = ['esqueleto', 'preparada', 'enriquecida', 'aprobada', 'implementada', 'verificada']
 CLAVES = ['id', 'capitulo', 'estado', 'tipo', 'personajes', 'lugares',
           'lee_estado', 'escribe_estado', 'salidas', 'longitud']
@@ -148,8 +150,8 @@ def recoger(rutas, incluir_plantillas):
         if os.path.isdir(r):
             for f in sorted(glob.glob(os.path.join(r, '**', '*.md'), recursive=True)):
                 base = os.path.basename(f)
-                if base == 'diseno.md':
-                    continue  # el diseño del capítulo no es una ficha (lo comprueba comprobar_grafo.py)
+                if base in NO_FICHAS:
+                    continue
                 if incluir_plantillas or not base.startswith('_'):
                     out.append(f)
         else:

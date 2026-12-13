@@ -1,0 +1,131 @@
+:: _frag/codigo/cargar_tablas [biblioteca fragmento]
+<!-- lee: _hasta (temporal de quien lo muestra: último capítulo cuya tabla hace falta) | escribe: $codigo_tablas
+     Carga las tablas comunes y las de los capítulos 2.._hasta (pasajes _datos/codigo/capN). -->{
+(set:$codigo_tablas to (dm:))
+(display:"_datos/codigo/comun")
+(for:each _k, ...(range:2, _hasta))[
+(display:"_datos/codigo/cap" + (str:_k))
+]
+}
+
+:: _frag/codigo/comprobar [biblioteca fragmento]
+<!-- lee: _capitulo y _entrada (temporales de quien lo muestra), $codigo | escribe: $codigo, $codigo_tablas
+     Se muestra SIEMPRE dentro del (link:) que envía el código (regla 4). No toca $estado.
+     Cadena esperada para empezar el capítulo N: una palabra por capítulo 2..N-1 y, desde el cap. 4, cordura (1-4) y afinidad (palabra de tramo).
+     $codigo's resultado: valido, vacio, incompleto, sobrante o erroneo (por ese orden de prioridad; $codigo's erroneos = posiciones de los eslabones que no están en su tabla, solo con «erroneo»).
+     $codigo's intentos: códigos no válidos enviados en la partida, acotado a 3 (T-080; las reacciones solo distinguen 1, 2 y 3 o más, D-32). -->{
+(set:_hasta to _capitulo - 1)
+(display:"_frag/codigo/cargar_tablas")
+(set:_texto to (uppercase:(str-replaced:whitespace, "", (str:_entrada))))
+(set:_eslabones to (split:"_", _texto + "_"))
+(set:_orden to (a:))
+(for:each _k, ...(range:2, _capitulo - 1))[
+(set:_orden to it + (a:"cap" + (str:_k)))
+]
+(if:_capitulo > 3)[
+(set:_orden to it + (a:"cordura", "afinidad"))
+]
+(set:_malos to (a:))
+(for:each _i, ...(range:1, (min:_orden's length, _eslabones's length)))[
+(unless:$codigo_tablas's (_orden's (_i)) contains _eslabones's (_i))[
+(set:_malos to it + (a:_i))
+]
+]
+(set:_resultado to (cond:
+_texto is "", "vacio",
+_eslabones's length < _orden's length, "incompleto",
+_eslabones's length > _orden's length, "sobrante",
+_malos's length > 0, "erroneo",
+true, "valido"))
+(if:_resultado is not "erroneo")[
+(set:_malos to (a:))
+]
+(set:_intentos to 0)
+(if:$codigo is a datamap)[
+(set:_intentos to $codigo's intentos)
+]
+(if:_resultado is not "valido")[
+(set:_intentos to (min:3, it + 1))
+]
+(set:$codigo to (dm:
+"capitulo", _capitulo,
+"resultado", _resultado,
+"eslabones", _eslabones,
+"orden", _orden,
+"erroneos", _malos,
+"sin_estado", _eslabones's 1st is "UNKNOWN",
+"intentos", _intentos))
+}
+
+:: _frag/codigo/aplicar [biblioteca fragmento]
+<!-- lee: $codigo, $codigo_tablas | escribe: $estado (heredado, verdad, afinidad, cordura)
+     Se muestra dentro del (link:) que empieza el capítulo, después de _frag/codigo/comprobar. Con un código no válido no cambia nada. -->{
+(if:$codigo's resultado is "valido")[(display:"_frag/codigo/aplicar_valido")]
+}
+
+:: _frag/codigo/aplicar_valido [biblioteca fragmento]
+<!-- lee: $codigo, $codigo_tablas, $estado | escribe: $estado -->{
+(set:_heredado to (dm:))
+(for:each _i, ...(range:1, $codigo's capitulo - 2))[
+(set:_cap to $codigo's orden's (_i))
+(set:_heredado to it + (dm:_cap, $codigo_tablas's (_cap)'s ($codigo's eslabones's (_i))))
+]
+(set:_verdad to (folded:_d making _t via _t + _d's fragmentos, 0, ...(dm-values:_heredado)))
+(set:_limites to $codigo_tablas's limites)
+(set:$estado to it + (dm:"heredado", _heredado, "verdad", (min:_limites's verdad_max, (max:0, _verdad))))
+(if:$codigo's capitulo is 3)[(display:"_frag/codigo/estado_desde_cap2")]
+(else:)[(display:"_frag/codigo/estado_desde_eslabones")]
+}
+
+:: _frag/codigo/estado_desde_cap2 [biblioteca fragmento]
+<!-- lee: $estado's heredado, $codigo_tablas | escribe: $estado (afinidad, cordura)
+     Frontera 2->3: no viaja ningún tramo; la afinidad se calcula desde 50 (M-08) y la cordura sale de la herida (D-03). -->{
+(set:_d to $estado's heredado's cap2)
+(set:_deltas to $codigo_tablas's afinidad_cap2)
+(set:_afinidad to $codigo_tablas's limites's afinidad_inicial + _deltas's cuchillo's (_d's cuchillo) + _deltas's cheshire's (_d's cheshire))
+(set:$estado's afinidad to (min:100, (max:0, _afinidad)))
+(set:$estado's cordura to $codigo_tablas's cordura_cap2's (_d's herida))
+}
+
+:: _frag/codigo/estado_desde_eslabones [biblioteca fragmento]
+<!-- lee: $codigo's eslabones, $codigo_tablas | escribe: $estado (afinidad, cordura)
+     Desde el cap. 4: penúltimo eslabón = cordura (1-4); último = palabra del tramo de afinidad, que da el valor inicial (M-08). -->{
+(set:_eslabones to $codigo's eslabones)
+(set:$estado's cordura to $codigo_tablas's cordura's (_eslabones's 2ndlast))
+(set:_tramo to $codigo_tablas's afinidad's (_eslabones's last))
+(set:$estado's afinidad to $codigo_tablas's tramo_inicio's (_tramo))
+}
+
+:: _frag/codigo/generar [biblioteca fragmento]
+<!-- lee: _capitulo y _decisiones (temporales de quien lo muestra), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas
+     Final del capítulo N. N = 2: solo la palabra del cap. 2 (del 2 al 3 no viaja estado, M-08).
+     N >= 3: eslabones recibidos + palabra de este capítulo + cordura + palabra del tramo de afinidad.
+     Si _decisiones no está en la tabla del capítulo (o está dos veces), $codigo_final queda vacío: es un error de la tabla.
+     El código se enseña con (verbatim-print:): con (print:) Harlowe lee «_PALABRA» como una variable temporal. -->{
+(set:_hasta to _capitulo)
+(display:"_frag/codigo/cargar_tablas")
+(set:_tabla to $codigo_tablas's ("cap" + (str:_capitulo)))
+(set:_palabras to (find:_p where _tabla's (_p) is _decisiones, ...(dm-names:_tabla)))
+(set:$codigo_cadena to _palabras)
+(if:_capitulo > 2)[(display:"_frag/codigo/generar_estado")]
+(set:$codigo_final to "")
+(if:_palabras's length is 1)[
+(set:$codigo_final to (joined:"_", ...$codigo_cadena))
+]
+}
+
+:: _frag/codigo/generar_estado [biblioteca fragmento]
+<!-- lee: _capitulo y _palabras (temporales de _frag/codigo/generar), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_cadena
+     Tramo de afinidad (M-08): hostil <= 25 < recelosa <= 50 < cómplice < 75 <= aliada. -->{
+(set:_limites to $codigo_tablas's limites)
+(set:_a to $estado's afinidad)
+(set:_tramo to (cond:
+_a <= _limites's hostil_max, "hostil",
+_a <= _limites's recelosa_max, "recelosa",
+_a < _limites's aliada_min, "complice",
+true, "aliada"))
+(set:_afinidad to $codigo_tablas's afinidad)
+(set:_palabra_tramo to (find:_p where _afinidad's (_p) is _tramo, ...(dm-names:_afinidad)))
+(set:_cordura to (str:(min:4, (max:1, $estado's cordura))))
+(set:$codigo_cadena to (subarray:$codigo's eslabones, 1, _capitulo - 2) + _palabras + (a:_cordura) + _palabra_tramo)
+}

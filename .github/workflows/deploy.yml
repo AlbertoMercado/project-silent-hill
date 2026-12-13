@@ -39,6 +39,7 @@ jobs:
           for d in Capitulo\ */; do
             n=$(echo "$d" | sed 's/[^0-9]//g')
             [ -f "Capitulo $n/fuente/_historia.twee" ] || continue
+            [ -d "Capitulo $n/deployment" ] && continue   # a medio migrar (T-005): no se publica
             python3 tools/lint_twee.py "Capitulo $n/fuente" shared/logic
             tools/build.sh $n
             out="publicar/capitulo-$n"; mkdir -p "$out"

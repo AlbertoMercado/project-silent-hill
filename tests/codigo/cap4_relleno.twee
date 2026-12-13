@@ -1,0 +1,6 @@
+:: _datos/codigo/cap4 [datos]
+<!-- Solo para tools/test_codigo.py: tabla de relleno de un cap. 4 hipotético, para probar cadenas de dos capítulos (cap. 5). -->{
+(set:$codigo_tablas's cap4 to (dm:
+"RELLENO-4-A", (dm:"fragmentos", 0),
+"RELLENO-4-B", (dm:"fragmentos", 1)))
+}
