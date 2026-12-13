@@ -14,6 +14,8 @@ Thumbs.db
 .cache/
 # Tweego / builds de trabajo
 */build/lint.txt
+# El cap. 3 lo compila el workflow de despliegue (docs/DESPLIEGUE.md); no se versiona
+Capitulo 3/build/
 tools/tweego
 tools/tweego.exe
 
