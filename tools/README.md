@@ -18,9 +18,9 @@
 | `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe; ve también `(set:_destino to "X")` y la clave `"pasaje"` de las tablas `datos` (T-059) |
 | `test_recorridos.py N` | juega el capítulo y compara con el dorado (`--actualizar` para regrabar); ver `docs/TESTS.md` |
 | `comprobar_rol.py <rol> --contra <rama>` | la sesión solo tocó rutas de su rol (`docs/roles.json`) |
-| `comprobar_grafo.py N` | el grafo de `diseno/capN/diseno.md` coincide con los enlaces del código |
+| `comprobar_grafo.py N` | el grafo de `diseno/capN/diseno.md` coincide con los enlaces del código (`--parcial`: capítulo a medio migrar, solo lo ya migrado) |
 | `comprobar_ficha.py <ficha\|carpeta>` | campos obligatorios y puertas de estado de las fichas |
-| `comprobar_pasaje.py <carpeta>` | el pasaje implementado coincide con la «narración enriquecida» de su ficha |
+| `comprobar_pasaje.py <carpeta>` | el pasaje implementado coincide con la «narración enriquecida» de su ficha (exacto o por líneas) |
 | `revisar_texto.py <ficha>` | revisión mecánica de texto narrativo (OK / AVISO / BLOQUEA); `--ortografia` (Hunspell es_ES con `spylls` y `diccionario-proyecto.txt`) y `--tiempo-verbal` (spaCy, EST-01) son opcionales: instalación en su docstring; no ven las erratas que forman otra palabra («mi» por «mí») |
 | `diccionario-proyecto.txt` | palabras propias del proyecto para `--ortografia`; lo decide el autor |
 | `comprobar_contenido.py` | demuestra que mover ficheros de texto no cambió su contenido |

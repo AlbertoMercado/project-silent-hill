@@ -16,7 +16,7 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | Aviso de contenido | `_frag/aviso/continuar`: cada capítulo empieza en el aviso común y «Continuar» lleva a su pasaje `inicio-capitulo`; error visible si falta; «no volver a mostrar este aviso» (T-074) lo salta en el otro capítulo, en una carga nueva y tras `(restart:)` (ver `docs/JUEGO.md` §6) | `tools/test_aviso.py` (trabajo `codigo` de la CI) |
 | Combinaciones alcanzables | Qué combinaciones de decisiones alcanza un capítulo al terminar y qué palabra escribe para cada una; avisa si aparece una nueva (cota inferior: paseos aleatorios). Guarda la lista en `tests/combinaciones/`, que usa `test_codigo.py --estatico` | `tools/contar_combinaciones.py N [--paseos 3000] [--guardar]` (a mano; lento, fuera de la CI) |
 
-El capítulo 3 vive provisionalmente en `Capitulo 3/deployment/` (un único `.twee`) y no tiene build ni tests hasta que se migre a `fuente/` (T-005).
+Mientras exista `Capitulo 3/deployment/`, el cap. 3 está **a medio migrar** (T-005): `Capitulo 3/fuente/` ya compila, pero el capítulo no se publica (`deploy.yml`, `tools/portada.py`), no tiene test de recorridos (`tools/capitulos_afectados.sh`) y `comprobar_flujo.sh` compara su grafo con `comprobar_grafo.py 3 --parcial` (solo lo ya migrado). Al terminar la migración se borra el `deployment` y todo eso pasa a ser lo normal.
 
 ## Cómo funcionan los recorridos
 1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).

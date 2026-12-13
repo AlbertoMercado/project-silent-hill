@@ -29,7 +29,10 @@ ejecutar python3 tools/comprobar_pasaje.py diseno
 for d in diseno/cap*/diseno.md; do
   [ -e "$d" ] || continue
   n=$(echo "$d" | sed -E 's#diseno/cap([0-9]+)/.*#\1#')
-  if [ -d "Capitulo $n/fuente" ]; then
+  if [ -d "Capitulo $n/fuente" ] && [ -d "Capitulo $n/deployment" ]; then
+    # A medio migrar (T-005): mientras quede el deployment, solo se compara lo que ya está en fuente/.
+    ejecutar python3 tools/comprobar_grafo.py "$n" --parcial
+  elif [ -d "Capitulo $n/fuente" ]; then
     ejecutar python3 tools/comprobar_grafo.py "$n"
   else
     echo "== (se salta $d: Capitulo $n aún no tiene fuente/)"

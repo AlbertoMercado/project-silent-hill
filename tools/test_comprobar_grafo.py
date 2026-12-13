@@ -74,6 +74,13 @@ with tempfile.TemporaryDirectory() as d:
     dibujo = texto.replace('  p1 --> p2\n', '', 1)
     errs = cg.comparar(dibujo, nav, aristas)
     comprobar('el dibujo Mermaid no miente (arista quitada)', any('Mermaid' in e for e in errs), errs)
+    # T-005: parcial = capítulo a medio migrar. Un pasaje del diseño que aún falta (Fantasma) y su enlace no cuentan;
+    # lo que sobra en el código sigue contando.
+    fantasma = de_mas + '| Fantasma | A | — |\n'
+    errs = [e for e in cg.comparar(fantasma, nav, aristas, parcial=True) if 'Mermaid' not in e]
+    comprobar('parcial: no cuenta el pasaje que aún falta ni su enlace', errs == [], errs)
+    comprobar('sin parcial, sí cuenta', any('Fantasma' in e for e in cg.comparar(fantasma, nav, aristas)))
+    comprobar('parcial: lo que sobra en el código sí cuenta', any('código y no en el diseño: E' in e for e in cg.comparar(sin_pasaje, nav, aristas, parcial=True)))
     cond = texto.replace('| A | B | — |', '| A | B | si $llave es verdadera |')
     comprobar('la condición es texto libre', cg.comparar(cond, nav, aristas) == [])
     comprobar('sin tabla de transiciones', any('Transiciones' in e for e in cg.comparar('# nada', nav, aristas)))

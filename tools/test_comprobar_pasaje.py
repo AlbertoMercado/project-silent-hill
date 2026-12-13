@@ -35,6 +35,25 @@ caso('espacios al final de línea no cuentan', cp.comparar(ficha(), pasajes(TEXT
 caso('una palabra cambiada', cp.comparar(ficha(), pasajes(TEXTO.replace('empuja', 'abre'))), False, 'no coincide')
 caso('se pierde un enlace', cp.comparar(ficha(), pasajes(TEXTO.replace('[[Salir|Pasillo]]', ''))), False, 'no coincide')
 caso('párrafos pegados (falta una línea vacía)', cp.comparar(ficha(), pasajes(TEXTO.replace('puerta.\n\n', 'puerta.\n'))), False, 'no coincide')
+# Por líneas (T-005): solo markup añadido en una ficha literal; fichas por bloques y con tabla
+caso('ficha literal: una línea solo de markup añadida vale (por líneas)',
+     cp.comparar(ficha(), pasajes(TEXTO.replace('El eco', '(set:$x to 1)\nEl eco'))), True)
+caso('ficha literal: el markup de un hook cambia y el texto no (por líneas)',
+     cp.comparar(ficha(narracion_enriquecida='(if: $a)[Hola.]\n(link: "Ir")[(go-to: "X")]'),
+                 pasajes('(if: $a)[Hola.]\\\n(link: "Ir")[\n(set:_y to 2)\n(go-to: "X")\n]')), True)
+BLOQUES = ('**Entrada**\n\nSamantha entra.\n\n**Bloque A. Con llave**\n\n*Si ya la tiene:*\nLa llave pesa.\n\n'
+           '**Enlace:** «Volver al hall».')
+caso('por bloques: todo el texto y el enlace están', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
+     pasajes('Samantha entra.\n(if: $llave)[La llave pesa.]\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
+caso('por bloques: falta una línea', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
+     pasajes('Samantha entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'La llave pesa')
+caso('por bloques: falta el enlace', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
+     pasajes('Samantha entra.\nLa llave pesa.')), False, 'enlace «Volver al hall»')
+TABLA = '| destino | pasaje | texto |\n|---|---|---|\n| sala | Sala | Ir a la sala |'
+caso('tabla: las celdas están', cp.comparar(ficha(narracion_enriquecida=TABLA),
+     pasajes('(set:$t to (a:(dm:"pasaje", "Sala", "texto", "Ir a la sala")))')), True)
+caso('tabla: falta una celda', cp.comparar(ficha(narracion_enriquecida=TABLA),
+     pasajes('(set:$t to (a:(dm:"pasaje", "Sala", "texto", "Ir")))')), False, 'celda «Ir a la sala»')
 caso('el pasaje no existe', cp.comparar(ficha(pasaje='Otra'), pasajes(TEXTO)), False, 'no existe')
 caso('falta el campo pasaje', cp.comparar(ficha(pasaje=''), pasajes(TEXTO)), False, 'falta `pasaje')
 caso('verificada también se comprueba', cp.comparar(ficha('verificada'), pasajes('otro texto')), False, 'no coincide')

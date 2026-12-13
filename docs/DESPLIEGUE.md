@@ -6,7 +6,7 @@ Un solo sitio de Netlify, con una carpeta por capítulo y una portada generada p
 /capitulo-1/      Capitulo 1/build/index.html
 /capitulo-2/      Capitulo 2/build/index.html (+ resources/)
 ```
-Un capítulo nuevo aparece solo en cuanto tenga `Capitulo N/fuente/_historia.twee`.
+Un capítulo nuevo aparece solo en cuanto tenga `Capitulo N/fuente/_historia.twee`, salvo mientras siga a medio migrar, con su `Capitulo N/deployment/` (T-005): entonces no se publica ni sale en la portada.
 
 ## Cómo se despliega
 El workflow `.github/workflows/deploy.yml` compila los capítulos con Tweego y los sube con la CLI de Netlify.
