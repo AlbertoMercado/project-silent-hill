@@ -1,0 +1,65 @@
+:: Recepción [escena-sin-titulo]
+<!-- lee: $estado's cap3's recepcion | escribe: $estado's cap3's recepcion (sin_visitar a visitada, con guarda de primera vez)
+     La recepción vacía y la llave en la vitrina (D-12, D-28; solo se llega sin la llave). Ficha: diseno/cap3/fichas/recepcion.md. -->(if: $estado's cap3's recepcion is "sin_visitar")[
+(set:$estado's cap3's recepcion to "visitada")\
+Samantha rodea el mostrador despacio, como quien entra en un sitio prohibido. Nadie le sale al paso. Sus zapatillas apenas hacen ruido sobre las baldosas. La silla de Marta está vacía, apartada de la mesa.
+Sobre el mostrador, el desorden que vio desde la puerta: carpetas apiladas sin criterio, hojas sueltas con los bordes doblados, un bolígrafo sin capuchón. Huele a papel viejo y a desinfectante. Un fluorescente parpadea encima de ella, con un zumbido que se le mete en los dientes.
+Al fondo, contra la pared, hay una vitrina de cristal. Es ahí donde nace el destello. Samantha se acerca hasta que su aliento empaña el vidrio: dentro, colgada de un pequeño gancho, hay una llave. El metal recoge la luz intermitente del techo y la devuelve en destellos breves, insistentes, igual que cuando la llamaba desde la puerta.
+Prueba a abrir la vitrina. No cede: las hojas solo tiemblan en el marco, con un roce de cristal contra cristal. Un candado de números mantiene cerradas las dos hojas de cristal.
+
+(text-colour:yellow)[Samantha:] —Así que eso era lo que brillaba…
+]
+(else:)[
+La recepción sigue igual de vacía. La silla de Marta, apartada de la mesa; las carpetas, en el mismo desorden; el fluorescente, zumbando sobre el mostrador como un insecto atrapado. El olor a papel viejo sigue ahí.
+Samantha mira hacia el pasillo por el que se marchó la enfermera y aguza el oído. Nada. Solo el silencio pesado del hall a su espalda.
+Al fondo, tras el cristal de la vitrina, la llave sigue colgada de su gancho, brillando a ratos bajo la luz intermitente. Tan cerca. Y el candado, cerrado, esperándola.
+]
+
+[[Examinar el candado->Candado]]
+[[Salir de la recepción->Hall]]
+
+
+:: Candado [escena-sin-titulo]
+<!-- lee: $combinacion | escribe: $combinacion (el campo), $estado's inventario (Llave, en el enlace del acierto)
+     Cuatro cifras (M-13: 0812). $combinacion va suelta, fuera de $estado: es la entrada del campo (T-081). Un campo vacío
+     o cualquier otra combinación van a Candado Fallido (D-38). Ficha: diseno/cap3/fichas/candado.md. -->Samantha se agacha frente a la vitrina y toma el candado entre los dedos. Es pequeño y pesado, de latón gastado, más frío de lo que debería. Huele a metal y a grasa vieja. El arco de acero atraviesa las asas de las dos hojas de cristal sin dejar un milímetro de holgura.
+En el cuerpo del candado hay cuatro ruedecillas numeradas, del cero al nueve. Las hace girar con la yema del pulgar, una a una, ásperas bajo la piel, y cada clic suena demasiado fuerte en el silencio de la recepción. No hay ninguna marca, ninguna muesca que delate cuál es la buena; solo el brillo de la llave al otro lado del cristal, a unos centímetros de su mano.
+Samantha contiene la respiración. Cuatro números. Diez mil combinaciones.
+
+(input: bind $combinacion)
+(link: "Probar la combinación")[
+(if: $combinacion is "0812")[
+(set: $estado's inventario to it + (a: "Llave"))
+(go-to: "Vitrina Abierta")
+]
+(else:)[(go-to: "Candado Fallido")]
+]
+[[Soltar el candado->Recepción]]
+
+
+:: Candado Fallido [escena-sin-titulo]
+<!-- lee: — | escribe: —
+     El candado no se abre (D-38). Ficha: diseno/cap3/fichas/candado-fallido.md. -->Clic. Clic. Clic. Clic. Las cuatro ruedecillas quedan alineadas y Samantha tira del arco con todas sus fuerzas.
+Nada. El candado no cede ni un milímetro; solo responde un leve traqueteo metálico, casi burlón, contra las asas de la vitrina. Lo intenta otra vez, retorciéndolo, como si a fuerza de insistir pudiera convencerlo. El latón le muerde los dedos y le deja en la piel un olor agrio a metal.
+Al otro lado del cristal, la llave sigue colgada de su gancho, quieta, brillando bajo el fluorescente como si nada de esto fuera con ella.
+Samantha suelta el candado de golpe. Rebota contra el cristal con un tintineo seco que la hace encogerse y mirar por encima del hombro, hacia el pasillo vacío. El tintineo se apaga poco a poco en el silencio.
+
+(text-colour:yellow)[Samantha:] —Vamos… ¿cuál eres? —murmura entre dientes, con la frente apoyada en el vidrio frío.
+
+[[Intentarlo de nuevo->Candado]]
+[[Apartarse de la vitrina->Recepción]]
+
+
+:: Vitrina Abierta [escena-sin-titulo]
+<!-- lee: — | escribe: — (la Llave ya entró en el inventario en el enlace de Candado)
+     Coge la llave; el ruido prepara la vuelta de Marta, que aparece al salir (D-12, D-28). Ficha: diseno/cap3/fichas/vitrina-abierta.md. -->Clic. Clic. Clic. La última ruedecilla encaja en su sitio con un chasquido distinto, más hondo, y el arco del candado salta hacia arriba.
+Samantha se queda mirándolo un segundo, sin creérselo. Luego lo saca de las asas con dedos torpes. El latón está tibio de tanto manosearlo. Al tirar de la primera hoja, la vitrina protesta: las bisagras chirrían y el vidrio vibra contra el marco con un tintineo agudo que rebota por toda la recepción. El candado se le escurre de la mano y golpea el suelo. El estruendo metálico parece no acabar nunca.
+Se queda quieta, encogida, conteniendo el aliento. Escucha. Solo el zumbido del fluorescente… y, muy lejos, algo que podría ser un paso. O no.
+Mete la mano en la vitrina y descuelga la llave del gancho. Pesa más de lo que esperaba, y el metal, frío, se le pega a la palma sudada. De la anilla cuelga una pequeña etiqueta de cartón amarillento, áspera al tacto, escrita a mano con letra apretada:
+
+//«Puerta Principal»//
+
+Samantha cierra el puño en torno a la llave y se la lleva al pecho.
+Tiene que salir de aquí. Ya.
+
+[[Salir de la recepción->Recepción Marta]]

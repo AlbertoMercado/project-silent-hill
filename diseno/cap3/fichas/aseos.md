@@ -1,8 +1,8 @@
 ---
 id: cap3/aseos
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Aseos
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha]
