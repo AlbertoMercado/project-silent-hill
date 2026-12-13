@@ -5,11 +5,11 @@
     "arquitectura": [
       "tools/**", "docs/**", "shared/**", "tests/**", "prompts/**", ".github/**",
       "AGENTS.md", "CLAUDE.md", "README.md", ".gitignore", ".claude/**",
-      "diseno/_plantilla*.md", "diseno/_ejemplo-notas.txt", "diseno/ejemplo-*.md",
+      "diseno/_plantilla*.md", "diseno/arte/README.md", "diseno/arte/estilo.md", "diseno/_ejemplo-notas.txt", "diseno/ejemplo-*.md",
       "Capitulo */fuente/**"
     ],
     "diseno-narrativo": [
-      "bible/**"
+      "bible/**", "diseno/arte/personajes/**", "diseno/arte/registro.md"
     ],
     "diseno-capitulos": [
       "diseno/cap*/diseno.md", "diseno/cap*/esquema-autor.md", "diseno/cap*/fichas/**", "diseno/verdad/**", "diseno/comun/**"

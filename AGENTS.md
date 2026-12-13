@@ -6,7 +6,7 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 - `shared/style/` CSS común · `shared/logic/` macros, HUD y estado comunes (pasajes `.twee`) · `shared/juego/` HUD, cordura y Game Over desde el cap. 3 (ver `docs/JUEGO.md`) · `shared/comun/` texto común a varios capítulos (Game Over) · `shared/aviso/` aviso de contenido, en todos los capítulos · `shared/verdad/` texto de los fragmentos de la Verdad, comunes a todos los capítulos desde el 3 (ver `docs/VERDAD.md`)
 - `Capitulo N/fuente/` pasajes del capítulo, **un fichero por localización o escena** (fuente de verdad) · `Capitulo N/build/` HTML publicados
 - `bible/` fuente de verdad narrativa (canon, personajes, lugares, estilo)
-- `diseno/` producción: `capN/diseno.md` y `capN/fichas/` (una ficha por pasaje); `verdad/` fichas de los fragmentos de la Verdad; `comun/` fichas del texto común; `_plantilla.md` y un ejemplo
+- `diseno/` producción: `capN/diseno.md` y `capN/fichas/` (una ficha por pasaje); `arte/` guía de arte para generar imágenes (estilo, fichas visuales, registro); `verdad/` fichas de los fragmentos de la Verdad; `comun/` fichas del texto común; `_plantilla.md` y un ejemplo
 - `tools/` build, lint, generador de contexto (índice en `tools/README.md`) · `.claude/skills/` skills de Claude Code (`cierre-sesion`) · `web/` y `Concept Art/` no se tocan
 
 ## Reglas de narrativa (ver `bible/estilo.md`)

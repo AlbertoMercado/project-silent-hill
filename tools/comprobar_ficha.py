@@ -18,7 +18,7 @@ Con --contra-git REF: una ficha solo puede avanzar un paso respecto a REF.
 Desde `enriquecida`, avisa (sin error) de las líneas de la «Narración enriquecida» que parecen descripción pero el
 comparador exigiría como texto del pasaje (T-130; formas admitidas en `diseno/_plantilla.md`, detalle línea a línea con
 `python3 tools/comprobar_pasaje.py --formas <ficha>`).
-Al recorrer carpetas se ignoran `diseno.md` y `esquema-autor.md` (no son fichas) y los ficheros
+Al recorrer carpetas se ignoran `diseno.md`, `esquema-autor.md` y la guía de arte `diseno/arte/` (no son fichas) y los ficheros
 que empiezan por "_" (plantilla y notas), estos salvo con --incluir-plantillas. Código de salida 0 = todo bien; 1 = errores.
 """
 import argparse
@@ -162,7 +162,7 @@ def recoger(rutas, incluir_plantillas):
         if os.path.isdir(r):
             for f in sorted(glob.glob(os.path.join(r, '**', '*.md'), recursive=True)):
                 base = os.path.basename(f)
-                if base in NO_FICHAS:
+                if base in NO_FICHAS or os.sep + 'arte' + os.sep in os.path.relpath(f, ROOT).join([os.sep, os.sep]):
                     continue
                 if incluir_plantillas or not base.startswith('_'):
                     out.append(f)
