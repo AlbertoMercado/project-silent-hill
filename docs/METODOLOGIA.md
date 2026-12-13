@@ -12,7 +12,7 @@ ficha (`diseno/capN/fichas`) → paquete de contexto (`tools/contexto.py`) → I
 | Fase | Estado |
 |---|---|
 | 0 Estructura Tweego, CSS común, caps 1 y 2 partidos por escena | ✅ hecho y verificado: compilar con Harlowe 3.3.9 reproduce los pasajes publicados (cap 1: 13, cap 2: 63) y el test de recorridos da el mismo juego salvo dos correcciones de texto intencionadas |
-| 0b Lector `web/` sobre `fuente/` | ✅ la web lee `fuente/` y `shared/` directamente, sin copias intermedias. El cap. 3 se está migrando a `Capitulo 3/fuente/` por fases (T-005, de T-122 a T-126): ya compila y se juega hasta la consulta; `Capitulo 3/deployment/` queda como referencia, y mientras exista el cap. 3 no se publica ni tiene test de recorridos (`docs/TESTS.md`) |
+| 0b Lector `web/` sobre `fuente/` | ✅ la web lee `fuente/` y `shared/` directamente, sin copias intermedias. El cap. 3 se migró a `Capitulo 3/fuente/` por fases (T-005, de T-122 a T-126) y su `deployment` se borró; falta que `web/series.json` lo lea de `fuente/` (PR de `web/`) |
 | 0c Tests de recorridos (navegador, dorado y semillas) en la CI | ✅ ver `docs/TESTS.md`; solo se prueban los capítulos modificados |
 | 0d Despliegue a Netlify (sitio único, vista previa automática, producción manual) | ✅ ver `docs/DESPLIEGUE.md` |
 | 1 Estado agrupado (enums/datamap) en caps 1-2 | en curso: renombrado `rutas_diponiles_*` → `rutas_disponibles_*`; cuchillo del cap. 2 como enum en `$estado's cuchillo` (T-004; dorado regrabado y migración quitada en T-013); pendientes los menús con arrays de enlaces |

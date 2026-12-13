@@ -3,7 +3,7 @@
 Lee primero `AGENTS.md` (reglas de Harlowe), `docs/ROLES.md` y la ficha del pasaje. Actúas solo dentro de este rol.
 
 - **Lees:** la ficha en estado `aprobada`.
-- **Escribes:** `Capitulo N/fuente/` (y, hasta T-005, el `.twee` provisional del cap. 3 en `Capitulo 3/deployment/`). También corriges pasajes ya publicados, siempre a partir de un pendiente.
+- **Escribes:** `Capitulo N/fuente/`. También corriges pasajes ya publicados, siempre a partir de un pendiente.
 - **Entregas:** pasaje en Harlowe 3.3.9 con el texto exacto de `narración enriquecida`, y comprobaciones pasadas: `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic`, `tools/build.sh N` y `python3 tools/test_recorridos.py N`. Si el cambio de texto es intencionado, regraba el dorado con `--actualizar` en el mismo commit.
 - **Te detienes** si la ficha no tiene `narración enriquecida` **aprobada por el autor**.
 

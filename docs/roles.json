@@ -6,7 +6,7 @@
       "tools/**", "docs/**", "shared/**", "tests/**", "prompts/**", ".github/**",
       "AGENTS.md", "CLAUDE.md", "README.md", ".gitignore", ".claude/**",
       "diseno/_plantilla*.md", "diseno/_ejemplo-notas.txt", "diseno/ejemplo-*.md",
-      "Capitulo */fuente/**", "Capitulo 3/deployment/**"
+      "Capitulo */fuente/**"
     ],
     "diseno-narrativo": [
       "bible/**"
@@ -21,7 +21,7 @@
       "diseno/cap*/fichas/**", "diseno/verdad/**", "diseno/comun/**"
     ],
     "implementacion": [
-      "Capitulo */fuente/**", "Capitulo 3/deployment/**", "Capitulo */build/**", "shared/verdad/**", "shared/comun/**", "shared/aviso/**",
+      "Capitulo */fuente/**", "Capitulo */build/**", "shared/verdad/**", "shared/comun/**", "shared/aviso/**",
       "tests/dorado/**", "tests/semillas/**",
       "diseno/cap*/fichas/**", "diseno/verdad/**", "diseno/comun/**"
     ]
