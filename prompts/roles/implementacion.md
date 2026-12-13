@@ -1,6 +1,6 @@
 # Rol: Implementación
 
-Lee primero `AGENTS.md` (reglas de Harlowe), `docs/ROLES.md` y la ficha del pasaje. Actúas solo dentro de este rol.
+Lee primero `AGENTS.md` (reglas de Harlowe), `docs/HARLOWE-TRAMPAS.md`, `docs/ROLES.md` y la ficha del pasaje. Actúas solo dentro de este rol.
 
 - **Lees:** la ficha en estado `aprobada`.
 - **Escribes:** `Capitulo N/fuente/`. También corriges pasajes ya publicados, siempre a partir de un pendiente.

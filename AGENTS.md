@@ -25,6 +25,8 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 8. Nombres de pasaje sin comillas ni símbolos raros. Variables en `snake_case` español, sin typos.
 9. Cada pasaje de escena lleva al inicio un comentario `<!-- lee: ... | escribe: ... -->`.
 
+Antes de implementar, lee `docs/HARLOWE-TRAMPAS.md`: lo que falla en Harlowe 3.3.9 y cómo se escribe. Si descubres una trampa nueva, añádela allí.
+
 ## Roles de trabajo
 Contratos completos en `docs/ROLES.md`; plan de implantación en `docs/PLAN-ROLES.md`.
 - Si el primer mensaje de la sesión es `Rol: X. Tarea: Y`, lee `docs/ROLES.md` y `prompts/roles/X.md` y actúa **solo dentro de ese rol** (`arquitectura`, `diseno-narrativo`, `diseno-capitulos`, `preparacion-pasaje`, `generacion-pasaje`, `implementacion`). Si dice `Triaje`, ejecuta `python3 tools/pendientes.py` y recomienda la primera tarea. Si no hay rol, pregunta cuál toca antes de modificar nada.
