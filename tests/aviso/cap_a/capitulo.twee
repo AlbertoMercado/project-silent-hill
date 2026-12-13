@@ -12,7 +12,8 @@ Prueba del aviso, capítulo A
 
 
 :: Primera pantalla A [inicio-capitulo]
-<!-- lee: — | escribe: — -->PRIMERA-A
+<!-- lee: — | escribe: — (el enlace de reinicio es para T-074: con la preferencia guardada, (restart:) no vuelve a enseñar el aviso) -->PRIMERA-A
+(link:"Reiniciar")[(restart:)]
 
 
 :: Otra pantalla A

@@ -4,6 +4,9 @@
 Compila con Tweego shared/logic + tests/aviso/comun (un «Aviso de contenido» de relleno) + cada capítulo de prueba de
 tests/aviso/, lo juega en Chromium y comprueba: que el capítulo empieza en el aviso, que «Continuar» lleva a su primera
 pantalla (la de la etiqueta inicio-capitulo, se llame como se llame) y que, sin esa etiqueta, el error se ve en pantalla.
+T-074: que «Continuar» a secas no guarda nada y que «Continuar y no volver a mostrar este aviso» hace que, en el mismo
+navegador, el otro capítulo, una carga nueva y un (restart:) empiecen ya en la primera pantalla; sin inicio-capitulo, el
+error de montaje se sigue viendo.
 Si existe shared/aviso/ (el texto de verdad), comprueba además que define el pasaje «Aviso de contenido», con las etiquetas
 no-hud y escena-sin-titulo (T-073), y que termina con el enlace común.
 
@@ -71,6 +74,21 @@ def estatico():
                   m.group(2).rstrip().endswith('(display:"_frag/aviso/continuar")'), m.group(2)[-120:])
 
 
+CLAVE = 'project-silent-hill/aviso-oculto'   # la de «Aviso de contenido JS» (shared/logic/aviso.twee)
+
+
+def abrir(ctx, html):
+    pag = ctx.new_page()
+    pag.goto('file://' + html)
+    pag.wait_for_selector('tw-passage')
+    pag.wait_for_timeout(300)   # deja que el script salte el aviso si toca
+    return pag
+
+
+def guardado(pag):
+    return pag.evaluate(f"() => localStorage.getItem('{CLAVE}')")
+
+
 def main():
     from playwright.sync_api import sync_playwright
     estatico()
@@ -78,27 +96,57 @@ def main():
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
         nav = pw.chromium.launch()
         try:
+            htmls = {c: compilar(tmp, c, env) for c in ('cap_a', 'cap_b', 'sin_inicio')}
+            # Sin preferencia guardada: el aviso sale siempre (cada capítulo en un navegador limpio).
             for cap, primera in (('cap_a', 'PRIMERA-A'), ('cap_b', 'PRIMERA-B')):
-                html = compilar(tmp, cap, env)
-                if not html:
+                if not htmls[cap]:
                     continue
-                pag = nav.new_page()
-                pag.goto('file://' + html)
-                pag.wait_for_selector('tw-passage')
+                pag = abrir(nav.new_context(), htmls[cap])
                 comprobar(f'{cap}: empieza en el aviso', 'AVISO-RELLENO' in texto(pag), texto(pag))
+                comprobar(f'{cap}: el aviso ofrece no volver a mostrarlo (T-074)',
+                          'no volver a mostrar' in texto(pag), texto(pag))
                 etiquetas = set((pag.evaluate(f"() => {ULTIMO}.getAttribute('tags')") or '').split())
                 comprobar(f'{cap}: el aviso lleva no-hud y escena-sin-titulo (T-073)', ETIQUETAS_AVISO <= etiquetas,
                           sorted(etiquetas))
                 pulsar(pag, 'Continuar')
                 comprobar(f'{cap}: «Continuar» lleva a la pantalla con inicio-capitulo', primera in texto(pag), texto(pag))
+                comprobar(f'{cap}: «Continuar» a secas no guarda la preferencia (T-074)', guardado(pag) is None,
+                          guardado(pag))
                 comprobar(f'{cap}: sin errores de Harlowe', not errores(pag), errores(pag)[:3])
-            html = compilar(tmp, 'sin_inicio', env)
-            if html:
-                pag = nav.new_page()
-                pag.goto('file://' + html)
-                pag.wait_for_selector('tw-passage')
+                pag.context.close()
+            if htmls['sin_inicio']:
+                pag = abrir(nav.new_context(), htmls['sin_inicio'])
                 comprobar('sin etiqueta inicio-capitulo: el error de montaje se ve en pantalla',
                           'ERROR DE MONTAJE' in texto(pag) and 'Continuar' not in texto(pag), texto(pag))
+                pag.context.close()
+            # T-074: con «no volver a mostrar», el mismo navegador ya no lo enseña.
+            if htmls['cap_a'] and htmls['cap_b'] and htmls['sin_inicio']:
+                ctx = nav.new_context()
+                pag = abrir(ctx, htmls['cap_a'])
+                pulsar(pag, 'no volver a mostrar')
+                comprobar('T-074: «no volver a mostrar» lleva a la pantalla con inicio-capitulo', 'PRIMERA-A' in texto(pag),
+                          texto(pag))
+                comprobar('T-074: «no volver a mostrar» guarda la preferencia', guardado(pag) == '1', guardado(pag))
+                pag.close()
+                for cap, primera, que in (('cap_b', 'PRIMERA-B', 'el otro capítulo'),
+                                          ('cap_a', 'PRIMERA-A', 'una carga nueva del mismo capítulo')):
+                    pag = abrir(ctx, htmls[cap])
+                    comprobar(f'T-074: {que} empieza en su primera pantalla, sin el aviso',
+                              primera in texto(pag) and 'AVISO-RELLENO' not in texto(pag), texto(pag))
+                    comprobar(f'T-074: {que}, sin errores de Harlowe', not errores(pag), errores(pag)[:3])
+                    visibles = pag.evaluate("() => [...document.querySelectorAll('tw-passage')]"
+                                            ".filter(p => getComputedStyle(p).visibility !== 'visible').length")
+                    comprobar(f'T-074: {que}, la pantalla se ve (el aviso ya no la oculta)', visibles == 0, visibles)
+                pag.locator('tw-link', has_text='Reiniciar').first.click()
+                pag.wait_for_load_state()
+                pag.wait_for_selector('tw-passage')
+                pag.wait_for_timeout(300)
+                comprobar('T-074: tras (restart:) empieza en la primera pantalla, sin el aviso',
+                          'PRIMERA-A' in texto(pag) and 'AVISO-RELLENO' not in texto(pag), texto(pag))
+                pag = abrir(ctx, htmls['sin_inicio'])
+                comprobar('T-074: con la preferencia, sin inicio-capitulo el error de montaje se sigue viendo',
+                          'ERROR DE MONTAJE' in texto(pag), texto(pag))
+                ctx.close()
         except Exception as e:
             comprobar('las partidas de prueba llegan al final', False, repr(e)[:300])
         nav.close()

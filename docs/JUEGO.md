@@ -90,5 +90,14 @@ Va en el trabajo `codigo` de la CI.
 
 Si un capítulo no tiene exactamente un pasaje `inicio-capitulo`, el aviso muestra «ERROR DE MONTAJE» en vez de «Continuar».
 
-`tools/build.sh` incluye `shared/aviso/` en **todos** los capítulos migrados (los otros textos comunes solo entran desde el cap. 3). Prueba: `python3 tools/test_aviso.py`, que va en el trabajo `codigo` de la CI. Compila el aviso con dos capítulos de prueba y uno sin `inicio-capitulo`. Cuando exista `shared/aviso/`, comprueba además que su pasaje termina con el enlace común.
+**No volver a mostrar el aviso** (T-074; lo decidió el autor en la ficha, DUDA-4 c). `_frag/aviso/continuar` pinta dos enlaces al mismo destino: «Continuar» y «Continuar y no volver a mostrar este aviso». El segundo lo vigila el script `Aviso de contenido JS` (`shared/logic/aviso.twee`):
+- Al pulsarlo, guarda `project-silent-hill/aviso-oculto = 1` en `localStorage`. La clave es la misma en todos los capítulos: son HTML distintos, pero del mismo sitio, y sobrevive a `(restart:)`, que recarga la página (Game Over, §2).
+- Al arrancar, con la preferencia guardada, el script oculta el pasaje que tiene el «Continuar» del aviso y lo pulsa en cuanto aparece. El `start` sigue siendo `Aviso de contenido`, porque Harlowe 3.3.9 elige el pasaje de arranque **antes** de ejecutar los scripts y no hay forma de cambiarlo desde ellos. El aviso queda en el historial: con el icono de deshacer desde la primera pantalla, el jugador lo vuelve a ver.
+- Sin `localStorage` (bloqueado por el navegador), el aviso sale siempre. Con un error de montaje, el error se sigue viendo.
+- No hay opción para que el aviso vuelva a salir: solo borrando los datos del sitio en el navegador.
+- Solo funciona con el HTML de Tweego: el lector de `web/` tiene su propio aviso (`web/game.json`).
+
+El contrato del pasaje `Aviso de contenido` no cambia: la ficha no tiene que añadir nada.
+
+`tools/build.sh` incluye `shared/aviso/` en **todos** los capítulos migrados (los otros textos comunes solo entran desde el cap. 3). Prueba: `python3 tools/test_aviso.py`, que va en el trabajo `codigo` de la CI. Compila el aviso con dos capítulos de prueba y uno sin `inicio-capitulo`. Prueba también la preferencia de T-074: «Continuar» a secas no guarda nada y, tras «no volver a mostrar», el otro capítulo, una carga nueva y un `(restart:)` empiezan en la primera pantalla. Cuando exista `shared/aviso/`, comprueba además que su pasaje termina con el enlace común.
 

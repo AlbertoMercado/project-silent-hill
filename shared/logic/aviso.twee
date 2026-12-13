@@ -1,13 +1,55 @@
 :: _frag/aviso/continuar [biblioteca fragmento]
-<!-- lee: etiquetas de los pasajes | escribe: —
+<!-- lee: etiquetas de los pasajes | escribe: — (la preferencia de no ver el aviso la guarda «Aviso de contenido JS», T-074)
      Final del pasaje común «Aviso de contenido» (T-039, docs/JUEGO.md §6; texto en shared/aviso/, lo escribe implementacion):
      enlace «Continuar» a la primera pantalla del capítulo, que es el único pasaje con la etiqueta inicio-capitulo.
-     Así el mismo aviso vale para todos los capítulos. Si no hay exactamente uno, lo dice en pantalla (error de montaje). -->{
+     Así el mismo aviso vale para todos los capítulos. Si no hay exactamente uno, lo dice en pantalla (error de montaje).
+     Segundo enlace (T-074, DUDA-4 c de la ficha): va al mismo sitio y además el script recuerda que el jugador no quiere
+     volver a ver el aviso. Las clases aviso-continuar y aviso-no-mostrar son las que busca el script. -->{
 (set:_inicio to (passages: where its tags contains "inicio-capitulo"))
 (if:_inicio's length is 1)[
-(link:"Continuar")[(goto:_inicio's 1st's name)]
+<span class="aviso-continuar">(link:"Continuar")[(goto:_inicio's 1st's name)]</span><br>
+<span class="aviso-no-mostrar">(link:"Continuar y no volver a mostrar este aviso")[(goto:_inicio's 1st's name)]</span>
 ]
 (else:)[
 (print:"ERROR DE MONTAJE: el capítulo necesita un único pasaje con la etiqueta inicio-capitulo (hay " + (str:_inicio's length) + ").")
 ]
 }
+
+:: Aviso de contenido JS [script]
+/* T-074 (docs/JUEGO.md §6): no volver a mostrar el aviso de contenido.
+   - Un clic en el enlace de .aviso-no-mostrar guarda la preferencia en localStorage. Se escucha en fase de captura, antes
+     de que Harlowe cambie de pasaje; el cambio de pasaje lo sigue haciendo Harlowe.
+   - Al arrancar, con la preferencia guardada, el aviso se oculta y se pulsa su «Continuar» en cuanto aparece. Harlowe
+     elige el pasaje de arranque antes de ejecutar los scripts, así que no se puede cambiar «start»: se salta desde aquí.
+   La clave es la misma en todos los capítulos (son HTML distintos, pero del mismo sitio) y sobrevive a (restart:), que
+   recarga la página. Si localStorage no está disponible, el aviso sale siempre, como antes. */
+(function () {
+  var CLAVE = 'project-silent-hill/aviso-oculto';
+  function leer() {
+    try { return window.localStorage.getItem(CLAVE) === '1'; } catch (e) { return false; }
+  }
+  function guardar() {
+    try { window.localStorage.setItem(CLAVE, '1'); } catch (e) { /* sin almacenamiento: no se recuerda */ }
+  }
+
+  document.addEventListener('click', function (e) {
+    var enlace = e.target.closest && e.target.closest('.aviso-no-mostrar tw-link');
+    if (enlace) guardar();
+  }, true);
+
+  if (!leer()) return;
+  var estilo = document.createElement('style');
+  estilo.setAttribute('data-title', 'Aviso de contenido JS');
+  estilo.textContent = 'tw-passage:has(.aviso-continuar) { visibility: hidden; }';
+  document.head.appendChild(estilo);
+  var observador = new MutationObserver(function () {
+    var pasajes = document.querySelectorAll('tw-passage');
+    var actual = pasajes[pasajes.length - 1];
+    if (!actual) return;
+    observador.disconnect();
+    var continuar = actual.querySelector('.aviso-continuar tw-link');
+    if (continuar) continuar.click();   // si no está (error de montaje), el error queda a la vista
+    estilo.remove();   // si el jugador vuelve al aviso con el icono de deshacer, lo ve
+  });
+  observador.observe(document.documentElement, { childList: true, subtree: true });
+})();
