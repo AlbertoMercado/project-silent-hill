@@ -1,6 +1,6 @@
 ---
 id: marta
-estado: borrador   # borrador | aprobada (la aprueba el autor)
+estado: aprobada   # aprobada por el autor, 2026-12-13
 ---
 # Enfermera Marta: ficha visual
 

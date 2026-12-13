@@ -1,34 +1,31 @@
 ---
 id: derek
-estado: preguntas   # preguntas -> borrador -> aprobada
+estado: aprobada   # aprobada por el autor, 2026-12-13
 ---
 # Derek: ficha visual
 
-Faltan las respuestas del autor (abajo). Sin ellas, Gemini decide la cara, la edad y la ropa en cada imagen.
-
 ## Descripción
 ```
-(se escribe con las respuestas)
+Derek: a young male athlete in his twenties. Short, messy black hair. Strong, muscular, well-defined build. Dark eyes. A green athletic tracksuit with a few white decorative stripes.
 ```
 
-## Lo que dice el canon
+## De dónde sale cada rasgo
 | rasgo | fuente |
 |---|---|
-| deportista: corre alrededor del patio, cae, agotado y jadeando | DER-01 |
+| deportista; corre alrededor del patio, cae, agotado | DER-01 |
 | obsesionado con el rendimiento, no un «loco peligroso» | DER-02 (N8) |
-| furia cuando le ofrecen el sándwich | DER-01 |
-| en la realidad no es adolescente; en la mente de Samantha, uno de los «tres jóvenes» | DER-04, M-14 (spoiler) |
-
-## Preguntas al autor
-1. ¿Qué edad aparenta? (por ejemplo, 17-18, o 20)
-2. ¿Qué deporte sugiere su aspecto? (corredor de fondo, fútbol, gimnasio…) ¿Delgado y fibroso o musculoso?
-3. ¿Ropa? (chándal del hospital, ropa deportiva propia, camiseta de un equipo…)
-4. ¿Pelo y rasgos de la cara? (rapado, rizado, barba incipiente…)
-5. ¿Algo que muestre la obsesión sin decirla? (por ejemplo, un cronómetro, vendas en las manos, zapatillas destrozadas, delgadez excesiva)
+| joven atleta, pelo corto y desordenado, físico fornido y definido, ojos oscuros | autor, 2026-12-13 |
+| chándal verde con líneas blancas de decoración | autor, 2026-12-13 |
+| pelo negro; veintitantos años, como Valerie | autor, 2026-12-13 (en la realidad no es adolescente, DER-04) |
 
 ## Referencias
 - (ninguna todavía: la primera hoja aprobada será la referencia)
 
 ## Nunca
-- Aspecto de loco o de amenaza (DER-02, N8).
-- (el resto se escribe con las respuestas)
+- Aspecto de loco o de amenaza (DER-02, N8): su furia es la de alguien obsesionado, no la de un monstruo.
+- Chándal de otro color.
+
+## Hoja de personaje sugerida
+```bash
+python3 tools/prompt_arte.py --estilo hoja --personajes derek --escena "second pose: running, fists clenched, out of breath; third pose: on his hands and knees on concrete, exhausted and sweating"
+```

@@ -1,35 +1,34 @@
 ---
 id: valerie
-estado: preguntas   # preguntas -> borrador -> aprobada
+estado: aprobada   # aprobada por el autor, 2026-12-13
 ---
 # Valerie: ficha visual
 
-Faltan las respuestas del autor (abajo). Sin ellas, Gemini decide la cara, la edad y el vestido en cada imagen.
-
 ## Descripción
 ```
-(se escribe con las respuestas)
+Valerie: a young woman in her twenties. Long, straight, intensely red hair that falls to the middle of her back, perfectly brushed and glossy. Green eyes. An immaculate, elegant dress in a soft pink tone that goes with her red hair. Elegant high-heeled shoes in the same pink as the dress. A flawless, pristine look that seems out of place in a run-down hospital.
 ```
 
-## Lo que dice el canon
+## De dónde sale cada rasgo
 | rasgo | fuente |
 |---|---|
 | pelirroja, pelo lacio y perfectamente cepillado | VAL-01 |
-| vestido inmaculado y precioso | VAL-01 |
-| gesto de desprecio cuando la miran; trabaja con frustración en un libro y una hoja | VAL-01 |
-| «una joven idílica que guarda un secreto que la atormenta» | VAL-03, H-09 |
-| en la realidad no es adolescente; en la mente de Samantha, una de los «tres jóvenes» | VAL-05, M-14 (spoiler) |
-
-## Preguntas al autor
-1. ¿Qué edad aparenta en la mente de Samantha? (por ejemplo, 16-17 como Cheshire, o 19-20)
-2. ¿Cómo es el vestido: color, largo y estilo? (por ejemplo, de época con encaje, de domingo, de fiesta)
-3. ¿Largo del pelo y peinado? (por ejemplo, por la cintura y suelto, con diadema)
-4. ¿Algún rasgo de la cara que la haga reconocible? (pecas, ojos verdes, cejas finas…)
-5. ¿Algo que deje ver el secreto que la atormenta (VAL-03) sin contarlo? (por ejemplo, uñas mordidas bajo la imagen perfecta, una mancha en el vestido, ojeras tapadas con maquillaje) ¿O nada, todavía?
-6. ¿Complexión y altura?
+| vestido inmaculado y precioso, «fuera de lugar en aquel sitio» | VAL-01; cap. 3, `Biblioteca` |
+| veintitantos años | autor, 2026-12-13 (en la realidad no es adolescente, VAL-05) |
+| pelo rojo intenso, largo hasta media espalda | autor, 2026-12-13 |
+| ojos verdes | autor, 2026-12-13 |
+| vestido rosado a juego con el pelo; zapatos de tacón elegantes del mismo color | autor, 2026-12-13 |
+| complexión, altura, rasgos de la cara | sin decidir: los fija su hoja de personaje |
 
 ## Referencias
 - (ninguna todavía: la primera hoja aprobada será la referencia)
 
 ## Nunca
-- (se escribe con las respuestas)
+- Vestido sucio, arrugado o de otro color: es inmaculado (VAL-01) y rosado.
+- Pelo rizado, recogido o despeinado: lacio y perfectamente cepillado (VAL-01).
+- Nada que deje ver su secreto (VAL-03): no está decidido cómo.
+
+## Hoja de personaje sugerida
+```bash
+python3 tools/prompt_arte.py --estilo hoja --personajes valerie --escena "second pose: sitting at a library table, frowning over a book and a sheet of notes; third pose: turning her head with a look of contempt"
+```
