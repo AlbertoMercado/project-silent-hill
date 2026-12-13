@@ -1,10 +1,8 @@
 {
  "semillas": [
   1,
-  2,
-  4,
-  5
+  2
  ],
- "cubierto": 13,
+ "cubierto": 14,
  "probadas": 60
 }

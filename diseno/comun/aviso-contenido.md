@@ -1,8 +1,8 @@
 ---
 id: comun/aviso-contenido
 capitulo: aviso
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Aviso de contenido
 aprobacion: 2026-12-13
 tipo: escena
 personajes: []

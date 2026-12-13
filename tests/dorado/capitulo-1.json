@@ -17,6 +17,10 @@
 "4a9900707e50",
 "7ad1a127e7eb"
 ],
+"3cfde17207b6": [
+"8874e19443fd",
+"8874e19443fd"
+],
 "4a9900707e50": [
 "7cd84c712f11",
 "04b9237411fc",
@@ -54,10 +58,11 @@
 "804fc30f6bf0"
 ]
 },
-"inicio": "8874e19443fd",
+"inicio": "3cfde17207b6",
 "pantallas": {
 "04b9237411fc": {
 "camino": [
+0,
 0
 ],
 "enlaces": [
@@ -73,6 +78,7 @@
 },
 "054918b557c0": {
 "camino": [
+0,
 3,
 0,
 0,
@@ -89,6 +95,7 @@
 },
 "0fd577ddde1d": {
 "camino": [
+0,
 3,
 0,
 0
@@ -105,6 +112,7 @@
 },
 "294b16e00c1c": {
 "camino": [
+0,
 1
 ],
 "enlaces": [
@@ -118,8 +126,21 @@
 "cheshire": "the boolean value 'false'"
 }
 },
+"3cfde17207b6": {
+"camino": [],
+"enlaces": [
+"Continuar",
+"Continuar y no volver a mostrar este aviso"
+],
+"errores": [],
+"texto": "AVISO\n\nEsta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.\nLa historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.\nSi alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.\nContinuar\nContinuar y no volver a mostrar este aviso",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
 "4a9900707e50": {
 "camino": [
+0,
 2
 ],
 "enlaces": [
@@ -136,6 +157,7 @@
 },
 "7ad1a127e7eb": {
 "camino": [
+0,
 3
 ],
 "enlaces": [
@@ -152,6 +174,7 @@
 },
 "7cd84c712f11": {
 "camino": [
+0,
 2,
 0
 ],
@@ -168,6 +191,7 @@
 },
 "804fc30f6bf0": {
 "camino": [
+0,
 3,
 0,
 0,
@@ -182,7 +206,9 @@
 }
 },
 "8874e19443fd": {
-"camino": [],
+"camino": [
+0
+],
 "enlaces": [
 "Inspeccionar Cama",
 "Inspeccionar Ventana",
@@ -197,6 +223,7 @@
 },
 "bfaeb7e839d9": {
 "camino": [
+0,
 3,
 0,
 1
@@ -212,6 +239,7 @@
 },
 "e59dd8220914": {
 "camino": [
+0,
 3,
 0
 ],
@@ -227,6 +255,7 @@
 },
 "ed7759f51f8f": {
 "camino": [
+0,
 3,
 0,
 0,
@@ -243,6 +272,7 @@
 },
 "fe31a138b1df": {
 "camino": [
+0,
 3,
 0,
 0,
@@ -261,145 +291,51 @@
 },
 "paseos": [
 [
+"936e18ac90b7",
 "fb5168c14e37",
-"405766732012",
-"61c41c589b87",
-"eeabb6e4a033",
-"b281098e44b3",
-"aed3476226fe",
-"58e30451599b",
-"16e7e6c41571",
-"3235fd3b8b32"
-],
-[
-"fb5168c14e37",
-"88a164cbc3e2",
-"405766732012",
 "88a164cbc3e2",
 "1cdb5073befb",
-"88a164cbc3e2",
-"61c41c589b87",
+"fb2eb576a70c",
 "405766732012",
 "1cdb5073befb",
-"88a164cbc3e2",
 "61c41c589b87",
-"eeabb6e4a033",
-"aed3476226fe",
-"58e30451599b",
-"16e7e6c41571",
-"3235fd3b8b32"
-],
-[
-"fb5168c14e37",
+"1cdb5073befb",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"fb2eb576a70c",
 "405766732012",
 "1cdb5073befb",
 "fb2eb576a70c",
 "61c41c589b87",
 "1cdb5073befb",
-"61c41c589b87",
-"88a164cbc3e2",
-"405766732012",
-"88a164cbc3e2",
-"405766732012",
-"1cdb5073befb",
-"405766732012",
-"88a164cbc3e2",
-"405766732012",
-"61c41c589b87",
-"405766732012",
-"1cdb5073befb",
-"88a164cbc3e2",
-"405766732012",
-"1cdb5073befb",
-"88a164cbc3e2",
-"405766732012",
-"61c41c589b87",
-"405766732012",
-"1cdb5073befb",
-"88a164cbc3e2",
-"405766732012",
-"1cdb5073befb",
-"405766732012",
-"61c41c589b87",
-"405766732012",
-"88a164cbc3e2",
-"61c41c589b87",
-"405766732012",
-"61c41c589b87",
-"1cdb5073befb",
-"88a164cbc3e2",
-"405766732012",
-"88a164cbc3e2",
-"1cdb5073befb",
-"405766732012",
-"88a164cbc3e2",
-"61c41c589b87",
-"405766732012",
-"88a164cbc3e2",
-"1cdb5073befb",
 "405766732012",
 "61c41c589b87",
 "88a164cbc3e2",
-"1cdb5073befb",
-"61c41c589b87",
-"405766732012",
-"1cdb5073befb",
-"61c41c589b87",
-"88a164cbc3e2",
-"405766732012",
-"1cdb5073befb",
-"405766732012",
-"88a164cbc3e2",
-"405766732012",
-"88a164cbc3e2",
-"1cdb5073befb",
-"405766732012",
-"61c41c589b87",
-"1cdb5073befb",
-"405766732012",
-"88a164cbc3e2",
-"61c41c589b87",
-"88a164cbc3e2",
-"405766732012",
-"1cdb5073befb",
-"88a164cbc3e2",
-"61c41c589b87",
-"1cdb5073befb",
-"405766732012",
-"88a164cbc3e2",
-"1cdb5073befb",
-"61c41c589b87",
-"405766732012",
-"61c41c589b87",
-"88a164cbc3e2",
-"1cdb5073befb",
-"fb2eb576a70c",
-"88a164cbc3e2",
-"61c41c589b87",
-"88a164cbc3e2",
-"1cdb5073befb",
-"88a164cbc3e2",
-"405766732012",
-"1cdb5073befb",
-"88a164cbc3e2",
-"1cdb5073befb",
-"61c41c589b87",
-"eeabb6e4a033",
-"aed3476226fe",
-"58e30451599b",
-"16e7e6c41571",
-"3235fd3b8b32"
-],
-[
-"fb5168c14e37",
-"1cdb5073befb",
-"405766732012",
 "61c41c589b87",
 "eeabb6e4a033",
 "b281098e44b3",
 "aed3476226fe",
 "450887fa9256",
 "b0025728dfb4"
+],
+[
+"936e18ac90b7",
+"fb5168c14e37",
+"88a164cbc3e2",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"61c41c589b87",
+"405766732012",
+"1cdb5073befb",
+"88a164cbc3e2",
+"61c41c589b87",
+"eeabb6e4a033",
+"aed3476226fe",
+"58e30451599b",
+"16e7e6c41571",
+"3235fd3b8b32"
 ]
 ],
 "pasos": {
@@ -487,6 +423,17 @@
 ],
 "errores": [],
 "texto": "Samantha se vuelve hacia el centro de la habitación. La cama está allí, esperándola, con el aspecto impersonal y áspero de un mueble que no pertenece a nadie. Se acerca despacio, sintiendo cómo el silencio se hace más espeso con cada paso.\nApoya una mano sobre el colchón. La tela de las sábanas es áspera, con un tacto seco que raspa levemente la piel. Aunque hace unos minutos había estado recostada sobre ella, la sensación de incomodidad ahora es más evidente. El colchón, delgado y hundido en algunas zonas, cede en exceso bajo la presión de su mano, revelando una estructura interna desigual.\nSamantha pasa la palma por toda la superficie, notando cómo en algunas partes se forman pequeños bultos y en otras, huecos. La sábana, de un blanco apagado, presenta pliegues profundos y arrugas marcadas, como si hubiera sido usada por muchas personas antes que ella y lavada infinidad de veces hasta perder suavidad.\nSe agacha un poco para ver mejor el estado de la almohada. El relleno está desplazado hacia un lado, y una mancha amarillenta recorre una esquina, producto del sudor acumulado. El olor que desprende la cama es neutro, casi clínico, pero con un trasfondo tenue de humedad vieja que provoca una leve incomodidad en la nariz.\nPese a que hace poco durmió aquí, Samantha no recuerda haber tenido un descanso profundo. Hay una sensación de vacío, como si la cama solo sirviera para contener su cuerpo, pero no su mente.\nAl apartarse, nota que el colchón deja escapar un leve quejido metálico, un recordatorio de que no hay verdadero confort en ese lugar, solo la mínima funcionalidad.\nInspeccionar Ventana\nInspeccionar Escritorio\nInspeccionar Puerta Habitación",
+"vars": {
+"cheshire": "the boolean value 'false'"
+}
+},
+"936e18ac90b7": {
+"enlaces": [
+"Continuar",
+"Continuar y no volver a mostrar este aviso"
+],
+"errores": [],
+"texto": "AVISO\n\nEsta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.\nLa historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.\nSi alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.\nContinuar\nContinuar y no volver a mostrar este aviso",
 "vars": {
 "cheshire": "the boolean value 'false'"
 }
