@@ -1,7 +1,9 @@
-:: HUD [header]
+:: HUD [footer]
 <!-- lee: $estado's cordura, etiquetas del pasaje | escribe: —
      HUD común desde el cap. 3 (T-022, docs/JUEGO.md): cordura (M-05) e inventario (M-12). Nunca la afinidad (M-08).
-     Sale si $estado tiene cordura y el pasaje no lleva la etiqueta no-hud. -->{
+     Sale si $estado tiene cordura y el pasaje no lleva la etiqueta no-hud. Es un pie (footer) y no una cabecera: así se
+     pinta después del pasaje y enseña lo que el pasaje acaba de cambiar (p. ej. el inventario inicial de Inicio, T-121); la
+     barra es fija (#hud), así que se ve arriba igual. -->{
 (set:_hud to false)
 (if:$estado is a datamap)[
 (set:_hud to $estado contains "cordura" and not ((passage:)'s tags contains "no-hud"))
@@ -20,12 +22,12 @@
 (if:$estado contains "inventario")[
 (set:_inventario to $estado's inventario)
 ]
-}<div id="hud">
+}{<div id="hud">
   <div class="hud-row">
-    {(if:_niveles contains $estado's cordura)[<span>Cordura: (text-colour:_niveles's ($estado's cordura)'s color)[''(print:_niveles's ($estado's cordura)'s nombre)'']</span>]}
-    <span>Inventario: {(for:each _o, ..._inventario)[(print:_o) <br>]}</span>
+    (if:_niveles contains $estado's cordura)[<span>Cordura: (text-colour:_niveles's ($estado's cordura)'s color)[''(print:_niveles's ($estado's cordura)'s nombre)'']</span>]
+    <span>Inventario: (for:each _o, ..._inventario)[(print:_o) <br>]</span>
   </div>
-</div>
+</div>}
 
 :: _frag/cordura/cambiar [biblioteca fragmento]
 <!-- lee: _delta (temporal de quien lo muestra), $estado's cordura | escribe: $estado's cordura
