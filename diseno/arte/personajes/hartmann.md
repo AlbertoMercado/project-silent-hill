@@ -1,6 +1,6 @@
 ---
 id: hartmann
-estado: borrador   # borrador | aprobada (la aprueba el autor)
+estado: aprobada   # aprobada por el autor, 2026-12-13
 ---
 # Doctor Samuel Hartmann: ficha visual
 
