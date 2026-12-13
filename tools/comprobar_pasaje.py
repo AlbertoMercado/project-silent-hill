@@ -23,7 +23,8 @@ van en <blockquote>). Sale «OK (por líneas)».
   - Ficha por bloques («**Bloque A. …**», «*Si …:*», «**Enlace:** «…»»), con una tabla o que solo describe («Sin texto
     visible…», líneas con `código`): cada línea de texto tiene que estar en el pasaje, sin contar las etiquetas (líneas
     que empiezan por «**») ni las descripciones (líneas con `código`); los textos «…» de las líneas «**Enlace…**», el
-    primer «…» de las listas de enlaces («- «Hacer cola»: solo si…») y las celdas de la tabla (menos la primera columna)
+    primer «…» de las listas de enlaces («- «Hacer cola»: solo si…»), el texto «…» de una línea sangrada bajo ellas
+    («  Puente (los dos casos): «…»») y las celdas de la tabla (menos la primera columna)
     también.
 Código de salida 0 = coinciden; 1 = diferencias.
 """
@@ -71,6 +72,9 @@ def quitar_macros(linea):
 # enlaces «- «…»», condiciones en cursiva «*Si …:*», «Sin texto…» y cualquier línea con `código` (el texto narrativo
 # nunca lleva comillas invertidas).
 ETIQUETA = re.compile(r'^(\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*|.*`.*)$')
+# Texto citado en una línea sangrada bajo un elemento de una lista de enlaces («  Puente (los dos casos): «—¡Espera!…»»,
+# 207-cheshire, T-125): la etiqueta no es texto del pasaje, lo citado sí.
+CITA_SANGRADA = re.compile(r'^\s+[^«`]+:\s*«(.+)»\s*$')
 
 
 def lineas_de_texto(texto):
@@ -78,7 +82,8 @@ def lineas_de_texto(texto):
     texto = re.sub(r'<!--.*?-->', '', texto, flags=re.S)
     salida = []
     for linea in texto.split('\n'):
-        linea = linea.strip()
+        cita = CITA_SANGRADA.match(linea)
+        linea = cita.group(1).strip() if cita else linea.strip()
         if not linea or ETIQUETA.match(linea) or linea.startswith('|'):
             continue
         linea = quitar_macros(re.sub(r'^> ', '', linea))   # «> »: cita de la ficha (en el pasaje, <blockquote>)

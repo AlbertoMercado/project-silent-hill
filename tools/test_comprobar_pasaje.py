@@ -54,6 +54,12 @@ caso('lista de enlaces: están', cp.comparar(ficha(narracion_enriquecida=LISTA),
      pasajes('Entra.\n(link-goto: "Hacer cola", "Cola")\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
 caso('lista de enlaces: falta uno', cp.comparar(ficha(narracion_enriquecida=LISTA),
      pasajes('Entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'enlace «Hacer cola»')
+PUENTE = ('Entra.\n\n**Enlaces**\n- «Preguntar»: muestra el puente y el fragmento.\n'
+          '  Puente (los dos casos): «—¡Espera! —Se vuelve.»\n- «Volver al hall»: siempre.')
+caso('lista de enlaces: texto citado en una línea sangrada, está', cp.comparar(ficha(narracion_enriquecida=PUENTE),
+     pasajes('Entra.\n(link: "Preguntar")[—¡Espera! —Se vuelve.]\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
+caso('lista de enlaces: texto citado en una línea sangrada, falta', cp.comparar(ficha(narracion_enriquecida=PUENTE),
+     pasajes('Entra.\n(link: "Preguntar")[]\n(link: "Volver al hall")[(go-to: "Hall")]')), False, '—¡Espera! —Se vuelve.')
 CITA = 'Lee:\n\n> *Primera línea.*\n> *Segunda.*\n\n**Enlaces**\n- «Volver al hall»: siempre.'
 caso('cita «> » de la ficha en <blockquote>', cp.comparar(ficha(narracion_enriquecida=CITA),
      pasajes('Lee:\n\n<blockquote>*Primera línea.*\n*Segunda.*</blockquote>\n\n(link-goto: "Volver al hall", "Hall")')), True)
