@@ -1,0 +1,1 @@
+Edit the attached picture into a matte for compositing: keep the doctor sitting on the chair, with his clipboard, EXACTLY as he is, same pose, same light, pixel for pixel; the chair itself is not part of him. Replace EVERYTHING else (the chair, walls, floor, door, window, lamps) with a single flat pure green colour, #00FF00, with no shading.

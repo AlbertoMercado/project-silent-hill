@@ -1,0 +1,1 @@
+Edit the attached picture into a matte for compositing: keep the nurse in white standing far down the corridor EXACTLY as she is, same pose, same light, pixel for pixel. Replace EVERYTHING else (walls, floor, doors, lamps, the frame) with a single flat pure green colour, #00FF00, with no shading.

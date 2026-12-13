@@ -1,7 +1,8 @@
 {
   "title": {
     "image": "scenes/fin-v2.jpg",
-    "warning": "Contiene terror psicológico, violencia, sangre y temas de salud mental. Mejor con auriculares y a oscuras."
+    "warning": "Contiene terror psicológico, violencia, sangre y temas de salud mental. Mejor con auriculares y a oscuras.",
+    "backdrop": "picture"
   },
   "audio": {
     "default": "drone",
