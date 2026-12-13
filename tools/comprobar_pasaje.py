@@ -21,7 +21,8 @@ Si no coinciden, se comprueba **por líneas** (T-005), quitando de los dos el ma
     de Hall).
   - Ficha por bloques («**Bloque A. …**», «*Si …:*», «**Enlace:** «…»»), con una tabla o que solo describe («Sin texto
     visible…», «Sin texto propio…»): cada línea de texto tiene que estar en el pasaje, sin contar las etiquetas; los textos
-    «…» de las líneas «**Enlace…:**» y las celdas de la tabla (menos la primera columna) también.
+    «…» de las líneas «**Enlace…:**», el primer «…» de las listas de enlaces («- «Hacer cola»: solo si…») y las celdas
+    de la tabla (menos la primera columna) también.
 Código de salida 0 = coinciden; 1 = diferencias.
 """
 import argparse
@@ -64,7 +65,7 @@ def quitar_macros(linea):
     return ''.join(out)
 
 
-ETIQUETA = re.compile(r'^(\*\*[^*].*\*\*\.?|\*\*Enlaces?\b[^*]*:\*\*.*|\*[^*].*:\*|Sin texto (visible|propio)\b.*)$')
+ETIQUETA = re.compile(r'^(\*\*[^*].*\*\*\.?|\*\*Enlaces?\b[^*]*:\*\*.*|- «[^»]+».*|\*[^*].*:\*|Sin texto (visible|propio)\b.*)$')
 
 
 def lineas_de_texto(texto):
@@ -111,6 +112,9 @@ def por_lineas(enriquecida, real):
     for linea in enriquecida.split('\n'):
         if re.match(r'^\*\*Enlaces?\b[^*]*:\*\*', linea.strip()):
             faltan += [f'enlace «{t}»' for t in re.findall(r'«([^»]+)»', linea) if t not in real]
+        elif re.match(r'^- «[^»]+»', linea.strip()):   # lista de enlaces: «texto»: condición y destino (texto libre)
+            t = re.match(r'^- «([^»]+)»', linea.strip()).group(1)
+            faltan += [f'enlace «{t}»'] if t not in real else []
         elif linea.strip().startswith('|') and not re.match(r'^\|[\s|:-]+\|$', linea.strip()):
             celdas = [c.strip() for c in linea.strip().strip('|').split('|')][1:]
             faltan += [f'celda «{c}»' for c in celdas if c and c not in real]

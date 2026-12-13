@@ -49,6 +49,11 @@ caso('por bloques: falta una línea', cp.comparar(ficha(narracion_enriquecida=BL
      pasajes('Samantha entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'La llave pesa')
 caso('por bloques: falta el enlace', cp.comparar(ficha(narracion_enriquecida=BLOQUES),
      pasajes('Samantha entra.\nLa llave pesa.')), False, 'enlace «Volver al hall»')
+LISTA = 'Entra.\n\n**Enlaces**\n- «Hacer cola»: solo si aún no la ha hecho.\n- «Volver al hall»: siempre.'
+caso('lista de enlaces: están', cp.comparar(ficha(narracion_enriquecida=LISTA),
+     pasajes('Entra.\n(link-goto: "Hacer cola", "Cola")\n(link: "Volver al hall")[(go-to: "Hall")]')), True)
+caso('lista de enlaces: falta uno', cp.comparar(ficha(narracion_enriquecida=LISTA),
+     pasajes('Entra.\n(link: "Volver al hall")[(go-to: "Hall")]')), False, 'enlace «Hacer cola»')
 TABLA = '| destino | pasaje | texto |\n|---|---|---|\n| sala | Sala | Ir a la sala |'
 caso('tabla: las celdas están', cp.comparar(ficha(narracion_enriquecida=TABLA),
      pasajes('(set:$t to (a:(dm:"pasaje", "Sala", "texto", "Ir a la sala")))')), True)
