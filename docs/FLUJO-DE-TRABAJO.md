@@ -56,12 +56,28 @@ La ficha es el contrato que impide que la IA invente.
 ## D. Código
 | Paso | Qué haces | Tarea |
 |---|---|---|
+| 0 | Antes de empezar un capítulo: `python3 tools/preparar_implementacion.py N`. BLOQUEA = fichas sin aprobar; ADAPTAR = mecánicas que los tests no saben conducir (campos de texto, macros de tiempo o de ratón), que arquitectura adapta antes (T-131) | — |
 | 1 | Implementar en Harlowe 3.3.9 con las reglas del proyecto; la IA ejecuta lint y build | **D1** (Claude Code) |
 | **Puerta 4** | Compilas, pasa `tools/test_recorridos.py` (si el cambio es intencionado, regrabas el dorado), **juegas el pasaje con los estados que la IA te indica** y apruebas | tú |
 | Si falla | Depurar con el pasaje entero, el error exacto y el estado previo | **D2** |
 
 ## E. Cierre
 Tras cada pasaje (o cada pocos), **E1** extrae hechos nuevos y contradicciones. No van directos al canon: entran como propuesta de tipo `extraccion` y pasan por A2 y la Puerta 1.
+
+## F. Ramas, Jorge y publicación (T-133)
+El lector web de Jorge (`web/README.md`) publica `master`. Para que prepare escenas e imágenes **mientras** se escribe el capítulo, y no después, se le avisa en tres momentos:
+
+| Momento | Qué se le pasa | Quién |
+|---|---|---|
+| El autor aprueba el grafo del capítulo (diseno-capitulos) | La tabla «Pasajes» de `diseno/capN/diseno.md`: los pasajes navegables con su lugar. Los nombres ya no cambian salvo aviso | el autor, con un mensaje que prepara la sesión |
+| El capítulo está entero en `integration` | Lo que cambia para el lector: `web/series.json` (carpetas de `source` y `draft`), mecánicas nuevas, nombres de pasaje que cambiaron y la URL de la vista previa de Netlify | ídem |
+| Fecha del merge a `master` | El día previsto, con margen para que diga si necesita tiempo | ídem |
+
+Ramas:
+1. Un capítulo (o una mejora grande) se trabaja en su rama, creada desde `integration`: `capitulo-N`, `retrospectiva`…
+2. Al terminar, se mergea en `integration` y se publica la vista previa desde ahí (`docs/DESPLIEGUE.md`). La rama se puede borrar cuando `integration` la contiene entera: `git rev-list --count origin/integration..origin/<rama>` da 0.
+3. **`master` se mergea en `integration`** al abrir la rama de un capítulo y antes de cada merge a `master`. Así lo que Jorge sube a `web/` no se acumula (en el cap. 3 llegaron a ser 10 commits). En un conflicto dentro de `web/`, se queda la versión de Jorge.
+4. A la rama de trabajo se sube sin preguntar si pasan las comprobaciones; cada merge o subida a `integration` o `master` lo aprueba el autor (`AGENTS.md`, T-132).
 
 ## Qué mira cada control
 `bible/control-calidad.md` es la lista única, usada por A2 (propuestas), B2 (pasajes) y C2 (texto). Se mejora con el uso: cuando un fallo se te escape, se añade un control.

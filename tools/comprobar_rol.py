@@ -7,7 +7,7 @@ Uso:
   python3 tools/comprobar_rol.py --roles                           # lista los roles
 
 Falla (código 1) si algún fichero modificado, añadido, borrado o renombrado queda fuera
-de las rutas permitidas del rol. `pendientes.md` lo puede tocar cualquier rol.
+de las rutas permitidas del rol. `pendientes.md` y `pendientes-archivo.md` los puede tocar cualquier rol (`comunes` de `docs/roles.json`).
 Limitación: comprueba rutas, no contenido; que preparacion-pasaje toque solo «Narración»
 dentro de una ficha no se puede ver aquí (lo cubre la revisión del diff).
 """

@@ -85,6 +85,20 @@ caso('capitulo: verdad -> shared/verdad/ (T-043)', [] if cp.carpeta_de('verdad',
 caso('capitulo: 3 -> Capitulo 3/fuente/', [] if cp.carpeta_de('3', '/r') == os.path.join('/r', 'Capitulo 3', 'fuente') else [cp.carpeta_de('3', '/r')], True)
 caso('capitulo: comun -> shared/comun/ (T-022)', [] if cp.carpeta_de('comun', '/r') == os.path.join('/r', 'shared', 'comun') else [cp.carpeta_de('comun', '/r')], True)
 caso('capitulo: aviso -> shared/aviso/ (T-039)', [] if cp.carpeta_de('aviso', '/r') == os.path.join('/r', 'shared', 'aviso') else [cp.carpeta_de('aviso', '/r')], True)
+# Formas de la narración enriquecida (T-130)
+BLOQUES = '**Bloque A**\nEntra.\n\n**Enlaces**\n- «Volver al hall»: siempre.\n  Puente: «—¡Espera!»'
+formas = [f for f, _ in cp.clasificar(BLOQUES) if f != 'vacía']
+caso('formas: etiqueta, texto, enlace, cita',
+     [] if formas == ['etiqueta', 'texto', 'enlace', 'enlace', 'cita'] else [str(formas)], True)
+caso('formas: ficha literal, todo es texto',
+     [] if {f for f, _ in cp.clasificar('Entra.\n\n—Hola.')} == {'texto', 'vacía'} else ['no'], True)
+caso('formas: sin avisos en una ficha correcta', cp.formas_dudosas(BLOQUES), True)
+for nombre, linea in (('viñeta', '- Si tiene el cuchillo, lo saca.'), ('título', '### Variante'),
+                      ('flecha', 'Al hall → Hall'), ('condición sin cursiva', 'Si visitó la escalera:'),
+                      ('corchetes', '[nota: falta el texto]'), ('sangrada', '  Luego se va.')):
+    caso(f'formas: avisa de {nombre}', cp.formas_dudosas('**Bloque A**\nEntra.\n' + linea), False)
+caso('formas: un diálogo que termina en dos puntos no es condición',
+     cp.formas_dudosas('**Bloque A**\nCuando vuelve a mirar, la chica ya no está. Dice algo, y lee en voz alta:'), True)
 caso('capitulo desconocido -> sin carpeta', [] if cp.carpeta_de('x', '/r') is None else [cp.carpeta_de('x', '/r')], True)
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')

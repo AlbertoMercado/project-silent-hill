@@ -15,6 +15,9 @@ Puertas (una ficha no puede declarar un estado si no cumple lo anterior):
   verificada    igual que aprobada
 Además, los ids de personajes/lugares deben existir en bible/.
 Con --contra-git REF: una ficha solo puede avanzar un paso respecto a REF.
+Desde `enriquecida`, avisa (sin error) de las líneas de la «Narración enriquecida» que parecen descripción pero el
+comparador exigiría como texto del pasaje (T-130; formas admitidas en `diseno/_plantilla.md`, detalle línea a línea con
+`python3 tools/comprobar_pasaje.py --formas <ficha>`).
 Al recorrer carpetas se ignoran `diseno.md` y `esquema-autor.md` (no son fichas) y los ficheros
 que empiezan por "_" (plantilla y notas), estos salvo con --incluir-plantillas. Código de salida 0 = todo bien; 1 = errores.
 """
@@ -133,6 +136,15 @@ def comprobar(texto, personajes_ok=None, lugares_ok=None):
     return errores
 
 
+def avisos_de_forma(texto):
+    """Avisos de formato de la «Narración enriquecida» desde `enriquecida` (T-130). No son errores."""
+    import comprobar_pasaje as cp   # aquí y no arriba: comprobar_pasaje importa este módulo
+    estado = estado_de(texto)
+    if estado not in ESTADOS or ESTADOS.index(estado) < ESTADOS.index('enriquecida'):
+        return []
+    return cp.formas_dudosas(cp.enriquecida_de(texto))
+
+
 def estado_de(texto):
     meta, _ = partir(texto)
     return (meta or {}).get('estado')
@@ -186,6 +198,8 @@ def main():
                 print(f'   - {e}')
         else:
             print(f'OK    {f}  [{estado_de(texto)}]')
+        for aviso in avisos_de_forma(texto):
+            print(f'   AVISO {aviso}')
     return 1 if total else 0
 
 

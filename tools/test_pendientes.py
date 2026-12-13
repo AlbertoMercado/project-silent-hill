@@ -76,10 +76,38 @@ comprobar('detecta referencia a tarea inexistente', any('T-009' in e for e in er
 _, e = pe.leer('| T-001 | autor | solo tres columnas |')
 comprobar('detecta columnas de menos', bool(e), e)
 
-# 8. El pendientes.md real es válido y recomienda T-001
-with open(os.path.join(pe.ROOT, 'pendientes.md'), encoding='utf-8') as fh:
-    tareas, e = pe.leer(fh.read())
-comprobar('pendientes.md real es válido', not pe.validar(tareas, e, ROLES), pe.validar(tareas, e, ROLES))
+# 8. El pendientes.md real es válido, contando el archivo
+vivas, archivadas, e = pe.leer_con_archivo(os.path.join(pe.ROOT, 'pendientes.md'))
+comprobar('pendientes.md real es válido', not pe.validar(vivas + archivadas, e, ROLES), pe.validar(vivas + archivadas, e, ROLES))
+
+# 9. Archivo de tareas hechas (T-129)
+import tempfile  # noqa: E402
+with tempfile.TemporaryDirectory() as d:
+    f = os.path.join(d, 'pendientes.md')
+    with open(f, 'w', encoding='utf-8') as fh:
+        fh.write('# P\n\n## Siguiente sesión\n\ntexto\n\n' + tabla(
+            ('T-001', 'diseno-narrativo', 'canon', 'T-002', 'hecha'),
+            ('T-002', 'diseno-capitulos', 'diseño', '—', 'bloqueada (T-001)'),
+            ('T-003', 'autor', 'otra', '—', 'hecha')) + '\n')
+    comprobar('archiva las dos hechas', pe.archivar(f) == 2)
+    vivas, archivadas, e = pe.leer_con_archivo(f)
+    comprobar('quedan las no hechas y la sección de texto',
+              [t['id'] for t in vivas] == ['T-002'] and 'Siguiente sesión' in open(f, encoding='utf-8').read(), vivas)
+    comprobar('el archivo tiene las hechas', [t['id'] for t in archivadas] == ['T-001', 'T-003'], archivadas)
+    comprobar('las referencias a tareas archivadas son válidas', not pe.validar(vivas + archivadas, e, ROLES),
+              pe.validar(vivas + archivadas, e, ROLES))
+    libres, _ = pe.priorizar(vivas + archivadas)
+    comprobar('la bloqueada por una archivada queda libre', [t['id'] for t in libres] == ['T-002'], libres)
+    comprobar('siguiente id libre cuenta el archivo', pe.siguiente_id(vivas + archivadas) == 'T-004')
+    comprobar('archivar otra vez no mueve nada', pe.archivar(f) == 0)
+    with open(pe.ruta_archivo(f), 'a', encoding='utf-8') as fh:
+        fh.write('| T-009 | autor | x | — | abierta |\n')
+    _, _, e = pe.leer_con_archivo(f)
+    comprobar('detecta una tarea no hecha en el archivo', any('T-009' in x for x in e), e)
+comprobar('avisa de una descripción larga en una tarea abierta',
+          bool(pe.avisos([dict(id='T-001', tarea='x' * (pe.FILA_LARGA + 1), estado='abierta')])))
+comprobar('no avisa si la tarea larga está hecha',
+          not pe.avisos([dict(id='T-001', tarea='x' * (pe.FILA_LARGA + 1), estado='hecha')]))
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
 sys.exit(1 if fallos else 0)

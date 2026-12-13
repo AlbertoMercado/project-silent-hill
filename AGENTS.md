@@ -25,12 +25,14 @@ Novela interactiva en **Twee3 + Harlowe 3.3.9**, compilada con **Tweego**. Idiom
 8. Nombres de pasaje sin comillas ni símbolos raros. Variables en `snake_case` español, sin typos.
 9. Cada pasaje de escena lleva al inicio un comentario `<!-- lee: ... | escribe: ... -->`.
 
+Antes de implementar, lee `docs/HARLOWE-TRAMPAS.md`: lo que falla en Harlowe 3.3.9 y cómo se escribe. Si descubres una trampa nueva, añádela allí.
+
 ## Roles de trabajo
 Contratos completos en `docs/ROLES.md`; plan de implantación en `docs/PLAN-ROLES.md`.
 - Si el primer mensaje de la sesión es `Rol: X. Tarea: Y`, lee `docs/ROLES.md` y `prompts/roles/X.md` y actúa **solo dentro de ese rol** (`arquitectura`, `diseno-narrativo`, `diseno-capitulos`, `preparacion-pasaje`, `generacion-pasaje`, `implementacion`). Si dice `Triaje`, ejecuta `python3 tools/pendientes.py` y recomienda la primera tarea. Si no hay rol, pregunta cuál toca antes de modificar nada.
 - Solo `diseno-narrativo` escribe en `bible/`. Un rol no toca las carpetas de otro.
 - Lo que detectes fuera de tu rol se añade a `pendientes.md` (qué y qué rol lo hace); no se arregla.
-- **Nada se sube a git sin aprobación explícita del autor.** Los commits locales sí. Sin instrucción del autor, el trabajo es de análisis y propuesta: no se modifica el repo.
+- **Subidas a git (T-132):** en la rama de trabajo de la sesión (la del capítulo o la tarea, p. ej. `capitulo-4`, `retrospectiva`) se sube sin preguntar cuando pasan las comprobaciones de «Antes de dar nada por terminado»; a `integration` y a `master` (merge o push), solo con aprobación explícita del autor. Nunca se fuerza un push ni se borra una rama sin que lo pida el autor. Sin instrucción del autor, el trabajo es de análisis y propuesta: no se modifica el repo.
 
 ## Flujo con la IA
 Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor decide. Cada sesión se cierra con `/cierre-sesion`: documentación al día, scripts útiles en `tools/`, «Siguiente sesión» en `pendientes.md`, commit local y `/clear`. Nunca edites `bible/` sin una propuesta aceptada; quien revisa no es quien creó.

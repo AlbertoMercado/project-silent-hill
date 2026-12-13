@@ -20,8 +20,9 @@
 | `jugar_capitulo.py N CÓDIGO [enlaces…]` | juega el capítulo en Chromium a mano (también como módulo: `Partida`, con `empezar`, `pulsar`, `texto`, `enlaces`, `hud`, `variable` y `errores`). Para probar una fase o un pasaje nuevo antes de pasar su ficha a «implementada»; acepta carpetas de pasajes de prueba temporales. No es un test con dorado |
 | `comprobar_rol.py <rol> --contra <rama>` | la sesión solo tocó rutas de su rol (`docs/roles.json`) |
 | `comprobar_grafo.py N` | el grafo de `diseno/capN/diseno.md` coincide con los enlaces del código (`--parcial`: capítulo a medio migrar, solo lo ya migrado) |
-| `comprobar_ficha.py <ficha\|carpeta>` | campos obligatorios y puertas de estado de las fichas |
-| `comprobar_pasaje.py <carpeta>` | el pasaje implementado coincide con la «narración enriquecida» de su ficha (exacto o por líneas) |
+| `comprobar_ficha.py <ficha\|carpeta>` | campos obligatorios y puertas de estado de las fichas; desde `enriquecida`, avisa de líneas de la narración enriquecida con formas que `comprobar_pasaje.py` exigiría como texto (T-130) |
+| `preparar_implementacion.py N` | antes de implementar un capítulo: fichas sin aprobar (BLOQUEA), mecánicas que los tests no saben conducir, como un campo de texto sin su enlace en `entradas()` de `test_recorridos.py` o macros de tiempo y ratón (ADAPTAR), y formas dudosas de las fichas (AVISO) (T-131) |
+| `comprobar_pasaje.py <carpeta>` | el pasaje implementado coincide con la «narración enriquecida» de su ficha (exacto o por líneas); `--formas <ficha>` dice cómo se tratará cada línea, sin necesitar el pasaje (formas admitidas en `diseno/_plantilla.md`) |
 | `revisar_texto.py <ficha>` | revisión mecánica de texto narrativo (OK / AVISO / BLOQUEA); `--ortografia` (Hunspell es_ES con `spylls` y `diccionario-proyecto.txt`) y `--tiempo-verbal` (spaCy, EST-01) son opcionales: instalación en su docstring; no ven las erratas que forman otra palabra («mi» por «mí») |
 | `diccionario-proyecto.txt` | palabras propias del proyecto para `--ortografia`; lo decide el autor |
 | `comprobar_contenido.py` | demuestra que mover ficheros de texto no cambió su contenido |
@@ -35,12 +36,12 @@
 | `test_juego.py` | HUD, cordura y Game Over (`docs/JUEGO.md`) |
 | `test_verdad.py` | lector de la Verdad (`docs/VERDAD.md`) |
 | `test_aviso.py` | aviso de contenido |
-| `test_comprobar_*.py`, `test_pendientes.py`, `test_revisar_texto.py`, `test_rellenar_ficha.py` | pruebas de las propias herramientas |
+| `test_comprobar_*.py`, `test_pendientes.py`, `test_revisar_texto.py`, `test_rellenar_ficha.py`, `test_preparar_implementacion.py` | pruebas de las propias herramientas |
 
 ## Flujo con la IA
 | script | qué hace |
 |---|---|
-| `pendientes.py` | triaje de `pendientes.md`: lista priorizada y línea para abrir la siguiente sesión (`--comprobar` valida el formato) |
+| `pendientes.py` | triaje de `pendientes.md`: lista priorizada y línea para abrir la siguiente sesión (`--comprobar` valida el formato, contando `pendientes-archivo.md`, y dice el siguiente id libre; `--archivar` lleva allí las tareas `hecha`) |
 | `prompt.py` | genera el prompt completo de una tarea, listo para pegar |
 | `contexto.py` | paquete de contexto de la Biblia para una IA |
 | `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar (caps. 2 y 3; la palabra es el eslabón del capítulo dentro del código) |

@@ -10,5 +10,5 @@ Lee primero `AGENTS.md` y `docs/ROLES.md`. Actúas solo dentro de este rol.
 ## Cómo trabajas
 1. Muestra qué vas a tocar antes de tocarlo. Una tarea = uno o varios commits **locales**.
 2. Si mueves ficheros con texto, comprueba que el texto es idéntico antes y después.
-3. Enseña `git diff` al terminar. **No subas nada a git sin aprobación explícita del autor.**
+3. Enseña `git diff` al terminar. Sube a la rama de trabajo cuando pasen las comprobaciones; a `integration` o `master`, solo con aprobación explícita del autor (`AGENTS.md`, T-132).
 4. Lo que detectes fuera de alcance va a `pendientes.md`; no lo arregles.

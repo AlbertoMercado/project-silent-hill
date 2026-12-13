@@ -4,6 +4,11 @@
 Uso:
   python3 tools/comprobar_pasaje.py diseno                       # todas las fichas implementadas/verificadas
   python3 tools/comprobar_pasaje.py diseno/cap3/fichas/hall.md   # una ficha
+  python3 tools/comprobar_pasaje.py --formas diseno/cap3/fichas/hall.md   # cómo se tratará cada línea (T-130)
+
+Con --formas no hace falta el pasaje ni que la ficha esté implementada: dice, línea a línea, qué se exigirá en el
+pasaje («texto», «enlace», «celda», «cita») y qué no («etiqueta», «tabla»), y avisa de las líneas que parecen
+descripción pero se exigirían como texto. Las formas admitidas están en `diseno/_plantilla.md`.
 
 Solo se comprueban las fichas en estado `implementada` o `verificada` (las demás se saltan).
 Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en `Capitulo N/fuente/`, o en
@@ -83,6 +88,54 @@ NOTA_FINAL = re.compile(r'^(.*\S) \([^()]*\)$')
 # Texto citado en una línea sangrada bajo un elemento de una lista de enlaces («  Puente (los dos casos): «—¡Espera!…»»,
 # 207-cheshire, T-125): la etiqueta no es texto del pasaje, lo citado sí.
 CITA_SANGRADA = re.compile(r'^\s+[^«`]+:\s*«(.+)»\s*$')
+
+
+# Líneas que se exigirían como texto del pasaje pero parecen descripción (T-130): formas que el comparador no conoce.
+FORMAS_DUDOSAS = [
+    ('viñeta que no es un enlace «…»', re.compile(r'^[-*•] (?!«)')),
+    ('título Markdown', re.compile(r'^#{1,6} ')),
+    ('flecha de destino', re.compile(r'→')),
+    ('condición sin cursiva', re.compile(r'^(Si|Con|Sin|Cuando)\b.{0,50}:$')),
+    ('nota entre corchetes', re.compile(r'^\[[^\]]*\]$')),
+]
+
+
+def clasificar(enriquecida):
+    """[(forma, línea)] de una «Narración enriquecida»: cómo la tratará la comparación por líneas."""
+    salida = []
+    bloques = por_bloques(enriquecida)
+    for linea in enriquecida.split('\n'):
+        s = linea.strip()
+        if not s:
+            forma = 'vacía'
+        elif not bloques:
+            forma = 'texto'
+        elif CITA_SANGRADA.match(linea):
+            forma = 'cita'
+        elif re.match(r'^\|[\s|:-]+\|$', s) or s.startswith('|'):
+            forma = 'tabla' if re.match(r'^\|[\s|:-]+\|$', s) else 'celda'
+        elif re.match(r'^\*\*Enlaces?\b', s) or re.match(r'^- «[^»]+»', s):
+            forma = 'enlace'
+        elif ETIQUETA.match(CONDICION_EN_LINEA.sub('', s)):
+            forma = 'etiqueta'
+        elif linea[:1].isspace():
+            forma = 'texto sangrado'
+        else:
+            forma = 'texto'
+        salida.append((forma, linea))
+    return salida
+
+
+def formas_dudosas(enriquecida):
+    """Avisos de las líneas de una ficha por bloques que se exigirían como texto y parecen descripción."""
+    avisos = []
+    for forma, linea in clasificar(enriquecida):
+        if forma == 'texto sangrado':
+            avisos.append(f'línea sangrada sin «…» (se exigiría entera): {linea.strip()[:80]}')
+        elif forma == 'texto':
+            s = CONDICION_EN_LINEA.sub('', linea.strip())
+            avisos += [f'{nombre} (se exigiría como texto): {s[:80]}' for nombre, rx in FORMAS_DUDOSAS if rx.search(s)]
+    return avisos
 
 
 def lineas_de_texto(texto):
@@ -198,11 +251,39 @@ def pasajes_del_capitulo(n, raiz=ROOT):
     return lt.collect([carpeta])[0]
 
 
+def enriquecida_de(ficha_texto):
+    """La «Narración enriquecida» de una ficha, normalizada y con sus líneas vacías; '' si no tiene."""
+    _, cuerpo = cf.partir(ficha_texto)
+    m = re.search(r'^## Narraci[oó]n enriquecida\s*$(.*?)(?=^## |\Z)', cuerpo, re.S | re.M)
+    return normalizar(m.group(1)) if m else ''
+
+
+def mostrar_formas(fichas):
+    avisos = 0
+    for f in fichas:
+        with open(f, encoding='utf-8') as fh:
+            enriquecida = enriquecida_de(fh.read())
+        if not enriquecida:
+            continue
+        modo = 'por bloques' if por_bloques(enriquecida) else 'literal (texto y saltos de párrafo en el mismo orden)'
+        print(f'== {f}: comparación {modo}')
+        for forma, linea in clasificar(enriquecida):
+            if forma != 'vacía':
+                print(f'   {forma:<15} {linea[:100]}')
+        for aviso in formas_dudosas(enriquecida):
+            avisos += 1
+            print(f'   AVISO {aviso}')
+    return 1 if avisos else 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('rutas', nargs='+')
+    ap.add_argument('--formas', action='store_true', help='cómo se tratará cada línea de la narración enriquecida')
     a = ap.parse_args()
     fichas = cf.recoger(a.rutas, False)
+    if a.formas:
+        return mostrar_formas(fichas)
     total, comprobadas, cache = 0, 0, {}
     for f in fichas:
         with open(f, encoding='utf-8') as fh:

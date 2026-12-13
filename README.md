@@ -43,4 +43,4 @@ Además de Netlify, los capítulos se publican en <https://interactive-fiction.j
 Un único sitio de Netlify con una carpeta por capítulo (`/capitulo-1/`, `/capitulo-2/`...) y una portada con la lista. GitHub Actions lo compila y lo sube: vista previa automática en cada push a ramas `restructure/*`, producción solo a mano. Guía en `docs/DESPLIEGUE.md`.
 
 ## Documentación
-`docs/ROLES.md` (roles de trabajo, abrir una sesión con "Rol: X. Tarea: Y") · `pendientes.md` (tareas entre roles) · `docs/FLUJO-DE-TRABAJO.md` (cómo se trabaja con la IA, tarea por tarea) · `docs/METODOLOGIA.md` · `docs/GUIA-IA.md` · `docs/TESTS.md` · `docs/DESPLIEGUE.md` · `AGENTS.md` (reglas para cualquier IA que toque el repo)
+`docs/ROLES.md` (roles de trabajo, abrir una sesión con "Rol: X. Tarea: Y") · `pendientes.md` (tareas entre roles) · `docs/FLUJO-DE-TRABAJO.md` (cómo se trabaja con la IA, tarea por tarea) · `docs/METODOLOGIA.md` · `docs/GUIA-IA.md` · `docs/TESTS.md` · `docs/HARLOWE-TRAMPAS.md` (lo que falla en Harlowe 3.3.9) · `docs/DESPLIEGUE.md` · `AGENTS.md` (reglas para cualquier IA que toque el repo)

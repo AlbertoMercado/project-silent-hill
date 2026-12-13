@@ -45,7 +45,7 @@ Si no existe, créalo con esta cabecera (es la que lee `tools/pendientes.py`):
 
 Tareas que pasan de un rol a otro. Reglas en `docs/ROLES.md`. Las dudas de canon (P-xx) viven en `bible/pendientes.md`.
 
-Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo fuera de su rol **lo añade aquí**; cada rol solo cierra las suyas.
+Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo fuera de su rol **lo añade aquí**; cada rol solo cierra las suyas. Cada tarea en una o dos frases; el detalle, en el diseño, la ficha o `docs/informes/`. Las tareas hechas están en `pendientes-archivo.md` (`python3 tools/pendientes.py --archivar` al cerrar la sesión).
 
 ## Siguiente sesión
 
@@ -60,13 +60,14 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 Luego:
 
 1. **Tareas de la sesión:** pon al día el estado de las que se tocaron (`hecha` con **Hecho (AAAA-MM-DD):** y un resumen de lo decidido; `en curso` con lo que falta). Cada rol solo cierra las suyas.
-2. **Lo detectado fuera del rol:** una fila nueva por cada cosa, con el siguiente id libre `T-xxx`, el rol que la hace, qué hay que hacer (con rutas y referencias concretas: D-xx, P-xx, fichero y pasaje), a quién bloquea y estado.
+2. **Lo detectado fuera del rol:** una fila nueva por cada cosa, con el siguiente id libre `T-xxx` (lo dice `python3 tools/pendientes.py --comprobar`; cuenta también el archivo), el rol que la hace, qué hay que hacer (con rutas y referencias concretas: D-xx, P-xx, fichero y pasaje), a quién bloquea y estado.
 3. **Decisiones del autor** dichas en la conversación y no escritas aún: al fichero que corresponda (dentro del rol) o a la tarea como texto.
-4. Valida el formato y saca la recomendación:
+4. Archiva las tareas hechas, valida el formato y saca la recomendación:
    ```bash
-   python3 tools/pendientes.py --comprobar
+   python3 tools/pendientes.py --archivar   # las `hecha` pasan a pendientes-archivo.md
    python3 tools/pendientes.py
    ```
+   Si avisa de una descripción larga, déjala en una o dos frases y lleva el detalle al diseño, la ficha o un informe.
 5. **Sección `## Siguiente sesión`** (encima de la tabla; sustituye la anterior, no se acumula). Debe poder leerse sola:
    ```markdown
    ## Siguiente sesión
@@ -93,7 +94,7 @@ Luego:
    python3 tools/comprobar_rol.py <rol> --contra <rama base>
    ```
    Si algo falla y no se puede arreglar dentro del rol: pendiente con «TEST ROTO» o «BUILD ROTO» en la descripción.
-2. Commit **local** con lo de la sesión (`T-xxx: …` o `cierre: …`). **No hagas push**: nada se sube a git sin aprobación explícita del autor. Pregunta al final si quiere subirlo.
+2. Commit con lo de la sesión (`T-xxx: …` o `cierre: …`) y **push a la rama de trabajo** si las comprobaciones pasan (T-132). Si la sesión trabajó directamente en `integration` o `master`, no subas: pregunta al final.
 
 ## 5. Limpiar la sesión (`/clear`)
 
@@ -102,5 +103,5 @@ La IA no puede ejecutar `/clear` (es un comando del propio Claude Code, no una h
 - qué documentación se actualizó, qué scripts se añadieron, qué pendientes se crearon o cerraron;
 - el resultado de las comprobaciones;
 - la línea de la siguiente sesión (`Rol: X. Tarea: Y`);
-- si quiere hacer push de los commits locales (pregunta aparte);
+- si la rama de trabajo se subió, y si quiere mergearla en `integration` (pregunta aparte: eso necesita su aprobación);
 - y la indicación final: **escribe `/clear` para limpiar el contexto** (o abre una sesión nueva) y empieza con la línea de arriba.
