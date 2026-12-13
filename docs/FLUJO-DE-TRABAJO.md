@@ -56,6 +56,7 @@ La ficha es el contrato que impide que la IA invente.
 ## D. Código
 | Paso | Qué haces | Tarea |
 |---|---|---|
+| 0 | Antes de empezar un capítulo: `python3 tools/preparar_implementacion.py N`. BLOQUEA = fichas sin aprobar; ADAPTAR = mecánicas que los tests no saben conducir (campos de texto, macros de tiempo o de ratón), que arquitectura adapta antes (T-131) | — |
 | 1 | Implementar en Harlowe 3.3.9 con las reglas del proyecto; la IA ejecuta lint y build | **D1** (Claude Code) |
 | **Puerta 4** | Compilas, pasa `tools/test_recorridos.py` (si el cambio es intencionado, regrabas el dorado), **juegas el pasaje con los estados que la IA te indica** y apruebas | tú |
 | Si falla | Depurar con el pasaje entero, el error exacto y el estado previo | **D2** |
