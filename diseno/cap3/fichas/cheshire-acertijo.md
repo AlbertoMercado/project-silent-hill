@@ -1,8 +1,8 @@
 ---
 id: cap3/cheshire/acertijo
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/cap3/cheshire/acertijo
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [samantha, cheshire]

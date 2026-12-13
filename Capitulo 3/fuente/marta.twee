@@ -1,0 +1,156 @@
+:: Recepción Marta [escena-sin-titulo]
+<!-- lee: $estado's cap3 (consulta, cuchillo) | escribe: —
+     Marta vuelve por el ruido de la vitrina y sorprende a Samantha con la llave (D-12, D-28). Solo se llega una vez, desde
+     Vitrina Abierta. Primer encuentro si la consulta no es cerrada; segundo, sin herida o con Marta vendada (cuchillo
+     usado) (D-39). Ficha: diseno/cap3/fichas/recepcion-marta.md. -->{
+(set:_c3 to $estado's cap3)
+(set:_segundo to _c3's consulta is "cerrada")
+}Samantha da un paso hacia la salida de la recepción, con la llave apretada contra el pecho, los dientes del metal clavados en la palma, y se detiene en seco.
+Pasos. Firmes, rápidos, cada vez más cerca. Un taconeo seco que no titubea, como si quien camina supiera exactamente adónde va.
+No hay tiempo de esconderse. No hay tiempo de nada.
+Una silueta blanca llena el umbral. Con ella llega el olor a desinfectante. El uniforme planchado, sin una arruga. El moño tirante, con sus mechones blanquecinos. Marta recorre la recepción con la mirada: el candado en el suelo, la hoja de la vitrina entreabierta… y, por último, el puño cerrado de Samantha.
+
+(if: not _segundo)[—¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Marta se planta entre ella y la puerta. La única salida queda a su espalda.]\
+(else-if: _c3's cuchillo is "usado")[Lleva el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, con una mancha parda que ha traspasado la gasa. Lo mantiene pegado al cuerpo, un poco apartado, como si todavía le doliera.
+—Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima, ahora más fríos que nunca. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.]\
+(else:)[—Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
+Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.]
+
+(display:"_frag/cap3/marta/opciones")
+
+
+:: _frag/cap3/marta/opciones [biblioteca fragmento]
+<!-- lee: $estado's cap3 (esquive, cuchillo), $estado's inventario (Cuchillo) | escribe: en los enlaces: $estado's cap3 (esquive, cuchillo), $estado's inventario (Cuchillo), cordura −1 (con _frag/cordura/cambiar), afinidad +10 (con _frag/afinidad/cambiar)
+     Opciones ante Marta (D-39), que muestran Recepción Marta y Expediente Completo. «Esquivar a Marta» sale siempre (D-14):
+     disponible lleva a Marta Huida; gastado, cordura −1 y Marta Atrapada. «Defenderse con el cuchillo», solo con el
+     Cuchillo en el inventario: guardado pasa a usado (Marta Defensa); usado pasa a perdido, sale del inventario y cordura −1
+     (Marta Desarme, D-13). Los dos, afinidad +10 (D-26). Un enlace por caso del cuchillo, para no pasar de dos niveles.
+     La cordura baja en el enlace: la escena de la captura se ve ya con la cordura nueva (D-05, D-36).
+     Ficha: diseno/cap3/fichas/marta-opciones.md. -->(link: "Esquivar a Marta")[
+(if: $estado's cap3's esquive is "disponible")[
+(set:$estado's cap3's esquive to "gastado")
+(go-to: "Marta Huida")
+]
+(else:)[
+(set:_delta to -1)
+(display:"_frag/cordura/cambiar")
+(go-to: "Marta Atrapada")
+]
+]\
+(if: ($estado's inventario contains "Cuchillo") and ($estado's cap3's cuchillo is "guardado"))[<br>(link: "Defenderse con el cuchillo")[
+(set:$estado's cap3's cuchillo to "usado")
+(set:_delta to 10)
+(display:"_frag/afinidad/cambiar")
+(go-to: "Marta Defensa")
+]]\
+(if: ($estado's inventario contains "Cuchillo") and ($estado's cap3's cuchillo is "usado"))[<br>(link: "Defenderse con el cuchillo")[
+(set:$estado's cap3's cuchillo to "perdido")
+(set:$estado's inventario to it - (a:"Cuchillo"))
+(set:_delta to 10)
+(display:"_frag/afinidad/cambiar")
+(set:_delta to -1)
+(display:"_frag/cordura/cambiar")
+(go-to: "Marta Desarme")
+]]
+
+
+:: Marta Huida [escena-sin-titulo]
+<!-- lee: — | escribe: —
+     El esquive funciona una vez (D-14; ya gastado en el enlace). Vuelve al hall sin marcar vuelta de sala (D-06).
+     Ficha: diseno/cap3/fichas/marta-huida.md. -->Samantha retrocede un par de pasos, pero antes de poder reaccionar, Marta se abalanza sobre ella, con los ojos fríos como bisturís. Su mano busca de nuevo su muñeca, esa garra implacable que tantas veces la ha reducido a la impotencia.
+Pero esta vez, Samantha no lo permite.
+Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
+El sonido de los tacones de Marta se escucha por la estancia, persiguiéndola como un depredador.
+—¡Ven aquí ahora mismo!
+Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
+Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar. Huele a humedad.
+Samantha se apoya contra la pared, jadeante. Está fría contra su espalda. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.
+Se ha librado. De momento.
+
+[[Volver al hall->Hall]]
+
+
+:: Marta Atrapada [escena-sin-titulo]
+<!-- lee: — | escribe: —
+     El segundo esquive falla y Marta la encierra en la 207 (D-14). La cordura ya bajó en el enlace (D-36); con cordura 0,
+     el texto se ve entero y el enlace lleva al Game Over (D-05). Conserva la llave (D-11).
+     Ficha: diseno/cap3/fichas/marta-atrapada.md. -->El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar por uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta, una mano dura se cierra sobre su muñeca.
+—¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
+Samantha intenta zafarse, pero el apretón es como una garra.
+—Vas a dejar de dar problemas de una vez…
+Sin darle oportunidad de responder, Marta la arrastra con brusquedad. Las zapatillas de Samantha rechinan contra las baldosas. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
+Llegan a una habitación. La misma en la que había despertado. Su *“celda disfrazada”*.
+Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hace trastabillar, y cierra tras ella con un portazo.
+Samantha se lleva la mano a la muñeca. El lugar donde la ha sujetado arde, enrojecido, palpitante por la presión. Afuera, el sonido metálico de una llave girando retumba como una sentencia.
+Clac.
+Silencio.
+Está atrapada de nuevo.
+
+[[Mirar a su alrededor->Habitación 207]]
+
+
+:: Marta Defensa [escena-sin-titulo]
+<!-- lee: — | escribe: —
+     Primer uso del cuchillo: hiere a Marta y se le abre la misma herida (D-29, M-15, SAM-13; nunca se explica). El cuchillo
+     ya pasó a usado en el enlace; lo conserva. Vuelve al hall sin marcar vuelta de sala (D-06).
+     Ficha: diseno/cap3/fichas/marta-defensa.md. -->Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de fastidio.
+Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
+Saca el cuchillo.
+El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+—¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+—No sabes lo que estás haciendo… —murmura, avanzando un paso más.
+De pronto, la enfermera se abalanza sobre ella.
+El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el antebrazo.
+El grito de la enfermera resuena por la estancia.
+Samantha, con los ojos muy abiertos, no espera a ver más. Sale corriendo. El eco de sus pasos se mezcla con la respiración agitada y el sonido distante de la maldición de Marta.
+Cuando llega al hall principal, se detiene, apoyándose contra la pared. Huele a desinfectante. Se lleva la mano al brazo derecho, y entonces siente un dolor punzante que no había estado ahí antes.
+Mira.
+Una línea roja, idéntica a la herida que le ha hecho a Marta, se abre en su propia piel.
+Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+—¿Qué… qué me está pasando…?
+El filo sigue manchado. Y ahora, también, lo está ella.
+
+[[Apartarse de la pared->Hall]]
+
+
+:: Marta Desarme [escena-sin-titulo]
+<!-- lee: — | escribe: —
+     Segundo uso del cuchillo: Marta, vendada, la desarma y la encierra en la 207 (D-13). Sin segunda herida (D-29). El
+     cuchillo ya salió del inventario y la cordura ya bajó en el enlace (D-36); con cordura 0, el enlace lleva al Game Over
+     (D-05). Conserva la llave (D-11). Ficha: diseno/cap3/fichas/marta-desarme.md. -->La respiración de Samantha se acelera.
+El silencio de la estancia se rompe cuando saca el cuchillo y lo sostiene con ambas manos, temblorosa pero decidida.
+La hoja refleja la luz pálida de la estancia.
+Marta se detiene en seco.
+Su mirada pasa del rostro de Samantha al cuchillo, y un gesto de molestia, casi de cansancio, cruza su rostro.
+Con la mano derecha se toca el antebrazo izquierdo, cubierto por vendas frescas, justo donde Samantha la hirió antes.
+—Otra vez con eso…
+Samantha retrocede un paso, sin bajar el arma.
+—No dejaré que me cojas…
+Durante un segundo, ambas se observan, inmóviles.
+Entonces Marta se lanza hacia adelante.
+Samantha reacciona por instinto, girando el cuerpo y tratando de cortar en horizontal, pero la enfermera le agarra la muñeca antes de que logre completar el movimiento.
+El impacto es seco.
+Marta le retuerce el brazo con fuerza.
+Samantha suelta un pequeño quejido de dolor.
+—Me haces daño…
+Marta la mira con una calma inquietante, como si disfrutara del control.
+—¿No te han enseñado que no se juega con cuchillos?
+El dolor recorre el brazo de Samantha como una corriente eléctrica.
+Trata de liberarse, pero el agarre de Marta es firme, implacable.
+Su respiración se vuelve entrecortada; el cuchillo tiembla entre sus dedos.
+Finalmente, no puede resistir más: lo deja caer.
+El sonido metálico del arma al chocar con el suelo resuena por toda la estancia.
+Marta no la suelta. Aparta el cuchillo de una patada, lejos, fuera de su alcance, sin aflojar ni un ápice la presión sobre su muñeca. Samantha lo oye girar sobre las baldosas hasta detenerse.
+—Se acabó —dice, y su voz suena casi aliviada—. Se acabaron los juegos.
+La arrastra fuera de la estancia sin mirarla siquiera. Samantha tropieza, se resiste, clava los talones en el suelo, pero el brazo retorcido le arranca cualquier intento de lucha.
+No recuerda el camino. Solo el dolor en la muñeca y el taconeo implacable delante de ella. Y el olor a desinfectante de los pasillos.
+Hasta que reconoce la puerta. La de su habitación.
+Marta la empuja dentro sin contemplaciones. La puerta se cierra con un golpe seco y, al otro lado, una llave gira en la cerradura.
+Clac.
+Samantha se deja caer contra la pared, frotándose la muñeca dolorida. Mira sus manos vacías.
+Ya no tiene nada con qué defenderse.
+
+[[Mirar a su alrededor->Habitación 207]]

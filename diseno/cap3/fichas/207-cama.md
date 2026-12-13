@@ -1,8 +1,8 @@
 ---
 id: cap3/207/cama
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: 207 Cama
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha]

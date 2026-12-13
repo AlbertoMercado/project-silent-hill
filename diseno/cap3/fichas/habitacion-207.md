@@ -1,8 +1,8 @@
 ---
 id: cap3/habitacion-207
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Habitación 207
 aprobacion: 2026-12-13
 tipo: hub
 personajes: [samantha, cheshire]

@@ -1,8 +1,8 @@
 ---
 id: cap3/marta/defensa
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Marta Defensa
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, marta]

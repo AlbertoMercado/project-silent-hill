@@ -1,8 +1,8 @@
 ---
 id: cap3/marta/opciones
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/cap3/marta/opciones
 aprobacion: 2026-12-13
 tipo: fragmento
 personajes: [samantha, marta]

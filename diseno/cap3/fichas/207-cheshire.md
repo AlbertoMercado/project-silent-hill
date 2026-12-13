@@ -1,8 +1,8 @@
 ---
 id: cap3/207/cheshire
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: 207 Cheshire
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, cheshire]

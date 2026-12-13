@@ -1,8 +1,8 @@
 ---
 id: cap3/marta/atrapada
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Marta Atrapada
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, marta]
