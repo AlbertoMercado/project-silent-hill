@@ -1,8 +1,8 @@
 ---
 id: cap3/consulta/escritorio
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Consulta Escritorio
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha]

@@ -1,8 +1,8 @@
 ---
 id: cap3/expediente/completo
 capitulo: 3
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Expediente Completo
 aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, marta]
