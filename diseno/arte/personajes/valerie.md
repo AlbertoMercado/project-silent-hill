@@ -18,10 +18,10 @@ Valerie: a young woman in her twenties. Long, straight, intensely red hair that 
 | pelo rojo intenso, largo hasta media espalda | autor, 2026-12-13 |
 | ojos verdes | autor, 2026-12-13 |
 | vestido rosado a juego con el pelo; zapatos de tacón elegantes del mismo color | autor, 2026-12-13 |
-| complexión, altura, rasgos de la cara | sin decidir: los fija su hoja de personaje |
+| complexión, cara, vestido midi de manga tres cuartos con cinturón | solo arte: `Valerie Anime Style v1.0.png` (autor, 2026-12-13) |
 
 ## Referencias
-- (ninguna todavía: la primera hoja aprobada será la referencia)
+- Concept Art/Personajes/Valerie/Valerie Anime Style v1.0.png
 
 ## Nunca
 - Vestido sucio, arrugado o de otro color: es inmaculado (VAL-01) y rosado.
