@@ -45,7 +45,7 @@ Si no existe, créalo con esta cabecera (es la que lee `tools/pendientes.py`):
 
 Tareas que pasan de un rol a otro. Reglas en `docs/ROLES.md`. Las dudas de canon (P-xx) viven en `bible/pendientes.md`.
 
-Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo fuera de su rol **lo añade aquí**; cada rol solo cierra las suyas.
+Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo fuera de su rol **lo añade aquí**; cada rol solo cierra las suyas. Cada tarea en una o dos frases; el detalle, en el diseño, la ficha o `docs/informes/`. Las tareas hechas están en `pendientes-archivo.md` (`python3 tools/pendientes.py --archivar` al cerrar la sesión).
 
 ## Siguiente sesión
 
@@ -60,13 +60,14 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 Luego:
 
 1. **Tareas de la sesión:** pon al día el estado de las que se tocaron (`hecha` con **Hecho (AAAA-MM-DD):** y un resumen de lo decidido; `en curso` con lo que falta). Cada rol solo cierra las suyas.
-2. **Lo detectado fuera del rol:** una fila nueva por cada cosa, con el siguiente id libre `T-xxx`, el rol que la hace, qué hay que hacer (con rutas y referencias concretas: D-xx, P-xx, fichero y pasaje), a quién bloquea y estado.
+2. **Lo detectado fuera del rol:** una fila nueva por cada cosa, con el siguiente id libre `T-xxx` (lo dice `python3 tools/pendientes.py --comprobar`; cuenta también el archivo), el rol que la hace, qué hay que hacer (con rutas y referencias concretas: D-xx, P-xx, fichero y pasaje), a quién bloquea y estado.
 3. **Decisiones del autor** dichas en la conversación y no escritas aún: al fichero que corresponda (dentro del rol) o a la tarea como texto.
-4. Valida el formato y saca la recomendación:
+4. Archiva las tareas hechas, valida el formato y saca la recomendación:
    ```bash
-   python3 tools/pendientes.py --comprobar
+   python3 tools/pendientes.py --archivar   # las `hecha` pasan a pendientes-archivo.md
    python3 tools/pendientes.py
    ```
+   Si avisa de una descripción larga, déjala en una o dos frases y lleva el detalle al diseño, la ficha o un informe.
 5. **Sección `## Siguiente sesión`** (encima de la tabla; sustituye la anterior, no se acumula). Debe poder leerse sola:
    ```markdown
    ## Siguiente sesión

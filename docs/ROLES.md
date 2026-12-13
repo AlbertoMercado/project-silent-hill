@@ -31,6 +31,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | `Capitulo N/fuente/` | código Harlowe | **Implementación** |
 | `tools/`, `docs/`, `shared/`, `tests/`, `prompts/`, `.github/`, `.claude/` (skills), `AGENTS.md`, `README.md` | arquitectura | **Arquitectura** |
 | `pendientes.md` (raíz) | tareas entre roles (T-xxx) | todos **añaden**; cada rol solo cierra las suyas |
+| `pendientes-archivo.md` (raíz) | tareas `hecha`, sacadas de `pendientes.md` con `python3 tools/pendientes.py --archivar` (T-129) | todos, solo con `--archivar`; no se editan a mano |
 
 `diseno/_plantilla.md` es la plantilla de ficha y `diseno/ejemplo-cap1-bano.md` un ejemplo (las mantiene Arquitectura).
 
@@ -71,10 +72,10 @@ Un rol mueve la ficha **un solo paso**. `python3 tools/comprobar_ficha.py <ficha
 2. Tareas que bloquean a otras, por este orden de dependencia: canon → diseño de capítulo → ficha → redacción → implementación.
 3. Entre iguales, la más antigua.
 
-`python3 tools/pendientes.py` aplica estas reglas a `pendientes.md`, imprime la lista priorizada, las bloqueadas y la línea para abrir la sesión (`--comprobar` solo valida el formato; prueba: `python3 tools/test_pendientes.py`). Una tarea urgente lleva «TEST ROTO» o «BUILD ROTO» en su descripción.
+`python3 tools/pendientes.py` aplica estas reglas a `pendientes.md`, imprime la lista priorizada, las bloqueadas y la línea para abrir la sesión (`--comprobar` valida el formato y dice el siguiente id libre; `--archivar` lleva las tareas `hecha` a `pendientes-archivo.md`; prueba: `python3 tools/test_pendientes.py`). Una tarea urgente lleva «TEST ROTO» o «BUILD ROTO» en su descripción.
 
 ## Protocolo de pendientes
-Formato en `pendientes.md`: `id · rol responsable · qué hay que hacer · bloquea a · estado (abierta / en curso / bloqueada / hecha)`. Quien detecta algo fuera de su rol lo **añade**, no lo arregla. Las dudas de canon (P-xx) siguen en `bible/pendientes.md`, que gestiona diseno-narrativo; un T-xxx puede enlazarlas.
+Formato en `pendientes.md`: `id · rol responsable · qué hay que hacer · bloquea a · estado (abierta / en curso / bloqueada / hecha)`. Quien detecta algo fuera de su rol lo **añade**, no lo arregla. Cada descripción, en una o dos frases con las rutas y referencias que hagan falta; el detalle largo va al diseño, a la ficha o a un informe en `docs/informes/` (`--comprobar` avisa de más de 1.500 caracteres en una tarea abierta). Las tareas hechas se archivan en `pendientes-archivo.md` al cerrar la sesión; los ids siguen sin repetirse entre los dos ficheros. Las dudas de canon (P-xx) siguen en `bible/pendientes.md`, que gestiona diseno-narrativo; un T-xxx puede enlazarlas.
 
 ## Relación con los prompts por tarea (`prompts/`, `tools/prompt.py`)
 Los prompts A-E siguen siendo las herramientas de cada rol: A (canon) → diseno-narrativo; B (fichas) → preparacion-pasaje; C (redacción) → generacion-pasaje; D (código) → implementacion; E (extraer canon de lo escrito) → diseno-narrativo, a partir de un pendiente.

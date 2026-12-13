@@ -1,6 +1,6 @@
 {
   "_comentario": "Rol -> rutas que puede modificar (globs; ** cruza carpetas). Espejo de docs/ROLES.md: si cambia uno, cambia el otro. Lo comprueba tools/comprobar_rol.py.",
-  "comunes": ["pendientes.md"],
+  "comunes": ["pendientes.md", "pendientes-archivo.md"],
   "roles": {
     "arquitectura": [
       "tools/**", "docs/**", "shared/**", "tests/**", "prompts/**", ".github/**",

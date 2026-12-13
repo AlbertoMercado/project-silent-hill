@@ -40,7 +40,7 @@
 ## Flujo con la IA
 | script | qué hace |
 |---|---|
-| `pendientes.py` | triaje de `pendientes.md`: lista priorizada y línea para abrir la siguiente sesión (`--comprobar` valida el formato) |
+| `pendientes.py` | triaje de `pendientes.md`: lista priorizada y línea para abrir la siguiente sesión (`--comprobar` valida el formato, contando `pendientes-archivo.md`, y dice el siguiente id libre; `--archivar` lleva allí las tareas `hecha`) |
 | `prompt.py` | genera el prompt completo de una tarea, listo para pegar |
 | `contexto.py` | paquete de contexto de la Biblia para una IA |
 | `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar (caps. 2 y 3; la palabra es el eslabón del capítulo dentro del código) |
