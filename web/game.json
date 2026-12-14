@@ -31,6 +31,45 @@
       "chapter": "02",
       "passage": "Libro",
       "title": "Diario"
+    },
+    {
+      "chapter": "03",
+      "passage": "Expediente",
+      "title": "Expediente"
     }
-  ]
+  ],
+  "condition": {
+    "variable": "estado's cordura",
+    "states": [
+      {
+        "value": 4,
+        "label": "Tranquila",
+        "level": "fine"
+      },
+      {
+        "value": 3,
+        "label": "Incómoda",
+        "level": "caution"
+      },
+      {
+        "value": 2,
+        "label": "Nerviosa",
+        "level": "danger"
+      },
+      {
+        "value": 1,
+        "label": "Pánico",
+        "level": "critical"
+      }
+    ],
+    "hideAuthorHud": "#hud"
+  },
+  "inventory": {
+    "variable": "estado's inventario"
+  },
+  "gameOver": {
+    "variable": "estado's cordura",
+    "below": 1,
+    "passage": "Game Over"
+  }
 }
