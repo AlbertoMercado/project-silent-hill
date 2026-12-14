@@ -6,7 +6,7 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-13, al cerrar una sesión larga: cierre del cap. 3 (T-125, T-126, T-005) y su publicación en `integration` con vista previa en Netlify; retrospectiva y sus mejoras (T-128 a T-133, informe en `docs/informes/retro-cap3.md`); regla de subida por rama (T-132); guía de arte (`diseno/arte/`, `tools/prompt_arte.py`) con las siete fichas visuales aprobadas y las referencias de Valerie y Derek. Todo mergeado en `integration`._
+_Actualizado: 2026-12-14, al cerrar la sesión de implementacion sobre T-137 (etiquetas de hablante con color en el cap. 3 y el fragmento 1 de la Verdad; colores de Valerie, Derek y Justin en `bible/estilo.md`; `tools/etiquetar_dialogos.py`). Antes, 2026-12-13: cierre del cap. 3 y su publicación en `integration`, retrospectiva (T-128 a T-133) y guía de arte._
 
 **Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). Las tareas de los roles esperan todas a la estructura del cap. 4.
 
@@ -18,7 +18,7 @@ _Actualizado: 2026-12-13, al cerrar una sesión larga: cierre del cap. 3 (T-125,
 3. Imágenes: `python3 tools/prompt_arte.py --estilo <anime|hoja|poster|dibujo-justin> --personajes a,b --escena "…"` y el método de `diseno/arte/README.md`; cada imagen aprobada va a `Concept Art/` y a `diseno/arte/registro.md`.
 4. Subidas (T-132): a la rama de trabajo sin preguntar si pasan las comprobaciones; a `integration` y `master`, con aprobación del autor.
 
-**Dónde se quedó:** todo en `integration`. Falta el merge a `master` (anunciado a Jorge para mañana o el martes). Ramas ya mergeadas que esta sesión no puede borrar en GitHub (403): `arte-valerie`, `arte-hartmann`, `arte-marta`, `fichas-valerie-derek`, `guia-arte`, `retrospectiva` y la de este cierre; las borra el autor (`git push origin --delete …`).
+**Dónde se quedó:** todo en `integration`. Falta el merge a `master` (anunciado a Jorge para mañana o el martes). Ramas ya mergeadas que esta sesión no puede borrar en GitHub (403): `arte-valerie`, `arte-hartmann`, `arte-marta`, `fichas-valerie-derek`, `guia-arte`, `retrospectiva` y la de este cierre; las borra el autor (`git push origin --delete …`). T-137 está en `integration` (sin merge a `master`) con vista previa en Netlify (https://6b1f1265d96c263a4e0e6701--the-samantha-sh-project.netlify.app); falta que el autor la revise y, si le vale, la pase a producción.
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|

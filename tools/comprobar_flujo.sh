@@ -12,7 +12,7 @@ ejecutar() {
 }
 
 # 1. Pruebas de las propias herramientas
-for t in comprobar_ficha comprobar_rol comprobar_grafo comprobar_pasaje pendientes revisar_texto rellenar_ficha preparar_implementacion prompt_arte; do
+for t in comprobar_ficha comprobar_rol comprobar_grafo comprobar_pasaje pendientes revisar_texto rellenar_ficha preparar_implementacion prompt_arte etiquetar_dialogos; do
   ejecutar python3 "tools/test_$t.py"
 done
 

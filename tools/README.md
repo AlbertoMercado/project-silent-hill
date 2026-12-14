@@ -25,6 +25,7 @@
 | `prompt_arte.py --estilo E --personajes a,b --escena "…"` | prompt de una imagen para Gemini desde la guía de arte (`diseno/arte/`): estilo fijo, descripción de cada personaje tal cual, escena y restricciones, y la lista de referencias que hay que adjuntar (`--lista`: estilos y fichas) |
 | `comprobar_pasaje.py <carpeta>` | el pasaje implementado coincide con la «narración enriquecida» de su ficha (exacto o por líneas); `--formas <ficha>` dice cómo se tratará cada línea, sin necesitar el pasaje (formas admitidas en `diseno/_plantilla.md`) |
 | `revisar_texto.py <ficha>` | revisión mecánica de texto narrativo (OK / AVISO / BLOQUEA); `--ortografia` (Hunspell es_ES con `spylls` y `diccionario-proyecto.txt`) y `--tiempo-verbal` (spaCy, EST-01) son opcionales: instalación en su docstring; no ven las erratas que forman otra palabra («mi» por «mí») |
+| `etiquetar_dialogos.py --listar <carpetas>` · `etiquetar_dialogos.py <asignación> --fichas <carpeta>` | pone la etiqueta de hablante con su color (`bible/estilo.md`) a los diálogos sin ella, en pasajes y fichas; el hablante de cada línea lo asigna una persona en la plantilla que saca `--listar` (claves: `--claves`). Para un texto que llega sin etiquetas, como el cap. 3; si `--listar` no saca nada, no falta ninguna |
 | `diccionario-proyecto.txt` | palabras propias del proyecto para `--ortografia`; lo decide el autor |
 | `comprobar_contenido.py` | demuestra que mover ficheros de texto no cambió su contenido |
 | `capitulos_afectados.sh [base]` | capítulos cuyo test hay que ejecutar según lo cambiado |
@@ -37,7 +38,7 @@
 | `test_juego.py` | HUD, cordura y Game Over (`docs/JUEGO.md`) |
 | `test_verdad.py` | lector de la Verdad (`docs/VERDAD.md`) |
 | `test_aviso.py` | aviso de contenido |
-| `test_comprobar_*.py`, `test_pendientes.py`, `test_revisar_texto.py`, `test_rellenar_ficha.py`, `test_preparar_implementacion.py`, `test_prompt_arte.py` | pruebas de las propias herramientas |
+| `test_comprobar_*.py`, `test_pendientes.py`, `test_revisar_texto.py`, `test_etiquetar_dialogos.py`, `test_rellenar_ficha.py`, `test_preparar_implementacion.py`, `test_prompt_arte.py` | pruebas de las propias herramientas |
 
 ## Flujo con la IA
 | script | qué hace |
