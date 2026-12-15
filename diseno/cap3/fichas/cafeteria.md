@@ -46,7 +46,6 @@ Extrañeza; un instante de rubor adolescente en medio de lo raro.
 <!-- Texto del autor (T-060): sin base en el .twee (pasaje vacío); borrador desde el esquema (línea 54 y 60), JUS-01 y D-20, aprobado tal cual por el autor (2026-12-03).
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Primera visita**
-
 Samantha empuja la puerta de la cafetería y el ruido la golpea de frente: el entrechocar de cubiertos, el arrastre de sillas, un murmullo de voces que se pisan unas a otras sin que pueda distinguir una sola palabra.
 Está llena. Extrañamente llena. Hay gente en todas las mesas, gente de pie, gente que va y viene con bandejas entre las manos. Samantha recorre la sala con la mirada, pero no consigue fijarla en ningún rostro. Cada vez que lo intenta, la cara se le escurre, como si la mirara de reojo aunque la tenga delante.
 Por lo demás, es una cafetería como cualquier otra: mesas alineadas y una barra de autoservicio a un lado. La gente se amontona en fila, coge una bandeja y la va empujando por la barra, recogiendo platos y envases, hasta llegar a la cajera que espera al final para cobrar. Nadie parece reparar en ella.
@@ -55,9 +54,7 @@ Como si hubiera notado algo, el chico alza la vista.
 Sus miradas se cruzan.
 Samantha siente que las mejillas le arden y aparta los ojos de golpe, hacia cualquier sitio: la barra, el suelo. Al darse cuenta de lo que acaba de hacer, la vergüenza es aún mayor. Toma aire y vuelve a levantar la mirada hacia el fondo.
 La mesa está vacía.
-
 **Segunda visita y siguientes**
-
 Samantha vuelve a la cafetería. Nada ha cambiado: el mismo murmullo, el mismo ir y venir de bandejas, la misma fila arrastrándose a lo largo de la barra hasta la cajera. La gente se mueve de un lado a otro entre las mesas, compra comida y se la come sin prestar atención a nada más. La cafetería sigue ajena a todo, también a ella.
 Sin poder evitarlo, sus ojos buscan la mesa del fondo.
 
@@ -69,7 +66,6 @@ Sin poder evitarlo, sus ojos buscan la mesa del fondo.
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Primera visita**
-
 Samantha empuja la puerta de la cafetería y el ruido la golpea de frente: el entrechocar de cubiertos, el arrastre de sillas, un murmullo de voces que se pisan unas a otras sin que pueda distinguir una sola palabra.
 Está llena. Extrañamente llena. Hay gente en todas las mesas, gente de pie, gente que va y viene con bandejas entre las manos. Samantha recorre la sala con la mirada, pero no consigue fijarla en ningún rostro. Cada vez que lo intenta, la cara se le escurre, como si la mirara de reojo aunque la tenga delante.
 Por lo demás, es una cafetería como cualquier otra: mesas alineadas y una barra de autoservicio a un lado. Huele a café recalentado y a aceite de freír. La gente se amontona en fila, coge una bandeja y la va empujando por la barra, recogiendo platos y envases, hasta llegar a la cajera que espera al final para cobrar. Nadie parece reparar en ella.
@@ -78,9 +74,7 @@ Como si hubiera notado algo, el chico alza la vista.
 Sus miradas se cruzan.
 Samantha siente que las mejillas le arden y aparta los ojos de golpe, hacia cualquier sitio: la barra, el suelo. Al darse cuenta de lo que acaba de hacer, la vergüenza es aún mayor. Toma aire y vuelve a levantar la mirada hacia el fondo.
 La mesa está vacía.
-
 **Segunda visita y siguientes**
-
 Samantha vuelve a la cafetería. Nada ha cambiado: el mismo murmullo, el mismo ir y venir de bandejas, la misma fila arrastrándose a lo largo de la barra hasta la cajera. La gente se mueve de un lado a otro entre las mesas, compra comida y se la come sin prestar atención a nada más. La cafetería sigue ajena a todo, también a ella. Sigue oliendo a café recalentado.
 Sin poder evitarlo, sus ojos buscan la mesa del fondo.
 

@@ -48,17 +48,11 @@ Todo está exactamente igual que la primera vez.
 El escritorio metálico sigue bajo la pequeña ventana alta, por la que apenas entra la luz. El cajón torcido aún parece pedir ayuda para cerrarse, y sobre el metal, el polvo ha vuelto a dibujar las mismas líneas que sus dedos borraron horas atrás.
 El somier oxidado sigue chirriando al menor movimiento del aire, como si respirara con ella. La puerta del baño, entreabierta, deja ver el reflejo velado del espejo interior, un rectángulo gris donde el rostro de Samantha parece negarse a existir.
 El tiempo no ha pasado, o tal vez lo ha hecho solo para ella.
-
 **Caso 1. Sin herida en el antebrazo**
-
 Una parte de su mente quiere creer que todo lo anterior —Marta, la huida, la persecución— ha sido un sueño. Pero el dolor en la muñeca, la garganta seca y el temblor en las manos le recuerdan que es real.
-
 **Caso 2. Con la herida del antebrazo**
-
 Una parte de su mente quiere creer que todo lo anterior —Marta, la huida, la persecución— ha sido un sueño. Pero el dolor en la muñeca, el escozor del corte en el antebrazo, la garganta seca y el temblor en las manos le recuerdan que es real.
-
 **Texto común (los dos casos)**
-
 O tan real como puede ser en aquel lugar.
 Samantha alza la vista hacia la ventana. Está demasiado alta para asomarse; entre los tres barrotes, el cristal, cubierto de una fina película blanquecina, apenas deja pasar una luz sucia. Siente cómo el aire estancado le oprime el pecho.
 Todo huele igual que antes: a desinfectante barato, a ropa húmeda, a resignación.
@@ -79,17 +73,11 @@ Todo está exactamente igual que la primera vez.
 El escritorio metálico sigue bajo la pequeña ventana alta, por la que apenas entra la luz. El cajón torcido aún parece pedir ayuda para cerrarse, y sobre el metal, el polvo ha vuelto a dibujar las mismas líneas que sus dedos borraron horas atrás.
 El somier oxidado sigue chirriando al menor movimiento del aire, como si respirara con ella. La puerta del baño, entreabierta, deja ver el reflejo velado del espejo interior, un rectángulo gris donde el rostro de Samantha parece negarse a existir.
 El tiempo no ha pasado, o tal vez lo ha hecho solo para ella.
-
 **Caso 1. Sin herida en el antebrazo**
-
 Una parte de su mente quiere creer que todo lo anterior —Marta, la huida, la persecución— ha sido un sueño. Pero el dolor en la muñeca, la garganta seca y el temblor en las manos le recuerdan que es real.
-
 **Caso 2. Con la herida del antebrazo**
-
 Una parte de su mente quiere creer que todo lo anterior —Marta, la huida, la persecución— ha sido un sueño. Pero el dolor en la muñeca, el escozor del corte en el antebrazo, la garganta seca y el temblor en las manos le recuerdan que es real.
-
 **Texto común (los dos casos)**
-
 O tan real como puede ser en aquel lugar.
 Samantha alza la vista hacia la ventana. Está demasiado alta para asomarse; entre los tres barrotes, el cristal, cubierto de una fina película blanquecina, apenas deja pasar una luz sucia. Siente cómo el aire estancado, frío y con olor a metal oxidado, le oprime el pecho.
 Todo huele igual que antes: a desinfectante barato, a ropa húmeda, a resignación.

@@ -43,7 +43,6 @@ Respiro.
 <!-- Texto del autor (T-060): base, «Baño» del .twee (diálogo con raya). Sin anomalía en el espejo («el espejo le devuelve un gesto agotado», no «la observa»); «la penumbra» en lugar de «oscuridad» (el fluorescente está encendido). Sin variante por la herida (opción a de la DUDA). Caso 2: insistencia común de `207-cama` (T-088). Aprobado por el autor (2026-12-09).
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Texto común (los dos casos)**
-
 Samantha se acerca al pequeño baño y empuja la puerta con la palma.
 El chirrido de las bisagras resuena en el silencio, y una ráfaga de aire húmedo la envuelve.
 El espacio es tan estrecho que casi puede tocar las paredes con ambos brazos.
@@ -56,20 +55,17 @@ El sonido se apaga rápido, absorbido por las paredes.
 Entonces abre el grifo: el agua sale tibia, sucia al principio, y se echa un poco en la cara.
 El contacto la despierta.
 Se incorpora, respira hondo y vuelve a mirarse en el reflejo. Esta vez, hay algo distinto en su mirada: determinación.
-
 **Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
-
 De repente, un ruido a su espalda la hace tensarse.
 Un leve crujido, como si algo rozara el suelo en la habitación.
 Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
 Nada. Solo la penumbra y la cama vacía al fondo.
 Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
+
 (text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
-
 Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
-
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Tumbarse en la cama»: va a `207 Cama`.
 - «Inspeccionar el escritorio»: va a `207 Escritorio`.
@@ -79,7 +75,6 @@ Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Texto común (los dos casos)**
-
 Samantha se acerca al pequeño baño y empuja la puerta con la palma.
 El chirrido de las bisagras resuena en el silencio, y una ráfaga de aire húmedo, con olor a óxido, la envuelve.
 El espacio es tan estrecho que casi puede tocar las paredes con ambos brazos.
@@ -92,20 +87,17 @@ El sonido se apaga rápido, absorbido por las paredes.
 Entonces abre el grifo: el agua sale tibia, sucia al principio, y se echa un poco en la cara.
 El contacto la despierta. Las gotas le resbalan por el cuello, frías ya.
 Se incorpora, respira hondo y vuelve a mirarse en el reflejo. Esta vez, hay algo distinto en su mirada: determinación.
-
 **Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
-
 De repente, un ruido a su espalda la hace tensarse.
 Un leve crujido, como si algo rozara el suelo en la habitación.
 Samantha gira la cabeza por encima del hombro, con un pequeño sobresalto.
 Nada. Solo la penumbra y la cama vacía al fondo.
 Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, más claro, seguido de una voz que la atraviesa como un escalofrío.
+
 (text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
-
 Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
-
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Tumbarse en la cama»: va a `207 Cama`.
 - «Inspeccionar el escritorio»: va a `207 Escritorio`.

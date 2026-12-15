@@ -50,17 +50,12 @@ Sobrio. Extrañeza ante el propio cuerpo: con marcas, reconocimiento sin recuerd
 <!-- Texto del autor (T-068): la frase «Temblando, baja la mirada…» de «Expediente Completo» del `.twee` (sin el espacio final), y después «Cicatriz» (caso 1, erratas «esta marcada» → «está marcada» y «aún esta sensible» → «aún está sensible») o «Sin Cicatriz» (caso 2, con las dos frases de la DUDA reescritas por el autor: sin «bajo la luz fría de la sala» y con «un corte» sin etiqueta). Aprobado por el autor (2026-12-10).
 Texto plano: la implementación lo traduce a Harlowe. -->
 **Texto común (los dos casos)**
-
 Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente.
-
 **Caso 1. Con marcas (`_brazos` es `"marcados"`)**
-
 La piel está marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
 Entonces ve una marca más fresca.
 En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún está sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.
-
 **Caso 2. Sin marcas (`_brazos` es `"limpios"`)**
-
 Pero su piel está limpia.
 Los antebrazos, pálidos, no muestran ninguna marca. Ni cortes antiguos, ni cicatrices, ni señales frescas. Solo la textura natural de la piel, suave y sin historias que contar.
 Se queda observándolos largo rato, como si la ausencia de heridas fuera en sí misma una anomalía.
@@ -73,17 +68,12 @@ La contradicción le hiela el pecho.
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Texto común (los dos casos)**
-
 Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente. Nota el pulso golpeándole en las muñecas.
-
 **Caso 1. Con marcas (`_brazos` es `"marcados"`)**
-
 La piel está marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
 Entonces ve una marca más fresca.
 En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún está sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.
-
 **Caso 2. Sin marcas (`_brazos` es `"limpios"`)**
-
 Pero su piel está limpia.
 Los antebrazos, pálidos, no muestran ninguna marca. Ni cortes antiguos, ni cicatrices, ni señales frescas. Solo la textura natural de la piel, suave y sin historias que contar.
 Se queda observándolos largo rato, como si la ausencia de heridas fuera en sí misma una anomalía. Pasa los dedos por encima, despacio: nada interrumpe el tacto.

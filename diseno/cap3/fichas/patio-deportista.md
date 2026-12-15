@@ -42,9 +42,13 @@ Ninguna.
 Texto plano: la implementación lo traduce a Harlowe. -->
 Samantha se acerca despacio, con precaución, sin apartar la vista del chico. Nadie más parece haberse dado cuenta de la caída.
 Él sigue en el suelo, a cuatro patas, con la cabeza colgando entre los hombros. Respira a bocanadas, con un silbido ronco que le sale del pecho. Tiene las palmas raspadas contra el cemento, y el sudor le gotea de la frente y se pierde en el suelo gris.
+
 (text-colour:yellow)[Samantha:] —¿Estás bien? —pregunta Samantha, en voz baja.
+
 Él no parece oírla. Golpea el suelo con el puño, una vez, sin fuerza.
+
 (text-colour:green)[Deportista:] —Maldita sea… —jadea—. Otra vez… No es suficiente… Tengo que mejorar el rendimiento… Tengo que mejorar…
+
 Repite las palabras entre dientes, como una letanía, mientras intenta incorporarse y los brazos le tiemblan. Samantha se detiene a un paso de él, sin saber muy bien qué hacer.
 
 **Enlaces**
@@ -55,9 +59,13 @@ Repite las palabras entre dientes, como una letanía, mientras intenta incorpora
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 Samantha se acerca despacio, con precaución, sin apartar la vista del chico. Nadie más parece haberse dado cuenta de la caída.
 Él sigue en el suelo, a cuatro patas, con la cabeza colgando entre los hombros. Respira a bocanadas, con un silbido ronco que le sale del pecho. Huele a sudor. Tiene las palmas raspadas contra el cemento, y el sudor le gotea de la frente y se pierde en el suelo gris.
+
 (text-colour:yellow)[Samantha:] —¿Estás bien? —pregunta Samantha, en voz baja.
+
 Él no parece oírla. Golpea el suelo con el puño, una vez, sin fuerza.
+
 (text-colour:green)[Deportista:] —Maldita sea… —jadea—. Otra vez… No es suficiente… Tengo que mejorar el rendimiento… Tengo que mejorar…
+
 Repite las palabras entre dientes, como una letanía, mientras intenta incorporarse y los brazos le tiemblan. Samantha se detiene a un paso de él, sin saber muy bien qué hacer.
 
 **Enlaces**

@@ -41,29 +41,27 @@ Repaso inquieto.
 <!-- Texto del autor (T-060): base, «Escritorio 207» del .twee (diálogo con raya), ajustado a L207-01 (escritorio metálico: «el frío del metal, los pequeños arañazos» en lugar de la madera y sus grietas). Objetos de L207-02: opción b de la DUDA (los aparta y no abre el libro). Caso 2: insistencia común de `207-cama` (T-088). Aprobado por el autor (2026-12-09).
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Texto común (los dos casos)**
-
 Samantha se acerca al escritorio con pasos lentos, arrastrando el cansancio.
 Agarra la silla y la aparta con un leve chirrido de patas contra el suelo. El sonido rompe el silencio denso de la habitación.
 Deja el hueco justo para sentarse y lo hace despacio, como si cada movimiento pesara más que el anterior.
 Aparta a un lado el vaso de plástico y el cuaderno de esquinas dobladas. El libro de cuero sigue en el mismo sitio. No lo abre; recuerda demasiado bien lo que dice.
 Apoya los codos sobre el escritorio y se lleva las manos a la cabeza.
 El polvo que cubre la superficie se adhiere a su piel, y bajo la yema de los dedos siente el frío del metal, los pequeños arañazos que recorren el mueble como venas secas.
+
 (text-colour:yellow)[Samantha:] —Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
+
 Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes.
 El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
-
 **Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
-
 De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
 Samantha levanta la vista y mira por encima del hombro.
 Nada. La puerta sigue igual, inmóvil, muda.
 Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
+
 (text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
-
 Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
-
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Tumbarse en la cama»: va a `207 Cama`.
 - «Ir al baño»: cordura +1 (`_frag/cordura/cambiar`) y va a `207 Baño`.
@@ -73,29 +71,27 @@ Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Texto común (los dos casos)**
-
 Samantha se acerca al escritorio con pasos lentos, arrastrando el cansancio.
 Agarra la silla y la aparta con un leve chirrido de patas contra el suelo. El sonido rompe el silencio denso de la habitación.
 Deja el hueco justo para sentarse y lo hace despacio, como si cada movimiento pesara más que el anterior.
 Aparta a un lado el vaso de plástico y el cuaderno de esquinas dobladas. El libro de cuero sigue en el mismo sitio. No lo abre; recuerda demasiado bien lo que dice.
 Apoya los codos sobre el escritorio y se lleva las manos a la cabeza.
 El polvo que cubre la superficie, seco y fino, se adhiere a su piel, y bajo la yema de los dedos siente el frío del metal, los pequeños arañazos que recorren el mueble como venas secas.
+
 (text-colour:yellow)[Samantha:] —Debe haber alguna forma… —murmura, frotándose las sienes con los dedos.
+
 Cierra los ojos unos segundos, intentando pensar, pero las ideas se enredan, dispersas, como si su mente también estuviera encerrada entre esas paredes. Solo el zumbido del fluorescente llena el hueco entre una idea y otra.
 El aire huele a metal, a encierro, a algo rancio que no sabe si proviene del hospital o de ella misma.
-
 **Caso 1. Primera llamada (`habitacion_207` es sin_explorar)**
-
 De pronto, un sonido leve en la puerta corta el hilo de sus pensamientos.
 Samantha levanta la vista y mira por encima del hombro.
 Nada. La puerta sigue igual, inmóvil, muda.
 Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la vez.
+
 (text-colour:purple)[Cheshire: ] —¿Estás ahí?
 
 **Caso 2. Cheshire insiste (`habitacion_207` es explorada)**
-
 Muestra `_frag/cap3/207/insiste` (texto común a las tres subescenas; regla 7).
-
 **Enlaces (los dos casos; todos pasan `habitacion_207` a explorada)**
 - «Tumbarse en la cama»: va a `207 Cama`.
 - «Ir al baño»: cordura +1 (`_frag/cordura/cambiar`) y va a `207 Baño`.

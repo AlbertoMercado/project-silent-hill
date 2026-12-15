@@ -44,7 +44,6 @@ Calma rota por el estruendo; vergüenza.
 <!-- Texto del autor (T-060): sin base en el .twee (pasaje vacío); borrador desde el esquema (línea 63), SAM-12 y D-21, aprobado tal cual por el autor (2026-12-03).
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Primera visita**
-
 La puerta se cierra a su espalda sin hacer ruido, y Samantha se queda quieta un momento en la entrada.
 El silencio aquí es distinto. No es el silencio hueco de los pasillos del hospital, sino uno espeso y cuidado, como si alguien lo hubiera ido colocando con esmero, libro a libro. La sala se abre en varios pasillos largos, con mesas alargadas entre estanterías que suben casi hasta el techo, repletas de lomos de todos los colores y grosores. Junto a la entrada, tras un pequeño escritorio que hace de recepción, una mujer pasa las hojas de un registro sin levantar la vista.
 En las mesas hay gente leyendo. Inclinados sobre los libros, inmóviles, como si llevaran ahí desde siempre. Nadie habla. Nadie la mira.
@@ -53,12 +52,12 @@ Tan absorta va que no ve el carrito.
 Se lo lleva por delante con la cadera. El carrito se tambalea, choca contra la estantería y los libros que lleva encima se desploman contra el suelo, uno tras otro, en una cascada de golpes secos. En aquel silencio, el estruendo es ensordecedor.
 Todas las cabezas se giran hacia ella a la vez.
 La recepcionista se levanta del escritorio. Sus pasos, cortos y rápidos, son lo único que se oye mientras se acerca. Se planta frente a Samantha con los labios apretados.
+
 (text-colour:grey)[Recepcionista:] —Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
 (text-colour:yellow)[Samantha:] —Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
+
 La mujer la sostiene con la mirada un segundo más. Luego vuelve a su escritorio. Una a una, las cabezas regresan a sus libros, y el silencio se cierra otra vez sobre la sala, como el agua sobre una piedra.
-
 **Segunda visita y siguientes**
-
 Samantha vuelve a entrar en la biblioteca, esta vez con mucho cuidado de dónde pone los pies. Todo sigue igual: el silencio espeso, los pasillos de estanterías, los lectores inmóviles sobre sus libros.
 Desde su escritorio, la recepcionista levanta la vista y la sigue con la mirada, con los labios apretados, como si esperara el próximo estruendo. Samantha agacha la cabeza y procura no hacer ni un ruido.
 
@@ -69,7 +68,6 @@ Desde su escritorio, la recepcionista levanta la vista y la sigue con la mirada,
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Primera visita**
-
 La puerta se cierra a su espalda sin hacer ruido, y Samantha se queda quieta un momento en la entrada. El aire es más templado que en el hall.
 El silencio aquí es distinto. No es el silencio hueco de los pasillos del hospital, sino uno espeso y cuidado, como si alguien lo hubiera ido colocando con esmero, libro a libro. La sala se abre en varios pasillos largos, con mesas alargadas entre estanterías que suben casi hasta el techo, repletas de lomos de todos los colores y grosores. Junto a la entrada, tras un pequeño escritorio que hace de recepción, una mujer pasa las hojas de un registro sin levantar la vista.
 En las mesas hay gente leyendo. Inclinados sobre los libros, inmóviles, como si llevaran ahí desde siempre. Nadie habla. Nadie la mira.
@@ -78,12 +76,12 @@ Tan absorta va que no ve el carrito.
 Se lo lleva por delante con la cadera. El borde se le clava en el costado. El carrito se tambalea, choca contra la estantería y los libros que lleva encima se desploman contra el suelo, uno tras otro, en una cascada de golpes secos. Del suelo sube un olor a polvo y a papel. En aquel silencio, el estruendo es ensordecedor.
 Todas las cabezas se giran hacia ella a la vez.
 La recepcionista se levanta del escritorio. Sus pasos, cortos y rápidos, son lo único que se oye mientras se acerca. Se planta frente a Samantha con los labios apretados.
+
 (text-colour:grey)[Recepcionista:] —Aquí no se puede hacer ruido —susurra, y el susurro corta más que un grito—. Si no sabes estar en silencio, márchate.
 (text-colour:yellow)[Samantha:] —Lo… lo siento —murmura Samantha, con la cara ardiendo—. No lo he visto.
+
 La mujer la sostiene con la mirada un segundo más. Luego vuelve a su escritorio. Una a una, las cabezas regresan a sus libros, y el silencio se cierra otra vez sobre la sala, como el agua sobre una piedra.
-
 **Segunda visita y siguientes**
-
 Samantha vuelve a entrar en la biblioteca, esta vez con mucho cuidado de dónde pone los pies. Todo sigue igual: el silencio espeso, los pasillos de estanterías, los lectores inmóviles sobre sus libros. Huele a papel viejo.
 Desde su escritorio, la recepcionista levanta la vista y la sigue con la mirada, con los labios apretados, como si esperara el próximo estruendo. Samantha agacha la cabeza y procura no hacer ni un ruido.
 

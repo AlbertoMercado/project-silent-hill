@@ -72,6 +72,7 @@ Suspira con fuerza y cierra los ojos durante unos segundos, como si estuviera co
 Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquietante que antes.
 
 (text-colour:purple)[Cheshire: ] —O tal vez… es que tienes demasiado miedo para continuar.]
+
 (else-if:$codigo's intentos is 2)[Cheshire chasquea la lengua. Esta vez no hay desconcierto en su cara, solo una paciencia que se agota.
 
 (text-colour:purple)[Cheshire: ] —¿Otra vez? —ladea la cabeza, despacio—. Eso no lo conozco. No lo conocía antes y no lo voy a conocer ahora.
@@ -79,6 +80,7 @@ Cuando los abre de nuevo, la sonrisa vuelve a su rostro, más torcida e inquieta
 La oscuridad que la rodea se espesa un poco, como si respirara con ella.
 
 (text-colour:purple)[Cheshire: ] —Vuelve a intentarlo… y esta vez, piensa.]
+
 (else:)[Cheshire ya no sonríe. Se cruza de brazos y tamborilea con los dedos sobre el codo, sin apartar la vista.
 
 (text-colour:purple)[Cheshire: ] —¿De verdad? ¿Esto otra vez?

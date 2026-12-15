@@ -66,6 +66,7 @@ Impaciencia juguetona que se agria: burla al principio, enfado contenido al fina
 Da un saltito y se balancea sobre los talones, sin dejar de sonreír.
 
 (text-colour:purple)[Cheshire: ] —Venga, que no muerdo… mucho.]
+
 (else-if:$codigo's intentos is 2)[El canturreo se corta de golpe. Cheshire se queda quieta, con la cabeza inclinada, y su sonrisa se estrecha.
 
 (text-colour:purple)[Cheshire: ] —¿Otra vez nada? —suelta una risa corta, sin ganas—. El silencio no me lleva a ninguna parte, ¿sabes? Y a ti tampoco.
@@ -73,6 +74,7 @@ Da un saltito y se balancea sobre los talones, sin dejar de sonreír.
 La oscuridad se arremolina a sus pies, inquieta.
 
 (text-colour:purple)[Cheshire: ] —Dímelo. Ahora.]
+
 (else:)[Cheshire suelta un suspiro largo, teatral, y se deja caer sentada en la oscuridad, con la barbilla apoyada en las manos.
 
 (text-colour:purple)[Cheshire: ] —Está bien. Te lo pondré fácil, ya que tú no pones nada de tu parte —levanta un dedo—. Al terminar, apareció algo escrito. Justo al final, antes de llegar aquí. Eso es lo que quiero. Cópialo tal cual.

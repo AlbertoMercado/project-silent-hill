@@ -45,13 +45,17 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 Samantha se gira hacia la puerta, de donde proviene aquella voz tan inconfundible.
 Durante un instante siente el impulso de acercarse, pero algo dentro de ella —cansancio, miedo o simple resignación— la detiene.
 Permanece inmóvil, observando la pintura desconchada del marco, como si esperara que la puerta respondiera por sí sola.
+
 (text-colour:purple)[Cheshire: ] —¿Hola?
+
 La voz resuena otra vez, suave, casi juguetona, seguida de tres golpes secos.
 Samantha no contesta.
 El eco de los nudillos rebota en las paredes y se disuelve en el silencio.
 Por unos segundos, solo se oye el zumbido eléctrico del fluorescente, ese sonido que se clava en la cabeza cuando todo lo demás calla.
 Cheshire insiste, esta vez más cerca, como si hablara desde el otro lado del pensamiento.
+
 (text-colour:purple)[Cheshire: ] —Sé que me oyes…
+
 Samantha aprieta los labios. No se mueve.
 Durante un largo instante, nada. Luego, un suspiro al otro lado de la puerta, largo, exagerado.
 Unos pasos ligeros se alejan por el pasillo, hasta que el silencio vuelve a tragárselo todo.
@@ -61,7 +65,6 @@ El cerrojo se descorre solo, despacio, y la puerta se entreabre apenas un palmo,
 Al otro lado, el pasillo espera en penumbra. Vacío.
 Samantha se queda mirando la rendija un buen rato, sin entender. Después se acerca, con el corazón golpeándole en el pecho, y se asoma. Nadie. Solo el zumbido de los fluorescentes y el olor a desinfectante.
 Sea como sea, no piensa desaprovecharlo.
-
 **Enlace**
 - «Volver al hall»: va a `Hall` (Samantha sale de la habitación, T-084).
 
@@ -70,13 +73,17 @@ Sea como sea, no piensa desaprovecharlo.
 Samantha se gira hacia la puerta, de donde proviene aquella voz tan inconfundible.
 Durante un instante siente el impulso de acercarse, pero algo dentro de ella —cansancio, miedo o simple resignación— la detiene.
 Permanece inmóvil, observando la pintura desconchada del marco, como si esperara que la puerta respondiera por sí sola.
+
 (text-colour:purple)[Cheshire: ] —¿Hola?
+
 La voz resuena otra vez, suave, casi juguetona, seguida de tres golpes secos.
 Samantha no contesta.
 El eco de los nudillos rebota en las paredes y se disuelve en el silencio.
 Por unos segundos, solo se oye el zumbido eléctrico del fluorescente, ese sonido que se clava en la cabeza cuando todo lo demás calla.
 Cheshire insiste, esta vez más cerca, como si hablara desde el otro lado del pensamiento.
+
 (text-colour:purple)[Cheshire: ] —Sé que me oyes…
+
 Samantha aprieta los labios. No se mueve. Nota el aire frío en la nuca.
 Durante un largo instante, nada. Luego, un suspiro al otro lado de la puerta, largo, exagerado.
 Unos pasos ligeros, amortiguados por el metal de la puerta, se alejan por el pasillo, hasta que el silencio vuelve a tragárselo todo.
@@ -86,7 +93,6 @@ El cerrojo se descorre solo, despacio, y la puerta se entreabre apenas un palmo,
 Al otro lado, el pasillo espera en penumbra. Vacío.
 Samantha se queda mirando la rendija un buen rato, sin entender. Después se acerca, con el corazón golpeándole en el pecho, y se asoma. Nadie. Solo el zumbido de los fluorescentes y el olor a desinfectante.
 Sea como sea, no piensa desaprovecharlo.
-
 **Enlace**
 - «Volver al hall»: va a `Hall` (Samantha sale de la habitación, T-084).
 

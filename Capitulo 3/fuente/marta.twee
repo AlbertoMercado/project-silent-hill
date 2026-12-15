@@ -11,11 +11,15 @@ No hay tiempo de esconderse. No hay tiempo de nada.
 Una silueta blanca llena el umbral. Con ella llega el olor a desinfectante. El uniforme planchado, sin una arruga. El moño tirante, con sus mechones blanquecinos. Marta recorre la recepción con la mirada: el candado en el suelo, la hoja de la vitrina entreabierta… y, por último, el puño cerrado de Samantha.
 
 (if: not _segundo)[(text-colour:red)[Enfermera Marta:] —¿Se puede saber qué haces aquí? —La voz le sale baja, casi tranquila, y es peor que un grito—. Te dije que volvieras a tu habitación.
+
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Marta se planta entre ella y la puerta. La única salida queda a su espalda.]\
 (else-if: _c3's cuchillo is "usado")[Lleva el antebrazo envuelto en una venda que asoma bajo la manga del uniforme, con una mancha parda que ha traspasado la gasa. Lo mantiene pegado al cuerpo, un poco apartado, como si todavía le doliera.
+
 (text-colour:red)[Enfermera Marta:] —Tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. Después de lo que me hiciste… ¿y todavía te atreves?
+
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima, ahora más fríos que nunca. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.]\
 (else:)[(text-colour:red)[Enfermera Marta:] —Otra vez tú. —La voz le sale baja, casi tranquila, y es peor que un grito—. No te cansas nunca, ¿verdad? Eres incorregible.
+
 Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca contra el mostrador. El canto se le clava en los riñones. Otra vez esos ojos encima. Otra vez acorralada. Marta se planta entre ella y la puerta, y la única salida queda a su espalda.]
 
 (display:"_frag/cap3/marta/opciones")
@@ -63,7 +67,9 @@ Avanza hacia ella sin prisa, y Samantha retrocede hasta que la espalda choca con
 Pero esta vez, Samantha no lo permite.
 Gira el brazo con un movimiento instintivo, brusco, y se libera del agarre. El impulso la hace chocar contra la pared, pero usa ese mismo apoyo para impulsarse hacia adelante.
 El sonido de los tacones de Marta se escucha por la estancia, persiguiéndola como un depredador.
+
 (text-colour:red)[Enfermera Marta:] —¡Ven aquí ahora mismo!
+
 Samantha corre sin mirar atrás. El aire le quema los pulmones, las piernas le tiemblan, pero no se detiene. Cada giro, cada sombra en el pasillo parece acecharla, pero sigue corriendo.
 Solo cuando dobla una esquina y se interna en la penumbra, escucha cómo los pasos de Marta se alejan en dirección contraria, confundidos por el eco del lugar. Huele a humedad.
 Samantha se apoya contra la pared, jadeante. Está fría contra su espalda. El corazón golpea en su pecho con tanta fuerza que piensa que podría oírlo la mitad del hospital.
@@ -77,9 +83,13 @@ Se ha librado. De momento.
      El segundo esquive falla y Marta la encierra en la 207 (D-14). La cordura ya bajó en el enlace (D-36); con cordura 0,
      el texto se ve entero y el enlace lleva al Game Over (D-05). Conserva la llave (D-11).
      Ficha: diseno/cap3/fichas/marta-atrapada.md. -->El corazón de Samantha late con fuerza mientras echa a correr tratando de pasar por uno de los lados de la enfermera. Cuando la ha superado y casi ha llegado a la puerta, una mano dura se cierra sobre su muñeca.
+
 (text-colour:red)[Enfermera Marta:] —¿Adónde crees que vas? —La voz áspera de Marta resuena detrás de ella.
+
 Samantha intenta zafarse, pero el apretón es como una garra.
+
 (text-colour:red)[Enfermera Marta:] —Vas a dejar de dar problemas de una vez…
+
 Sin darle oportunidad de responder, Marta la arrastra con brusquedad. Las zapatillas de Samantha rechinan contra las baldosas. El suelo frío se desliza bajo sus pies como si todo el edificio quisiera empujarla de vuelta a ese destino inevitable.
 Llegan a una habitación. La misma en la que había despertado. Su *“celda disfrazada”*.
 Marta abre la puerta con un gesto seco, la empuja dentro con una fuerza que la hace trastabillar, y cierra tras ella con un portazo.
@@ -99,9 +109,13 @@ Está atrapada de nuevo.
 Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
 Saca el cuchillo.
 El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+
 (text-colour:red)[Enfermera Marta:] —¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+
 Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+
 (text-colour:red)[Enfermera Marta:] —No sabes lo que estás haciendo… —murmura, avanzando un paso más.
+
 De pronto, la enfermera se abalanza sobre ella.
 El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el antebrazo.
 El grito de la enfermera resuena por la estancia.
@@ -110,7 +124,9 @@ Cuando llega al hall principal, se detiene, apoyándose contra la pared. Huele a
 Mira.
 Una línea roja, idéntica a la herida que le ha hecho a Marta, se abre en su propia piel.
 Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+
 (text-colour:yellow)[Samantha:] —¿Qué… qué me está pasando…?
+
 El filo sigue manchado. Y ahora, también, lo está ella.
 
 [[Apartarse de la pared->Hall]]
@@ -126,25 +142,35 @@ La hoja refleja la luz pálida de la estancia.
 Marta se detiene en seco.
 Su mirada pasa del rostro de Samantha al cuchillo, y un gesto de molestia, casi de cansancio, cruza su rostro.
 Con la mano derecha se toca el antebrazo izquierdo, cubierto por vendas frescas, justo donde Samantha la hirió antes.
+
 (text-colour:red)[Enfermera Marta:] —Otra vez con eso…
+
 Samantha retrocede un paso, sin bajar el arma.
+
 (text-colour:yellow)[Samantha:] —No dejaré que me cojas…
+
 Durante un segundo, ambas se observan, inmóviles.
 Entonces Marta se lanza hacia adelante.
 Samantha reacciona por instinto, girando el cuerpo y tratando de cortar en horizontal, pero la enfermera le agarra la muñeca antes de que logre completar el movimiento.
 El impacto es seco.
 Marta le retuerce el brazo con fuerza.
 Samantha suelta un pequeño quejido de dolor.
+
 (text-colour:yellow)[Samantha:] —Me haces daño…
+
 Marta la mira con una calma inquietante, como si disfrutara del control.
+
 (text-colour:red)[Enfermera Marta:] —¿No te han enseñado que no se juega con cuchillos?
+
 El dolor recorre el brazo de Samantha como una corriente eléctrica.
 Trata de liberarse, pero el agarre de Marta es firme, implacable.
 Su respiración se vuelve entrecortada; el cuchillo tiembla entre sus dedos.
 Finalmente, no puede resistir más: lo deja caer.
 El sonido metálico del arma al chocar con el suelo resuena por toda la estancia.
 Marta no la suelta. Aparta el cuchillo de una patada, lejos, fuera de su alcance, sin aflojar ni un ápice la presión sobre su muñeca. Samantha lo oye girar sobre las baldosas hasta detenerse.
+
 (text-colour:red)[Enfermera Marta:] —Se acabó —dice, y su voz suena casi aliviada—. Se acabaron los juegos.
+
 La arrastra fuera de la estancia sin mirarla siquiera. Samantha tropieza, se resiste, clava los talones en el suelo, pero el brazo retorcido le arranca cualquier intento de lucha.
 No recuerda el camino. Solo el dolor en la muñeca y el taconeo implacable delante de ella. Y el olor a desinfectante de los pasillos.
 Hasta que reconoce la puerta. La de su habitación.

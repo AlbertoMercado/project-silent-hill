@@ -42,19 +42,29 @@ Ninguna.
 <!-- Texto del autor (T-060): base, el final de «Cheshire Escaleras» y de «Susto Escaleras» del .twee, en presente; empieza con «Pues conozco un modo» para seguir a `plan` y a `susto`, que terminan con Samantha asintiendo. Sin la marcha de Cheshire (opción a). Aprobado por el autor (2026-12-03).
 Texto plano: la implementación lo traduce a Harlowe. -->
 (text-colour:purple)[Cheshire: ] —Pues conozco un modo.
+
 La sonrisa de Cheshire se ensancha. Con un ademán amplio, cómplice, señala un rincón en sombra detrás de la escalera, donde Samantha no había reparado hasta ahora: una puerta pequeña, casi escondida, encajada bajo los peldaños.
+
 (text-colour:purple)[Cheshire: ] —Esa puerta da al patio. —Da un par de saltitos hasta ella y apoya la mano en el picaporte—. Y desde allí… bueno, digamos que hay un modo de salir al exterior. ¿O no te fías de mí?
+
 Le guiña un ojo, sin esperar respuesta.
+
 (text-colour:purple)[Cheshire: ] —Te espero fuera.
+
 Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser una salida tanto como una trampa.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 (text-colour:purple)[Cheshire: ] —Pues conozco un modo.
+
 La sonrisa de Cheshire se ensancha. Con un ademán amplio, cómplice, señala un rincón en sombra detrás de la escalera, donde Samantha no había reparado hasta ahora: una puerta pequeña, casi escondida, encajada bajo los peldaños. Del rincón llega un olor a humedad estancada.
+
 (text-colour:purple)[Cheshire: ] —Esa puerta da al patio. —Da un par de saltitos hasta ella y apoya la mano en el picaporte—. Y desde allí… bueno, digamos que hay un modo de salir al exterior. ¿O no te fías de mí?
+
 Le guiña un ojo, sin esperar respuesta.
+
 (text-colour:purple)[Cheshire: ] —Te espero fuera.
+
 Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser una salida tanto como una trampa.
 
 ## AÑADIDOS
