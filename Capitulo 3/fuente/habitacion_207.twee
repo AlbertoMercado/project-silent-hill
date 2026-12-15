@@ -49,13 +49,13 @@ Una voz familiar, suave y burlona, atraviesa el silencio:
 (link: "Inspeccionar el escritorio")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (go-to: "207 Escritorio")
-]<br>
+]
 (link: "Ir al baño")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to 1)
 (display:"_frag/cordura/cambiar")
 (go-to: "207 Baño")
-]<br>
+]
 (link: "Acercarse a la puerta")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to 10)
@@ -63,7 +63,7 @@ Una voz familiar, suave y burlona, atraviesa el silencio:
 (set:_delta to (cond: $estado's cap3's escalera is "visitada", -10, 0))
 (display:"_frag/afinidad/cambiar")
 (go-to: "207 Cheshire")
-]<br>
+]
 (link: "Ignorar a Cheshire")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to -10)
@@ -97,13 +97,13 @@ Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la 
 (link: "Tumbarse en la cama")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (go-to: "207 Cama")
-]<br>
+]
 (link: "Ir al baño")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to 1)
 (display:"_frag/cordura/cambiar")
 (go-to: "207 Baño")
-]<br>
+]
 (link: "Acercarse a la puerta")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to 10)
@@ -111,7 +111,7 @@ Entonces lo escucha: una voz suave, familiar, cargada de ironía y ternura a la 
 (set:_delta to (cond: $estado's cap3's escalera is "visitada", -10, 0))
 (display:"_frag/afinidad/cambiar")
 (go-to: "207 Cheshire")
-]<br>
+]
 (link: "Ignorar a Cheshire")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to -10)
@@ -148,11 +148,11 @@ Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, m
 (link: "Tumbarse en la cama")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (go-to: "207 Cama")
-]<br>
+]
 (link: "Inspeccionar el escritorio")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (go-to: "207 Escritorio")
-]<br>
+]
 (link: "Acercarse a la puerta")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to 10)
@@ -160,7 +160,7 @@ Está a punto de convencerse de que se lo ha imaginado cuando el ruido vuelve, m
 (set:_delta to (cond: $estado's cap3's escalera is "visitada", -10, 0))
 (display:"_frag/afinidad/cambiar")
 (go-to: "207 Cheshire")
-]<br>
+]
 (link: "Ignorar a Cheshire")[
 (set:$estado's cap3's habitacion_207 to "explorada")
 (set:_delta to -10)

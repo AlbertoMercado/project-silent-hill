@@ -37,7 +37,7 @@ Samantha se queda mirándola. Es la hoja sobre la que él estaba inclinado, est�
 (link: "Coger la hoja")[
 (set:$estado's inventario to it + (a: "Dibujo"))
 (go-to: "Cafetería Dibujo")
-]<br>
+]
 (if: $estado's cap3's cola is "pendiente")[(link-goto: "Ir a la barra", "Cafetería Cola")<br>]\
 (link: "Volver al hall")[
 (if: $estado's cap3's consulta is "oculta")[

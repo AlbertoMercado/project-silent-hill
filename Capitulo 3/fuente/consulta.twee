@@ -13,8 +13,8 @@ Con la punta de los dedos, recorre el respaldo del diván. El cuero cruje leveme
 La curiosidad la quema.
 Traga saliva.
 
-(link-goto: "Revisar el escritorio", "Consulta Escritorio")<br>
-(link-goto: "Revisar el archivador", "Consulta Archivador")<br>
+(link-goto: "Revisar el escritorio", "Consulta Escritorio")
+(link-goto: "Revisar el archivador", "Consulta Archivador")
 (link-goto: "Volver al hall", "Hall")
 
 
@@ -52,7 +52,7 @@ Samantha le da la vuelta a la hoja. Está fría al tacto. Por detrás no hay nad
 Deja escapar un leve suspiro. No sabe por qué… pero cada expediente parece resonar con algo en su memoria, como si esas personas a las que nunca ha visto fueran más cercanas de lo que debería admitir.
 De pronto, un leve ruido en el pasillo le hace levantar la cabeza. Nada. Solo el silencio de la sala.
 
-(link-goto: "Revisar el archivador", "Consulta Archivador")<br>
+(link-goto: "Revisar el archivador", "Consulta Archivador")
 (link-goto: "Volver al hall", "Hall")
 
 
@@ -97,8 +97,8 @@ El doctor Hartmann puede regresar en cualquier momento.]
 (set:_texto to "Leer expediente")
 (set:_destino to "Expediente")
 (set:_sin_fragmento to "")
-}(display:"_frag/verdad/enlace_abrir")<br>
-(link-goto: "Revisar el escritorio", "Consulta Escritorio")<br>
+}(display:"_frag/verdad/enlace_abrir")
+(link-goto: "Revisar el escritorio", "Consulta Escritorio")
 (link-goto: "Volver al hall", "Hall")
 
 
@@ -135,8 +135,8 @@ Tiene que moverse. Rápido.
 (set:_texto to "Leer expediente")
 (set:_destino to "Expediente")
 (set:_sin_fragmento to "")
-}(display:"_frag/verdad/enlace_abrir")<br>
-(link-goto: "Revisar el escritorio", "Consulta Escritorio")<br>
+}(display:"_frag/verdad/enlace_abrir")
+(link-goto: "Revisar el escritorio", "Consulta Escritorio")
 (link-goto: "Volver al hall", "Hall")
 
 

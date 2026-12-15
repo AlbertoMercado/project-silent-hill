@@ -19,7 +19,7 @@ El chico se queda en el suelo, jadeando. Entre los arbustos, Cheshire sigue haci
 (set:_delta to -10)
 (display:"_frag/afinidad/cambiar")
 (go-to: "Patio Deportista")
-]<br>
+]
 (link: "Ir con Cheshire")[
 (set:_delta to 10)
 (display:"_frag/afinidad/cambiar")
