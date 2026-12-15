@@ -10,8 +10,9 @@
      <r> = $codigo's resultado (vacio, incompleto, sobrante, erroneo o valido), salvo UNKNOWN (válido sin estado,
      D-02), que es «desconocido». Los niveles según $codigo's intentos van dentro de cada reacción común.
      Los (display:) van fuera de las llaves para que el texto de las reacciones conserve sus saltos de línea. Las «\» del
-     final de línea (continuación de Harlowe) evitan que las líneas sin nada que mostrar dejen huecos: la salida va justo
-     debajo de la reacción y, si existe, el añadido del capítulo en la línea siguiente (T-120). -->{
+     final de línea (continuación de Harlowe) evitan que las líneas sin nada que mostrar dejen huecos: el añadido del
+     capítulo, si existe, va en la línea siguiente a la reacción (T-120), y la salida, tras una línea vacía, como las
+     opciones de cualquier pasaje (bible/estilo.md, «Maquetación»; T-142). -->{
 (set:_r to $codigo's resultado)
 (if:_r is "valido" and $codigo's sin_estado)[
 (set:_r to "desconocido")
@@ -24,6 +25,7 @@
 (unless:_hay_comun)[(print:"ERROR DE MONTAJE: falta la reacción común «" + _comun + "» (shared/comun/).")]\
 (if:_hay_extra)[
 (display:_extra)]
+
 (display:"_frag/codigo/reaccion_salida")
 
 :: _frag/codigo/reaccion_salida [biblioteca fragmento]

@@ -16,7 +16,8 @@ AVISO (nunca bloquea; lo decide el autor):
   ¿? ¡! y comillas sin pareja, palabra repetida seguida, formato de diálogo (raya, color del
   hablante según bible/estilo.md), comillas rectas, palabras comodín, adverbios en -mente
   encadenados, más de una comparación por párrafo, nombres de canon mal escritos,
-  longitud fuera de ±20 % de «Narración», diálogos cambiados respecto a «Narración».
+  longitud fuera de ±20 % de «Narración», diálogos cambiados respecto a «Narración», y maquetación
+  (líneas vacías entre narración, diálogo y opciones: bible/estilo.md, «Maquetación»; tools/maquetar_texto.py).
 Ortografía (opcional, --ortografia; T-056, docs/informes/T-009-revision-texto.md §1): Hunspell es_ES con
 `spylls` (pip install spylls; apt-get install hunspell-es, o la ruta del .dic/.aff en HUNSPELL_ES sin
 extensión) y `tools/diccionario-proyecto.txt` (una palabra por línea; «#» para comentarios). Acepta los
@@ -39,6 +40,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comprobar_ficha as cf  # noqa: E402
 import lint_twee as lt  # noqa: E402
+import maquetar_texto as mq  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OK, AVISO, BLOQUEA = 'OK', 'AVISO', 'BLOQUEA'
@@ -222,6 +224,10 @@ def revisar(texto, nombre_canon=None, ortografia=None):
         veces = len(re.findall(rf'\b{patron}\b', todo, re.I))
         if veces >= 2:
             add(AVISO, 0, f'palabra comodín repetida: «{re.search(patron, todo, re.I).group(0)}» aparece {veces} veces')
+
+    # Maquetación (bible/estilo.md, «Maquetación», T-142): líneas vacías entre narración, diálogo y opciones.
+    for n, _, _, msg, _ in mq.problemas(texto.split('\n**Enlaces**')[0]):
+        add(AVISO, n, f'maquetación: {msg} (bible/estilo.md, «Maquetación»; tools/maquetar_texto.py --aplicar)')
 
     if ortografia is not None:
         propias = ortografia
