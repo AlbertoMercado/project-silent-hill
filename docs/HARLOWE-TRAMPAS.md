@@ -66,6 +66,9 @@ Harlowe no tiene forma de cambiar el destino de todos los enlaces de un pasaje: 
 - la cordura y la afinidad solo se cambian con `_frag/cordura/cambiar` y `_frag/afinidad/cambiar`; a mano, el desvío no se entera;
 - con cordura 0, lo que hiciera el enlace (un `(set:)`) no se ejecuta.
 
+### `(display:)` dentro de un contenedor flex
+`(display:)` mete todo lo que pinta en un `tw-expression` (y, con `{}`, en un `tw-collapsed`), así que un `display:flex` del contenedor solo ve un hijo y `justify-content` no separa nada. Pasó con los enlaces del lector de la Verdad dentro de `.nav-libro`: «← Anterior Siguiente →» salían juntos. Se arregla en el CSS con `display:contents` en esos envoltorios (`shared/style/base.css`).
+
 ### Etiquetas que cambian la pantalla
 - `no-hud`: el pasaje no muestra el HUD (cordura e inventario).
 - `escena-sin-titulo`: margen y formato del rótulo (`<span class="titulo">`). Sin ella, el texto ocupa todo el ancho. Todo pasaje que el lector vea, también los comunes de `shared/` (`Game Over`, `Aviso de contenido`, `Comprobación del código`), lleva `escena-sin-titulo` o `escena-principal`; `no-hud` sola no da formato (T-136).
