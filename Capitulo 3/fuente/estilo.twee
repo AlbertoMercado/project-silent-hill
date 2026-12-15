@@ -171,6 +171,18 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
 
 .pagina-libro{ text-shadow: 0 .03em 0 rgba(255,255,255,.35); }
 
+/* T-139 (D-47): el acertijo de Biblioteca Pasillos, un trozo de papel pequeño con el estilo de .pagina-libro. */
+.pagina-libro.nota-papel{
+  max-width: 34rem;
+  margin: 1.5rem auto;
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  transform: rotate(-1deg);
+}
+.pagina-libro.nota-papel::after{
+  display: none;   /* la mancha de esquina se ve como un recuadro en un papel tan pequeño */
+}
+
 /* contenedor que simula una pared */
 .pared {
   position: relative;

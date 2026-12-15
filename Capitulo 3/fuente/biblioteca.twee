@@ -31,7 +31,7 @@ Desde su escritorio, la recepcionista levanta la vista y la sigue con la mirada,
 
 :: Biblioteca Pasillos [escena-sin-titulo]
 <!-- lee: $estado's cap3's acertijo | escribe: $estado's cap3's acertijo y $estado's inventario (Acertijo) (con guarda de primera vez); en el enlace de volver: $estado's cap3's consulta (oculta a hartmann_sale)
-     Los favoritos, Valeria y el acertijo (VAL-01, M-13). Solo sale al hall (D-21). Ficha: diseno/cap3/fichas/biblioteca-pasillos.md. -->{
+     Los favoritos, Valeria y el acertijo (VAL-01, M-13), con el acertijo sobre una nota de papel (D-47, T-139). Solo sale al hall (D-21). Ficha: diseno/cap3/fichas/biblioteca-pasillos.md. -->{
 (if: $estado's cap3's acertijo is "sin_encontrar")[
 (set:$estado's cap3's acertijo to "encontrado")
 (set:$estado's inventario to it + (a: "Acertijo"))
@@ -52,12 +52,12 @@ Un carraspeo la corta en seco. Samantha se gira. Al fondo del pasillo, la recepc
 Samantha cierra la boca.
 Cuando vuelve a mirar, la chica ya ha desaparecido. Se acerca al trozo de papel, se agacha y lo recoge. Hay unas líneas escritas a mano:
 
-*Un círculo estrecho, triste y decaído, por un puente caminaba.*
+<div class="pagina-libro nota-papel">*Un círculo estrecho, triste y decaído, por un puente caminaba.*
 *Lo habían confundido con una letra y eso lo apenaba.*
 *Al final del puente con el infinito se topó.*
 *Parecía cansado y abatido, así que a ponerse en pie lo ayudó.*
 *Verse erguidos, uno junto al otro, a ambos animó.*
-*Así decidieron esperar, en aquel paraje otoñal, entre luces y campanas, la llegada de la Navidad.*
+*Así decidieron esperar, en aquel paraje otoñal, entre luces y campanas, la llegada de la Navidad.*</div>
 
 Samantha lo lee una vez. Luego otra. No entiende nada. ¿Un círculo que camina? ¿Un infinito que se pone en pie? Frunce el ceño, igual que la chica hace un momento.
 Dobla el papel y se lo guarda.
