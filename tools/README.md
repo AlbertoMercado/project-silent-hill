@@ -15,7 +15,7 @@
 | script | qué hace |
 |---|---|
 | `comprobar_flujo.sh` | todas las comprobaciones del flujo por roles; es lo que ejecuta la CI (trabajo `flujo`) |
-| `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe; ve también `(set:_destino to "X")` y la clave `"pasaje"` de las tablas `datos` (T-059) |
+| `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe; ve también `(set:_destino to "X")` y la clave `"pasaje"` de las tablas `datos` (T-059), y los saltos dobles: `<br>` al final de una línea fuera de `{ }` (T-147) |
 | `test_recorridos.py N` | juega el capítulo y compara con el dorado (`--actualizar` para regrabar). Rellena los campos de texto con los valores de `entradas(N)` (la clave y el candado del cap. 3); en el cap. 3 el dorado son solo los paseos con semilla, sin el grafo entero; ver `docs/TESTS.md` |
 | `comparar_dorado.py N [--contra <rev>]` | tras regrabar un dorado con `--actualizar`: empareja las pantallas que cambian y enseña solo las líneas de texto distintas, para comprobar antes del commit que solo cambia lo buscado (T-143) |
 | `jugar_capitulo.py N CÓDIGO [enlaces…]` | juega el capítulo en Chromium a mano (también como módulo: `Partida`, con `empezar`, `pulsar`, `texto`, `enlaces`, `hud`, `variable` y `errores`). Para probar una fase o un pasaje nuevo antes de pasar su ficha a «implementada»; acepta carpetas de pasajes de prueba temporales. No es un test con dorado |

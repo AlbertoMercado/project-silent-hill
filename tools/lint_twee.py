@@ -2,7 +2,8 @@
 """Linter minimo para proyectos Twee3 + Harlowe.
 Uso: python lint_twee.py "Capitulo N/fuente" shared/logic   (carpetas o ficheros .twee; se tratan como UN proyecto)
 Comprueba: enlaces rotos, pasajes vacios, pasajes inalcanzables (los de etiqueta «biblioteca» cuentan como raíz),
-variables leidas y nunca escritas / escritas y nunca leidas, nombres duplicados.
+variables leidas y nunca escritas / escritas y nunca leidas, nombres duplicados y saltos dobles (<br> al final de una
+línea fuera de { }, T-147).
 Enlaces que se reconocen (T-059, docs/ROLES.md): [[ ]], (goto:/display:/link-goto:/go-to:/include:) con texto literal,
 prefijos dinámicos ("Página " + ...), (set:_destino to "X") (la temporal _destino es siempre un pasaje al que se va,
 p. ej. la de _frag/verdad/enlace_abrir) y, si un pasaje muestra con (display:) una tabla con la etiqueta «datos», los
@@ -70,6 +71,20 @@ def set_vars(text):
 def read_vars(text):
     allv = re.findall(r'\$(\w+)', text)
     return set(allv)
+
+def saltos_dobles(text):
+    """Líneas que acaban en <br> fuera de un bloque { } (T-147, docs/HARLOWE-TRAMPAS.md): Harlowe suma el <br> al
+    salto de la propia línea y deja una línea en blanco. Dentro de { } los saltos del código no cuentan, y con \\ al
+    final la línea se une a la siguiente, así que esas no salen. Los comentarios <!-- --> no se miran."""
+    text = re.sub(r'<!--.*?-->', lambda m: '\n' * m.group(0).count('\n'), text, flags=re.S)
+    out, nivel = [], 0
+    for linea in text.split('\n'):
+        for c in linea:
+            if c == '{': nivel += 1
+            elif c == '}': nivel = max(0, nivel - 1)
+        if nivel == 0 and linea.rstrip().endswith('<br>'):
+            out.append(linea.strip())
+    return out
 
 def collect(paths):
     import os, glob
@@ -142,6 +157,11 @@ def main(paths):
             for b in names[i+1:]:
                 if difflib.SequenceMatcher(None, a, b).ratio() > 0.9 and a != b:
                     print(f'  ${a} ~ ${b}')
+        print('\n[Saltos dobles: <br> al final de una línea, fuera de { } y sin \\ (T-147)]')
+        for n, p in passages.items():
+            if n in special: continue
+            for linea in saltos_dobles(p['text']):
+                print(f'  {n!r}: {linea}')
         print('\n[Pasajes que mutan estado y se pueden re-visitar (set: fuera de (link:))]')
         for n, p in passages.items():
             if n in special: continue
