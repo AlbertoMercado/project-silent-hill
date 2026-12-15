@@ -13,7 +13,7 @@ salidas: [cap3/hall]
 longitud: larga
 ---
 <!--
-Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «Biblioteca Pasillos». Decisiones: D-21; VAL-01, M-13, SAM-12 (diseno/cap3/diseno.md).
+Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «Biblioteca Pasillos». Decisiones: D-21, D-47; VAL-01, M-13, SAM-12 (diseno/cap3/diseno.md).
 Lo que sale de una variable de estado se nombra con su clave de D-34. Siguiente paso: preparacion-pasaje («Narración»).
 Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
@@ -27,6 +27,7 @@ Perdida entre las estanterías, Samantha ve a una chica pelirroja que la encara,
 - La chica bufa, cierra el libro de mala manera y se marcha; del libro cae un trozo de papel (VAL-01).
 - Samantha empieza a decir «¡Oye!», pero un carraspeo de la recepcionista la detiene (esquema).
 - Recoge el papel: es el acertijo, con el texto literal de M-13. Queda más confundida y lo guarda (esquema).
+- **Presentación del acertijo (D-47; autor, 2026-12-15, T-138):** los seis versos se ven sobre una nota de papel pequeña, con el estilo de los documentos (`.pagina-libro`), dentro de este pasaje, entre «Hay unas líneas escritas a mano:» y «Samantha lo lee una vez». Sin pasaje ni enlace nuevos, y el texto de las narraciones no cambia.
 - Con guarda de primera vez: `acertijo` encontrado y «Acertijo» al inventario (D-34).
 - Salida: volver al hall (va a `Hall` y marca la vuelta de sala, D-36). Decidido por el autor (2026-12-03, T-060), como en las subescenas de la cafetería; antes: volver a `Biblioteca`.
 
