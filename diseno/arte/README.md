@@ -28,6 +28,7 @@ Cómo se hacen con Gemini las imágenes de la parte narrativa (personajes, escen
    El script imprime el prompt completo y la lista de imágenes que hay que **adjuntar en Gemini** antes de enviarlo.
    Si una referencia contradice la ficha (por ejemplo, la camiseta de Samantha sale crema en sus imágenes), dilo en la escena: «The reference image shows a cream t-shirt; draw it pure white.» Gemini hace más caso a la imagen que al texto.
 3. **Corregir:** sobre la imagen que más se acerque, se pide un solo cambio cada vez: «Change only X. Keep everything else exactly the same.»
+   Editando, Gemini cambia detalles (un color, una prenda, un objeto, la postura de una mano), pero no la edad, la complexión ni las proporciones de un personaje: devuelve casi la misma imagen. Si un primer intento no cambia nada, no se insiste: se genera de cero con el mismo prompt y ese rasgo en la primera frase de la escena (por ejemplo, «Important: Cheshire is a young teenager of about sixteen, clearly smaller and younger-looking than Samantha»).
 4. **Aprobar:** se guarda en `Concept Art/` con su versión (`v1.0`) y se apunta en `registro.md` con el prompt exacto.
 
 ## Reglas
