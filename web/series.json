@@ -34,6 +34,7 @@
         "shared/verdad",
         "Capitulo 3/fuente"
       ],
+      "scenes": "03-scenes.json",
       "draft": true
     }
   ],

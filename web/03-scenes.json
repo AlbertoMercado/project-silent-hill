@@ -1,0 +1,404 @@
+{
+  "scenes": {
+    "habitacion": {
+      "image": "scenes/habitacion.jpg",
+      "room": "207",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Cama",
+          "targets": [
+            "207 Cama"
+          ],
+          "rect": [
+            23.5,
+            52,
+            33,
+            43
+          ]
+        },
+        {
+          "label": "Escritorio",
+          "targets": [
+            "207 Escritorio"
+          ],
+          "rect": [
+            67.6,
+            57.6,
+            27.5,
+            36
+          ]
+        }
+      ]
+    },
+    "bano": {
+      "image": "scenes/bano.jpg",
+      "room": "bano",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": []
+    },
+    "hall": {
+      "image": "scenes/hall.jpg",
+      "room": "mainHall",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Recepción",
+          "targets": [
+            "Recepción"
+          ],
+          "rect": [
+            15,
+            57.5,
+            17,
+            24.5
+          ]
+        },
+        {
+          "label": "Sala de consultas",
+          "targets": [
+            "Sala de Consulta"
+          ],
+          "rect": [
+            20.1,
+            43.7,
+            3.4,
+            13.5
+          ]
+        },
+        {
+          "label": "Cafetería",
+          "targets": [
+            "Cafetería"
+          ],
+          "rect": [
+            26.6,
+            41.4,
+            8.4,
+            16
+          ]
+        },
+        {
+          "label": "Escalera",
+          "targets": [
+            "Escalera"
+          ],
+          "rect": [
+            42.4,
+            29,
+            13.1,
+            53
+          ]
+        },
+        {
+          "label": "Puerta del patio",
+          "targets": [
+            "Patio"
+          ],
+          "rect": [
+            55.6,
+            45.9,
+            3.6,
+            16.8
+          ]
+        },
+        {
+          "label": "Puerta principal",
+          "targets": [
+            "Puerta Principal",
+            "Salida Puerta"
+          ],
+          "rect": [
+            63.8,
+            38,
+            10.3,
+            27
+          ]
+        },
+        {
+          "label": "Aseos",
+          "targets": [
+            "Aseos"
+          ],
+          "rect": [
+            77.4,
+            43.7,
+            3.3,
+            24.6
+          ]
+        },
+        {
+          "label": "Biblioteca",
+          "targets": [
+            "Biblioteca"
+          ],
+          "rect": [
+            85.3,
+            37,
+            9.1,
+            42
+          ]
+        }
+      ]
+    },
+    "recepcion": {
+      "image": "scenes/recepcion.jpg",
+      "room": "reception",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Vitrina",
+          "targets": [
+            "Candado"
+          ],
+          "rect": [
+            4.7,
+            32.5,
+            20.6,
+            31.4
+          ]
+        },
+        {
+          "label": "Salir de la recepción",
+          "targets": [
+            "Hall",
+            "Recepción Marta"
+          ],
+          "rect": [
+            66,
+            31,
+            34,
+            69
+          ]
+        }
+      ]
+    },
+    "aseos": {
+      "image": "scenes/aseos.jpg",
+      "room": "toilets",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": []
+    },
+    "cafeteria": {
+      "image": "scenes/cafeteria.jpg",
+      "room": "cafeteria",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Mesa del fondo",
+          "targets": [
+            "Cafetería Mesa"
+          ],
+          "rect": [
+            46.5,
+            40,
+            7.5,
+            10
+          ]
+        },
+        {
+          "label": "Barra",
+          "targets": [
+            "Cafetería Cola"
+          ],
+          "rect": [
+            0,
+            45,
+            35,
+            42
+          ]
+        }
+      ]
+    },
+    "biblioteca": {
+      "image": "scenes/biblioteca.jpg",
+      "room": "library",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Pasillos",
+          "targets": [
+            "Biblioteca Pasillos"
+          ],
+          "rect": [
+            36,
+            35,
+            28,
+            22
+          ]
+        }
+      ]
+    },
+    "biblioteca-pasillos": {
+      "image": "scenes/biblioteca-pasillos.jpg",
+      "room": "libraryAisles",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": []
+    },
+    "consulta-escritorio": {
+      "image": "scenes/consulta-escritorio.jpg",
+      "room": "consultingRoom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Escritorio",
+          "targets": [
+            "Consulta Escritorio"
+          ],
+          "rect": [
+            7.5,
+            46,
+            27.2,
+            31.3
+          ]
+        },
+        {
+          "label": "Archivador",
+          "targets": [
+            "Consulta Archivador"
+          ],
+          "rect": [
+            41.2,
+            26.3,
+            7.8,
+            26.3
+          ]
+        },
+        {
+          "label": "Puerta",
+          "targets": [
+            "Hall"
+          ],
+          "rect": [
+            30.3,
+            9.5,
+            9.4,
+            36
+          ]
+        }
+      ]
+    },
+    "patio": {
+      "image": "scenes/patio.jpg",
+      "room": "courtyard",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Arbustos",
+          "targets": [
+            "Patio Cheshire"
+          ],
+          "rect": [
+            48.4,
+            39.8,
+            31,
+            23
+          ]
+        }
+      ]
+    },
+    "patio-valla": {
+      "image": "scenes/patio-valla.jpg",
+      "room": "courtyardFence",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": [
+        {
+          "label": "Hueco de la valla",
+          "targets": [
+            "Salida Patio"
+          ],
+          "rect": [
+            45.6,
+            40.3,
+            13.1,
+            28.6
+          ]
+        }
+      ]
+    },
+    "epilogo": {
+      "image": "scenes/epilogo.jpg",
+      "room": "scratchedRoom",
+      "aspect": [
+        16,
+        9
+      ],
+      "hotspots": []
+    }
+  },
+  "passages": {
+    "Habitación 207": "habitacion",
+    "207 Cama": "habitacion",
+    "207 Escritorio": "habitacion",
+    "207 Ignorar": "habitacion",
+    "207 Cheshire": "habitacion",
+    "207 Baño": "bano",
+    "Inicio": "hall",
+    "Hall": "hall",
+    "Escalera": "hall",
+    "Puerta Principal": "hall",
+    "Salida Puerta": "hall",
+    "Recepción": "recepcion",
+    "Candado": "recepcion",
+    "Candado Fallido": "recepcion",
+    "Vitrina Abierta": "recepcion",
+    "Recepción Marta": "recepcion",
+    "Marta Huida": "recepcion",
+    "Marta Atrapada": "recepcion",
+    "Marta Defensa": "recepcion",
+    "Marta Desarme": "recepcion",
+    "Aseos": "aseos",
+    "Cafetería": "cafeteria",
+    "Cafetería Mesa": "cafeteria",
+    "Cafetería Dibujo": "cafeteria",
+    "Cafetería Cola": "cafeteria",
+    "Biblioteca": "biblioteca",
+    "Biblioteca Pasillos": "biblioteca-pasillos",
+    "Sala de Consulta": "consulta-escritorio",
+    "Consulta Escritorio": "consulta-escritorio",
+    "Consulta Archivador": "consulta-escritorio",
+    "Expediente": "consulta-escritorio",
+    "Expediente Incompleto": "consulta-escritorio",
+    "Expediente Completo": "consulta-escritorio",
+    "Patio": "patio",
+    "Patio Deportista": "patio",
+    "Patio Sándwich": "patio",
+    "Patio Levantarse": "patio",
+    "Patio Cheshire": "patio-valla",
+    "Salida Patio": "patio-valla",
+    "Epílogo": "epilogo"
+  }
+}
