@@ -275,6 +275,31 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
   - **El mapa tiene que permitir trazar un camino** desde cualquier zona hasta la mansión.
   - **Las descripciones de los pasajes dan las pistas** que necesita el lector para saber si va bien y evitar ataques: lo que ve, lo que recuerda del camino, hacia dónde queda la mansión.
 
+**Los cuatro pasos de la cuenta atrás · ACORDADO (autor, 2026-12-16):** no entrar en la mansión es volver sobre sus pasos, y cada pasaje da un indicio de que «algo no va bien». Con Cheshire al lado, además de la pullita, cambia su diálogo: empuja a ir a la mansión.
+
+| Paso | Samantha | Cheshire, si acompaña |
+|---|---|---|
+| 1 | ruidos a lo lejos, que antes no estaban o no había oído | cambia su diálogo e incita a ir a la mansión |
+| 2 | intranquilidad: se siente observada | más alterada |
+| 3 | «jura» que unos arbustos o la hierba se han movido; la sensación es más intensa | alterada, pide no seguir hacia atrás |
+| 4 | **ataque ineludible** (abajo) | |
+
+**El ataque, con Cheshire:**
+- Cheshire se tira contra la mujer, casi bufando, con esa actitud felina, y le pide a Samantha que corra. Es el mismo bufido del diálogo 3 («No me subestimes»).
+- La mujer se enfurece todavía más con Cheshire. Tras una trifulca, Cheshire sale corriendo tirando de Samantha: «¡Vamos, corre!».
+- El pasaje las muestra pasando por todas partes hasta la mansión, donde Cheshire grita: «¡No queda más remedio, nos refugiaremos allí!». **Fin del capítulo.**
+- No hay persecución que jugar.
+- *Encaja con CHE-07 («yo monto barullo, tú aprovechas el lío»).* No se explica nada de las dos (MUJ-04, CHE-10). **Cuidado:** si la mujer le grita a Cheshire «ladrona» o «devuélveme mi cara», insinúa que las dos son Samantha (MUJ-05, CHE-09). Lo decide quien escriba la escena; lo prudente es un grito sin palabras.
+
+**El ataque, sola:** Samantha consigue quitarse de encima a la mujer y sale corriendo gritando «¡Déjame en paz!». Empieza la **persecución** (ver arriba).
+
+**DUDAS:**
+1. **Qué cuenta como paso.** Al salir de la fachada no siempre se repite ubicación: quien llegó por el mirador y baja al lago puede estar en el lago por primera vez. Propuesta: cuenta **cada pasaje** después de no entrar, se repita o no.
+2. **Volver a la fachada durante la cuenta atrás** deja entrar y termina el capítulo sin ataque. Propuesta: la fachada también da su indicio del paso que toque.
+3. **La cordura en el ataque con Cheshire.** El acuerdo anterior es «cada ataque baja la cordura −1, siempre», y con Pánico es Game Over. Si Cheshire se tira contra la mujer, ¿Samantha pierde igualmente el −1? La alternativa es que Cheshire la proteja y no pierda nada; encaja con «con ella, protege de la sombra» (ver «Compañía o Verdad»).
+4. **La afinidad durante la cuenta atrás.** Ya hay −5 al alcanzarla tras no entrar. Propuesta: mientras dura la cuenta atrás, las pullitas no restan más (el −5 de retroceder las sustituye), para no castigar dos veces lo mismo.
+5. **El lago en la cuenta atrás:** sigue dejando beber, y su indicio puede ser el reflejo (algo que se mueve en el agua detrás de Samantha), como proponía «El lago».
+
 **El lago · ACORDADO (autor, 2026-12-16):** una zona más del exterior, para que el capítulo no sea demasiado injusto.
 - **Un pequeño lago donde Samantha puede tomarse un respiro y beber agua.** Solo si no la están persiguiendo.
 - **Beber sube la cordura (+1, hasta 4).** Se puede repetir: el lector puede «farmear» cordura. Quien llega en Pánico tiene una forma de recuperarse antes de arriesgarse.
