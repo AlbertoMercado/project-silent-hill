@@ -29,3 +29,4 @@ Samantha: a young woman in her early twenties, slim and of average height. Messy
 
 ## Divergencias en el arte actual
 - `Samantha - color v1.0.png`, los pósters de los caps. 1 y 2 y la escena del baño: camiseta crema o amarillenta, no blanca.
+- Aun con la corrección en la escena («draw it pure white»), Gemini la saca casi blanca o crema (escenas del tráiler del cap. 3, 2026-12-16). Se acepta como divergencia; si una imagen la necesita blanca pura, edición aparte.

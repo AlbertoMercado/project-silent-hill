@@ -6,18 +6,18 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-16, al cerrar la sesión de arquitectura sobre T-148 (rol nuevo `arte`, skill `.claude/skills/arte/` y `tools/imagen_arte.py`)._
+_Actualizado: 2026-12-16, al cerrar la sesión de arte (imágenes del tráiler del cap. 3)._
 
-**Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). Para imágenes, en cualquier momento: `Rol: arte. Tarea: <la imagen que quieras>`.
+**Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). Para seguir con el tráiler: `Rol: arte. Tarea: imagen del tráiler del cap. 3 (Hartmann en la consulta o la mujer de la planta 3)`. Arquitectura tiene T-150, corta.
 
-**Qué es:** T-078, el esquema del cap. 4 (como `diseno/cap3/esquema-autor.md`), que desbloquea T-038, T-040 y T-076. En paralelo, del autor: T-144 (vista previa de T-138 a T-143 y aviso a Jorge del papel del acertijo).
+**Qué es:** T-078, el esquema del cap. 4, desbloquea T-038, T-040 y T-076. El tráiler del cap. 3 lleva cinco escenas en `Concept Art/Escenas/` (acertijo, biblioteca, cafetería, patio y recepción; todas en `diseno/arte/registro.md`); faltan, si el autor las quiere, Hartmann y la mujer de la planta 3 (en una imagen pública, solo silueta: MUJ-05).
 
 **Proceso:**
-1. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño (`diseno/cap4/diseno.md`), como en T-002. Antes de implementar: `python3 tools/preparar_implementacion.py 4`.
-2. Sesiones de arte: el rol `arte` sigue la skill `.claude/skills/arte/SKILL.md` (prompt con `tools/prompt_arte.py`, revisión con `tools/imagen_arte.py`, una edición cada vez, guardar sin sobrescribir, título con `tools/titulo_poster.py`, registro en `diseno/arte/registro.md`). Al terminar, `python3 tools/comprobar_rol.py arte --contra <rama base>`.
+1. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño, como en T-002.
+2. Arte: la skill `.claude/skills/arte/SKILL.md` y las trampas de `diseno/arte/README.md` (miradas cruzadas, gestos, contrapicado); formato 16:9 para el tráiler; nombres de fichero sin tildes hasta T-150. Al terminar, `python3 tools/comprobar_rol.py arte --contra <rama base>` y `tools/comprobar_flujo.sh`.
 3. Subidas (T-132): a la rama de trabajo sin preguntar si pasan las comprobaciones; a `integration` y `master`, con aprobación del autor.
 
-**Dónde se quedó:** todo en `integration`; falta el merge a `master`. Pendiente del autor, sin tarea: el formato del código para el cap. 4 que propuso Jorge (`docs/CODIGO-ENCADENADO.md` §4).
+**Dónde se quedó:** todo en `integration`; falta el merge a `master`. Del autor, T-144 (vista previa de T-138 a T-143 y aviso a Jorge). Sin tarea: el formato del código para el cap. 4 que propuso Jorge (`docs/CODIGO-ENCADENADO.md` §4).
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
