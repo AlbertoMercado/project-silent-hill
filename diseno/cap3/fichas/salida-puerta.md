@@ -8,7 +8,7 @@ tipo: escena
 personajes: [samantha, mujer]
 lugares: [hospital]
 lee_estado: [$estado's heredado's cap2's encuentro]
-escribe_estado: [afinidad −10 (en el enlace al epílogo)]
+escribe_estado: [afinidad −10 y $estado's cap3's salida = puerta (en el enlace al epílogo)]
 salidas: [_frag/afinidad/cambiar, cap3/epilogo]
 longitud: media
 ---
@@ -24,7 +24,7 @@ Con la llave, Samantha abre la puerta principal y sale del hospital, con un últ
 - Samantha usa la llave directamente y abre la puerta principal (esquema, D-37).
 - Antes de salir echa un último vistazo al lugar.
 - Sale del hospital: es uno de los dos finales del capítulo.
-- El enlace al `Epílogo` resta afinidad −10 (D-26, D-36). Dice «Cruzar la puerta»: el texto acaba en el umbral y el enlace la saca (decidido por el autor, T-060).
+- El enlace al `Epílogo` resta afinidad −10 (D-26, D-36) y pone `salida` a puerta (D-34; registro, posición 8; T-157). Dice «Cruzar la puerta»: el texto acaba en el umbral y el enlace la saca (decidido por el autor, T-060).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 -

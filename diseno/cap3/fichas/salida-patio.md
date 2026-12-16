@@ -8,7 +8,7 @@ tipo: escena
 personajes: [samantha, mujer]
 lugares: [hospital]
 lee_estado: [$estado's heredado's cap2's encuentro]
-escribe_estado: [afinidad +10 (en el enlace al epílogo)]
+escribe_estado: [afinidad +10 y $estado's cap3's salida = patio (en el enlace al epílogo)]
 salidas: [_frag/afinidad/cambiar, cap3/epilogo]
 longitud: corta
 ---
@@ -23,7 +23,7 @@ Antes de cruzar la valla, Samantha mira atrás; luego sale del hospital.
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Antes de salir, Samantha echa un vistazo atrás (esquema).
 - Sale finalmente: es uno de los dos finales del capítulo (esquema).
-- El enlace al `Epílogo` suma afinidad +10 (D-26, D-36).
+- El enlace al `Epílogo` suma afinidad +10 (D-26, D-36) y pone `salida` a patio (D-34; registro, posición 8; T-157).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 -

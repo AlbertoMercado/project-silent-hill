@@ -7,8 +7,8 @@ aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha]
 lugares: [hospital]
-lee_estado: []
-escribe_estado: []
+lee_estado: [$estado's cap3's expedientes]
+escribe_estado: [$estado's cap3's expedientes = leidos (guarda de primera vez)]
 salidas: [cap3/consulta/archivador, cap3/hall]
 longitud: media
 ---
@@ -26,6 +26,7 @@ En el escritorio de Hartmann, tres expedientes llaman la atención de Samantha.
 - El tercero, de un joven con conducta depresiva, es claramente el más incompleto: una sola hoja; sin fecha de ingreso, sesiones, tratamiento ni firma; notas sueltas a mano, frases sin terminar e interrogantes; solo impresiones (introvertido, dificultades para relacionarse, conducta depresiva) (D-31).
 - En sus márgenes, dibujos de figuras de cuerpos caídos y paisajes derruidos, sin calificar el trazo ni decir de quién son (D-31).
 - Samantha puede notar que es más pobre que los otros, sin sacar conclusiones (D-31).
+- Marca que ha visto los expedientes: `expedientes` pasa a leidos, con guarda de primera vez (D-34; registro, posición 12; T-157). El texto no cambia.
 - Salidas: revisar el archivador (va a `Consulta Archivador`) o volver al hall (va a `Hall`). Decidido por el autor (2026-12-03, T-060), como en las subescenas de la cafetería y la biblioteca; antes: volver a `Sala de Consulta`.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)

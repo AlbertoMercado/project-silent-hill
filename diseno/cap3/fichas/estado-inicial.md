@@ -24,6 +24,7 @@ Fragmento de datos sin texto visible: crea el estado del capítulo y el inventar
 - Crea `$estado's cap3` con todas las claves de D-34 y su valor inicial.
 - `cheshire_hall` es esperando si `$estado's heredado's cap2's cheshire` es `plan`; si no, no (D-07, D-33).
 - `cuchillo` es guardado si el cuchillo del cap. 2 es `aceptado` o `utilizado`; si no, nunca. Con guardado, «Cuchillo» entra en `$estado's inventario` (M-12).
+- `salida` empieza en dentro y `expedientes` en sin_leer (claves nuevas de T-157; D-34).
 - No toca la cordura ni la afinidad: ya las pone `_frag/codigo/aplicar` (D-03, M-08).
 - Se muestra una sola vez, con guarda (regla 4).
 - Nombres de los objetos en el HUD: «Cuchillo», «Dibujo», «Sándwich», «Acertijo» y «Llave» (D-34, M-12), sin nombre más descriptivo (decidido por el autor, T-060, opción a).

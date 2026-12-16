@@ -23,7 +23,7 @@ Siguiente paso: preparacion-pasaje («Narración», con texto del autor; T-075).
 Cheshire no reconoce el código que le dan y se irrita; con cada fallo se enfada más, y desde el tercero dice dónde buscarlo.
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
-- Se ve cuando el código tiene las partes que se esperan, pero alguna no la conoce (`erroneo`, docs/CODIGO-ENCADENADO.md §2). En el cap. 3: una palabra que no es del final del cap. 2. La elige `Comprobación del código`, no la reacción.
+- Se ve cuando el código tiene las partes que se esperan, pero alguna no la conoce (`erroneo`, docs/CODIGO-ENCADENADO.md §2). En el cap. 3: una palabra que no es del final del cap. 2. Desde el cap. 4, también cuando el carácter de control del registro no cuadra con el resto (P-003): Cheshire no puede saber qué letra falla, así que la reacción no cambia. La elige `Comprobación del código`, no la reacción.
 - Cheshire no conoce lo que le han dado: se irrita y se queda esperando otro código (D-32). No deja pasar y no desaparece.
 - Tres niveles según `$codigo's intentos`, que cuenta todos los códigos no válidos de la partida, este incluido: vacío, sobrante y erróneo suman en el mismo contador (D-32):
   - **1:** irritación leve, como el `.twee`.
