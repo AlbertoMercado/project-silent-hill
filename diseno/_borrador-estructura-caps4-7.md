@@ -184,7 +184,7 @@ Lo revisa diseno-capitulos con la tabla de afinidad del capítulo.
   - **El dilema de la cuenta atrás:** desde la fachada, ir a los papeles y volver son 4 pasajes (fachada, mirador, papeles, mirador, fachada); el lago, 2.
 - **El dibujo:** la valla está pegada al campo abierto. Volver a buscarla cuesta 2 pasajes, y antes de encontrar la mansión es gratis.
 - **Pistas para la persecución:** el camino bueno es siempre el que **sube** hacia las luces de la mansión. Los que bajan hacia el hospital o el agua, o se meten ladera abajo, no. Nunca hacen falta más de 3 pasajes buenos seguidos.
-- **DUDA:** pullita en el campo abierto. Al ser el centro, con Cheshire al lado es fácil repetirlo. Por defecto resta −5 una sola vez, como el resto. ¿O sin pullita, como el lago?
+- **Pullita en el campo abierto · ACORDADO (autor, 2026-12-16):** aunque es el centro y con Cheshire al lado es fácil repetirlo, funciona como el resto: la pullita sale siempre que se repite y resta −5 una sola vez.
 
 ### Con el dibujo · ACORDADO (ya era la siembra de H-16)
 
@@ -411,7 +411,7 @@ PALABRA_REGISTRO_C_A          p. ej.  MARKS_2101300_2_WIND
 - **Cap. 4:**
   - ~~cómo es el exterior y por qué «no hay sitio adonde ir»; dónde están los soportes de la Verdad~~: ver «Ubicaciones y escenas»;
   - ~~el mapa~~: ver «Mapa del exterior»;
-  - quedan la hora y el clima, si hay lugares de la infancia y la pullita del campo abierto.
+  - quedan la hora y el clima, y si hay lugares de la infancia.
 - **Enlace del 5 al 6** (a, b o c).
 - **Secretos de Valerie y Derek**, y en qué consiste «ayudar» en cada caso.
 - **Mecánica de la sombra**, y si su rastro cruza en el código (un eslabón nuevo o una dimensión de cada Pn).
