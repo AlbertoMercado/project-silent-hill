@@ -35,7 +35,7 @@ Cómo se hacen con Gemini las imágenes de la parte narrativa (personajes, escen
 - **El texto manda.** Si una imagen buena contradice el canon, se queda como referencia de estilo, pero la ficha visual sigue el canon (es el caso del dibujo de Justin).
 - **«Solo arte»:** los rasgos que no están en el texto (los guantes rojos y las llaves de Marta, la carpeta y las llaves de Hartmann; todos se quedan) los decide el autor. Si alguno debe aparecer en el texto, pasa a `bible/` por el camino normal (diseno-narrativo).
 - **Spoilers:** una imagen pública (póster, portada) no puede enseñar nada marcado `SPOILER-NO-REVELAR`. Por ejemplo, que Cheshire y Samantha son la misma persona, o las cicatrices bajo los guantes.
-- **El título del póster** se pone después, en un editor, con la misma tipografía en todos los capítulos.
+- **El título del póster** se pone después, con `tools/titulo_poster.py` (misma tipografía en todos los capítulos; el primero, el del cap. 3).
 
 ## Quién lo mantiene
 Las fichas visuales y el registro, **diseno-narrativo** (salen del canon), con la aprobación del autor. Los bloques de estilo y `tools/prompt_arte.py`, **arquitectura**.
