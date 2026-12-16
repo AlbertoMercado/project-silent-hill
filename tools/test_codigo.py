@@ -202,16 +202,17 @@ ESPERADO_CAP3 = {
     'OUR-WAY': (55, 4), 'NOTHING': (45, 4), 'HIDDEN': (55, 4), 'CHANGE': (50, 4), 'CRAZY': (45, 4),
     'NO-ESCAPE': (65, 4), 'GRATEFUL': (55, 4), 'KNIFE': (55, 4), 'HOPE': (45, 4), 'UNKNOWN': (50, 4),
 }
-# Registro de ejemplo (cap. 3, 14 posiciones) y variantes
+# Registro de ejemplo (cap. 3, 15 posiciones) y variantes
 REG_A = {'verdad': 1, 'cuchillo': 'usado', 'dibujo': 'si', 'encuentro_cap2': 'si', 'herida_cap2': 'no',
          'cuchillo_cap2': 'utilizado', 'cheshire_cap2': 'sin_encuentro', 'salida_cap3': 'patio',
          'acertijo_cap3': 'preguntado', 'deportista_cap3': 'sin_ayudar', 'justin_cap3': 'cola',
-         'expedientes_cap3': 'leidos', 'cheshire_hall_cap3': 'no', 'habitacion_207_cap3': 'explorada'}
+         'expedientes_cap3': 'leidos', 'cheshire_hall_cap3': 'no', 'habitacion_207_cap3': 'explorada',
+         'escalera_cap3': 'visitada'}
 REG_B = {'verdad': 0, 'cuchillo': 'nunca', 'dibujo': 'no', 'encuentro_cap2': 'desconocido',
          'herida_cap2': 'desconocido', 'cuchillo_cap2': 'desconocido', 'cheshire_cap2': 'desconocido',
          'salida_cap3': 'puerta', 'acertijo_cap3': 'sin_encontrar', 'deportista_cap3': 'sin_ayudar',
          'justin_cap3': 'sin_visitar', 'expedientes_cap3': 'sin_leer', 'cheshire_hall_cap3': 'se_fue',
-         'habitacion_207_cap3': 'sin_explorar'}
+         'habitacion_207_cap3': 'sin_explorar', 'escalera_cap3': 'sin_visitar'}
 CASOS = []  # (id, capítulo, entrada, resultado, erróneos, afinidad, cordura, verdad, registro esperado o None)
 SECUENCIA = [('int-1', 'FOO', 1), ('int-2', 'BAR', 2), ('int-3', 'BAZ', 3), ('int-4', 'QUX', 3), ('int-5', '', 3),
              ('int-6', 'KNIFE', 3)]
@@ -242,6 +243,9 @@ def preparar_casos():
     r9 = cod(viejo, '1', 'RAIN', 8)
     viejo_lin = linea_registro(viejo, posiciones)
     r12 = cod(REG_A, '1', 'RAIN', 11)
+    v14 = {k: v for k, v in list(REG_A.items())[:14]}   # versión del cap. 3 sin la escalera (antes de T-163)
+    r14 = cod(v14, '2', 'SNOW', 14)
+    v14_lin = linea_registro(v14, posiciones)
     base = [
         ('vacio', 3, '', 'vacio', '', None, None, None, None),
         ('blancos', 3, '   ', 'vacio', '', None, None, None, None),
@@ -256,11 +260,12 @@ def preparar_casos():
         ('cap4-valido', 4, f'MARKS_{ra}_2_SNOW', 'valido', '', 75, 2, 1, a_lin),
         ('cap4-minusculas', 4, f' marks_{ra.lower()}_2_snow ', 'valido', '', 75, 2, 1, a_lin),
         ('cap4-desconocidos', 4, f'UNARMED_{rb}_4_FOG', 'valido', '', 40, 4, 0, b_lin),
+        ('cap4-version-14', 4, f'MARKS_{r14}_2_SNOW', 'valido', '', 75, 2, 1, v14_lin),
         ('cap4-cadena-antigua', 4, 'KNIFE_SOUVENIRS_2_SNOW', 'incompleto', '', None, None, None, None),
         ('cap4-antiguo', 4, 'KNIFE', 'incompleto', '', None, None, None, None),
         ('cap4-sin-afinidad', 4, f'MARKS_{ra}_2', 'incompleto', '', None, None, None, None),
         ('cap4-sobra', 4, f'MARKS_{ra}_2_SNOW_X', 'sobrante', '', None, None, None, None),
-        ('cap4-registro-corto', 4, f'MARKS_{ra[1:]}_2_SNOW', 'incompleto', '', None, None, None, None),
+        ('cap4-registro-corto', 4, f'MARKS_{ra[2:]}_2_SNOW', 'incompleto', '', None, None, None, None),
         ('cap4-registro-vacio', 4, 'MARKS__2_SNOW', 'incompleto', '', None, None, None, None),
         ('cap4-registro-largo', 4, f'MARKS_{ra}C_2_SNOW', 'sobrante', '', None, None, None, None),
         ('cap4-palabra-mala', 4, f'FOO_{ra}_2_SNOW', 'erroneo', '1', None, None, None, None),

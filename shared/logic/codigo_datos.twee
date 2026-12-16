@@ -31,7 +31,8 @@
 (dm:"clave", "justin_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_visitar", "T", "visitada", "R", "cola", "D")),
 (dm:"clave", "expedientes_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_leer", "W", "leidos", "M")),
 (dm:"clave", "cheshire_hall_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"no", "R", "se_fue", "K", "esperando", "M")),
-(dm:"clave", "habitacion_207_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_explorar", "M", "explorada", "R"))))
+(dm:"clave", "habitacion_207_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_explorar", "M", "explorada", "R")),
+(dm:"clave", "escalera_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_visitar", "T", "visitada", "K"))))
 }
 
 :: _datos/codigo/cap2 [biblioteca datos]
@@ -73,8 +74,9 @@
      fragmentos (0-1, Verdad, M-11), cuchillo al terminar el capítulo (nunca, guardado, usado, perdido; M-15) y dibujo (si, no).
      Una palabra por cada una de las 14 combinaciones alcanzables (diseno/cap3/diseno.md, D-25; tests/combinaciones/capitulo-3.json):
      «perdido» exige fragmentos 1. Palabras elegidas por el autor (T-032, 2026-12-02); el autor las mantiene en P-003 (T-157).
-     longitudes: longitudes de registro (control incluido) de cada versión publicada del cap. 3, de la más antigua a la actual (regla del registro 5). -->{
-(set:$codigo_tablas's longitudes's cap3 to (a:15))
+     longitudes: longitudes de registro (control incluido) de cada versión publicada del cap. 3, de la más antigua a la actual (regla del registro 5):
+     15 = 14 posiciones (P-003, T-158; generada en master antes de T-163), 16 = 15 posiciones (con la escalera, T-163). -->{
+(set:$codigo_tablas's longitudes's cap3 to (a:15, 16))
 (set:$codigo_tablas's cap3 to (dm:
 "UNARMED", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
 "SKETCH", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),

@@ -12,7 +12,7 @@ Las decisiones del autor de la primera versión son del 2026-11-10; las del regi
 
 ```
 Código para empezar el cap. 3:            P2                       KNIFE
-Código para empezar el cap. 4 y siguientes: PALABRA_REGISTRO_C_A   MARKS_JXXRCKVMDHDMRRH_2_SNOW
+Código para empezar el cap. 4 y siguientes: PALABRA_REGISTRO_C_A   MARKS_JXXRCKVMDHDMRRKD_2_SNOW
 ```
 
 - **P2**: la palabra del cap. 2 (20 palabras, UNKNOWN incluida). Del cap. 2 al 3 no viaja otro estado (M-08, D-03).
@@ -40,7 +40,7 @@ Lo hace `_frag/codigo/comprobar`:
 | `incompleto` | faltan piezas, o el registro es más corto que el de cualquier versión publicada | `KNIFE`; `KNIFE_SOUVENIRS_2_SNOW` (la cadena antigua: su «registro» SOUVENIRS no tiene la longitud de ninguna versión) |
 | `sobrante` | sobran piezas, o el registro es más largo | `MARKS_…_2_SNOW_X`; en el cap. 3, cualquier código del cap. 4 |
 | `erroneo` | la longitud cuadra, pero alguna pieza está mal | `FOO_…_2_SNOW` (1); una letra cambiada (2); `…_5_SNOW` (3); `…_2_ALIADA` (4) |
-| `valido` | todo está bien | `MARKS_JXXRCKVMDHDMRRH_2_SNOW` |
+| `valido` | todo está bien | `MARKS_JXXRCKVMDHDMRRKD_2_SNOW` |
 
 Si el número de piezas o la longitud del registro no cuadran, se responde `incompleto` o `sobrante` antes de mirar las letras: las posiciones están desalineadas y señalar «el carácter 3 está mal» engañaría. Con el control que no cuadra no se sabe qué letra falla: Cheshire solo puede decir que el registro no cuadra (reacción común `erroneo`).
 
@@ -54,7 +54,7 @@ Todas están en `shared/logic/codigo_datos.twee` y se cargan bajo demanda en `$c
 |---|---|
 | `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (RAIN hostil, FOG recelosa, WIND cómplice, SNOW aliada; T-032); `tramo_inicio` (25/40/60/75, M-08); `limites`; `longitudes` (se llena en cada capítulo); `alfabeto` y `alfabeto_indice`; `control_afinidad` (RAIN 1 … SNOW 4); **`registro`**: una fila por posición, en orden, con `clave`, `clase` (hecho o estado), `desde` (capítulo que la escribe por primera vez) y `valores` (valor → carácter) |
 | `_datos/codigo/cap2` | la palabra del cap. 2 → decisiones del cap. 2 (T-023): las 19 que escribe el Final del cap. 2 y UNKNOWN (D-02). También `afinidad_cap2` y `cordura_cap2` |
-| `_datos/codigo/cap3` | `longitudes's cap3` (hoy `(a:15)`: 14 posiciones y el control) y la tabla de la PALABRA del cap. 3: las 14 palabras de T-032, una por combinación de fragmentos, cuchillo y dibujo |
+| `_datos/codigo/cap3` | `longitudes's cap3` (hoy `(a:15, 16)`: la versión de 14 posiciones, generada en `master` antes de T-163, y la actual, de 15 posiciones con la escalera; las dos con el control) y la tabla de la PALABRA del cap. 3: las 14 palabras de T-032, una por combinación de fragmentos, cuchillo y dibujo |
 | `_datos/codigo/capN` | uno por capítulo: su `longitudes's capN` y su tabla de PALABRA |
 
 **Reglas de las tablas** (las comprueba `tools/test_codigo.py --estatico`):
@@ -191,6 +191,7 @@ Comportamientos que obligan a hacer las cosas de cierta manera:
 `python3 tools/test_codigo.py` compila `shared/logic` + `tests/codigo/` + los casos con Tweego y los ejecuta en Chromium. Comprueba:
 - Las 20 palabras antiguas en el cap. 3, con la afinidad y la cordura esperadas; la normalización; vacíos, sobrantes y erróneos del cap. 3; el contador de intentos, con el tope de 3 (T-080).
 - Desde el cap. 4: piezas de menos y de más, registro corto, vacío y largo, PALABRA mala o de otro capítulo, control cambiado, letra que no vale en su posición, vocal, cordura o afinidad cambiadas (las detecta el control), cordura y afinidad imposibles, orden cambiado, la cadena antigua, y un registro con `desconocido` del cap. 2.
+- La versión del cap. 3 de 14 posiciones (antes de T-163) en el cap. 4: válida, con la escalera en `desconocido`.
 - La entrada al cap. 5 con la tabla de relleno `tests/codigo/cap4_relleno.twee`: la versión actual, una **versión antigua** (registro de 9) con sus posiciones que faltan en `desconocido` y una longitud que no es de ninguna versión.
 - La ida y vuelta: generar el código del cap. 3 con cada palabra, registros de ejemplo, cada borde de tramo y las 4 corduras, compararlo con el que calcula el propio test (`codificar()` y `control()`) y volver a leerlo en el cap. 4 con el mismo estado y el mismo registro.
 - Que un registro sin una posición, con un valor que no está en su tabla o con decisiones de PALABRA que no existen dan un código vacío; la generación en el cap. 2.
