@@ -1,7 +1,7 @@
 ---
 id: P-003
 titulo: Código entre capítulos con registro posicional (sustituye la cadena de M-04)
-estado: en-revision   # A1 (T-156, 2026-12-16); A2: REVISAR (2026-12-16); versión 2 con las respuestas del autor (2026-12-16); falta una segunda A2 y la decisión del autor
+estado: en-revision   # A1 (T-156, 2026-12-16); A2: REVISAR (2026-12-16); versión 2 con las respuestas del autor (2026-12-16); segunda A2: ACEPTAR CON CAMBIOS (2026-12-16); falta la decisión del autor
 tipo: idea
 personajes: [cheshire, mujer]
 lugares: []
@@ -196,7 +196,64 @@ A2, 2026-12-16, sesión distinta de A1 (subagente).
 5. Si las vistas previas del cap. 3 (Netlify) enseñaban ya el código de la cadena, ¿confirmas que no hay que aceptar esos códigos en el cap. 4?
 
 ### A2 de la versión 2
-<!-- en otra sesión -->
+A2 de la versión 2, 2026-12-16, sesión distinta de A1 y de la A2 anterior (subagente).
+
+**Hallazgos de la A2 v1:**
+
+| Hallazgo v1 | Estado en la v2 | Evidencia |
+|---|---|---|
+| C1 (1) datos repetidos; regla 4 de la v1 | resuelto | Regla 3 («el estado se guarda tal cual»); Derek ya no lleva «no llegó al patio» (posición 10); las combinaciones imposibles se aceptan por escrito («No se validan una a una»); si la PALABRA y el registro chocan, «manda el registro» (regla 4) |
+| C1 (2) `incompleto` frente a `desconocido` | parcialmente | La regla 6 distingue por versión, pero no dice cómo «la PALABRA dice cuál», y choca con la regla 1 cuando se republica un capítulo que ya tiene otro detrás (ver C4) |
+| C1 (3) lista de cambios de la Biblia | parcialmente | Recoge casi todo lo que pedía la A2 v1. Faltan el título «Eslabón del cap. 2» y su columna «dónde se usa» (hoy solo «cap. 3: …», y ahora esos datos se leen desde el cap. 4: D-15), el título «Estado dentro de un capítulo (no es un eslabón)» y la segunda «cadena» de MUJ-07 con su porqué (ver C1) |
+| C2 Valerie | resuelto | Posición 9 = `acertijo`: pasa a encontrado en `Biblioteca Pasillos` (`biblioteca.twee`) y a preguntado en `Escalera` (`escalera.twee`) |
+| C3 «sin partir» y «_» frente a «-» | resuelto | Regla 11, último punto |
+| C4 (BLOQUEA) se pierde el cap. 2 | resuelto | Posiciones 4-7 con los valores de «Eslabón del cap. 2» más `desconocido` (regla 7). Con UNKNOWN, `_frag/cap3/estado_inicial` da cuchillo «nunca» (`inicio.twee`), así que la posición 2 nunca es desconocida. El porqué ya no promete menos combinaciones |
+| C5 la Verdad legible | parcialmente | Tabla barajada en el registro (regla 10), pero la PALABRA del cap. 3, si siguen las 14, sigue indexada por `fragmentos` (ver C5) |
+| N4 lo que no se guarda | resuelto | «Lo que el cap. 3 no guarda, y por qué», con las candidatas `cheshire_hall` y `habitacion_207` para T-157 |
+| N7 copia sin control | resuelto | Regla 5 (carácter de control) y regla 11 (sin confundibles); quedan detalles del alfabeto (ver N7) |
+| N8 palabras reales | parcialmente | Sin vocales (regla 11), pero quedan la Y y las siglas sin vocal (ver N8) |
+| Preguntas 1-5 | respondidas | «Cambios tras la A2» y regla 12 |
+
+**VEREDICTO:** ACEPTAR CON CAMBIOS. El bloqueo de la v1 está resuelto y cada posición del cap. 3 sale de una clave real. Antes de A3 hay que precisar cómo conviven las reglas 1 y 6 cuando cambia una versión, decidir si la PALABRA del cap. 3 sigue dependiendo de la Verdad y completar la lista de la Biblia. Nada de esto toca la idea.
+
+| Control | Semáforo | Evidencia | Sugerencia mínima |
+|---|---|---|---|
+| C1 Canon | AVISO | (1) La regla 4 se titula «La PALABRA no se lee», y M-04 dice que las palabras «se tienen que "leer" como resumen del capítulo»: misma palabra, dos sentidos (el lector frente al juego). (2) MUJ-07 [CANON] justifica «parecen formar una palabra» con «como la cadena no tiene espacios». Con 13 consonantes en medio (`MARKS_KQBTHRWXPNZDM_2_WIND`), eso ya no se sostiene igual, y la lista dice «sin cambio de sentido». El texto del `Epílogo` y la ficha `epilogo.md` usan la misma frase. (3) Lista incompleta (ver la tabla de arriba). La regla 9 sí cuadra con la regla 2 de `decisiones.md`: la salida y Derek (D-26) se guardan, pero no vuelven a mover la afinidad | Retitular la regla 4: «El juego no saca estado de la PALABRA». Reescribir el porqué de MUJ-07, no solo su palabra «cadena» (ver la pregunta 5). Añadir a la lista los tres puntos que faltan |
+| C2 Cronología y conocimiento | OK | Las 12 posiciones salen de claves reales y alcanzables. Verdad: `$estado's verdad` (`Expediente`). Cuchillo: D-34 (`inicio.twee`). Acertijo: `biblioteca.twee` y `escalera.twee`. Derek: `patio.twee`; en `Patio`, Samantha siempre lo ve caer, así que «sin_ayudar» con salida por el patio es «lo vio y no lo ayudó». Justin: `cafeteria` y `cola` (pendiente o hecha). Cap. 2: `$estado's heredado's cap2`. Claves nuevas: la salida, que es implementable en el enlace, y `Consulta Escritorio`, que solo se alcanza por enlaces y admite una guarda de primera vez | — |
+| C3 Reglas del mundo | OK | M-04 «Cómo aparece dentro de la ficción»: la regla 11 conserva «una sola vez, completo, sin partir» y el «_» distinguible. M-05, M-08 y D-27 no cambian (C y A igual; regla 10). M-11, «Consecuencia para el contrato de estado» (0-6), encaja con la posición 1 | — |
+| C4 Estado y decisiones | AVISO | (1) **Las reglas 1 y 6 chocan al republicar.** Las posiciones son globales («cada posición es siempre el mismo dato, de cualquier capítulo»), y un dato nuevo va «al final». Si el cap. 3 publica una versión 2 con una posición 13 cuando el cap. 4 ya existe, la 13 del cap. 3 y la primera del cap. 4 son el mismo sitio. El cap. 4 tendría que mover sus posiciones, y eso es reordenar. (2) La regla 6 dice que «la PALABRA dice» la versión, pero no cómo. Si la PALABRA resume el recorrido (M-04), cada versión que cambie la longitud necesita un juego nuevo de palabras sin repetir (hoy, 14), justo lo que la propuesta quería evitar. Con la regla 1, en cambio, la longitud ya identifica la versión de forma única. (3) La regla 1 protege las posiciones, no los valores: si una versión cambia el significado de un carácter dentro de una posición, la misma longitud tiene dos lecturas. (4) Una letra perdida que dé la longitud de una versión anterior solo la detecta el control con probabilidad 1 − 1/k (k = tamaño del alfabeto, unos 14-19) | Elegir entre las alternativas de abajo y escribirlo en la regla 1. Añadir que el significado de un carácter, una vez publicado, no cambia; los valores solo se añaden. Si la PALABRA no hace falta para la versión, quitarle ese papel en la regla 4 |
+| C5 Spoilers | AVISO | M-11, «Totalmente oculta». La regla 10 baraja la Verdad dentro del registro, pero la propia propuesta deja como PALABRA del cap. 3 «la tabla de las 14 palabras, o las que elija el autor en T-157», y esas 14 están indexadas por `fragmentos` (`decisiones.md`: UNARMED/PAST, SKETCH/PORTRAIT…). Junto al registro, la palabra dice lo que el registro esconde. Es heredado (las 14 ya eran canon), pero la regla 10 pierde su sentido si no se toca | Que la PALABRA del cap. 3 no dependa de la Verdad (por ejemplo, solo del cuchillo y el dibujo, o de otras posiciones), o aceptar por escrito que la palabra la deja ver (ver la pregunta 3) |
+| N1 Tópico | OK | Regla del juego, sin recurso de terror nuevo | — |
+| N2 Credibilidad | OK | La mujer araña lo que ya arañaba (MUJ-07) | — |
+| N3 Deus ex machina | OK | No resuelve ningún conflicto | — |
+| N4 Siembra y pago | OK | Lo sembrado en el cap. 2 (posiciones 4-7) y en el cap. 3 (dibujo, salida, H-09) tiene ahora un sitio para pagarse en los caps. 4-7. Lo que no se guarda está escrito y razonado (regla 8) | — |
+| N5 Misterio | OK | El registro no se explica (M-04); con la Verdad barajada, comparar códigos no la delata | — |
+| N6 Agencia | OK | Más decisiones con consecuencias posibles más adelante | — |
+| N7 Ritmo y tono | AVISO | (1) La regla 5 queda bien justificada frente a `docs/CODIGO-ENCADENADO.md` §9: sus dos motivos eran la legibilidad, que el registro ya no tiene, y aceptar los códigos inventados, que se mantiene («un código inventado a propósito se acepta»). Pero el control solo cubre el registro: un 2 copiado como 3 en C sigue cambiando la cordura sin avisar, como hoy. Meter C y A en el cálculo no cuesta nada. (2) Cheshire, con `erroneo`: la reacción común no señala la parte que falla (`codigo-reaccion-erroneo.md`: «Decir… cuál de las partes falla» está prohibido). El añadido del cap. 4 solo podría decir «la parte del medio» (`erroneos` = pieza 2), nunca qué letra; el lector tiene que copiar el registro entero otra vez. Es aceptable, pero arquitectura tiene que fijar qué vale `erroneos` cuando falla el control. (3) Alfabeto: quitar las vocales y la L deja 20 consonantes (19 sin la Y). Si además se quitan las que se confunden con cifras o entre sí con letra arañada (S/5, Z/2, B/8, G/6, Q/O), quedan 14. Hacen falta 7 caracteres para la Verdad (0-6) y 6 para el cuchillo del cap. 2, más el de `desconocido` si es único: sobra sitio. El «_» se mantiene distinguible, porque ningún carácter del registro es «_» ni «-» | Calcular el control sobre REGISTRO, C y A. Que la regla 11 cite también S, Z, B, G y Q como candidatas a quitar (lo decide arquitectura). Que `erroneos` señale el registro entero cuando falla el control |
+| N8 Sensibilidad | AVISO | «Sin vocales» no evita todo. La Y hace de vocal en inglés (CRY, DRY, SHY), y hay siglas sin vocal que, en un juego sobre autolesión, se leen solas: KMS y KYS («kill myself», «kill yourself» en la jerga de internet). La A2 v1 ya proponía como alternativa una comprobación de subcadenas prohibidas | Quitar la Y del alfabeto y añadir a `tools/test_codigo.py` una lista de subcadenas prohibidas (KMS, KYS…), comprobada con todos los registros generables |
+
+**QUÉ ABRE / QUÉ CIERRA:** no abre ni cierra hilos. Hace posible pagar en los caps. 4-7 lo del cap. 2 (la mujer como sombra, MUJ-05; D-15, M-15) y H-09 (Valerie, Derek, Justin). H-11 (Cheshire pide el código) no cambia.
+
+**ALTERNATIVAS (C4, reglas 1 y 6; N1 y N3 son OK):**
+1. **Congelar el registro de un capítulo cuando se publica el siguiente.** Desde entonces, el capítulo solo puede corregir texto, no añadir posiciones. Un dato olvidado lo guarda el capítulo siguiente si lo puede deducir; si no, se pierde, y la regla 8 lo tiene en cuenta. Las posiciones siguen siendo globales, la longitud identifica la versión y la PALABRA queda solo para el lector.
+2. **Registro por bloques de capítulo.** Cada capítulo tiene su bloque, que solo crece por su final, y quien lee conoce la longitud de cada bloque en cada versión. Admite republicar cualquier capítulo, pero las posiciones dejan de ser globales (la regla 1 se reescribe), y hace falta saber dónde empieza cada bloque: la PALABRA no basta.
+
+**CAMBIOS DE CANON QUE IMPLICARÍA** (además de la lista de la propuesta):
+- `decisiones.md`:
+  - el título «Eslabón del cap. 2» y su columna «dónde se usa», que tiene que añadir las posiciones 4-7 y su lectura desde el cap. 4;
+  - el título «Estado dentro de un capítulo (no es un eslabón)»;
+  - la regla 1 del registro: que los valores de una posición no cambian de significado (C4).
+- `mundo.md`: M-04, el alfabeto (sin Y) y las subcadenas prohibidas, si el autor las acepta (N8).
+- `mujer-planta3.md`: MUJ-07, el porqué de «parecen formar una palabra», no solo «cadena» (C1).
+
+**PASAJES YA ESCRITOS QUE HABRÍA QUE CORREGIR:** los de la propuesta (`Epílogo`, `Salida Puerta`, `Salida Patio`, `Consulta Escritorio`). Además, según la pregunta 5, la frase «parecen formar una palabra» del `Epílogo` y de su ficha. Fuera de pasajes, y fuera del canon: la lista de la propuesta cita «`incompleto` y `sobrante` hablan de eslabones», pero en `diseno/comun/` no hay ficha de `incompleto` (en el cap. 3 no se puede producir), y la de `sobrante` habla de «partes» y de «en el cap. 3, más de una palabra». Habrá que ampliarla para un registro más largo, y crear la de `incompleto` para un registro más corto (T-157 y T-158). No se tocan aquí.
+
+**PREGUNTAS PARA EL AUTOR:**
+1. Si un capítulo ya tiene otro publicado detrás, ¿puede añadir posiciones al registro? ¿Alternativa 1 (congelar) o 2 (bloques por capítulo)?
+2. ¿La versión se saca de la longitud del registro (más el control), o la PALABRA tiene que identificarla? En el segundo caso, cada versión que cambie la longitud necesita palabras nuevas que no repitan las anteriores.
+3. La PALABRA del cap. 3, ¿sigue indexada por la Verdad (PAST frente a UNARMED), aunque el registro la esconda?
+4. ¿Se quita también la Y del alfabeto y se prueban subcadenas prohibidas (KMS, KYS…)? ¿Se mete C y A en el carácter de control?
+5. MUJ-07: con un registro de consonantes, ¿los arañazos siguen «pareciendo una palabra», o cambia la frase del `Epílogo` (por ejemplo, a que parecen escritura)?
 
 ## Decisión
 <!-- autor -->
