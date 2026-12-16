@@ -285,7 +285,7 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 | 4 | **ataque ineludible** (abajo) | |
 
 **Qué gasta un paso · ACORDADO (autor):** cada **interacción** después de no entrar, se repita la ubicación o no. Por ejemplo, llegar al lago gasta uno y beber gasta otro.
-- **PROPUESTA:** también cuentan leer los papeles y la charla con Cheshire, porque son interacciones.
+- También gastan un paso **leer los papeles** y **la charla con Cheshire** (autor, 2026-12-16).
 
 **La fachada durante la cuenta atrás · ACORDADO:** volver a ella deja entrar y termina el capítulo sin ataque. También da el indicio del paso que toque.
 
