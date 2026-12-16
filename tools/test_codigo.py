@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Pruebas del código encadenado entre capítulos (T-026, docs/CODIGO-ENCADENADO.md).
+"""Pruebas del código entre capítulos (T-026; registro posicional, P-003 y T-158; docs/CODIGO-ENCADENADO.md).
 
 Compila con Tweego shared/logic + tests/codigo/ + un pasaje de casos generado aquí, lo ejecuta en Chromium
-(Playwright) y comprueba cada caso: códigos válidos, inválidos, antiguos del cap. 2, normalización,
-cadenas incompletas o con eslabones de más, intentos, y la ida y vuelta (generar un código y volver a leerlo).
-Además revisa las tablas de shared/logic/codigo_datos.twee sin navegador.
+(Playwright) y comprueba cada caso: la palabra del cap. 2 al empezar el cap. 3 (antiguas, normalización, intentos);
+desde el cap. 4, PALABRA_REGISTRO_C_A (piezas de menos o de más, longitudes de versión, caracteres y control,
+versiones antiguas con «desconocido»), y la ida y vuelta (generar un código con registro y volver a leerlo).
+El carácter de control se replica aquí (control()), así que cada código generado se compara con el esperado.
+Además revisa sin navegador las tablas de shared/logic/codigo_datos.twee: palabras, alfabeto y posiciones del registro.
 
 Uso: python3 tools/test_codigo.py          (código de salida 0 = todo bien)
      python3 tools/test_codigo.py --estatico   (solo las comprobaciones sin navegador ni Tweego)
@@ -86,6 +88,72 @@ def combinaciones_alcanzables(t):
         comprobar(f'cap{n}: solo UNKNOWN lleva «desconocido»', not desconocidas, desconocidas)
 
 
+REGISTRO = re.compile(r'^\(dm:"clave", "(\w+)", "clase", "(\w+)", "desde", (\d+), "valores", \(dm:(.*)\)\),?\)*$')
+# Secuencias que el registro no puede formar nunca (P-003, regla del registro 9; ampliable)
+PROHIBIDAS = ['KMS', 'KYS', 'FCK', 'FUCK', 'SEX', 'KILL', 'DIE', 'CUT', 'NAZI']
+
+
+def registro():
+    """Posiciones del registro en orden: [(clave, clase, desde, {valor: carácter})], alfabeto, longitudes {capN: [..]}."""
+    texto = open(DATOS, encoding='utf-8').read()
+    posiciones = []
+    for linea in texto.splitlines():
+        m = REGISTRO.match(linea.strip())
+        if m:
+            posiciones.append((m.group(1), m.group(2), int(m.group(3)), dict(re.findall(r'"([^"]+)", "([^"]+)"', m.group(4)))))
+    alfabeto = re.search(r'alfabeto to "([A-Z]+)"', texto).group(1)
+    longitudes = {}
+    for f in (DATOS, os.path.join(RAIZ, 'tests', 'codigo', 'cap4_relleno.twee')):
+        for cap, lista in re.findall(r"longitudes's (cap\d+) to \(a:([\d, ]+)\)", open(f, encoding='utf-8').read()):
+            longitudes[cap] = [int(x) for x in lista.split(',')]
+    return posiciones, alfabeto, longitudes
+
+
+CONTROL_AFINIDAD = {'RAIN': 1, 'FOG': 2, 'WIND': 3, 'SNOW': 4}
+
+
+def control(cadena, c, a, alfabeto):
+    """Réplica de _frag/codigo/control: suma(índice × (posición + 1)) + C × 31 + A × 37, módulo el alfabeto."""
+    suma = int(c) * 31 + CONTROL_AFINIDAD[a] * 37 + sum(alfabeto.index(ch) * (i + 1) for i, ch in enumerate(cadena, 1))
+    return alfabeto[suma % len(alfabeto)]
+
+
+def codificar(valores, posiciones, c, a, alfabeto, hasta=None):
+    """Registro (con control) de un datamap clave -> valor, con las posiciones 1..hasta."""
+    cadena = ''.join(v[str(valores[k])] for k, _cl, _d, v in posiciones[:hasta])
+    return cadena + control(cadena, c, a, alfabeto)
+
+
+def estaticas_registro():
+    posiciones, alfabeto, longitudes = registro()
+    comprobar('registro: hay posiciones', len(posiciones) >= 14, len(posiciones))
+    comprobar('alfabeto: sin vocales, sin Y, sin F y sin caracteres confundibles (P-003)',
+              not set(alfabeto) & set('AEIOUYBFGLQSZ0123456789') and len(set(alfabeto)) == len(alfabeto), alfabeto)
+    claves = [p[0] for p in posiciones]
+    comprobar('registro: ninguna clave se repite', len(set(claves)) == len(claves), claves)
+    for clave, clase, desde, valores in posiciones:
+        letras = list(valores.values())
+        comprobar(f'registro: {clave} usa letras del alfabeto, una por valor', set(letras) <= set(alfabeto) and
+                  len(set(letras)) == len(letras), valores)
+        comprobar(f'registro: {clave} es hecho o estado', clase in ('hecho', 'estado'), clase)
+        comprobar(f'registro: {clave} cabe en un capítulo real', desde >= 3, desde)
+    desdes = [p[2] for p in posiciones]
+    comprobar('registro: las posiciones solo se añaden al final (desde no decrece)', desdes == sorted(desdes), desdes)
+    verdad = posiciones[0]
+    comprobar('registro: la posición 1 es la Verdad, 0-6', verdad[0] == 'verdad' and sorted(verdad[3]) == list('0123456'), verdad)
+    orden_letras = [verdad[3][str(n)] for n in range(7)]
+    comprobar('registro: la Verdad no va en orden alfabético (M-11)', orden_letras != sorted(orden_letras) and
+              orden_letras != sorted(orden_letras, reverse=True), orden_letras)
+    for palabra in PROHIBIDAS:
+        comprobar(f'registro: «{palabra}» no se puede formar', not set(palabra) <= set(alfabeto), palabra)
+    for cap, lista in longitudes.items():
+        n = int(cap[3:])
+        comprobar(f'longitudes {cap}: de la más antigua a la actual, sin repetir', lista == sorted(set(lista)), lista)
+        if os.path.basename(DATOS) and cap == 'cap3':
+            actual = sum(1 for p in posiciones if p[2] <= n) + 1
+            comprobar(f'longitudes {cap}: la actual es el número de posiciones + el control ({actual})', lista[-1] == actual, lista)
+
+
 def estaticas():
     t = tablas()
     comprobar('hay tablas cap2, cap3 y afinidad', {'cap2', 'cap3', 'afinidad'} <= set(t), sorted(t))
@@ -113,6 +181,7 @@ def estaticas():
     falta = finales - set(t.get('cap2', {}))
     comprobar('compatibilidad: toda palabra que hoy da el Final del cap. 2 está en la tabla', not falta, falta)
     combinaciones_alcanzables(t)
+    estaticas_registro()
     for f in (DATOS, LOGICA):
         texto = open(f, encoding='utf-8').read()
         for nombre, cuerpo in re.findall(r'^:: (\S+) \[[^\]]*\]\n(.*?)(?=^:: |\Z)', texto, re.M | re.S):
@@ -133,75 +202,130 @@ ESPERADO_CAP3 = {
     'OUR-WAY': (55, 4), 'NOTHING': (45, 4), 'HIDDEN': (55, 4), 'CHANGE': (50, 4), 'CRAZY': (45, 4),
     'NO-ESCAPE': (65, 4), 'GRATEFUL': (55, 4), 'KNIFE': (55, 4), 'HOPE': (45, 4), 'UNKNOWN': (50, 4),
 }
-OK4 = 'KNIFE_SOUVENIRS_2_SNOW'
-# (id, capítulo, entrada, resultado, erróneos, afinidad, cordura, verdad)  None = no se comprueba
-CASOS = [
-    ('vacio', 3, '', 'vacio', '', None, None, None),
-    ('blancos', 3, '   ', 'vacio', '', None, None, None),
-    ('minusculas', 3, ' my-way ', 'valido', '', 40, 4, 0),
-    ('espacios', 3, 'kn ife', 'valido', '', 55, 4, 0),
-    ('palabra-mala', 3, 'FOO', 'erroneo', '1', None, None, None),
-    ('my-way-separado', 3, 'MY_WAY', 'sobrante', '', None, None, None),
-    ('guion-final', 3, 'KNIFE_', 'sobrante', '', None, None, None),
-    ('guion-inicial', 3, '_KNIFE', 'sobrante', '', None, None, None),
-    ('solo-guion', 3, '_', 'sobrante', '', None, None, None),
-    ('cap4-en-cap3', 3, OK4, 'sobrante', '', None, None, None),
-    ('cap4-valido', 4, OK4, 'valido', '', 75, 2, 1),
-    ('cap4-minusculas', 4, ' knife_souvenirs_2_snow ', 'valido', '', 75, 2, 1),
-    ('cap4-antiguo', 4, 'KNIFE', 'incompleto', '', None, None, None),
-    ('cap4-sin-estado', 4, 'KNIFE_SOUVENIRS', 'incompleto', '', None, None, None),
-    ('cap4-sin-afinidad', 4, 'KNIFE_SOUVENIRS_2', 'incompleto', '', None, None, None),
-    ('cap4-cordura-5', 4, 'KNIFE_SOUVENIRS_5_SNOW', 'erroneo', '3', None, None, None),
-    ('cap4-cordura-0', 4, 'KNIFE_SOUVENIRS_0_SNOW', 'erroneo', '3', None, None, None),
-    ('cap4-afinidad-mala', 4, 'KNIFE_SOUVENIRS_2_ALIADA', 'erroneo', '4', None, None, None),
-    ('cap4-cap2-malo', 4, 'FOO_SOUVENIRS_2_SNOW', 'erroneo', '1', None, None, None),
-    ('cap4-orden-cambiado', 4, 'KNIFE_SOUVENIRS_SNOW_2', 'erroneo', '3,4', None, None, None),
-    ('cap4-eslabon-vacio', 4, 'KNIFE__2_SNOW', 'erroneo', '2', None, None, None),
-    ('cap4-sobra', 4, OK4 + '_X', 'sobrante', '', None, None, None),
-    ('cap4-unknown', 4, 'UNKNOWN_UNARMED_4_FOG', 'valido', '', 40, 4, 0),
-    ('cap4-hostil', 4, 'MAD_PAST_1_RAIN', 'valido', '', 25, 1, 1),
-    ('cap4-complice', 4, 'HELP_SKETCH_3_WIND', 'valido', '', 60, 3, 0),
-    ('cap5-valido', 5, 'HOPE_PAST_RELLENO-4-B_1_RAIN', 'valido', '', 25, 1, 2),
-    ('cap5-falta-cap4', 5, 'HOPE_PAST_1_RAIN', 'incompleto', '', None, None, None),
-    ('cap5-cap3-malo', 5, 'HOPE_RELLENO-4-B_RELLENO-4-B_1_RAIN', 'erroneo', '2', None, None, None),
-]
-for palabra, (afi, cor) in ESPERADO_CAP3.items():
-    CASOS.append(('antiguo-' + palabra, 3, palabra, 'valido', '', afi, cor, 0))
-# Intentos: se acumulan con cada código no válido y no se reinician con uno válido
-# T-080: intentos se queda en 3 (las reacciones solo distinguen 1, 2 y 3 o más, D-32); el vacío también cuenta
+# Registro de ejemplo (cap. 3, 14 posiciones) y variantes
+REG_A = {'verdad': 1, 'cuchillo': 'usado', 'dibujo': 'si', 'encuentro_cap2': 'si', 'herida_cap2': 'no',
+         'cuchillo_cap2': 'utilizado', 'cheshire_cap2': 'sin_encuentro', 'salida_cap3': 'patio',
+         'acertijo_cap3': 'preguntado', 'deportista_cap3': 'sin_ayudar', 'justin_cap3': 'cola',
+         'expedientes_cap3': 'leidos', 'cheshire_hall_cap3': 'no', 'habitacion_207_cap3': 'explorada'}
+REG_B = {'verdad': 0, 'cuchillo': 'nunca', 'dibujo': 'no', 'encuentro_cap2': 'desconocido',
+         'herida_cap2': 'desconocido', 'cuchillo_cap2': 'desconocido', 'cheshire_cap2': 'desconocido',
+         'salida_cap3': 'puerta', 'acertijo_cap3': 'sin_encontrar', 'deportista_cap3': 'sin_ayudar',
+         'justin_cap3': 'sin_visitar', 'expedientes_cap3': 'sin_leer', 'cheshire_hall_cap3': 'se_fue',
+         'habitacion_207_cap3': 'sin_explorar'}
+CASOS = []  # (id, capítulo, entrada, resultado, erróneos, afinidad, cordura, verdad, registro esperado o None)
 SECUENCIA = [('int-1', 'FOO', 1), ('int-2', 'BAR', 2), ('int-3', 'BAZ', 3), ('int-4', 'QUX', 3), ('int-5', '', 3),
              ('int-6', 'KNIFE', 3)]
-
 FILAS_CAP3 = {}
-PALABRA_TRAMO = {}  # tramo -> palabra de afinidad (de _datos/codigo/comun)
+PALABRA_TRAMO = {}
 AFINIDADES = [0, 24, 25, 26, 50, 51, 74, 75, 100]
 LOTE = 8
 TRAMO_INICIO = lambda a: 25 if a <= 25 else 40 if a <= 50 else 60 if a < 75 else 75  # noqa: E731
+GENERADOS = {}  # id -> (registro dict, palabra, afinidad, cordura)
+
+
+def linea_registro(valores, posiciones):
+    return '|'.join(str(valores.get(p[0], 'desconocido')) for p in posiciones)
+
+
+def preparar_casos():
+    posiciones, alf, _l = registro()
+    CASOS.clear()
+    cod = lambda reg, c, a, hasta=None: codificar(reg, posiciones, c, a, alf, hasta)  # noqa: E731
+    ra = cod(REG_A, '2', 'SNOW')
+    rb = cod(REG_B, '4', 'FOG')
+    otro = alf[(alf.index(ra[-1]) + 1) % len(alf)]
+    invalida = next(ch for ch in alf if ch not in posiciones[2][3].values())
+    malo3 = ra[:2] + invalida + ra[3:-1]                 # una letra del alfabeto que no vale en la posición 3 (dibujo)
+    malo3 += control(malo3, '2', 'SNOW', alf)
+    a_lin, b_lin = linea_registro(REG_A, posiciones), linea_registro(REG_B, posiciones)
+    viejo = {k: v for k, v in list(REG_A.items())[:8]}
+    r9 = cod(viejo, '1', 'RAIN', 8)
+    viejo_lin = linea_registro(viejo, posiciones)
+    r12 = cod(REG_A, '1', 'RAIN', 11)
+    base = [
+        ('vacio', 3, '', 'vacio', '', None, None, None, None),
+        ('blancos', 3, '   ', 'vacio', '', None, None, None, None),
+        ('minusculas', 3, ' my-way ', 'valido', '', 40, 4, 0, None),
+        ('espacios', 3, 'kn ife', 'valido', '', 55, 4, 0, None),
+        ('palabra-mala', 3, 'FOO', 'erroneo', '1', None, None, None, None),
+        ('my-way-separado', 3, 'MY_WAY', 'sobrante', '', None, None, None, None),
+        ('guion-final', 3, 'KNIFE_', 'sobrante', '', None, None, None, None),
+        ('guion-inicial', 3, '_KNIFE', 'sobrante', '', None, None, None, None),
+        ('solo-guion', 3, '_', 'sobrante', '', None, None, None, None),
+        ('cap4-en-cap3', 3, f'MARKS_{ra}_2_SNOW', 'sobrante', '', None, None, None, None),
+        ('cap4-valido', 4, f'MARKS_{ra}_2_SNOW', 'valido', '', 75, 2, 1, a_lin),
+        ('cap4-minusculas', 4, f' marks_{ra.lower()}_2_snow ', 'valido', '', 75, 2, 1, a_lin),
+        ('cap4-desconocidos', 4, f'UNARMED_{rb}_4_FOG', 'valido', '', 40, 4, 0, b_lin),
+        ('cap4-cadena-antigua', 4, 'KNIFE_SOUVENIRS_2_SNOW', 'incompleto', '', None, None, None, None),
+        ('cap4-antiguo', 4, 'KNIFE', 'incompleto', '', None, None, None, None),
+        ('cap4-sin-afinidad', 4, f'MARKS_{ra}_2', 'incompleto', '', None, None, None, None),
+        ('cap4-sobra', 4, f'MARKS_{ra}_2_SNOW_X', 'sobrante', '', None, None, None, None),
+        ('cap4-registro-corto', 4, f'MARKS_{ra[1:]}_2_SNOW', 'incompleto', '', None, None, None, None),
+        ('cap4-registro-vacio', 4, 'MARKS__2_SNOW', 'incompleto', '', None, None, None, None),
+        ('cap4-registro-largo', 4, f'MARKS_{ra}C_2_SNOW', 'sobrante', '', None, None, None, None),
+        ('cap4-palabra-mala', 4, f'FOO_{ra}_2_SNOW', 'erroneo', '1', None, None, None, None),
+        ('cap4-palabra-cap2', 4, f'KNIFE_{ra}_2_SNOW', 'erroneo', '1', None, None, None, None),
+        ('cap4-control', 4, f'MARKS_{ra[:-1] + otro}_2_SNOW', 'erroneo', '2', None, None, None, None),
+        ('cap4-caracter-malo', 4, f'MARKS_{malo3}_2_SNOW', 'erroneo', '2', None, None, None, None),
+        ('cap4-vocal', 4, f'MARKS_A{ra[1:]}_2_SNOW', 'erroneo', '2', None, None, None, None),
+        ('cap4-cordura-cambiada', 4, f'MARKS_{ra}_3_SNOW', 'erroneo', '2', None, None, None, None),
+        ('cap4-afinidad-cambiada', 4, f'MARKS_{ra}_2_RAIN', 'erroneo', '2', None, None, None, None),
+        ('cap4-cordura-5', 4, f'MARKS_{ra}_5_SNOW', 'erroneo', '3', None, None, None, None),
+        ('cap4-cordura-0', 4, f'MARKS_{ra}_0_SNOW', 'erroneo', '3', None, None, None, None),
+        ('cap4-afinidad-mala', 4, f'MARKS_{ra}_2_ALIADA', 'erroneo', '4', None, None, None, None),
+        ('cap4-orden-cambiado', 4, f'MARKS_{ra}_SNOW_2', 'erroneo', '3,4', None, None, None, None),
+        ('cap5-valido', 5, f'RELLENO-4-B_{cod(REG_A, "1", "RAIN")}_1_RAIN', 'valido', '', 25, 1, 1, a_lin),
+        ('cap5-version-antigua', 5, f'RELLENO-4-A_{r9}_1_RAIN', 'valido', '', 25, 1, 1, viejo_lin),
+        ('cap5-longitud-sin-version', 5, f'RELLENO-4-A_{r12}_1_RAIN', 'incompleto', '', None, None, None, None),
+        ('cap5-palabra-cap3', 5, f'MARKS_{cod(REG_A, "1", "RAIN")}_1_RAIN', 'erroneo', '1', None, None, None, None),
+    ]
+    CASOS.extend(base)
+    for palabra, (afi, cor) in ESPERADO_CAP3.items():
+        CASOS.append(('antiguo-' + palabra, 3, palabra, 'valido', '', afi, cor, 0, None))
 
 
 def dm_harlowe(texto_dm):
     return '(dm:' + texto_dm + ')'
 
 
+def dm_valores(valores):
+    return '(dm:' + ','.join(f'"{k}",' + (str(v) if isinstance(v, int) else f'"{v}"') for k, v in valores.items()) + ')'
+
+
 def casos_twee():
     global FILAS_CAP3, PALABRA_TRAMO
     FILAS_CAP3 = tablas()['cap3']
     PALABRA_TRAMO = {tramo: p for p, tramo in tablas()['afinidad'].items()}
+    preparar_casos()
     filas = []
     # la secuencia de intentos va primero: tiene que caer entera en el mismo lote
     for (i, entrada, _n) in SECUENCIA:
         filas.append(f'(dm:"tipo","comprobar","id","{i}","capitulo",3,"entrada","{entrada}","reiniciar",{"true" if i == "int-1" else "false"})')
     for (i, cap, entrada, *_r) in CASOS:
         filas.append(f'(dm:"tipo","comprobar","id","{i}","capitulo",{cap},"entrada","{entrada}","reiniciar",true)')
-    # Ida y vuelta: todas las palabras del cap. 3, los bordes de cada tramo de afinidad y las 4 corduras
+    # Ida y vuelta con registro: todas las palabras del cap. 3, los bordes de cada tramo y las 4 corduras
     palabras = list(FILAS_CAP3)
     combinaciones = [(palabras[0], a, i % 4 + 1) for i, a in enumerate(AFINIDADES)]
     combinaciones += [(p, AFINIDADES[i % len(AFINIDADES)], i % 4 + 1) for i, p in enumerate(palabras[1:])]
-    for palabra, afi, cor in combinaciones:
-        filas.append(f'(dm:"tipo","generar","id","gen-{palabra}-{afi}-{cor}","previa","KNIFE",'
-                     f'"afinidad",{afi},"cordura",{cor},"decisiones",{dm_harlowe(FILAS_CAP3[palabra])})')
-    filas.append('(dm:"tipo","generar","id","gen-inexistente-50-4","previa","KNIFE","afinidad",50,"cordura",4,'
-                 '"decisiones",(dm:"fragmentos",9))')
+    GENERADOS.clear()
+    for n, (palabra, afi, cor) in enumerate(combinaciones):
+        reg = dict(REG_A if n % 2 else REG_B)
+        reg['verdad'] = int(re.search(r'"fragmentos", (\d)', FILAS_CAP3[palabra]).group(1))
+        clave = f'gen-{palabra}-{afi}-{cor}'
+        GENERADOS[clave] = (reg, palabra, afi, cor)
+        filas.append(f'(dm:"tipo","generar","id","{clave}","previa","KNIFE","afinidad",{afi},"cordura",{cor},'
+                     f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3[palabra])},"registro",{dm_valores(reg)}))')
+    sin_salida = {k: v for k, v in REG_A.items() if k != 'salida_cap3'}
+    filas.append(f'(dm:"tipo","generar","id","err-falta-posicion","previa","KNIFE","afinidad",50,"cordura",4,'
+                 f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3["MARKS"])},"registro",{dm_valores(sin_salida)}))')
+    mal_valor = dict(REG_A, salida_cap3='ventana')
+    filas.append(f'(dm:"tipo","generar","id","err-valor","previa","KNIFE","afinidad",50,"cordura",4,'
+                 f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3["MARKS"])},"registro",{dm_valores(mal_valor)}))')
+    filas.append('(dm:"tipo","generar","id","err-palabra","previa","KNIFE","afinidad",50,"cordura",4,'
+                 f'"decisiones",(dm:"palabra",(dm:"fragmentos",9),"registro",{dm_valores(REG_A)}))')
+    # Ruta antigua (sin registro): la cadena de antes, hasta que el Epílogo del cap. 3 pase el registro (T-159)
+    filas.append(f'(dm:"tipo","generar","id","antigua-MARKS","previa","KNIFE","afinidad",75,"cordura",2,'
+                 f'"decisiones",{dm_harlowe(FILAS_CAP3["MARKS"])})')
     cap2 = tablas()['cap2']
     filas.append(f'(dm:"tipo","generar2","id","cap2-HELP","decisiones",{dm_harlowe(cap2["HELP"])})')
     # Harlowe tarda de forma cuadrática con muchos casos en un mismo pasaje: se reparten en lotes (una página cada uno)
@@ -213,10 +337,11 @@ def ejecutar():
     from playwright.sync_api import sync_playwright
     texto, errores = '', []
     env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
+    lotes = casos_twee()
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
         nav = pw.chromium.launch()
         pag = nav.new_page()
-        for n, lote in enumerate(casos_twee()):
+        for n, lote in enumerate(lotes):
             casos = os.path.join(tmp, 'casos.twee')
             open(casos, 'w', encoding='utf-8').write(lote)
             html = os.path.join(tmp, f'pruebas{n}.html')
@@ -228,7 +353,7 @@ def ejecutar():
                 return
             pag.goto('file://' + html)
             pag.wait_for_function("() => document.querySelector('tw-passage') && "
-                                  "document.querySelector('tw-passage').innerText.includes('FIN-PRUEBAS')", timeout=60000)
+                                  "document.querySelector('tw-passage').innerText.includes('FIN-PRUEBAS')", timeout=120000)
             texto += pag.evaluate("() => document.querySelector('tw-passage').innerText") + '\n'
             errores += pag.evaluate("() => [...document.querySelectorAll('tw-error')].map(e => e.innerText)")
         nav.close()
@@ -239,8 +364,10 @@ def ejecutar():
         if linea.startswith('#'):
             partes = linea[1:].split(';')
             lineas[partes[0]] = partes[1:]
+    posiciones, alf, _l = registro()
 
-    for (i, _cap, entrada, res, malos, afi, cor, ver) in CASOS:
+    # comprobar: resultado;erroneos;sin_estado;intentos;afinidad;cordura;verdad;heredado;registro
+    for (i, _cap, entrada, res, malos, afi, cor, ver, reg) in CASOS:
         r = lineas.get(i)
         if r is None:
             comprobar(f'{i}: hay resultado', False, 'sin línea')
@@ -249,6 +376,8 @@ def ejecutar():
         comprobar(f'{i}: «{entrada}» -> {res} {malos}'.rstrip(), obtenido == (res, malos), obtenido)
         if afi is not None:
             comprobar(f'{i}: afinidad {afi}, cordura {cor}, verdad {ver}', r[4:7] == [str(afi), str(cor), str(ver)], r[4:7])
+            if reg is not None:
+                comprobar(f'{i}: registro leído', r[8] == reg, (r[8], reg))
         else:
             comprobar(f'{i}: un código no válido no toca $estado', r[4] == '-', r[4:])
     comprobar('UNKNOWN es válido sin estado (D-02)', lineas.get('antiguo-UNKNOWN', [''] * 3)[2] == 'true')
@@ -256,22 +385,23 @@ def ejecutar():
     for (i, _e, n) in SECUENCIA:
         comprobar(f'{i}: intentos = {n}', lineas.get(i, [''] * 4)[3] == str(n), lineas.get(i))
 
-    generados = 0
-    for clave, r in lineas.items():
-        if not clave.startswith('gen-') or 'inexistente' in clave:
+    # generar: final;resultado al leerlo en el cap. 4;afinidad;cordura;verdad;heredado;registro
+    for clave, (reg, palabra, afi, cor) in GENERADOS.items():
+        r = lineas.get(clave)
+        if r is None:
+            comprobar(f'{clave}: hay resultado', False, 'sin línea')
             continue
-        generados += 1
-        palabra, afi, cor = re.match(r'gen-(.+)-(\d+)-(\d+)$', clave).groups()
         tramo = TRAMO_INICIO(int(afi))
-        nombre_tramo = {25: 'hostil', 40: 'recelosa', 60: 'complice', 75: 'aliada'}[tramo]
-        esperado = f'KNIFE_{palabra}_{cor}_{PALABRA_TRAMO[nombre_tramo]}'
-        verdad = re.search(r'"fragmentos", (\d)', FILAS_CAP3[palabra]).group(1)
+        a = PALABRA_TRAMO[{25: 'hostil', 40: 'recelosa', 60: 'complice', 75: 'aliada'}[tramo]]
+        esperado = f'{palabra}_{codificar(reg, posiciones, str(cor), a, alf)}_{cor}_{a}'
         comprobar(f'{clave}: genera {esperado}', r[0] == esperado, r[0])
         comprobar(f'{clave}: se vuelve a leer en el cap. 4 con el mismo estado',
-                  r[1:7] == ['valido', 'true', str(tramo), cor, verdad, 'cap2,cap3'], r[1:7])
-    comprobar('se prueban todas las palabras del cap. 3', generados >= len(FILAS_CAP3), generados)
-    comprobar('decisiones que no están en la tabla -> código vacío', lineas.get('gen-inexistente-50-4', ['x'])[0] == '',
-              lineas.get('gen-inexistente-50-4'))
+                  r[1:7] == ['valido', str(tramo), str(cor), str(reg['verdad']), 'cap3', linea_registro(reg, posiciones)], r[1:7])
+    comprobar('se prueban todas las palabras del cap. 3', len(GENERADOS) >= len(FILAS_CAP3), len(GENERADOS))
+    for clave in ('err-falta-posicion', 'err-valor', 'err-palabra'):
+        comprobar(f'{clave}: código vacío', lineas.get(clave, ['x'])[0] == '', lineas.get(clave))
+    comprobar('ruta antigua (sin registro): la cadena de antes', lineas.get('antigua-MARKS', ['x'])[0] == 'KNIFE_MARKS_2_SNOW',
+              lineas.get('antigua-MARKS'))
     comprobar('cap. 2: generar da solo la palabra (HELP)', lineas.get('cap2-HELP') == ['HELP'], lineas.get('cap2-HELP'))
 
 

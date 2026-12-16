@@ -1,6 +1,10 @@
 :: _datos/codigo/comun [biblioteca datos]
-<!-- Datos del código encadenado comunes a todo el juego (docs/CODIGO-ENCADENADO.md, T-026). Solo datos; la lógica está en codigo.twee.
-     Palabras de tramo elegidas por el autor (T-032, 2026-12-02): tiempo atmosférico, sin orden ni valencia, para no delatar el tramo (D-27). -->{
+<!-- Datos del código entre capítulos comunes a todo el juego (docs/CODIGO-ENCADENADO.md, T-026; registro, P-003 y T-158). Solo datos; la lógica está en codigo.twee.
+     Palabras de tramo elegidas por el autor (T-032, 2026-12-02): tiempo atmosférico, sin orden ni valencia, para no delatar el tramo (D-27).
+     Registro (bible/decisiones.md, «Reglas del registro»): una posición por fila, en orden y SOLO AÑADIENDO al final (regla 1: nunca reordenar ni reutilizar).
+     «desde» = capítulo que la escribe por primera vez; «valores» = valor -> carácter. Alfabeto sin vocales, sin Y y sin caracteres que se confundan
+     (B, G, I, L, O, Q, S, Z, dígitos), ni F (con C y K formaba «FCK»); la Verdad, con letras sin orden. Las claves de los hechos llevan el capítulo (_cap2, _cap3); las de estado, no.
+     Las cuatro primeras claves de $codigo_tablas (cordura, afinidad, tramo_inicio, limites) van primero: los dorados guardan solo su resumen. -->{
 (set:$codigo_tablas's cordura to (dm:"1", 1, "2", 2, "3", 3, "4", 4))
 (set:$codigo_tablas's afinidad to (dm:
 "RAIN", "hostil",
@@ -9,6 +13,25 @@
 "SNOW", "aliada"))
 (set:$codigo_tablas's tramo_inicio to (dm:"hostil", 25, "recelosa", 40, "complice", 60, "aliada", 75))
 (set:$codigo_tablas's limites to (dm:"afinidad_inicial", 50, "hostil_max", 25, "recelosa_max", 50, "aliada_min", 75, "verdad_max", 6))
+(set:$codigo_tablas's longitudes to (dm:))
+(set:$codigo_tablas's alfabeto to "CDHJKMNPRTVWX")
+(set:$codigo_tablas's alfabeto_indice to (dm:"C", 0, "D", 1, "H", 2, "J", 3, "K", 4, "M", 5, "N", 6, "P", 7, "R", 8, "T", 9, "V", 10, "W", 11, "X", 12))
+(set:$codigo_tablas's control_afinidad to (dm:"RAIN", 1, "FOG", 2, "WIND", 3, "SNOW", 4))
+(set:$codigo_tablas's registro to (a:
+(dm:"clave", "verdad", "clase", "estado", "desde", 3, "valores", (dm:"0", "V", "1", "J", "2", "D", "3", "C", "4", "N", "5", "M", "6", "R")),
+(dm:"clave", "cuchillo", "clase", "estado", "desde", 3, "valores", (dm:"nunca", "V", "guardado", "P", "usado", "X", "perdido", "C")),
+(dm:"clave", "dibujo", "clase", "estado", "desde", 3, "valores", (dm:"no", "D", "si", "X")),
+(dm:"clave", "encuentro_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"no", "C", "si", "R", "desconocido", "K")),
+(dm:"clave", "herida_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"no", "C", "si", "X", "desconocido", "D")),
+(dm:"clave", "cuchillo_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"sin_ofrecer", "T", "rechazado", "V", "aceptado", "R", "utilizado", "K", "entregado", "C", "desconocido", "J")),
+(dm:"clave", "cheshire_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"sin_encuentro", "V", "ignorada", "C", "enfadada", "P", "plan", "J", "desconocido", "D")),
+(dm:"clave", "salida_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"puerta", "N", "patio", "M")),
+(dm:"clave", "acertijo_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_encontrar", "R", "encontrado", "W", "preguntado", "D")),
+(dm:"clave", "deportista_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_ayudar", "H", "levantado", "D", "sandwich", "X")),
+(dm:"clave", "justin_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_visitar", "T", "visitada", "R", "cola", "D")),
+(dm:"clave", "expedientes_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_leer", "W", "leidos", "M")),
+(dm:"clave", "cheshire_hall_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"no", "R", "se_fue", "K", "esperando", "M")),
+(dm:"clave", "habitacion_207_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_explorar", "M", "explorada", "R"))))
 }
 
 :: _datos/codigo/cap2 [biblioteca datos]
@@ -45,10 +68,13 @@
 }
 
 :: _datos/codigo/cap3 [biblioteca datos]
-<!-- Segundo eslabón: palabra del cap. 3 -> decisiones del cap. 3. Dimensiones de bible/decisiones.md, «Eslabón del cap. 3» (T-033):
+<!-- PALABRA del cap. 3 -> decisiones del cap. 3 (bible/decisiones.md, «PALABRA y registro del cap. 3»). Desde P-003 la PALABRA no transmite estado:
+     _frag/codigo/generar la elige con estas decisiones y el cap. 4 solo comprueba que es del cap. 3. Antes era el segundo eslabón de la cadena (T-033):
      fragmentos (0-1, Verdad, M-11), cuchillo al terminar el capítulo (nunca, guardado, usado, perdido; M-15) y dibujo (si, no).
      Una palabra por cada una de las 14 combinaciones alcanzables (diseno/cap3/diseno.md, D-25; tests/combinaciones/capitulo-3.json):
-     «perdido» exige fragmentos 1. Palabras elegidas por el autor (T-032, 2026-12-02). -->{
+     «perdido» exige fragmentos 1. Palabras elegidas por el autor (T-032, 2026-12-02); el autor las mantiene en P-003 (T-157).
+     longitudes: longitudes de registro (control incluido) de cada versión publicada del cap. 3, de la más antigua a la actual (regla del registro 5). -->{
+(set:$codigo_tablas's longitudes's cap3 to (a:15))
 (set:$codigo_tablas's cap3 to (dm:
 "UNARMED", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "no"),
 "SKETCH", (dm:"fragmentos", 0, "cuchillo", "nunca", "dibujo", "si"),

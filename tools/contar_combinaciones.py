@@ -50,8 +50,7 @@ def _dibujo_cap3(v):
 
 
 # Por capítulo: (texto que marca la pantalla final, variable con el código, dimensiones -> función de las variables).
-# La palabra del capítulo es el eslabón N-1 del código (desde el cap. 3 lleva delante los eslabones recibidos y
-# detrás la cordura y el tramo de afinidad; docs/CODIGO-ENCADENADO.md).
+# La palabra del capítulo sale de su código de salida con palabra_del_codigo() (docs/CODIGO-ENCADENADO.md, §1).
 CAPITULOS = {
     2: ('FIN CAPÍTULO 2', 'codigo_final', {
         'encuentro': lambda v: 'si' if _B(v, 'ataque_planta_3') else 'no',
@@ -85,6 +84,15 @@ def compilar(n):
     return sal
 
 
+def palabra_del_codigo(codigo, n):
+    """Palabra del capítulo n en su código de salida. Con el registro (P-003, T-158) es la primera pieza
+    (PALABRA_REGISTRO_C_A); con la cadena antigua (hasta T-159 en el cap. 3) era la pieza n-1."""
+    piezas = codigo.split('_')
+    if n >= 3 and piezas[0] in tr._palabras(f'cap{n}'):
+        return piezas[0]
+    return piezas[n - 2] if len(piezas) > n - 2 else ''
+
+
 def contar(html, n, paseos, procesos, desde):
     marca, var_palabra, dims = CAPITULOS[n]
     resultado, sin_final = {}, 0
@@ -98,7 +106,7 @@ def contar(html, n, paseos, procesos, desde):
         v = fin[-1]['vars']
         clave = '|'.join(f(v) for f in dims.values())
         r = resultado.setdefault(clave, {'palabras': set(), 'paseos': 0})
-        r['palabras'].add(_S(v, var_palabra).split('_')[n - 2])
+        r['palabras'].add(palabra_del_codigo(_S(v, var_palabra), n))
         r['paseos'] += 1
     return resultado, sin_final
 

@@ -48,9 +48,7 @@ FIN-PRUEBAS
 (display:"_frag/codigo/comprobar")
 (display:"_frag/codigo/aplicar")
 (display:"Linea estado")
-(set:_cap3 to "-")
-(if:$codigo's resultado is "valido")[(set:_cap3 to (str:$estado's heredado's cap3 is _caso's decisiones))]
-}(verbatim-print:"#" + _caso's id + ";" + _final + ";" + $codigo's resultado + ";" + _cap3 + ";" + $linea_estado)
+}(verbatim-print:"#" + _caso's id + ";" + _final + ";" + $codigo's resultado + ";" + $linea_estado)
 
 
 :: Caso generar2
@@ -64,6 +62,12 @@ FIN-PRUEBAS
 
 :: Linea estado
 {
-(set:$linea_estado to "-;-;-;-")
-(if:$estado contains "afinidad")[(set:$linea_estado to (str:$estado's afinidad) + ";" + (str:$estado's cordura) + ";" + (str:$estado's verdad) + ";" + (str:(dm-names:$estado's heredado)))]
+(set:$linea_estado to "-;-;-;-;-")
+(set:_reg to "-")
+(if:$estado contains "registro")[
+(set:_reg to (joined:"|", ...(altered:_p via (str:$estado's registro's (_p's clave)), ...$codigo_tablas's registro)))
+]
+(if:$estado contains "afinidad")[
+(set:$linea_estado to (str:$estado's afinidad) + ";" + (str:$estado's cordura) + ";" + (str:$estado's verdad) + ";" + (joined:",", ...(dm-names:$estado's heredado)) + ";" + _reg)
+]
 }

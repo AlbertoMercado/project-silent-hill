@@ -9,34 +9,36 @@
 }
 
 :: _frag/codigo/comprobar [biblioteca fragmento]
-<!-- lee: _capitulo y _entrada (temporales de quien lo muestra), $codigo | escribe: $codigo, $codigo_tablas
+<!-- lee: _capitulo y _entrada (temporales de quien lo muestra), $codigo | escribe: $codigo, $codigo_tablas; desde el cap. 4, también $codigo_parcial y $codigo_registro
      Se muestra SIEMPRE dentro del (link:) que envía el código (regla 4). No toca $estado.
-     Cadena esperada para empezar el capítulo N: una palabra por capítulo 2..N-1 y, desde el cap. 4, cordura (1-4) y afinidad (palabra de tramo).
-     $codigo's resultado: valido, vacio, incompleto, sobrante o erroneo (por ese orden de prioridad; $codigo's erroneos = posiciones de los eslabones que no están en su tabla, solo con «erroneo»).
+     Código esperado para empezar el capítulo N (bible/decisiones.md, «Formato del código»; P-003):
+       N = 3: la palabra del cap. 2 (una sola pieza; aquí mismo, sin variables globales nuevas: los dorados del cap. 3 no cambian);
+       N >= 4: PALABRA_REGISTRO_C_A (_frag/codigo/comprobar_registro).
+     $codigo's resultado: valido, vacio, incompleto, sobrante o erroneo (por ese orden de prioridad; $codigo's erroneos = posiciones de las piezas mal, solo con «erroneo»).
      $codigo's intentos: códigos no válidos enviados en la partida, acotado a 3 (T-080; las reacciones solo distinguen 1, 2 y 3 o más, D-32). -->{
 (set:_hasta to _capitulo - 1)
 (display:"_frag/codigo/cargar_tablas")
 (set:_texto to (uppercase:(str-replaced:whitespace, "", (str:_entrada))))
 (set:_eslabones to (split:"_", _texto + "_"))
-(set:_orden to (a:))
-(for:each _k, ...(range:2, _capitulo - 1))[
-(set:_orden to it + (a:"cap" + (str:_k)))
-]
-(if:_capitulo > 3)[
-(set:_orden to it + (a:"cordura", "afinidad"))
-]
+(set:_orden to (a:"cap2"))
 (set:_malos to (a:))
-(for:each _i, ...(range:1, (min:_orden's length, _eslabones's length)))[
-(unless:$codigo_tablas's (_orden's (_i)) contains _eslabones's (_i))[
-(set:_malos to it + (a:_i))
-]
+(set:_resultado to "")
+(if:_capitulo < 4)[
+(unless:$codigo_tablas's cap2 contains _eslabones's 1st)[
+(set:_malos to (a:1))
 ]
 (set:_resultado to (cond:
 _texto is "", "vacio",
-_eslabones's length < _orden's length, "incompleto",
-_eslabones's length > _orden's length, "sobrante",
+_eslabones's length > 1, "sobrante",
 _malos's length > 0, "erroneo",
 true, "valido"))
+]
+(if:_capitulo > 3)[(display:"_frag/codigo/comprobar_registro")]
+(if:_capitulo > 3)[
+(set:_orden to $codigo_parcial's orden)
+(set:_malos to $codigo_parcial's erroneos)
+(set:_resultado to $codigo_parcial's resultado)
+]
 (if:_resultado is not "erroneo")[
 (set:_malos to (a:))
 ]
@@ -57,6 +59,117 @@ true, "valido"))
 "intentos", _intentos))
 }
 
+:: _frag/codigo/comprobar_registro [biblioteca fragmento]
+<!-- lee: _capitulo, _texto, _eslabones (temporales de _frag/codigo/comprobar), $codigo_tablas | escribe: $codigo_parcial, $codigo_registro
+     Desde el cap. 4: cuatro piezas, PALABRA_REGISTRO_C_A (P-003). Orden de prioridad:
+       1. piezas: menos de 4 = incompleto, más = sobrante;
+       2. longitud del registro: si no es la de ninguna versión publicada del capítulo anterior, incompleto (más corto que la actual) o sobrante;
+       3. piezas mal (erroneos): 1 = la PALABRA no es del capítulo anterior; 2 = un carácter del registro no vale en su posición o el control no cuadra;
+          3 = cordura; 4 = afinidad. El control solo se comprueba con C y A válidas (si no, ya están señaladas). -->{
+(set:_orden to (a:"palabra", "registro", "cordura", "afinidad"))
+(set:_anterior to "cap" + (str:_capitulo - 1))
+(set:_longitudes to $codigo_tablas's longitudes's (_anterior))
+(set:_largo to 0)
+(if:_eslabones's length is 4)[
+(set:_largo to _eslabones's 2nd's length)
+]
+(set:_fase to (cond:
+_texto is "", "vacio",
+_eslabones's length < 4, "incompleto",
+_eslabones's length > 4, "sobrante",
+_longitudes contains _largo, "piezas",
+_largo < (max:..._longitudes), "incompleto",
+true, "sobrante"))
+(set:_malos to (a:))
+(if:_fase is "piezas")[(display:"_frag/codigo/comprobar_piezas")]
+(if:_fase is "piezas")[
+(set:_malos to $codigo_parcial's erroneos)
+]
+(set:_resultado to _fase)
+(if:_fase is "piezas")[
+(set:_resultado to (cond:_malos's length > 0, "erroneo", true, "valido"))
+]
+(set:$codigo_parcial to (dm:"resultado", _resultado, "erroneos", _malos, "orden", _orden))
+}
+
+:: _frag/codigo/comprobar_piezas [biblioteca fragmento]
+<!-- lee: _anterior, _eslabones (temporales de _frag/codigo/comprobar_registro), $codigo_tablas | escribe: $codigo_parcial, $codigo_registro, $codigo_control
+     Las cuatro piezas, con la longitud del registro ya comprobada. Deja en $codigo_parcial's erroneos las posiciones mal (1-4). -->{
+(set:_malos to (a:))
+(unless:$codigo_tablas's (_anterior) contains _eslabones's 1st)[
+(set:_malos to it + (a:1))
+]
+(set:_cadena to _eslabones's 2nd's 1stto2ndlast)
+(set:_leer to _cadena)
+(display:"_frag/codigo/leer_registro")
+(set:_registro_bien to $codigo_registro is a datamap)
+(set:_c_bien to $codigo_tablas's cordura contains _eslabones's 3rd)
+(set:_a_bien to $codigo_tablas's afinidad contains _eslabones's 4th)
+(set:_control_bien to true)
+(if:_registro_bien and _c_bien and _a_bien)[(display:"_frag/codigo/control_entrada")]
+(if:_registro_bien and _c_bien and _a_bien)[
+(set:_control_bien to $codigo_control is _eslabones's 2nd's last)
+]
+(unless:_registro_bien and _control_bien)[
+(set:_malos to it + (a:2))
+]
+(unless:_c_bien)[
+(set:_malos to it + (a:3))
+]
+(unless:_a_bien)[
+(set:_malos to it + (a:4))
+]
+(set:$codigo_parcial to (dm:"erroneos", _malos))
+}
+
+:: _frag/codigo/control_entrada [biblioteca fragmento]
+<!-- lee: _cadena, _eslabones (temporales de _frag/codigo/comprobar_piezas) | escribe: $codigo_control
+     Carácter de control del registro leído, con C y A del mismo código. -->{
+(set:_c to _eslabones's 3rd)
+(set:_a to _eslabones's 4th)
+(display:"_frag/codigo/control")
+}
+
+:: _frag/codigo/leer_registro [biblioteca fragmento]
+<!-- lee: _leer (temporal de quien lo muestra: registro SIN el carácter de control), $codigo_tablas | escribe: $codigo_registro
+     Traduce cada carácter a su valor con la tabla de su posición. Las posiciones que el registro no trae (código de una versión anterior,
+     regla del registro 5) valen «desconocido». Si un carácter no vale en su posición, o sobran caracteres, $codigo_registro queda en 0. -->{
+(set:_posiciones to $codigo_tablas's registro)
+(set:_valores to (dm:))
+(set:_bien to _leer's length <= _posiciones's length)
+(for:each _i, ...(range:1, _posiciones's length))[
+(set:_pos to _posiciones's (_i))
+(set:_valor to "desconocido")
+(if:_i <= _leer's length)[
+(set:_valor to (find:_v where _pos's valores's (_v) is _leer's (_i), ...(dm-names:_pos's valores)))
+]
+(if:_valor is an array and _valor's length is not 1)[
+(set:_bien to false)
+]
+(if:_valor is an array and _valor's length is 1)[
+(set:_valor to _valor's 1st)
+]
+(set:_valores to it + (dm:_pos's clave, _valor))
+]
+(set:$codigo_registro to 0)
+(if:_bien)[
+(set:$codigo_registro to _valores)
+]
+}
+
+:: _frag/codigo/control [biblioteca fragmento]
+<!-- lee: _cadena (registro sin control), _c (cordura, texto) y _a (palabra de afinidad) (temporales de quien lo muestra), $codigo_tablas | escribe: $codigo_control
+     Carácter de control (bible/decisiones.md, regla del registro 4): suma de (índice de cada carácter en el alfabeto) × (posición + 1),
+     más cordura × 31 y afinidad (RAIN 1 … SNOW 4) × 37, módulo el tamaño del alfabeto. Lo replica tools/test_codigo.py. -->{
+(set:_alfabeto to $codigo_tablas's alfabeto)
+(set:_indice to $codigo_tablas's alfabeto_indice)
+(set:_suma to (num:_c) * 31 + $codigo_tablas's control_afinidad's (_a) * 37)
+(for:each _i, ...(range:1, _cadena's length))[
+(set:_suma to it + _indice's (_cadena's (_i)) * (_i + 1))
+]
+(set:$codigo_control to _alfabeto's ((_suma % _alfabeto's length) + 1))
+}
+
 :: _frag/codigo/aplicar [biblioteca fragmento]
 <!-- lee: $codigo, $codigo_tablas | escribe: $estado (heredado, verdad, afinidad, cordura)
      Se muestra dentro del (link:) que empieza el capítulo, después de _frag/codigo/comprobar. Con un código no válido no cambia nada. -->{
@@ -64,17 +177,35 @@ true, "valido"))
 }
 
 :: _frag/codigo/aplicar_valido [biblioteca fragmento]
-<!-- lee: $codigo, $codigo_tablas, $estado | escribe: $estado -->{
-(set:_heredado to (dm:))
-(for:each _i, ...(range:1, $codigo's capitulo - 2))[
-(set:_cap to $codigo's orden's (_i))
-(set:_heredado to it + (dm:_cap, $codigo_tablas's (_cap)'s ($codigo's eslabones's (_i))))
-]
-(set:_verdad to (folded:_d making _t via _t + _d's fragmentos, 0, ...(dm-values:_heredado)))
+<!-- lee: $codigo, $codigo_tablas, $codigo_registro, $estado | escribe: $estado
+     Cap. 3: heredado's cap2 (decisiones de la palabra del cap. 2) y verdad 0. Desde el cap. 4: _frag/codigo/aplicar_registro. -->{
+(if:$codigo's capitulo is 3)[(display:"_frag/codigo/aplicar_cap2")]
+(else:)[(display:"_frag/codigo/aplicar_registro")]
+}
+
+:: _frag/codigo/aplicar_cap2 [biblioteca fragmento]
+<!-- lee: $codigo, $codigo_tablas, $estado | escribe: $estado (heredado, verdad, afinidad, cordura)
+     Frontera 2->3: la palabra del cap. 2 da $estado's heredado's cap2; la Verdad empieza en 0 (todas las palabras del cap. 2 llevan fragmentos 0). -->{
+(set:_heredado to (dm:"cap2", $codigo_tablas's cap2's ($codigo's eslabones's 1st)))
+(set:_verdad to _heredado's cap2's fragmentos)
 (set:_limites to $codigo_tablas's limites)
 (set:$estado to it + (dm:"heredado", _heredado, "verdad", (min:_limites's verdad_max, (max:0, _verdad))))
-(if:$codigo's capitulo is 3)[(display:"_frag/codigo/estado_desde_cap2")]
-(else:)[(display:"_frag/codigo/estado_desde_eslabones")]
+(display:"_frag/codigo/estado_desde_cap2")
+}
+
+:: _frag/codigo/aplicar_registro [biblioteca fragmento]
+<!-- lee: $codigo, $codigo_registro, $codigo_tablas, $estado | escribe: $estado (heredado, registro, verdad, afinidad, cordura)
+     Desde el cap. 4 (P-003): $estado's registro = el registro leído (clave -> valor; «desconocido» en las posiciones que no traía);
+     verdad = su posición «verdad» (0 si es desconocida); heredado guarda solo la PALABRA, que no transmite estado. -->{
+(set:_anterior to "cap" + (str:$codigo's capitulo - 1))
+(set:_registro to $codigo_registro)
+(set:_verdad to 0)
+(if:_registro's verdad is not "desconocido")[
+(set:_verdad to (num:_registro's verdad))
+]
+(set:_limites to $codigo_tablas's limites)
+(set:$estado to it + (dm:"heredado", (dm:_anterior, (dm:"palabra", $codigo's eslabones's 1st)), "registro", _registro, "verdad", (min:_limites's verdad_max, (max:0, _verdad))))
+(display:"_frag/codigo/estado_desde_eslabones")
 }
 
 :: _frag/codigo/estado_desde_cap2 [biblioteca fragmento]
@@ -89,7 +220,7 @@ true, "valido"))
 
 :: _frag/codigo/estado_desde_eslabones [biblioteca fragmento]
 <!-- lee: $codigo's eslabones, $codigo_tablas | escribe: $estado (afinidad, cordura)
-     Desde el cap. 4: penúltimo eslabón = cordura (1-4); último = palabra del tramo de afinidad, que da el valor inicial (M-08). -->{
+     Desde el cap. 4: penúltima pieza = cordura (1-4); última = palabra del tramo de afinidad, que da el valor inicial (M-08). -->{
 (set:_eslabones to $codigo's eslabones)
 (set:$estado's cordura to $codigo_tablas's cordura's (_eslabones's 2ndlast))
 (set:_tramo to $codigo_tablas's afinidad's (_eslabones's last))
@@ -97,25 +228,72 @@ true, "valido"))
 }
 
 :: _frag/codigo/generar [biblioteca fragmento]
-<!-- lee: _capitulo y _decisiones (temporales de quien lo muestra), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas
-     Final del capítulo N. N = 2: solo la palabra del cap. 2 (del 2 al 3 no viaja estado, M-08).
-     N >= 3: eslabones recibidos + palabra de este capítulo + cordura + palabra del tramo de afinidad.
-     Si _decisiones no está en la tabla del capítulo (o está dos veces), $codigo_final queda vacío: es un error de la tabla.
+<!-- lee: _capitulo y _decisiones (temporales de quien lo muestra), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas; con registro, también $codigo_control
+     Final del capítulo N.
+       N = 2: solo la palabra del cap. 2 (del 2 al 3 no viaja estado, M-08). _decisiones = las decisiones de la palabra.
+       N >= 3, código con registro (P-003): _decisiones = (dm:"palabra", <decisiones de la PALABRA>, "registro", <clave -> valor>).
+         Da PALABRA_REGISTRO_C_A (_frag/codigo/generar_registro).
+       N >= 3 sin "registro" (ruta antigua, solo mientras el Epílogo del cap. 3 no pase el registro, T-159; la quita T-161):
+         la cadena de antes, eslabones recibidos + palabra + cordura + tramo (_frag/codigo/generar_estado).
+     Si las decisiones no están en la tabla del capítulo (o están dos veces), o el registro no trae una posición con un valor de su tabla,
+     $codigo_final queda vacío: es un error de la tabla o del capítulo.
      El código se enseña con (verbatim-print:): con (print:) Harlowe lee «_PALABRA» como una variable temporal. -->{
 (set:_hasta to _capitulo)
 (display:"_frag/codigo/cargar_tablas")
+(set:_nuevo to _capitulo > 2 and _decisiones contains "registro")
+(set:_buscar to _decisiones)
+(if:_nuevo)[
+(set:_buscar to _decisiones's palabra)
+]
 (set:_tabla to $codigo_tablas's ("cap" + (str:_capitulo)))
-(set:_palabras to (find:_p where _tabla's (_p) is _decisiones, ...(dm-names:_tabla)))
+(set:_palabras to (find:_p where _tabla's (_p) is _buscar, ...(dm-names:_tabla)))
 (set:$codigo_cadena to _palabras)
-(if:_capitulo > 2)[(display:"_frag/codigo/generar_estado")]
+(if:_capitulo > 2 and not _nuevo)[(display:"_frag/codigo/generar_estado")]
+(if:_nuevo)[(display:"_frag/codigo/generar_registro")]
 (set:$codigo_final to "")
-(if:_palabras's length is 1)[
+(if:_palabras's length is 1 and $codigo_cadena's length > 0)[
 (set:$codigo_final to (joined:"_", ...$codigo_cadena))
+]
+}
+
+:: _frag/codigo/generar_registro [biblioteca fragmento]
+<!-- lee: _capitulo, _decisiones y _palabras (temporales de _frag/codigo/generar), $estado (afinidad, cordura), $codigo_tablas | escribe: $codigo_cadena, $codigo_control
+     PALABRA_REGISTRO_C_A (P-003). El registro lleva las posiciones con «desde» <= N, en orden, y el carácter de control.
+     Tramo de afinidad (M-08): hostil <= 25 < recelosa <= 50 < cómplice < 75 <= aliada. Con un error, $codigo_cadena queda vacío. -->{
+(set:_registro to _decisiones's registro)
+(set:_cadena to "")
+(set:_bien to true)
+(for:each _pos, ...(find:_p where _p's desde <= _capitulo, ...$codigo_tablas's registro))[
+(set:_valor to "")
+(if:_registro contains _pos's clave)[
+(set:_valor to (str:_registro's (_pos's clave)))
+]
+(if:_pos's valores contains _valor)[
+(set:_cadena to it + _pos's valores's (_valor))
+]
+(else:)[
+(set:_bien to false)
+]
+]
+(set:_limites to $codigo_tablas's limites)
+(set:_afinidad to $estado's afinidad)
+(set:_tramo to (cond:
+_afinidad <= _limites's hostil_max, "hostil",
+_afinidad <= _limites's recelosa_max, "recelosa",
+_afinidad < _limites's aliada_min, "complice",
+true, "aliada"))
+(set:_a to (find:_p where $codigo_tablas's afinidad's (_p) is _tramo, ...(dm-names:$codigo_tablas's afinidad))'s 1st)
+(set:_c to (str:(min:4, (max:1, $estado's cordura))))
+(display:"_frag/codigo/control")
+(set:$codigo_cadena to (a:))
+(if:_bien and _palabras's length is 1)[
+(set:$codigo_cadena to _palabras + (a:_cadena + $codigo_control, _c, _a))
 ]
 }
 
 :: _frag/codigo/generar_estado [biblioteca fragmento]
 <!-- lee: _capitulo y _palabras (temporales de _frag/codigo/generar), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_cadena
+     Ruta antigua (la cadena P2_P3_C_A): solo mientras el Epílogo del cap. 3 no pase el registro (T-159); la quita T-161.
      Tramo de afinidad (M-08): hostil <= 25 < recelosa <= 50 < cómplice < 75 <= aliada. -->{
 (set:_limites to $codigo_tablas's limites)
 (set:_a to $estado's afinidad)
