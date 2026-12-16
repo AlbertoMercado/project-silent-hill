@@ -10,7 +10,7 @@ Rama: `arquitectura/roles-y-flujo` (creada desde `integration`). Este plan lo ej
 5. Lo que una fase detecte fuera de su alcance se anota como pendiente; no se arregla.
 
 ## Decisiones ya tomadas
-- Seis roles: Arquitectura, Diseño narrativo, Diseño de capítulos, Preparación de pasaje, Generación de pasaje, Implementación.
+- Seis roles: Arquitectura, Diseño narrativo, Diseño de capítulos, Preparación de pasaje, Generación de pasaje, Implementación. *(Después se añadió un séptimo, Arte, para las imágenes: T-148, 2026-12-16.)*
 - Solo Diseño narrativo escribe en `bible/` (canon). El diseño de capítulos y las fichas viven aparte (producción).
 - La narración base del pasaje la escribe siempre el autor; la IA nunca la inventa. Sin `narración` la ficha no avanza.
 - El autor revisa `narración enriquecida`, con una revisión mecánica previa (ortografía, tiempo verbal, formato, estilo).
