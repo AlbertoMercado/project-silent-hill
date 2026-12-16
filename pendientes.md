@@ -6,11 +6,11 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-16, tras T-151 a T-155 (puerta principal metálica; el acertijo solo en la escalera antes de la llave; `etiquetar_dialogos.py` ve la raya tras «}»)._
+_Actualizado: 2026-12-16, tras el brainstorming de la estructura de los caps. 4-7 (borrador, no canon: `diseno/_borrador-estructura-caps4-7.md`) y la adopción del código con registro posicional (T-156 a T-159). Antes: T-151 a T-155._
 
-**Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). Para seguir con el tráiler: `Rol: arte. Tarea: imagen del tráiler del cap. 3 (Hartmann en la consulta o la mujer de la planta 3)`.
+**Abre con:** `Rol: diseno-narrativo. Tarea: T-156` (recomendación de `python3 tools/pendientes.py`), en la rama `publicar-cap3`. Le siguen T-157 (diseno-capitulos) y T-158 (arquitectura), y después T-159 (implementacion); con las cuatro hechas, el cap. 3 se puede pasar a producción (T-144).
 
-**Qué es:** T-078, el esquema del cap. 4, desbloquea T-038, T-040 y T-076. El tráiler del cap. 3 lleva cinco escenas en `Concept Art/Escenas/` (acertijo, biblioteca, cafetería, patio y recepción; todas en `diseno/arte/registro.md`); faltan, si el autor las quiere, Hartmann y la mujer de la planta 3 (en una imagen pública, solo silueta: MUJ-05).
+**Qué es:** el código entre capítulos pasa de la cadena (una palabra por capítulo) a `PALABRA_REGISTRO_C_A`, con un registro que solo crece y guarda de más (propuesta de Jorge, adoptada por el autor). Hay que hacerlo antes de publicar el cap. 3, para no tener códigos antiguos del cap. 3 que mantener. El brainstorming de los caps. 4-7 queda en pausa; el borrador sirve de base para T-078 (esquema del cap. 4: la isla, el dibujo, la sombra con cuenta atrás, el lago) y lo que esté marcado ACORDADO se canoniza capítulo a capítulo.
 
 **Proceso:**
 1. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño, como en T-002. Antes de implementar: `python3 tools/preparar_implementacion.py 4`.
