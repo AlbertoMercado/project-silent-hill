@@ -17,7 +17,7 @@ _Actualizado: 2026-12-16, tras T-151 a T-155 (puerta principal metálica; el ace
 2. Arte: la skill `.claude/skills/arte/SKILL.md` y las trampas de `diseno/arte/README.md` (miradas cruzadas, gestos, contrapicado); formato 16:9 para el tráiler. Con T-150 hecha, los nombres de fichero ya pueden llevar tildes (la nota «sin tildes mientras esté abierta T-150» del README de arte caduca sola). Al terminar, `python3 tools/comprobar_rol.py arte --contra <rama base>` y `tools/comprobar_flujo.sh`.
 3. Subidas (T-132): a la rama de trabajo sin preguntar si pasan las comprobaciones; a `integration` y `master`, con aprobación del autor.
 
-**Dónde se quedó:** todo en `integration`; falta el merge a `master`. Del autor, T-144 (vista previa de T-138 a T-143 y aviso a Jorge). Sin tarea: el formato del código para el cap. 4 que propuso Jorge (`docs/CODIGO-ENCADENADO.md` §4).
+**Dónde se quedó:** todo en `integration`, con las PR 15 y 16 de Jorge ya mergeadas (revisión y decisiones en el comentario de la PR 16); falta el merge a `master`. Vista previa de hoy (borrador, sin producción): https://6b22985b4f6f253c9cde9787--the-samantha-sh-project.netlify.app; publicarla, con aprobación del autor (Netlify *Publish deploy* o `deploy` con producción). La facturación de GitHub ya está arreglada: CI y despliegues funcionan. Del autor, T-144 (vista previa de T-138 a T-143 y aviso a Jorge; la de hoy ya incluye esos cambios). Sin tarea: el formato del código para el cap. 4 que propuso Jorge (`docs/CODIGO-ENCADENADO.md` §4).
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
