@@ -267,12 +267,17 @@
     },
     "consultingRoom": {
       "name": "Consulting room",
-      "description": "a sober, tidy consulting room: a leather-upholstered couch, a low light-wood table, an armchair covered in papers and folders, shelves full of medical books and files, a huge window covering almost a whole wall with cold light",
+      "description": "a sober, tidy consulting room: a leather-upholstered couch, a low light-wood table, an armchair covered in papers and folders, shelves full of medical books and files, a huge window covering almost a whole wall with cold light, a wooden desk with three set-aside files and a four-drawer metal filing cabinet by the door",
       "sources": [
         {
           "chapter": "02",
           "passage": "Consulta - Sesión Sin Incidentes",
           "text": "Samantha se encuentra en la Sala de Consultas, un espacio sobrio y ordenado: un diván tapizado en cuero, una mesa baja de madera clara, y un sillón frente a él, ocupado por papeles y carpetas."
+        },
+        {
+          "chapter": "03",
+          "passage": "Sala de Consulta",
+          "text": "Junto a la mesa hay un archivador metálico."
         }
       ]
     },
@@ -286,6 +291,131 @@
           "text": "Una amplia habitación blanca."
         }
       ]
+    },
+    "mainHall": {
+      "name": "Main hall",
+      "description": "a vast, tall ground-floor hall: a central staircase rising into darkness, a polished marble statue of a solemn man holding a book against his chest on a plain pedestal in front of it, an L-shaped reception counter on the left with a small glass case on the wall behind it, double doors signed CAFETERÍA and BIBLIOTECA, a toilet door with a pictogram, the big metal double main door, a small door beside the foot of the staircase, tall barred windows, tiled floor and humming fluorescent tubes",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Inicio",
+          "text": "El eco de sus pasos resuena en el vasto hall principal del hospital."
+        },
+        {
+          "chapter": "03",
+          "passage": "Inicio",
+          "text": "En el centro del vestíbulo, se detiene frente a una estatua de mármol."
+        },
+        {
+          "chapter": "03",
+          "passage": "Inicio",
+          "text": "Representa a un hombre erguido, con gesto solemne, sosteniendo un libro contra el pecho."
+        }
+      ],
+      "open": [
+        "The main door: Puerta Principal says «portón doble de madera y cristal»; chapter 2's published art and this picture have a metal double door."
+      ]
+    },
+    "reception": {
+      "name": "Reception",
+      "description": "behind the reception counter: an empty desk chair pushed back, folders and loose sheets in disorder, a capless pen, filing cabinets, and on the wall a small glass case closed by a four-wheel combination padlock, a tagged key glinting inside; the hall and its statue beyond the counter",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Recepción",
+          "text": "Al fondo, contra la pared, hay una vitrina de cristal."
+        },
+        {
+          "chapter": "03",
+          "passage": "Recepción",
+          "text": "Un candado de números mantiene cerradas las dos hojas de cristal."
+        }
+      ]
+    },
+    "toilets": {
+      "name": "Toilets",
+      "description": "cold damp women's toilets: a washbasin with an old tap, a small ordinary mirror, whole and clean, under a flickering bulb, cubicles, the door back to the hall",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Aseos",
+          "text": "Samantha empuja la puerta con el símbolo femenino grabado en la chapa metálica."
+        }
+      ]
+    },
+    "cafeteria": {
+      "name": "Cafeteria",
+      "description": "a hospital cafeteria: rows of tables, a self-service counter with a tray rail and stale food, the till at its end, and a lone table at the far end",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Cafetería",
+          "text": "Por lo demás, es una cafetería como cualquier otra: mesas alineadas y una barra de autoservicio a un lado."
+        }
+      ]
+    },
+    "library": {
+      "name": "Library",
+      "description": "a quiet library: long aisles, long tables between shelves reaching almost to the ceiling, a book trolley, and a small receptionist's desk by the entrance",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Biblioteca",
+          "text": "La sala se abre en varios pasillos largos, con mesas alargadas entre estanterías que suben casi hasta el techo, repletas de lomos de todos los colores y grosores."
+        }
+      ]
+    },
+    "libraryAisles": {
+      "name": "Library aisles",
+      "description": "deep among the library's shelves: a small table with a chair pushed back, shelves of unreadable spines, the desk and the door far behind",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Biblioteca Pasillos",
+          "text": "Samantha se adentra en los pasillos."
+        }
+      ]
+    },
+    "courtyard": {
+      "name": "Courtyard",
+      "description": "a grey concrete courtyard enclosed by high walls, iron benches, bushes at the far end in front of a stretch of chain-link fence as tall as the wall, the grey hospital facade with rows of barred windows above",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Patio",
+          "text": "Cuando sus ojos se acostumbran, ve un patio de cemento gris encerrado entre muros altos."
+        },
+        {
+          "chapter": "03",
+          "passage": "Salida Patio",
+          "text": "Por encima de los muros se alza la fachada gris del hospital, con sus hileras de ventanas."
+        }
+      ]
+    },
+    "courtyardFence": {
+      "name": "Courtyard, broken fence",
+      "description": "the far end of the courtyard: bushes, and where the wall gives way to a metal fence, a broken gap in the wire to crawl through, fog beyond",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Salida Patio",
+          "text": "Samantha se agacha frente al hueco de la valla, sobre la tierra blanda."
+        }
+      ],
+      "open": [
+        "The bushes in the picture are low and do not hide the fence."
+      ]
+    },
+    "scratchedRoom": {
+      "name": "Scratched room",
+      "description": "a bare dark room, a wall covered in deep crossing scratch marks that form no letters, dust and damp",
+      "sources": [
+        {
+          "chapter": "03",
+          "passage": "Epílogo",
+          "text": "Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación desnuda."
+        }
+      ]
     }
   },
   "images": {
@@ -294,7 +424,16 @@
       "file": "scenes/habitacion.jpg",
       "location": "room207",
       "scene": "composition from left to right, every object clearly visible and separate: the side door on the left wall, the bed in the centre foreground with nobody on it, the metal door in the middle of the back wall, the barred window high on the back wall to the right, the desk and chair against the right wall",
-      "prompt": "Chapter 1 kit prompt 1 (habitacion), pasted in the Gemini app."
+      "prompt": "Chapter 1 kit prompt 1 (habitacion), pasted in the Gemini app.",
+      "passages": {
+        "03": [
+          "Habitación 207",
+          "207 Cama",
+          "207 Escritorio",
+          "207 Ignorar",
+          "207 Cheshire"
+        ]
+      }
     },
     "habitacion-cheshire": {
       "status": "generated",
@@ -316,7 +455,12 @@
       "file": "scenes/bano.jpg",
       "location": "bathroom207",
       "scene": "seen from the doorway: toilet on the left, sink and mirror in the centre, shower on the right; no people",
-      "prompt": "Chapter 1 kit prompt 3 (bano), pasted in the Gemini app."
+      "prompt": "Chapter 1 kit prompt 3 (bano), pasted in the Gemini app.",
+      "passages": {
+        "03": [
+          "207 Baño"
+        ]
+      }
     },
     "fin": {
       "status": "generated",
@@ -533,6 +677,160 @@
       },
       "file": "scenes/habitacion-p3-cheshire.jpg",
       "prompt": "Edit the first attached picture (patient room 207 on floor 3, cold bluish light from the barred window): add Cheshire standing in the room between the bed and the desk, turned towards the viewer, smiling, holding out a small knife in one hand as if offering it. Cheshire is the girl of the second and third attached pictures (her concept art, and how she looks in the game): a gothic teenage girl, black hair with faded dyed tips, dark eye makeup, black lipstick, black sleeveless top with a big grin printed on it, fingerless fishnet gloves to the elbows, worn denim shorts, purple-and-black striped stockings, tall laced black boots, and a small black plush cat keychain with purple eyes hanging from a chain on her shorts. Keep her the same size as a real person standing at that spot. Change NOTHING else in the room: same camera, same framing, same light, same bed, desk, chair, doors, window and dust motes, pixel for pixel wherever she is not. Keep the dark rounded frame of the picture as it is. No other people.\n\nRender her EXACTLY like the girl in the third attached picture — the same realistic late-90s CG render, the same face, hair and proportions — NOT a cartoon, NOT anime, NOT a drawing: she must look like she belongs to the room's own render. Her black top has a big white toothy grin printed on it (as in the third picture), not a cat. The knife is small and ordinary, held out towards the viewer.\n\n(Gemini API, gemini-3.1-flash-image, 16:9, 2K; attachments: scenes/habitacion-p3.jpg, Cheshire's concept art, scenes/habitacion-cheshire-v2.jpg.)"
+    },
+    "hall": {
+      "status": "generated",
+      "location": "mainHall",
+      "characters": [],
+      "scene": "the hall seen from its middle, empty: statue and staircase centred, reception left, main door right",
+      "passages": {
+        "03": [
+          "Inicio",
+          "Hall",
+          "Escalera",
+          "Puerta Principal",
+          "Salida Puerta"
+        ]
+      },
+      "file": "scenes/hall.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/hall.jpg."
+    },
+    "recepcion": {
+      "status": "generated",
+      "location": "reception",
+      "characters": [],
+      "scene": "from behind the counter, empty: the glass case with the padlock and the glinting key on the left wall",
+      "passages": {
+        "03": [
+          "Recepción",
+          "Candado",
+          "Candado Fallido",
+          "Vitrina Abierta",
+          "Recepción Marta",
+          "Marta Huida",
+          "Marta Atrapada",
+          "Marta Defensa",
+          "Marta Desarme"
+        ]
+      },
+      "file": "scenes/recepcion.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/recepcion.jpg."
+    },
+    "aseos": {
+      "status": "generated",
+      "location": "toilets",
+      "characters": [],
+      "scene": "the toilets, empty",
+      "passages": {
+        "03": [
+          "Aseos"
+        ]
+      },
+      "file": "scenes/aseos.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/aseos.jpg."
+    },
+    "cafeteria": {
+      "status": "generated",
+      "location": "cafeteria",
+      "characters": [],
+      "scene": "the cafeteria, empty: counter, tables, the lone table at the back",
+      "passages": {
+        "03": [
+          "Cafetería",
+          "Cafetería Mesa",
+          "Cafetería Dibujo",
+          "Cafetería Cola"
+        ]
+      },
+      "file": "scenes/cafeteria.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/cafeteria.jpg."
+    },
+    "biblioteca": {
+      "status": "generated",
+      "location": "library",
+      "characters": [],
+      "scene": "the library, empty: trolley in the aisle, the receptionist's desk",
+      "passages": {
+        "03": [
+          "Biblioteca"
+        ]
+      },
+      "file": "scenes/biblioteca.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/biblioteca.jpg."
+    },
+    "biblioteca-pasillos": {
+      "status": "generated",
+      "location": "libraryAisles",
+      "characters": [],
+      "scene": "among the shelves, empty: the small table",
+      "passages": {
+        "03": [
+          "Biblioteca Pasillos"
+        ]
+      },
+      "file": "scenes/biblioteca-pasillos.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/biblioteca-pasillos.jpg."
+    },
+    "consulta-escritorio": {
+      "status": "generated",
+      "location": "consultingRoom",
+      "characters": [],
+      "scene": "the consulting room from the window side, empty: desk with three files, filing cabinet by the door, couch, armchair",
+      "passages": {
+        "03": [
+          "Sala de Consulta",
+          "Consulta Escritorio",
+          "Consulta Archivador",
+          "Expediente",
+          "Expediente Incompleto",
+          "Expediente Completo"
+        ]
+      },
+      "file": "scenes/consulta-escritorio.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/consulta-escritorio.jpg."
+    },
+    "patio": {
+      "status": "generated",
+      "location": "courtyard",
+      "characters": [],
+      "scene": "the courtyard, empty: benches, bushes and the fence top at the back, the facade",
+      "passages": {
+        "03": [
+          "Patio",
+          "Patio Deportista",
+          "Patio Sándwich",
+          "Patio Levantarse"
+        ]
+      },
+      "file": "scenes/patio.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/patio.jpg."
+    },
+    "patio-valla": {
+      "status": "generated",
+      "location": "courtyardFence",
+      "characters": [],
+      "scene": "the bushes and the broken fence, empty",
+      "passages": {
+        "03": [
+          "Patio Cheshire",
+          "Salida Patio"
+        ]
+      },
+      "file": "scenes/patio-valla.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/patio-valla.jpg."
+    },
+    "epilogo": {
+      "status": "generated",
+      "location": "scratchedRoom",
+      "characters": [],
+      "scene": "the dark room and its scratched wall, empty",
+      "passages": {
+        "03": [
+          "Epílogo"
+        ]
+      },
+      "file": "scenes/epilogo.jpg",
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/epilogo.jpg."
     }
   }
 }

@@ -375,5 +375,95 @@
       -25,
       25
     ]
+  },
+  "hall": {
+    "mesh": "worlds/hall-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 47,
+    "pitch": -2
+  },
+  "recepcion": {
+    "mesh": "worlds/recepcion-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 46,
+    "pitch": -6
+  },
+  "aseos": {
+    "mesh": "worlds/aseos-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 46,
+    "pitch": -3
+  },
+  "cafeteria": {
+    "mesh": "worlds/cafeteria-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 48,
+    "pitch": -3
+  },
+  "biblioteca": {
+    "mesh": "worlds/biblioteca-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 48,
+    "pitch": -3
+  },
+  "biblioteca-pasillos": {
+    "mesh": "worlds/biblioteca-pasillos-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 49,
+    "pitch": -3
+  },
+  "consulta-escritorio": {
+    "mesh": "worlds/consulta-escritorio-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 40,
+    "pitch": -6
+  },
+  "patio": {
+    "mesh": "worlds/patio-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 44,
+    "pitch": -3
+  },
+  "patio-valla": {
+    "mesh": "worlds/patio-valla-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 43,
+    "pitch": -3
+  },
+  "epilogo": {
+    "mesh": "worlds/epilogo-mesh.glb",
+    "crop": [
+      0.035,
+      0.06271
+    ],
+    "fovY": 44,
+    "pitch": -16
   }
 }
