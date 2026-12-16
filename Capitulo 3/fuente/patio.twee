@@ -131,7 +131,7 @@ Samantha mira el hueco. El corazón le late con fuerza. Después de todo, la sal
 
 
 :: Salida Patio [escena-sin-titulo]
-<!-- lee: $estado's heredado's cap2's encuentro | escribe: en el enlace al epílogo: afinidad +10 (con _frag/afinidad/cambiar)
+<!-- lee: $estado's heredado's cap2's encuentro | escribe: en el enlace al epílogo: afinidad +10 (con _frag/afinidad/cambiar) y $estado's cap3's salida (patio)
      Último vistazo atrás (D-36): la mujer en una ventana de la planta 3 si encuentro es si (con UNKNOWN no, D-33).
      Ficha: diseno/cap3/fichas/salida-patio.md. -->Samantha se agacha frente al hueco de la valla, sobre la tierra blanda. Los alambres rotos, fríos, le rozan el pelo cuando mete primero un brazo, luego el hombro.
 Antes de pasar del todo, algo la obliga a detenerse y mirar atrás.
@@ -143,6 +143,7 @@ Samantha se queda helada, a medio cruzar, incapaz de apartar la vista. La figura
 Samantha traga saliva, se da la vuelta y termina de cruzar.
 
 (link: "Cruzar la valla")[
+(set:$estado's cap3's salida to "patio")
 (set:_delta to 10)
 (display:"_frag/afinidad/cambiar")
 (go-to: "Epílogo")

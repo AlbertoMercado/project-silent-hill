@@ -19,9 +19,13 @@ Traga saliva.
 
 
 :: Consulta Escritorio [escena-sin-titulo]
-<!-- lee: — | escribe: —
+<!-- lee: $estado's cap3's expedientes | escribe: $estado's cap3's expedientes (leidos, con guarda de primera vez; registro, posición 12, T-159)
      Los tres expedientes (D-31, H-09): el tercero, claramente el más incompleto. Las citas de la ficha («> ») van en
-     notas de papel (.pagina-libro nota-papel, D-48), porque Harlowe 3.3.9 pinta el «>» tal cual. Ficha: diseno/cap3/fichas/consulta-escritorio.md. -->Samantha se acerca al escritorio.
+     notas de papel (.pagina-libro nota-papel, D-48), porque Harlowe 3.3.9 pinta el «>» tal cual. Ficha: diseno/cap3/fichas/consulta-escritorio.md. -->{
+(if:$estado's cap3's expedientes is "sin_leer")[
+(set:$estado's cap3's expedientes to "leidos")
+]
+}Samantha se acerca al escritorio.
 El olor a papel viejo y a tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe de dónde procede.
 Los documentos están esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados. Entre el desorden destacan tres expedientes.
 El primero es grueso, de varias páginas grapadas, con la fecha de ingreso en la cabecera y una firma al pie. Habla de una joven de buena presencia, descrita con palabras pulidas:

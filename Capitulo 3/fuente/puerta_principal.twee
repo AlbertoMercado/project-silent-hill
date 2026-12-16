@@ -34,7 +34,7 @@ A su espalda, el hall le devuelve el eco de su propio suspiro.
 
 
 :: Salida Puerta [escena-sin-titulo]
-<!-- lee: $estado's heredado's cap2's encuentro | escribe: en el enlace al epílogo: afinidad −10 (con _frag/afinidad/cambiar)
+<!-- lee: $estado's heredado's cap2's encuentro | escribe: en el enlace al epílogo: afinidad −10 (con _frag/afinidad/cambiar) y $estado's cap3's salida (puerta)
      Con la llave, el menú del hall trae aquí en vez de a Puerta Principal (D-37). Último vistazo: la mujer bajando la
      escalera si encuentro es si (con UNKNOWN no, D-33). Ficha: diseno/cap3/fichas/salida-puerta.md. -->Samantha se planta frente al portón doble con la llave apretada en el puño, tan fuerte que el metal se le clava en la palma. La etiqueta cuelga de la anilla y tiembla con ella: «Puerta Principal».
 Mete la llave en la cerradura. Entra con un roce áspero, como si llevara mucho tiempo sin usarse. La gira despacio, conteniendo el aliento.
@@ -46,6 +46,7 @@ Samantha retrocede hasta el umbral con el corazón golpeándole el pecho, incapa
 (else:)[Nada se mueve. Solo el zumbido de los fluorescentes y el eco de su propia respiración. Aun así, le cuesta apartar la vista, como si el edificio pudiera llamarla de vuelta.]
 
 (link: "Cruzar la puerta")[
+(set:$estado's cap3's salida to "puerta")
 (set:_delta to -10)
 (display:"_frag/afinidad/cambiar")
 (go-to: "Epílogo")

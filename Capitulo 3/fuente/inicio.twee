@@ -70,7 +70,9 @@ La chica gótica la saluda con la mano, divertida, como si el caos de hace un ra
 "cuchillo", _cuchillo,
 "habitacion_207", "sin_explorar",
 "deportista", "sin_ayudar",
-"cheshire_207", "sin_ver"))
+"cheshire_207", "sin_ver",
+"salida", "dentro",
+"expedientes", "sin_leer"))
 (unless:$estado contains "inventario")[
 (set:$estado's inventario to (a:))
 ]
