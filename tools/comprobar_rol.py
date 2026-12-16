@@ -52,7 +52,9 @@ def infractoras(rol, rutas, cfg):
 
 
 def git(args, cwd):
-    r = subprocess.run(['git'] + args, cwd=cwd, capture_output=True, text=True)
+    # core.quotepath=off: sin él, git devuelve las rutas con tildes escapadas y entre comillas (T-150)
+    r = subprocess.run(['git', '-c', 'core.quotepath=off'] + args, cwd=cwd, capture_output=True, text=True,
+                       encoding='utf-8')
     if r.returncode != 0:
         raise SystemExit(f'git {" ".join(args)} falló: {r.stderr.strip()}')
     return [l for l in r.stdout.splitlines() if l]

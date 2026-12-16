@@ -12,7 +12,8 @@ todos=$(for n in $todos; do [ -f "Capitulo $n/fuente/_historia.twee" ] && [ ! -d
 if [ -z "$base" ] || [[ "$base" =~ ^0+$ ]] || ! git cat-file -e "$base^{commit}" 2>/dev/null; then
   echo "$todos"; exit 0
 fi
-cambios=$(git diff --name-only "$base"...HEAD 2>/dev/null || git diff --name-only "$base" HEAD)
+# core.quotepath=off: sin él, una ruta con tildes llega entre comillas y no casa con los patrones (T-150)
+cambios=$(git -c core.quotepath=off diff --name-only "$base"...HEAD 2>/dev/null || git -c core.quotepath=off diff --name-only "$base" HEAD)
 if echo "$cambios" | grep -qE '^(shared/|tools/(build\.sh|test_recorridos\.py|storyformats/)|\.github/workflows/build\.yml)'; then
   echo "$todos"; exit 0
 fi

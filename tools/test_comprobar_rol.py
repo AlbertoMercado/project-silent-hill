@@ -85,6 +85,17 @@ with tempfile.TemporaryDirectory() as d:
     git('commit', '-q', '-m', 'cambio', cwd=d)
     comprobar('tras commit, sin --contra no hay cambios', cr.rutas_cambiadas(d) == set())
     comprobar('con --contra ve los commits', cr.rutas_cambiadas(d, 'base') == {'bible/estilo.md', 'nuevo.txt'}, cr.rutas_cambiadas(d, 'base'))
+    # T-150: git escapa entre comillas las rutas con tildes (core.quotepath); deben llegar tal cual
+    con_tilde = 'Concept Art/Escenas/Justin & Samantha - Cafetería v1.0.png'
+    os.makedirs(os.path.join(d, 'Concept Art/Escenas'), exist_ok=True)
+    open(os.path.join(d, con_tilde), 'w').write('png\n')
+    nuevas = cr.rutas_cambiadas(d)
+    comprobar('ruta nueva con tilde, sin escapar', nuevas == {con_tilde}, nuevas)
+    comprobar('arte puede tocar una ruta con tilde', cr.infractoras('arte', nuevas, CFG) == [], cr.infractoras('arte', nuevas, CFG))
+    git('add', '-A', cwd=d)
+    git('commit', '-q', '-m', 'tilde', cwd=d)
+    con_contra = cr.rutas_cambiadas(d, 'base')
+    comprobar('con --contra, ruta con tilde sin escapar', con_tilde in con_contra, con_contra)
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
 sys.exit(1 if fallos else 0)
