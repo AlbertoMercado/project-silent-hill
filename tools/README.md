@@ -37,7 +37,7 @@
 ## Pruebas de piezas comunes
 | script | qué prueba |
 |---|---|
-| `test_codigo.py` | código encadenado entre capítulos (`docs/CODIGO-ENCADENADO.md`) |
+| `test_codigo.py` | código entre capítulos con registro posicional (`docs/CODIGO-ENCADENADO.md`; P-003): validación, control replicado en Python, versiones e ida y vuelta |
 | `test_codigo_reaccion.py` | reacción de Cheshire al código de entrada |
 | `test_juego.py` | HUD, cordura y Game Over (`docs/JUEGO.md`) |
 | `test_verdad.py` | lector de la Verdad (`docs/VERDAD.md`) |
@@ -50,6 +50,6 @@
 | `pendientes.py` | triaje de `pendientes.md`: lista priorizada y línea para abrir la siguiente sesión (`--comprobar` valida el formato, contando `pendientes-archivo.md`, y dice el siguiente id libre; `--archivar` lleva allí las tareas `hecha`) |
 | `prompt.py` | genera el prompt completo de una tarea, listo para pegar |
 | `contexto.py` | paquete de contexto de la Biblia para una IA |
-| `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar (caps. 2 y 3; la palabra es el eslabón del capítulo dentro del código) |
-| `confirmar_combinaciones.py` | juega el cap. 3 por una ruta para cada una de las 14 combinaciones de su eslabón y comprueba la palabra con `tests/combinaciones/capitulo-3.json` (T-041; los paseos aleatorios casi nunca llegan a «perdido») |
+| `contar_combinaciones.py` | combinaciones de decisiones que alcanza un capítulo al terminar (caps. 2 y 3; la palabra es la primera pieza del código) |
+| `confirmar_combinaciones.py` | juega el cap. 3 por una ruta para cada una de las 14 combinaciones de su PALABRA y comprueba la palabra con `tests/combinaciones/capitulo-3.json` (T-041; los paseos aleatorios casi nunca llegan a «perdido») |
 | `rellenar_ficha.py <ficha> <carpeta>` | escribe «Narración enriquecida», AÑADIDOS y DUDAS desde `<carpeta>/<ficha>.txt`, `.add` y `.dud`; con `--salida` monta el borrador en una copia (para `revisar_texto.py`) y con `--estado enriquecida` lo aplica a la ficha aprobada (generacion-pasaje) |
