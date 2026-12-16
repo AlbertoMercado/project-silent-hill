@@ -248,8 +248,11 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 
 **Dudas:**
 - ~~**¿Se ve Blackwood?**~~ Sí: se empieza junto al edificio y se ve desde el mirador (autor, 2026-12-16).
-- **¿Hay lugares de su infancia en la isla** (el colegio, la casa), deformados, o el exterior es neutro?
-- **¿Hora y clima?** Por ejemplo, anochecer o niebla, que oculta la otra orilla y deja ver las luces de la mansión.
+- ~~**¿Hay lugares de su infancia en la isla?**~~ No: las siete ubicaciones son neutras, y la infancia llega por la Verdad (F2) (autor, 2026-12-16).
+- ~~**¿Hora y clima?**~~ **Anochecer, con niebla sobre el agua** (autor, 2026-12-16):
+  - la niebla oculta la otra orilla, lo que refuerza el mirador: no hay adónde ir;
+  - al anochecer, las luces encendidas de la mansión se ven desde lejos y sirven de pista en la persecución;
+  - con la cuenta atrás, la oscuridad puede ir cerrándose, solo en el texto.
 
 ### Forma del capítulo: exterior explorable con cuenta atrás · ACORDADO (autor, 2026-12-16)
 
@@ -411,7 +414,7 @@ PALABRA_REGISTRO_C_A          p. ej.  MARKS_2101300_2_WIND
 - **Cap. 4:**
   - ~~cómo es el exterior y por qué «no hay sitio adonde ir»; dónde están los soportes de la Verdad~~: ver «Ubicaciones y escenas»;
   - ~~el mapa~~: ver «Mapa del exterior»;
-  - quedan la hora y el clima, y si hay lugares de la infancia.
+  - ~~la hora y el clima, y si hay lugares de la infancia~~: resueltos (ver «El exterior es una isla», Dudas). El esquema del cap. 4 (T-078) tiene ya todo lo que pedía.
 - **Enlace del 5 al 6** (a, b o c).
 - **Secretos de Valerie y Derek**, y en qué consiste «ayudar» en cada caso.
 - **Mecánica de la sombra**, y si su rastro cruza en el código (un eslabón nuevo o una dimensión de cada Pn).
