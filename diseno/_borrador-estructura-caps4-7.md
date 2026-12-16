@@ -236,18 +236,26 @@ La puerta de Cheshire solo aparece si es posible confrontarla, es decir, si Sama
 - **Por qué en ranuras y no en una sola palabra:** una sola palabra tendría que cubrir todas las combinaciones del estado (miles para entrar en el cap. 7). Con una ranura por tema, cada tabla es pequeña.
 
 ```
-VERDAD_OBJETOS_PERSONAS_C_A
+CAPITULO_VERDAD_OBJETOS_PERSONAS_C_A
 ```
 
 | Ranura | Qué guarda | Palabras (aprox.) |
 |---|---|---|
+| Capítulo | lo que pasó en el capítulo que acaba de terminar y **solo lee el siguiente** (como hoy la palabra del cap. 2 para el cap. 3: el plan de Cheshire, si se tiró a distraer a Marta…) | las combinaciones de ese capítulo |
 | Verdad | fragmentos leídos (0-6), palabras opacas (la Verdad es oculta, M-11) | 7 |
 | Objetos | cuchillo × dibujo, y la salida del cap. 3 (puerta o patio) | 10-15 |
 | Personas | cómo ayudó a Valerie × cómo ayudó a Derek (hasta el cap. 5, una palabra de «nadie todavía») | ~9 |
 | C | cordura, en número | 4 |
 | A | tramo de afinidad (RAIN, FOG, WIND, SNOW) | 4 |
 
-- **El código tiene longitud fija:** el jugador copia siempre cinco piezas, desde la salida del cap. 3 hasta el final. La entrada al cap. 3 (la palabra del cap. 2) no cambia.
+- **El código tiene longitud fija:** el jugador copia siempre seis piezas, desde la salida del cap. 3 hasta el final. La entrada al cap. 3 (la palabra del cap. 2) no cambia.
+- **Dónde va cada decisión · regla de diseño** (a raíz de la pregunta del autor, 2026-12-16). Al diseñar cada capítulo, cada decisión se clasifica en `diseno.md`:
+  1. **Solo la usa el propio capítulo:** no viaja.
+  2. **La lee el capítulo siguiente:** va en la ranura **Capítulo**. Por ejemplo, del cap. 2 al 3, si Cheshire propuso el plan de huida y si Samantha se tiró a distraer a Marta. Al terminar el siguiente capítulo, esa palabra se sustituye por la suya y el dato desaparece.
+  3. **La leen capítulos posteriores:** va en una ranura persistente (Verdad, Objetos, Personas o una nueva). Por ejemplo, el dibujo dado o negado en el cap. 4 lo lee el epílogo del cap. 7.
+  4. **Ya está en la afinidad o en la cordura:** no hace falta guardarlo aparte (como hoy la salida por el patio en el cap. 3).
+- **Por qué no crece:** la ranura Capítulo solo tiene las combinaciones de **un** capítulo (como las 14 del cap. 3), no el producto de todos los anteriores.
+- **Riesgo:** si un capítulo descubre tarde que necesita un dato de dos capítulos atrás que no se guardó, ya no se puede recuperar para los códigos publicados (se añade con `desconocido`, regla 5 de `bible/decisiones.md`). Por eso conviene clasificar las decisiones con este borrador de los caps. 4-7 delante.
 - **El cap. 3 no está en producción**, así que su código de salida pasa al formato nuevo sin códigos antiguos que mantener.
 - **Cambio de canon:** M-04 decía que cada palabra «se lee» como resumen del capítulo. Ahora las palabras describen el estado de Samantha, no lo que hizo en cada capítulo (P-003, diseno-narrativo).
 - **Tareas:** T-156 (canon y contenido de las ranuras, diseno-narrativo), T-157 (palabras, autor), T-158 (implantación, arquitectura), en `pendientes.md`.
