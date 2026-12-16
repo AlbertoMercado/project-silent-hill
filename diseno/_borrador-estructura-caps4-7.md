@@ -48,6 +48,17 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 - **Cada capítulo tiene un tramo en que Cheshire señala el camino al siguiente.** Sin ella (si se fue enfadada o está buscando el dibujo), Samantha tiene que encontrarlo sola, con más coste (cordura, tiempo, sombra). Así la afinidad se nota en el recorrido, no solo en el tono.
 - **La ironía, sin explicarla:** Cheshire la saca de cada sitio por el camino que esquiva la Verdad, pero todos esos sitios son la vida de Samantha (progresión de lugares). Su camino rápido también lleva hacia la Verdad, solo que sin pararse a mirar.
 - **Deprisa o despacio, como principio de diseño:** en cada capítulo, el camino de Cheshire es el corto. Lo que da la Verdad (detenerse en los soportes, escuchar a Valerie y a Derek, explorar) es el camino largo, que cuesta tiempo, cordura y exposición a la sombra. **Tomarse el tiempo es hacer el duelo.** Un jugador puede llegar al final muy rápido, de la mano de Cheshire y sin la Verdad.
+- **Investigar contra su consejo baja la afinidad, pero poco · ACORDADO (autor, 2026-12-16).** No puede impedir que se recupere: las opciones que van hacia Cheshire suben más.
+  - **El cap. 3 es el modelo** (`diseno/cap3/diseno.md` D-26):
+    - leer el expediente completo vale −5;
+    - hacerle caso (las señas en el hall, acercarse en la 207, ir directa en el patio, salir por el patio) vale +10 cada vez;
+    - el rango del capítulo es asimétrico: **de −25 a +50**.
+  - **Regla para los caps. 4-7, PROPUESTA:**
+    - leer un soporte de la Verdad o desviarse contra su consejo, − (−5);
+    - seguirla o aceptar su ayuda, ++ (+10);
+    - rechazarla de forma explícita o discutir con ella, −− (−10; por ejemplo, negarle el dibujo).
+    - En cada capítulo, el máximo supera claramente al mínimo.
+  - **Comprobación obligatoria al diseñar cada capítulo (T-038):** tiene que existir al menos un recorrido que llegue al final con los 6 fragmentos **y** afinidad aliada. Si no, el mejor final sería inalcanzable. Los soportes de la Verdad cuestan unos −25 en total (5 fragmentos × −5) repartidos en 4 capítulos, y cada capítulo tiene varias ocasiones de ++.
 - **En el final aliada**, Samantha le enseña a Cheshire lo que ella no sabía: que se puede parar y mirarlo, y que no hace falta huir ni hacerse daño (M-09: «el dolor no es la única forma»).
 - **Al canonizar, revisar la redacción de M-09**, que dice que la afinidad «mide cuánto se deja guiar Samantha por su mecanismo de defensa». El autor añade el sentido de la empatía: la afinidad también es la confianza que hace posible el final aliada. No contradice el canon; lo completa. Le toca a diseno-narrativo.
 
