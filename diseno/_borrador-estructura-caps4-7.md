@@ -100,6 +100,31 @@ Con Cheshire al lado, Samantha va más rápida y más segura, pero se pierde cos
 
 Ninguna rama es «la buena».
 
+### El exterior es una isla · ACORDADO (idea original del autor, 2026-12-16)
+
+El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo hay agua, y Samantha no se va a echar a nadar sin más. No se explica por qué el hospital está en una isla (M-07).
+
+**Zonas posibles · PROPUESTA** (unas 7-8; el lago ya está acordado):
+
+| Zona | Qué tiene | Papel |
+|---|---|---|
+| Fachada de Blackwood | la verja, el camino que se aleja del hospital | entrada si salió por la puerta principal en el cap. 3 |
+| Tapia del patio | la salida trasera, entre arbustos | entrada si salió por el patio (con Cheshire) en el cap. 3 |
+| La costa | el mar hasta donde alcanza la vista, sin otra orilla | **la revelación: no hay sitio adonde ir** |
+| El embarcadero | un muelle sin barcas, una amarra cortada | la esperanza que se apaga; refuerza la costa |
+| Las rocas | orilla rocosa | **donde Cheshire busca el dibujo** («rebuscando entre rocas»); puede estar el dibujo |
+| El pueblo | unas pocas casas cerradas, un parque infantil, ¿un colegio? | eco de la infancia (fragmento 2: el colegio, los baños); buen sitio para un soporte de la Verdad |
+| El lago | agua quieta, un respiro | recuperar cordura (acordado) |
+| La colina y la mansión | lo más alto de la isla, con luces encendidas | la salida del capítulo |
+
+**Pistas para la persecución · PROPUESTA:** la mansión está en lo alto, y sus luces se ven desde varias zonas. Las zonas que van hacia ella **suben** («el camino empieza a subir», «las luces se ven más cerca»); las que no, bajan hacia la costa o se meten entre los árboles. El lector que se fijó a la ida reconoce el camino.
+
+**Dudas:**
+- **¿El punto de partida depende de cómo salió del cap. 3** (puerta principal o patio)? Es un detalle barato que hace que el cap. 3 se note en el 4.
+- **¿Se ve Blackwood** a lo lejos durante el capítulo, o desaparece al salir?
+- **¿Hay lugares de su infancia en la isla** (el colegio, la casa), deformados, o el exterior es neutro?
+- **¿Hora y clima?** Por ejemplo, anochecer o niebla, que oculta la otra orilla y deja ver las luces de la mansión.
+
 ### Forma del capítulo: exterior explorable con cuenta atrás · ACORDADO (autor, 2026-12-16)
 
 - **El exterior es medianamente explorable:** varias zonas que se pueden recorrer y revisitar hasta encontrar el camino a la mansión. Es la única salida: no hay otro sitio adonde ir.
