@@ -24,7 +24,7 @@ Cheshire ojea el acertijo y da una pequeña pista, con un chiste que rompe la cu
 - Cheshire ojea el acertijo (esquema).
 - Da una pequeña pista (esquema; la solución es 0812, M-13).
 - Hace un chiste que rompe la cuarta pared (esquema).
-- Un solo texto para la escalera y la 207 (D-41); solo se ve una vez (D-10).
+- Se muestra en la escalera, antes de abrir la vitrina (D-10, D-41; hasta T-153 también en la 207); solo se ve una vez.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 -
@@ -98,7 +98,7 @@ Con un último bufido, Cheshire se aleja hasta que las sombras la cubren por com
 ## AÑADIDOS
 <!-- Cada detalle sensorial nuevo de la narración enriquecida, uno por línea. "Ninguno" si no hay. -->
 - «Cruje entre sus dedos al desdoblarlo» (sonido y tacto del papel).
-- «Lo atrapa a un palmo de las baldosas» (consecuencia de agacharse a cogerlo; baldosas, HOS-05). Vale para la 207 y la escalera (D-41).
+- «Lo atrapa a un palmo de las baldosas» (consecuencia de agacharse a cogerlo; baldosas, HOS-05). Se muestra en la escalera (D-41).
 
 ## DUDAS
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->

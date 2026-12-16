@@ -82,8 +82,8 @@ decisión pendiente que resuelve.
 - **Hartmann sale de la consulta la primera vez que Samantha vuelve a `Hall` desde una sala en la que tuvo que entrar: aseos, cafetería o biblioteca.** Volver desde la puerta principal, la recepción o la escalera no cuenta (S-3 rechazado por el autor). Desbloquea «Entrar en la sala de consultas». *En el grafo:* con hub único, los enlaces «Volver al hall» de esas tres salas y de sus subescenas marcan que se vuelve de una sala, para que `Hall` sepa si toca la escena de Hartmann.
 - **D-07 La escalera está disponible desde el principio hasta la primera visita.** Lo único que cambia es si Cheshire está allí haciendo señas, solo en Inicio y con los códigos de ayuda. Si Samantha elige otra cosa, Cheshire ya no estará; la escalera sigue disponible, ahora con el susto.
 - **D-08 Al visitar la escalera se habilita el patio y la escalera desaparece del menú:** la opción pasa a ser «Salir al patio».
-- **D-09 El final de la escalera es el mismo con o sin Cheshire esperando** (revela el patio y, si lleva el acertijo, se puede preguntar por él). El susto solo ocurre si Cheshire no esperaba.
-- **D-10 Se puede preguntar a Cheshire por el acertijo en la escalera y en la 207,** cuando Cheshire abre la puerta, pero **una sola vez**: después de preguntar en un sitio, la opción ya no aparece en el otro (autor, 2026-11-16). En el patio no: no hay vuelta atrás.
+- **D-09 El final de la escalera es el mismo con o sin Cheshire esperando** (revela el patio y, si lleva el acertijo y aún no ha abierto la vitrina, se puede preguntar por él, D-10). El susto solo ocurre si Cheshire no esperaba.
+- **D-10 Se puede preguntar a Cheshire por el acertijo solo en la escalera,** una vez, si Samantha lleva el acertijo y **todavía no tiene la llave** (no ha abierto la vitrina) (autor, 2026-12-16, T-153). *Porqué:* a la 207 solo se llega en el segundo encuentro con Marta, y uno de los dos es siempre `Recepción Marta`, que viene de `Vitrina Abierta`: en la 207 el acertijo ya está resuelto, y preguntar por él no tiene sentido; lo mismo en la escalera si ya abrió la vitrina. La condición es el inventario (`Llave`), sin estado nuevo. *Antes (autor, 2026-11-16):* también en la 207, una sola vez entre los dos sitios. En el patio no: no hay vuelta atrás.
 
 ### Marta
 - **D-11 Si Marta encierra a Samantha, ella conserva la llave** (G-4).
@@ -173,7 +173,7 @@ Añadido del autor al esquema (2026-11-08). Canon: M-08 y M-09 (T-024; C-16 cano
 |---|---|---|---|---|
 | Inicio | acercarse a Cheshire cuando hace señas tras la escalera | ++ | +10 | le hace caso nada más verla |
 | Inicio | elegir otro destino | 0 | 0 | no es rechazarla |
-| Escalera o 207 (D-10) | preguntarle por el acertijo (una sola vez) | + | +5 | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
+| Escalera (D-10) | preguntarle por el acertijo (una sola vez, antes de abrir la vitrina) | + | +5 | pedirle ayuda está bien, pero el acertijo indica que Samantha investiga por su cuenta, no lo que Cheshire quiere |
 | 207 tras el encierro | ignorar a Cheshire | −− | −10 | Cheshire llama, se va y deja la puerta abierta: no hay diálogo ni reproche |
 | 207 tras el encierro | acercarse a la puerta | ++ | +10 | |
 | 207 tras el encierro, si se acercó a la puerta | Cheshire le reprocha que no fuera al patio que ya le enseñó (solo si la escalera ya reveló el patio) | −− | −10 | automático: es la consecuencia de no haberle hecho caso antes. Se suma al ++ de acercarse (neto 0) |
@@ -191,10 +191,10 @@ Añadido del autor al esquema (2026-11-08). Canon: M-08 y M-09 (T-024; C-16 cano
 3. **Segundo intento con el cuchillo:** también ++. *Descartado:* +, 0 o −.
 4. **Deportista (−−) frente a ir directa (++):** la diferencia de 20 puntos es **intencionada**. El patio es la última decisión antes de salir.
 5. **Defenderse con el cuchillo ++:** confirmado por el canon (CHE-13; P-10 resuelto).
-- **El acertijo suma +5 donde se pregunte** (escalera o 207), y solo se puede preguntar una vez (D-10; autor, 2026-11-16).
+- **El acertijo suma +5** al preguntar en la escalera, una sola vez y antes de abrir la vitrina (D-10; autor, 2026-11-16 y 2026-12-16).
 
 **Rango del cap. 3 con esta tabla** (antes de acotar a 0-100):
-- **Máximo, +50.** Se acerca a Cheshire en Inicio (+10) y le pregunta por el acertijo en la escalera o en la 207 (+5, una sola vez). Hiere a Marta con el cuchillo (+10) y lee el expediente completo (−5), que hace falta para el segundo encuentro. En ese segundo encuentro vuelve a usar el cuchillo (+10), lo pierde y acaba en la 207. Se acerca a la puerta (+10, con reproche −10). En el patio va directa con Cheshire (+10) y sale por el patio (+10). Otro orden (pasar antes por la 207, sin reproche, y después por la escalera) da también +50.
+- **Máximo, +50.** Se acerca a Cheshire en Inicio (+10) y le pregunta por el acertijo en la escalera, antes de abrir la vitrina (+5). Hiere a Marta con el cuchillo (+10) y lee el expediente completo (−5), que hace falta para el segundo encuentro. En ese segundo encuentro vuelve a usar el cuchillo (+10), lo pierde y acaba en la 207. Se acerca a la puerta (+10, con reproche −10). En el patio va directa con Cheshire (+10) y sale por el patio (+10). Otro orden (pasar antes por la 207, sin reproche, y después por la escalera) da +45: llega a la escalera con la llave y ya no puede preguntar por el acertijo (D-10, T-153).
 - **Mínimo, −25.** Lee el expediente completo (−5). Agota el esquive y la encierran. Ignora a Cheshire en la 207 (−10). Sale por la puerta principal (−10).
 - Con la entrada del cap. 2 (35-65, M-08), el cap. 3 termina entre 10 y 100, y se acota con `(max:)`.
 - Este rango solo está aquí: M-08 explica el valor de los pasos sin cifras, y el rango de cada capítulo vive en su diseño (T-042, T-063).
@@ -216,7 +216,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 | `cafeteria` | sin_visitar, visitada | sin_visitar | `Cafetería` (guarda) |
 | `cola` | pendiente, hecha | pendiente | `Cafetería Cola` (guarda) |
 | `biblioteca` | sin_visitar, visitada | sin_visitar | `Biblioteca` (guarda) |
-| `acertijo` | sin_encontrar, encontrado, preguntado | sin_encontrar | `Biblioteca Pasillos` (guarda); preguntar a Cheshire (enlace, D-10) |
+| `acertijo` | sin_encontrar, encontrado, preguntado | sin_encontrar | `Biblioteca Pasillos` (guarda); preguntar a Cheshire en la escalera (enlace, D-10) |
 | `esquive` | disponible, gastado | disponible | opciones de Marta (enlace) |
 | `cuchillo` | nunca, guardado, usado, perdido | guardado si `h2's cuchillo` es `aceptado` o `utilizado`; si no, nunca | opciones de Marta (enlace, D-13) |
 | `habitacion_207` | sin_explorar, explorada | sin_explorar | todos los enlaces de cama, escritorio y baño (D-40) |
@@ -252,7 +252,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 
   Todos esos enlaces pasan `habitacion_207` a explorada. La llamada depende de esa clave: con sin_explorar (primera subescena), «¿Estás ahí?» (base, el `.twee`); con explorada, Cheshire insiste con **un solo texto común** a las tres, `_frag/cap3/207/insiste` (regla 7). Las dos salidas llevan al hall (esquema).
   *Porqué:* volver a `Habitación 207` repetiría su texto de entrada (como las subescenas de las salas, D-20), y en el `.twee` la llamada llega al terminar cada subescena. El baño (+1) sigue a mano desde las otras dos. *Descartado:* el mini-hub de la versión anterior (`Habitación 207` con la llamada y los enlaces de la puerta) y que Cheshire llame nada más entrar.
-- **D-41 El acertijo con Cheshire** se pregunta con un enlace en la misma escena (`Escalera` o `207 Cheshire`), que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). *Porqué:* un solo texto para los dos sitios (regla 7) y sin pasaje de ida y vuelta.
+- **D-41 El acertijo con Cheshire** se pregunta con un enlace en `Escalera`, que muestra `_frag/cap3/cheshire/acertijo` (pista y chiste de cuarta pared) y suma +5 (D-10). Se queda en un fragmento aparte (por si otro sitio lo vuelve a necesitar) y sin pasaje de ida y vuelta. *Antes:* también en `207 Cheshire`, con el puente «—¡Espera!» (T-089); se quitan los dos (T-153).
   - **En `207 Cheshire`, con un puente** (autor, 2026-12-09, T-060; T-089). Allí el diálogo termina con Cheshire echando a andar por el pasillo, así que el enlace muestra antes un puente propio de la 207 (Samantha la llama, «—¡Espera!», y Cheshire se detiene y se vuelve) y después el fragmento, que termina con su marcha. El puente está en el texto de `207 Cheshire`, no en el fragmento: en la escalera no hace falta. *Porqué:* sin él, Cheshire contestaría después de haberse ido; y meterlo en el fragmento rompería el texto común.
 - **D-42 Escalera:** `Escalera` muestra `_frag/cap3/escalera/plan` (Cheshire esperaba) o `_frag/cap3/escalera/susto` (con las variantes de la mujer y de la 207 dentro), y termina siempre con `_frag/cap3/escalera/patio` (D-09).
   - **La línea de la 207** (autor, 2026-12-03 y 2026-12-09, T-060, DUDA de `escalera` opción b; T-085). Si `cheshire_207` es vista, en el susto Cheshire recuerda que ya le abrió la puerta de su cuarto. Sale tanto si Samantha se acercó a la puerta como si la ignoró, porque en los dos casos Cheshire la deja abierta. Solo puede darse en el susto: si Samantha pasó antes por la 207, Cheshire ya no esperaba en el hall (D-07).
@@ -515,7 +515,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Cafetería Cola | escena | diseno/cap3/fichas/cafeteria-cola.md | c3's cola, inv (Dibujo) | c3's cola, inv (Sándwich) (guarda); c3's consulta (enlace) | D-20, D-23, D-36; JUS-01, SAM-12 |
 | Biblioteca | escena | diseno/cap3/fichas/biblioteca.md | c3 (biblioteca, acertijo) | c3's biblioteca (guarda); c3's consulta (enlace) | D-21; HOS-06, SAM-12 |
 | Biblioteca Pasillos | escena | diseno/cap3/fichas/biblioteca-pasillos.md | c3's acertijo | c3's acertijo, inv (Acertijo) (guarda); c3's consulta (enlace) | D-21, D-36; VAL-01, M-13, SAM-12 |
-| Escalera | escena | diseno/cap3/fichas/escalera.md | c3 (escalera, cheshire_hall, acertijo) | c3's escalera, cordura −1 si susto (guarda); en el enlace: c3's acertijo, afinidad +5 | D-07, D-08, D-09, D-10, D-36, D-41, D-42 |
+| Escalera | escena | diseno/cap3/fichas/escalera.md | c3 (escalera, cheshire_hall, acertijo), inv (Llave) | c3's escalera, cordura −1 si susto (guarda); en el enlace: c3's acertijo, afinidad +5 | D-07, D-08, D-09, D-10, D-36, D-41, D-42 |
 | _frag/cap3/escalera/plan | fragmento | diseno/cap3/fichas/escalera-plan.md | — | — | D-07, D-09, D-42 |
 | _frag/cap3/escalera/susto | fragmento | diseno/cap3/fichas/escalera-susto.md | h2's encuentro, c3's cheshire_207 | — | D-09, D-42, D-33 |
 | _frag/cap3/escalera/patio | fragmento | diseno/cap3/fichas/escalera-patio.md | — | — | D-08, D-09, D-42; HOS-08 |
@@ -537,7 +537,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | 207 Baño | escena | diseno/cap3/fichas/207-bano.md | c3 (habitacion_207, escalera) | en los enlaces: c3's habitacion_207, afinidad (puerta) | D-24, D-26, D-40, S-2 |
 | _frag/cap3/207/insiste | fragmento | diseno/cap3/fichas/207-insiste.md | — | — | D-40 |
 | 207 Ignorar | escena | diseno/cap3/fichas/207-ignorar.md | — | en el enlace: c3's cheshire_207 | D-26, D-40, D-42 |
-| 207 Cheshire | escena | diseno/cap3/fichas/207-cheshire.md | c3 (escalera, acertijo) | en los enlaces: c3's acertijo, afinidad +5 (acertijo); c3's cheshire_207 (volver al hall) | D-10, D-26, D-40, D-41, D-42 |
+| 207 Cheshire | escena | diseno/cap3/fichas/207-cheshire.md | c3's escalera | c3's cheshire_207 (en el enlace de volver al hall) | D-26, D-40, D-42 |
 | Patio | escena | diseno/cap3/fichas/patio.md | — | en los enlaces: afinidad −10 o +10 | D-26, D-43; HOS-04, M-14 |
 | Patio Deportista | escena | diseno/cap3/fichas/patio-deportista.md | inv (Sándwich) | en los enlaces: c3's deportista, inv (Sándwich) | D-23, D-43; DER-01 |
 | Patio Sándwich | escena | diseno/cap3/fichas/patio-sandwich.md | — | — | D-23, D-43; DER-01 |
@@ -745,8 +745,6 @@ flowchart TD
   p41 --> c7
   p41 --> p51
   p42 --> p6
-  p43 --> p26
-  p43 --> c7
   p43 --> p6
   p44 --> p45
   p44 --> p48
@@ -822,7 +820,7 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Escalera | _frag/cap3/escalera/susto | cheshire_hall no o se_fue (con la línea de la 207 si cheshire_207 es vista) |
 | Escalera | _frag/cordura/cambiar | susto, primera visita (−1) |
 | Escalera | _frag/cap3/escalera/patio | siempre (D-09) |
-| Escalera | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar; pasa a preguntado) |
+| Escalera | _frag/cap3/cheshire/acertijo | acertijo encontrado y sin la Llave en el inventario (en el enlace de preguntar; pasa a preguntado) |
 | Escalera | _frag/afinidad/cambiar | en el enlace del acertijo (+5) |
 | Escalera | Hall | volver |
 | Sala de Consulta | Consulta Escritorio | revisar el escritorio |
@@ -881,8 +879,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | 207 Baño | _frag/afinidad/cambiar | en los enlaces de la puerta |
 | 207 Baño | _frag/cap3/207/insiste | habitacion_207 explorada (Cheshire insiste); si no, «¿Estás ahí?» |
 | 207 Ignorar | Hall | siempre (en el enlace: cheshire_207 vista) |
-| 207 Cheshire | _frag/cap3/cheshire/acertijo | acertijo encontrado (en el enlace de preguntar, tras el puente «—¡Espera!»; pasa a preguntado) |
-| 207 Cheshire | _frag/afinidad/cambiar | en el enlace del acertijo (+5) |
 | 207 Cheshire | Hall | siempre (en el enlace: cheshire_207 vista) |
 | Patio | Patio Deportista | ayudar al chico (−10) |
 | Patio | Patio Cheshire | ir con Cheshire (+10) |
@@ -923,5 +919,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-10 (T-092, T-096, T-098):** referencias puestas al día: `_frag/afinidad/cambiar` existe (D-36, «Piezas comunes»), «Falta» tras T-095 y el texto del enlace de la consulta en la nota de S-3.
   - **2026-12-15 (T-138):** el acertijo sobre un papel dentro de `Biblioteca Pasillos` (D-47; decisión del autor); ficha al día. Lo implementa T-139.
   - **2026-12-15:** las citas de los expedientes de `Consulta Escritorio` sobre papel (D-48; decisión del autor); implementado en el mismo commit.
+  - **2026-12-16 (T-153):** el acertijo solo se pregunta en la escalera y antes de abrir la vitrina (D-10, D-41; decisión del autor): en la 207 ya está resuelto. Se quitan de `207 Cheshire` el enlace, el puente «—¡Espera!» y sus dos transiciones; el máximo de afinidad sigue en +50. Lo implementa T-154.
 - **Falta (de otros roles):** la «Narración» de las 51 fichas (T-060, 2026-12-09; T-090 y T-091, 2026-12-10) y su «Narración enriquecida» (T-095, generacion-pasaje, por zonas, 2026-12-10) están hechas, y las seis dudas de diseño de las fichas, resueltas y recogidas en este diseño (T-079…T-089). Falta: que el autor pase las fichas a `aprobada` (T-097, T-101 a T-108 y T-110 a T-112) y la migración a `fuente/` (T-005), tras la que se podrá pasar `python3 tools/comprobar_grafo.py 3`.
 - **Pendientes de otros roles que salen del grafo:** ninguno abierto. T-057 (`_frag/afinidad/cambiar`, en `shared/juego/juego.twee`) y T-059 (el lint y `comprobar_grafo.py` ya ven los destinos del menú del hall y el `_destino` del lector de la Verdad) están hechas (2026-12-10).

@@ -7,7 +7,7 @@ aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, cheshire]
 lugares: [hospital]
-lee_estado: [$estado's cap3 (escalera, cheshire_hall, acertijo)]
+lee_estado: [$estado's cap3 (escalera, cheshire_hall, acertijo), $estado's inventario (Llave)]
 escribe_estado: [$estado's cap3's escalera, cordura −1 si susto (guarda); en el enlace: $estado's cap3's acertijo, afinidad +5]
 salidas: [cap3/escalera/plan, cap3/escalera/susto, _frag/cordura/cambiar, cap3/escalera/patio, cap3/cheshire/acertijo, _frag/afinidad/cambiar, cap3/hall]
 longitud: media
@@ -24,7 +24,7 @@ Samantha va a la escalera; Cheshire la espera o la asusta, y acaba revelándole 
 - Muestra `_frag/cap3/escalera/plan` si Cheshire esperaba, o `_frag/cap3/escalera/susto` si no (D-42).
 - Termina siempre con `_frag/cap3/escalera/patio` (D-09).
 - Con guarda de primera vez: `escalera` visitada y, con el susto, cordura −1 (esquema, D-36).
-- Si lleva el acertijo y no ha preguntado aún (en la escalera o en la 207), un enlace para preguntar a Cheshire por él: muestra `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41).
+- Si lleva el acertijo, no ha preguntado aún y todavía no tiene la llave (no ha abierto la vitrina; T-153), un enlace para preguntar a Cheshire por él: muestra `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41).
 - Vuelve al hall.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
@@ -48,7 +48,7 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 3. Los enlaces.
 
 **Enlaces**
-- «Preguntarle por el acertijo»: solo si lleva el acertijo y no ha preguntado aún (`acertijo` es encontrado). Muestra en la misma escena `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41); después desaparece.
+- «Preguntarle por el acertijo»: solo si lleva el acertijo, no ha preguntado aún (`acertijo` es encontrado) y no tiene la `Llave` en el inventario (D-10). Muestra en la misma escena `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41); después desaparece.
 - «Alejarse de la escalera»: vuelve a `Hall`. No dice «Volver al hall» porque Samantha no sale de ninguna sala: ya está en el hall.
 
 ## Narración enriquecida
@@ -59,7 +59,7 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 3. Los enlaces.
 
 **Enlaces**
-- «Preguntarle por el acertijo»: solo si lleva el acertijo y no ha preguntado aún (`acertijo` es encontrado). Muestra en la misma escena `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41); después desaparece.
+- «Preguntarle por el acertijo»: solo si lleva el acertijo, no ha preguntado aún (`acertijo` es encontrado) y no tiene la `Llave` en el inventario (D-10). Muestra en la misma escena `_frag/cap3/cheshire/acertijo` y suma afinidad +5 (D-10, D-41); después desaparece.
 - «Alejarse de la escalera»: vuelve a `Hall`. No dice «Volver al hall» porque Samantha no sale de ninguna sala: ya está en el hall.
 
 ## AÑADIDOS

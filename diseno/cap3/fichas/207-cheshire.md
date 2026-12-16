@@ -7,13 +7,13 @@ aprobacion: 2026-12-13
 tipo: escena
 personajes: [samantha, cheshire]
 lugares: [hab207]
-lee_estado: [$estado's cap3 (escalera, acertijo)]
-escribe_estado: [en el enlace: $estado's cap3's acertijo, afinidad +5; $estado's cap3's cheshire_207 (en el enlace de volver al hall)]
-salidas: [cap3/cheshire/acertijo, _frag/afinidad/cambiar, cap3/hall]
+lee_estado: [$estado's cap3's escalera]
+escribe_estado: [$estado's cap3's cheshire_207 (en el enlace de volver al hall)]
+salidas: [cap3/hall]
 longitud: media
 ---
 <!--
-Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «207 Cheshire». Decisiones: D-10, D-26, D-40, D-41 (diseno/cap3/diseno.md).
+Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «207 Cheshire». Decisiones: D-26, D-40 (diseno/cap3/diseno.md). Sin acertijo desde T-153 (D-10).
 Lo que sale de una variable de estado se nombra con su clave de D-34. Siguiente paso: preparacion-pasaje («Narración»).
 Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
@@ -22,10 +22,9 @@ Samantha se acerca a la puerta y Cheshire se asoma: le reprocha que no fuera al 
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Se abre la puerta y se asoma Cheshire; hay un pequeño diálogo (esquema).
-- Si quiere, Samantha puede preguntarle por el acertijo, si lo lleva y no ha preguntado ya en la escalera: un enlace muestra `_frag/cap3/cheshire/acertijo` y suma +5 (D-10, D-41).
 - Sea cual sea el diálogo, Samantha vuelve al hall (esquema).
 - La afinidad de acercarse a la puerta (+10, y −10 por el reproche si `escalera` es visitada) va en el enlace de las subescenas que trae aquí, no en este pasaje (D-26, T-088).
-- Si pregunta por el acertijo, Cheshire, que ya se alejaba, vuelve con un puente propio de la 207 antes del fragmento, que termina con su marcha (decidido por el autor, 2026-12-09).
+- Aquí no se pregunta por el acertijo: en la 207 Samantha ya abrió la vitrina y el acertijo está resuelto (D-10; autor, 2026-12-16, T-153). Antes había un enlace con el puente «—¡Espera!» (2026-12-09).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - CHE-06.
@@ -84,8 +83,6 @@ Cheshire suelta un suspiro largo y teatral, y se aparta del marco.
 Se da la vuelta y echa a andar por el pasillo sin mirar atrás.
 
 **Enlaces**
-- «Preguntarle por el acertijo»: solo si `acertijo` es encontrado. Pasa `acertijo` a preguntado, suma afinidad +5 (`_frag/afinidad/cambiar`, D-10, D-41) y muestra en la misma escena, por este orden, el puente y `_frag/cap3/cheshire/acertijo`. Después desaparece.
-  Puente (los dos casos): «—¡Espera! —Cheshire se detiene a unos pasos y se vuelve, con una ceja alzada.»
 - «Volver al hall»: va a `Hall` (Samantha sale de la habitación, T-084).
 
 ## Narración enriquecida
@@ -130,8 +127,6 @@ Cheshire suelta un suspiro largo y teatral, y se aparta del marco.
 Se da la vuelta y echa a andar por el pasillo sin mirar atrás. Sus botas resuenan sobre las baldosas hasta que el silencio se las traga.
 
 **Enlaces**
-- «Preguntarle por el acertijo»: solo si `acertijo` es encontrado. Pasa `acertijo` a preguntado, suma afinidad +5 (`_frag/afinidad/cambiar`, D-10, D-41) y muestra en la misma escena, por este orden, el puente y `_frag/cap3/cheshire/acertijo`. Después desaparece.
-  Puente (los dos casos): «—¡Espera! —Cheshire se detiene a unos pasos y se vuelve, con una ceja alzada.»
 - «Volver al hall»: va a `Hall` (Samantha sale de la habitación, T-084).
 
 ## AÑADIDOS
