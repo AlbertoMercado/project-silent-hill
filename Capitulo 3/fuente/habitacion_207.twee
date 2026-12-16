@@ -211,10 +211,10 @@ Sea como sea, no piensa desaprovecharlo.
 
 
 :: 207 Cheshire [escena-sin-titulo]
-<!-- lee: $estado's cap3 (escalera, acertijo) | escribe: en los enlaces: $estado's cap3's acertijo (preguntado) y afinidad +5 (acertijo, con _frag/afinidad/cambiar); $estado's cap3's cheshire_207 (vista, al volver al hall)
+<!-- lee: $estado's cap3's escalera | escribe: en el enlace: $estado's cap3's cheshire_207 (vista, al volver al hall)
      Cheshire abre la puerta (D-40): burla si la escalera no es visitada; reproche si lo es (la afinidad de acercarse y del
-     reproche ya va en el enlace que trae aquí, D-26). Con el acertijo encontrado, el enlace muestra el puente de la 207 y
-     _frag/cap3/cheshire/acertijo, y desaparece (D-10, D-41). Ficha: diseno/cap3/fichas/207-cheshire.md. -->Samantha se acerca a la puerta despacio. Apoya la palma en el metal frío, a la altura de la mirilla, y contiene la respiración.
+     reproche ya va en el enlace que trae aquí, D-26). Aquí no se pregunta por el acertijo: ya está resuelto (D-10, T-153).
+     Ficha: diseno/cap3/fichas/207-cheshire.md. -->Samantha se acerca a la puerta despacio. Apoya la palma en el metal frío, a la altura de la mirilla, y contiene la respiración.
 
 (text-colour:yellow)[Samantha:] —¿Cheshire?
 
@@ -250,14 +250,6 @@ Cheshire suelta un suspiro largo y teatral, y se aparta del marco.
 
 Se da la vuelta y echa a andar por el pasillo sin mirar atrás. Sus botas resuenan sobre las baldosas hasta que el silencio se las traga.]
 
-(if: $estado's cap3's acertijo is "encontrado")[(link: "Preguntarle por el acertijo")[{
-(set:$estado's cap3's acertijo to "preguntado")
-(set:_delta to 5)
-(display:"_frag/afinidad/cambiar")
-}—¡Espera! —Cheshire se detiene a unos pasos y se vuelve, con una ceja alzada.
-(display:"_frag/cap3/cheshire/acertijo")
-
-]<br>]\
 (link: "Volver al hall")[
 (set:$estado's cap3's cheshire_207 to "vista")
 (go-to: "Hall")
@@ -266,8 +258,8 @@ Se da la vuelta y echa a andar por el pasillo sin mirar atrás. Sus botas resuen
 
 :: _frag/cap3/cheshire/acertijo [biblioteca fragmento]
 <!-- lee: — | escribe: —
-     Cheshire ojea el acertijo: pista («Diciembre…», M-13) y chiste de cuarta pared (D-41). Un solo texto para la escalera y
-     la 207; el enlace que lo muestra lleva el +5 y pasa acertijo a preguntado (D-10). Termina con la marcha de Cheshire.
+     Cheshire ojea el acertijo: pista («Diciembre…», M-13) y chiste de cuarta pared (D-41). Lo muestra la escalera (hasta
+     T-153, también la 207); el enlace que lo muestra lleva el +5 y pasa acertijo a preguntado (D-10). Termina con la marcha de Cheshire.
      Ficha: diseno/cap3/fichas/cheshire-acertijo.md. -->Samantha saca de uno de sus bolsillos un pequeño trozo de papel. Cruje entre sus dedos al desdoblarlo.
 
 (text-colour:yellow)[Samantha:] —He encontrado esto. Creo que es una especie de acertijo, pero no consigo entenderlo del todo.

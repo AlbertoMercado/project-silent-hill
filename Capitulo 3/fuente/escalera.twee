@@ -1,8 +1,8 @@
 :: Escalera [escena-sin-titulo]
-<!-- lee: $estado's cap3 (escalera, cheshire_hall, acertijo) | escribe: $estado's cap3's escalera y cordura −1 si es el susto (con guarda de primera vez, con _frag/cordura/cambiar); en el enlace: $estado's cap3's acertijo (preguntado) y afinidad +5 (con _frag/afinidad/cambiar)
+<!-- lee: $estado's cap3 (escalera, cheshire_hall, acertijo), $estado's inventario (Llave) | escribe: $estado's cap3's escalera y cordura −1 si es el susto (con guarda de primera vez, con _frag/cordura/cambiar); en el enlace: $estado's cap3's acertijo (preguntado) y afinidad +5 (con _frag/afinidad/cambiar)
      Plan si Cheshire esperaba (viene de Inicio; el +10 ya va en el menú del hall) o susto si no (D-07, D-42), y siempre
-     la puerta del patio (D-09); desde ahora el menú ofrece el patio (D-08). Con el acertijo encontrado, un enlace muestra
-     _frag/cap3/cheshire/acertijo y desaparece (D-10, D-41). Ficha: diseno/cap3/fichas/escalera.md. -->{
+     la puerta del patio (D-09); desde ahora el menú ofrece el patio (D-08). Con el acertijo encontrado y sin la llave, un enlace
+     muestra _frag/cap3/cheshire/acertijo y desaparece (D-10, D-41, T-153). Ficha: diseno/cap3/fichas/escalera.md. -->{
 (set:_susto to $estado's cap3's cheshire_hall is not "esperando")
 (if: $estado's cap3's escalera is "sin_visitar")[
 (set:$estado's cap3's escalera to "visitada")
@@ -14,7 +14,7 @@
 
 (display:"_frag/cap3/escalera/patio")
 
-(if: $estado's cap3's acertijo is "encontrado")[(link: "Preguntarle por el acertijo")[{
+(if: $estado's cap3's acertijo is "encontrado" and not ($estado's inventario contains "Llave"))[(link: "Preguntarle por el acertijo")[{
 (set:$estado's cap3's acertijo to "preguntado")
 (set:_delta to 5)
 (display:"_frag/afinidad/cambiar")
