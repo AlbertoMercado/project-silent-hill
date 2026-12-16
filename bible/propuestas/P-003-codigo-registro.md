@@ -1,7 +1,7 @@
 ---
 id: P-003
 titulo: Código entre capítulos con registro posicional (sustituye la cadena de M-04)
-estado: en-revision   # A1 (T-156, 2026-12-16); A2: REVISAR (2026-12-16); versión 2 con las respuestas del autor (2026-12-16); segunda A2: ACEPTAR CON CAMBIOS (2026-12-16); falta la decisión del autor
+estado: en-revision   # A1 (T-156, 2026-12-16); A2: REVISAR; versión 2; segunda A2: ACEPTAR CON CAMBIOS; versión 3 con las cinco respuestas del autor (todo el 2026-12-16); falta la decisión del autor
 tipo: idea
 personajes: [cheshire, mujer]
 lugares: []
@@ -11,7 +11,7 @@ afecta: [cap3 Epílogo, cap3 Salida Puerta, cap3 Salida Patio, cap3 Consulta Esc
 
 ## Propuesta (qué se añade o decide)
 
-*Versión 2 (2026-12-16), tras la A2.* Recoge las respuestas del autor a las cinco preguntas de la revisión (todas «sí» a la recomendación del editor) y resuelve sus avisos. Los cambios respecto a la versión 1 están en «Cambios tras la A2», al final de esta sección.
+*Versión 3 (2026-12-16), tras dos revisiones A2.* Recoge las respuestas del autor a las preguntas de las dos revisiones (todas «sí» a la recomendación del editor). Los cambios de cada versión están en «Cambios tras la A2» y «Cambios tras la segunda A2», al final de esta sección.
 
 **Desde la salida del cap. 3, el código deja de encadenar una palabra por capítulo** (M-04). Pasa a ser un resumen del estado que **se reemplaza** en cada capítulo:
 
@@ -21,26 +21,29 @@ PALABRA_REGISTRO_C_A          (ejemplo orientativo: MARKS_KQBTHRWXPNZDM_2_WIND)
 
 | Pieza | Qué es | Cambia respecto a hoy |
 |---|---|---|
-| PALABRA | la palabra del capítulo que **acaba de terminar**. Se «lee» como resumen de ese capítulo y la elige el autor. **El juego no saca ningún dato de ella:** solo dice qué capítulo, y qué versión de ese capítulo, generó el código | ya no se acumulan las de los capítulos anteriores, y deja de transmitir estado |
-| REGISTRO | una cadena en la que **cada posición es siempre el mismo dato**, de cualquier capítulo, terminada en un **carácter de control** | nueva |
+| PALABRA | la palabra del capítulo que **acaba de terminar**. Se «lee» como resumen de ese capítulo y la elige el autor. **No transmite estado:** el juego no saca ningún dato de ella; solo dice qué capítulo generó el código (la versión la da la longitud del registro, regla 6) | ya no se acumulan las de los capítulos anteriores, y deja de transmitir estado |
+| REGISTRO | una cadena en la que **cada posición es siempre el mismo dato**, de cualquier capítulo, terminada en un **carácter de control** que cubre también C y A | nueva |
 | C | cordura al terminar el capítulo, del 1 al 4 (M-05) | igual |
 | A | palabra del tramo de afinidad: RAIN, FOG, WIND, SNOW (M-08) | igual |
 
 **Reglas del registro:**
 1. **Solo crece.** Un dato nuevo es una posición nueva al final, justo antes del carácter de control. Las posiciones nunca se reordenan ni se reutilizan, aunque un dato deje de leerse.
+   - **Congelación:** en cuanto se publica un capítulo, el registro de los anteriores queda **congelado**: una versión nueva de un capítulo que ya tiene otro publicado detrás no puede añadir posiciones (chocarían con las del capítulo siguiente). Puede corregir su texto, pero no lo que guarda. *Porqué (autor, 2026-12-16):* un dato que no se guardó tampoco lo tienen los códigos que ya pasaron por el capítulo siguiente; la defensa es la regla 8, no reabrir el registro. *Descartado:* un registro por bloques de capítulo, más largo y sin ganancia.
 2. **Dos clases de posición:**
    - **hecho**, que nace en un capítulo y no cambia (por ejemplo, si vio a Valerie en el cap. 3);
    - **estado**, que cualquier capítulo posterior puede actualizar (la Verdad, el cuchillo, el dibujo).
 
    Cada posición se declara de una de las dos clases.
 3. **El estado se guarda tal cual, no interpretado.** Cada posición copia una clave del estado del capítulo (o la combinación mínima de dos claves que dependen una de otra), no una lectura de varias. Así ningún dato está dos veces (por ejemplo, «no llegó al patio» no se guarda en Derek: ya lo dice la salida).
-4. **La PALABRA no se lee.** Ningún capítulo saca estado de ella; si la PALABRA y el registro parecen contradecirse, manda el registro. La PALABRA solo sirve para:
-   - que el código se siga «leyendo» (M-04);
-   - saber qué capítulo y qué versión lo generó, y con eso qué longitudes de registro son válidas (regla 6).
+4. **La PALABRA no transmite estado.** Ningún capítulo saca estado de ella; si la PALABRA y el registro parecen contradecirse, manda el registro. La PALABRA solo sirve para:
+   - que el código se siga «leyendo» como resumen del capítulo (M-04);
+   - saber qué capítulo generó el código, y con eso qué longitudes de registro son válidas (regla 6).
+
+   **Puede depender de todo lo que pasó en su capítulo,** también de si se leyó un fragmento (como las 14 palabras del cap. 3: UNARMED o PAST). Describe el capítulo, no lleva la cuenta de la Verdad, así que no choca con la regla 10 (autor, 2026-12-16).
 
    Una PALABRA que no está en la tabla del capítulo anterior es `erroneo`, como hoy.
-5. **Carácter de control.** El último carácter del registro se calcula con los demás. Si no cuadra, el código es `erroneo`: una letra mal copiada no cambia el estado sin avisar. *Porqué:* la suma de control se había descartado porque el código tenía que «leerse» (`decisiones.md`, regla 4). El registro ya no se lee, y crece en cada capítulo (autor, 2026-12-16).
-6. **Longitud y códigos antiguos.** Cada capítulo guarda las longitudes de registro que ha publicado cada versión del capítulo anterior (la PALABRA dice cuál):
+5. **Carácter de control.** El último carácter del registro se calcula con los demás **y con C y A**. Si no cuadra, el código es `erroneo`: una letra mal copiada, o una cordura o una palabra de afinidad cambiadas, no cambian el estado sin avisar. Cheshire no puede señalar qué letra falla, solo que el registro no cuadra. *Porqué:* la suma de control se había descartado porque el código tenía que «leerse» (`decisiones.md`, regla 4). El registro ya no se lee, y crece en cada capítulo (autor, 2026-12-16).
+6. **Longitud y códigos antiguos.** La **longitud del registro**, comprobada con el carácter de control, dice qué versión del capítulo anterior lo generó; la PALABRA dice qué capítulo. Cada capítulo guarda las longitudes que ha publicado cada versión del capítulo anterior (por la regla 1, dos versiones nunca tienen la misma). *Descartado:* que lo dijera la PALABRA, que obligaría a palabras nuevas en cada versión (autor, 2026-12-16). Con esa longitud:
    - **igual a la de la versión actual:** válido;
    - **igual a la de una versión anterior publicada:** código antiguo; las posiciones que le faltan valen `desconocido`, y quien las lee les da un valor neutro (regla 5 de `decisiones.md`);
    - **cualquier otra longitud menor:** `incompleto` (solo se reintenta, como decidió el autor el 2026-11-10);
@@ -56,7 +59,8 @@ PALABRA_REGISTRO_C_A          (ejemplo orientativo: MARKS_KQBTHRWXPNZDM_2_WIND)
     - **la afinidad** sigue viajando solo en A (D-27).
 11. **Forma de los caracteres:** la fija arquitectura, con estas condiciones:
     - mayúsculas, un solo carácter por posición, sin espacios, «_» ni «-»;
-    - **sin vocales,** para que la cadena no forme palabras reales que el lector lea como mensaje (por ejemplo, en los arañazos de la mujer);
+    - **sin vocales ni Y,** para que la cadena no forme palabras reales que el lector lea como mensaje (por ejemplo, en los arañazos de la mujer). La Y hace de vocal (CRY, SHY);
+    - **una prueba de secuencias prohibidas:** los tests rechazan registros que contengan siglas desafortunadas, como KYS o KMS («kill yourself», «kill myself»), con la lista en los tests de arquitectura;
     - sin caracteres que se confundan al copiar (I, L, 1, O, 0…);
     - que el código siga cumpliendo M-04 «Cómo aparece dentro de la ficción»: una sola vez, completo, sin partir, y con el «_» distinguible del «-» de palabras como RED-HANDED.
 12. **Las vistas previas no cuentan.** Los códigos con la cadena que mostraron las vistas previas del cap. 3 en Netlify no se aceptan en el cap. 4: nunca fueron producción (autor, 2026-12-16).
@@ -103,6 +107,16 @@ PALABRA_REGISTRO_C_A          (ejemplo orientativo: MARKS_KQBTHRWXPNZDM_2_WIND)
 - **N7:** carácter de control (regla 5) y sin caracteres confundibles.
 - **N8:** sin vocales (regla 11).
 - **Pregunta 5:** los códigos de las vistas previas no se aceptan (regla 12).
+
+**Cambios tras la segunda A2** (respuestas del autor, 2026-12-16):
+- **C4, posiciones que chocan:** congelación del registro de un capítulo cuando se publica el siguiente (regla 1).
+- **C1, versión:** la da la longitud con el control, no la PALABRA (regla 6).
+- **C1, «leer»:** la regla 4 pasa a llamarse «La PALABRA no transmite estado».
+- **C5, PALABRA del cap. 3:** puede seguir dependiendo del fragmento leído en ese capítulo (regla 4).
+- **N7:** el control cubre también C y A (regla 5).
+- **N8:** sin Y y con prueba de secuencias prohibidas (regla 11).
+- **MUJ-07:** el `Epílogo` no cambia. El código entero sigue siendo una tira sin espacios, que es lo que justifica «parecen formar una palabra»; solo se actualiza el porqué de MUJ-07.
+- **Lista de la Biblia:** completada con lo que faltaba.
 
 ## Por qué (qué problema resuelve)
 
@@ -271,7 +285,7 @@ A2 de la versión 2, 2026-12-16, sesión distinta de A1 y de la A2 anterior (sub
   - **«Formato y orden de los eslabones»** pasa a ser «Formato del código», con las reglas del registro;
   - **regla 1 (Verdad):** se lee de la posición 1;
   - **regla 2:** los hechos del registro que ya están en la afinidad o la cordura no las vuelven a mover;
-  - **regla 4:** «manda el último eslabón» pasa a ser «la PALABRA no se lee; manda el registro». «No hay suma de control» pasa a ser el carácter de control;
+  - **regla 4:** «manda el último eslabón» pasa a ser «la PALABRA no transmite estado; manda el registro». «No hay suma de control» pasa a ser el carácter de control, que cubre el registro, C y A;
   - **regla 5:** `desconocido` dentro del registro (su carácter propio) y en las posiciones que faltan a un código antiguo; «se arrastra por toda la cadena» pasa a ser «se copia en su posición»;
   - **«Eslabón del cap. 3»** pasa a ser «PALABRA y registro del cap. 3»:
     - la tabla de las 14 palabras, o las que elija el autor en T-157, sin valor de lectura;
@@ -279,6 +293,8 @@ A2 de la versión 2, 2026-12-16, sesión distinta de A1 y de la A2 anterior (sub
     - el porqué de «nunca» sin citar la regla 4;
   - **«No entran en el eslabón del cap. 3»** pasa a ser «Lo que el cap. 3 no guarda» (la lista de arriba); la salida y el deportista ya entran;
   - **«Eslabones de estado»** pasa a ser «Piezas de estado (C y A)», sin cambio de contenido;
+  - **«Eslabón del cap. 2»:** se queda como entrada al cap. 3 (título y tabla), y su columna «dónde se usa» añade «registro del cap. 3, posiciones 4-7»;
+  - **«Estado dentro de un capítulo (no es un eslabón)»:** el título pasa a «(no viaja en el código)»;
   - **la fila `verdad`** de «Estado dentro de un capítulo»: «cruza en la posición 1 del registro».
-- [ ] `mujer-planta3.md` MUJ-07: «la cadena entera del código de salida» pasa a ser «el código de salida entero» (sin cambio de sentido).
+- [ ] `mujer-planta3.md` MUJ-07: «la cadena entera del código de salida» pasa a ser «el código de salida entero», y su porqué: los arañazos «parecen formar una palabra» porque el código entero es una tira sin espacios; el registro, sin vocales, no se lee como mensaje. El texto del `Epílogo` no cambia.
 - [ ] `hilos.md`, `contexto-minimo.md`, `cheshire.md` (CHE-08): nada (solo dicen «código»).
