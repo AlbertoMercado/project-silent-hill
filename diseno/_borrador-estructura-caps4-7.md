@@ -121,6 +121,17 @@ Ninguna rama es «la buena».
   - **El mapa tiene que permitir trazar un camino** desde cualquier zona hasta la mansión.
   - **Las descripciones de los pasajes dan las pistas** que necesita el lector para saber si va bien y evitar ataques: lo que ve, lo que recuerda del camino, hacia dónde queda la mansión.
 
+**El lago · ACORDADO (autor, 2026-12-16):** una zona más del exterior, para que el capítulo no sea demasiado injusto.
+- **Un pequeño lago donde Samantha puede tomarse un respiro y beber agua.** Solo si no la están persiguiendo.
+- **Beber sube la cordura (+1, hasta 4).** Se puede repetir: el lector puede «farmear» cordura. Quien llega en Pánico tiene una forma de recuperarse antes de arriesgarse.
+- **PROPUESTA:**
+  - **Antes de encontrar la mansión,** el lago es gratis.
+  - **Después, con la cuenta atrás en marcha,** ir al lago y volver gasta pasajes: recuperar cordura cuesta tiempo frente a la sombra. Es un intercambio, no una trampa.
+  - **Durante la persecución** no se puede beber, y el lago cuenta como zona equivocada si no está en el camino a la mansión.
+  - **Harlowe (regla 4):** el +1 va dentro del `(link:)` «Beber», nunca al entrar en el pasaje.
+  - **El agua es un reflejo.** Encaja con la sombra (los reflejos, «devuélveme mi cara»): con la cuenta atrás avanzada, la superficie del lago puede ser uno de los avisos (algo que se mueve en el reflejo, detrás de Samantha). Cuidado con N1 («el espejo que dice la verdad»): el agua muestra, nunca explica (H-02).
+- **DUDA:** ¿cuántas veces sube? ¿Una por visita (hay que salir y volver), o cada vez que se pulsa «Beber»? Propuesta: una por visita, para que el farmeo exija moverse.
+
 **Consecuencias, PROPUESTA:**
 - **El dilema llega al encontrar la mansión.** Si el dibujo o algún soporte de la Verdad siguen sin encontrar, el lector decide si vuelve a buscarlos con la sombra en camino. Conviene colocar alguno en una zona a la que sea fácil no haber llegado antes de dar con la mansión.
 - **En la persecución, las pistas tienen que ser las mismas** que el lector vio en el camino de ida (la verja, las luces, la cuesta), no información nueva.
