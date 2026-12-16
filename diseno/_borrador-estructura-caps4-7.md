@@ -112,7 +112,7 @@ Ninguna rama es «la buena».
 - **Antes de encontrar la mansión no hay cuenta atrás.** El lector explora libremente.
 - **La cuenta empieza al encontrar el camino:** cuando Samantha está ante la mansión. Si entra, el capítulo termina sin ataque. Si decide seguir explorando el exterior, **cada pasaje** acerca la llegada de la sombra.
 - **La intranquilidad se ve en el texto, nunca en un número:** ruidos a lo lejos, una presencia que parece seguirla, movimiento en los arbustos cercanos, etc., cada vez más cerca.
-- **Si la cuenta se agota, hay un ataque ineludible.**
+- **Si la cuenta se agota, hay un ataque ineludible.** El cuchillo no se puede usar en él.
 - **Cada ataque baja la cordura −1, siempre.** Si Samantha llegó al cap. 4 en Pánico (1) y recibe un ataque, es Game Over. Sin margen: es el coste de cómo llegó.
 - **Después del ataque, si sigue en pie, huye:**
   - **con Cheshire:** Cheshire la guía a la mansión y el capítulo termina;
@@ -130,7 +130,7 @@ Ninguna rama es «la buena».
   - **Durante la persecución** no se puede beber, y el lago cuenta como zona equivocada si no está en el camino a la mansión.
   - **Harlowe (regla 4):** el +1 va dentro del `(link:)` «Beber», nunca al entrar en el pasaje.
   - **El agua es un reflejo.** Encaja con la sombra (los reflejos, «devuélveme mi cara»): con la cuenta atrás avanzada, la superficie del lago puede ser uno de los avisos (algo que se mueve en el reflejo, detrás de Samantha). Cuidado con N1 («el espejo que dice la verdad»): el agua muestra, nunca explica (H-02).
-- **DUDA:** ¿cuántas veces sube? ¿Una por visita (hay que salir y volver), o cada vez que se pulsa «Beber»? Propuesta: una por visita, para que el farmeo exija moverse.
+- **Una vez por visita · ACORDADO (autor, 2026-12-16):** para volver a beber hay que salir y volver; el farmeo exige moverse.
 
 **Consecuencias, PROPUESTA:**
 - **El dilema llega al encontrar la mansión.** Si el dibujo o algún soporte de la Verdad siguen sin encontrar, el lector decide si vuelve a buscarlos con la sombra en camino. Conviene colocar alguno en una zona a la que sea fácil no haber llegado antes de dar con la mansión.
@@ -159,7 +159,7 @@ Ninguna rama es «la buena».
 - **Ideas para los caps. 5-7 · PROPUESTA:**
   - **Reglas que el lector aprende:** por ejemplo, la encuentra a través de los reflejos (espejos, cristales, charcos).
   - **Opciones ante ella** (más allá del ataque ineludible del cap. 4): esconderse, huir o enfrentarla, cada una con su coste.
-  - **Herirla con el cuchillo:** la herida se refleja en Samantha (M-15). DUDA: ¿puede usarse ya en el ataque del cap. 4?
+  - **Herirla con el cuchillo:** la herida se refleja en Samantha (M-15). **En el ataque del cap. 4 el cuchillo no se puede usar · ACORDADO (autor, 2026-12-16).** En los caps. 5-7, por decidir.
   - **Un «rastro» acumulado** entre capítulos, que decide cuánto cuesta el enfrentamiento del cap. 7.
 
 ## El final (cap. 7) · ACORDADO en su estructura
