@@ -85,7 +85,7 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 ### Compañía o Verdad · PROPUESTA (revisada con «Cheshire como guía»)
 
 Con Cheshire al lado, Samantha va más rápida y más segura, pero se pierde cosas. Cheshire **no le impide investigar**:
-- **Con ella:** conoce el camino y protege de la sombra (menos pérdida de cordura). Ante un soporte de la Verdad o un desvío, dice que es «una pérdida de tiempo», pero deja hacer. Si Samantha se desvía, es decisión suya. **DUDA:** ¿desviarse contra su consejo baja la afinidad (M-08: llevarle la contraria), o no cuenta?
+- **Con ella:** conoce el camino y protege de la sombra (menos pérdida de cordura). Ante un soporte de la Verdad o un desvío, dice que es «una pérdida de tiempo», pero deja hacer. Si Samantha se desvía, es decisión suya, y baja la afinidad un poco (−5; ver «Cheshire como guía»).
 - **Sola:** sin guía, tiene que encontrar ella el camino, y pasa más peligro. Nadie le dice que algo «es una pérdida de tiempo».
 
 Ninguna rama es «la buena».
