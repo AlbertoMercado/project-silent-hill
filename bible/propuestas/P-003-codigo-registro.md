@@ -1,73 +1,115 @@
 ---
 id: P-003
 titulo: Código entre capítulos con registro posicional (sustituye la cadena de M-04)
-estado: en-revision   # A1 hecha (T-156, 2026-12-16); A2 hecha (2026-12-16); falta la decisión del autor
+estado: en-revision   # A1 (T-156, 2026-12-16); A2: REVISAR (2026-12-16); versión 2 con las respuestas del autor (2026-12-16); falta una segunda A2 y la decisión del autor
 tipo: idea
 personajes: [cheshire, mujer]
 lugares: []
-afecta: [cap3 Epílogo, cap3 Salida Puerta, cap3 Salida Patio, cap3 Consulta Escritorio]
+afecta: [cap3 Epílogo, cap3 Salida Puerta, cap3 Salida Patio, cap3 Consulta Escritorio]   # cap. 3 no publicado en producción
 ---
 <!-- T-156. Recoge lo que el autor decidió el 2026-12-16 en el brainstorming de los caps. 4-7 (detalle y recorrido de la decisión en `diseno/_borrador-estructura-caps4-7.md`, «Código entre capítulos»). La idea de partida es de Jorge (resumen del estado en vez de cadena). Las lecturas del editor van marcadas como tales. -->
 
 ## Propuesta (qué se añade o decide)
 
+*Versión 2 (2026-12-16), tras la A2.* Recoge las respuestas del autor a las cinco preguntas de la revisión (todas «sí» a la recomendación del editor) y resuelve sus avisos. Los cambios respecto a la versión 1 están en «Cambios tras la A2», al final de esta sección.
+
 **Desde la salida del cap. 3, el código deja de encadenar una palabra por capítulo** (M-04). Pasa a ser un resumen del estado que **se reemplaza** en cada capítulo:
 
 ```
-PALABRA_REGISTRO_C_A          (ejemplo orientativo: MARKS_KQBTAH_2_WIND)
+PALABRA_REGISTRO_C_A          (ejemplo orientativo: MARKS_KQBTHRWXPNZDM_2_WIND)
 ```
 
 | Pieza | Qué es | Cambia respecto a hoy |
 |---|---|---|
-| PALABRA | la palabra del capítulo que **acaba de terminar**. Se «lee» como resumen de ese capítulo, y la eligen el autor y el capítulo, como ahora | ya no se acumulan las de los capítulos anteriores |
-| REGISTRO | una cadena en la que **cada posición es siempre el mismo dato**, de cualquier capítulo | nueva |
+| PALABRA | la palabra del capítulo que **acaba de terminar**. Se «lee» como resumen de ese capítulo y la elige el autor. **El juego no saca ningún dato de ella:** solo dice qué capítulo, y qué versión de ese capítulo, generó el código | ya no se acumulan las de los capítulos anteriores, y deja de transmitir estado |
+| REGISTRO | una cadena en la que **cada posición es siempre el mismo dato**, de cualquier capítulo, terminada en un **carácter de control** | nueva |
 | C | cordura al terminar el capítulo, del 1 al 4 (M-05) | igual |
 | A | palabra del tramo de afinidad: RAIN, FOG, WIND, SNOW (M-08) | igual |
 
 **Reglas del registro:**
-1. **Solo crece.** Un dato nuevo es una posición nueva al final. Las posiciones nunca se reordenan ni se reutilizan, aunque un dato deje de leerse.
+1. **Solo crece.** Un dato nuevo es una posición nueva al final, justo antes del carácter de control. Las posiciones nunca se reordenan ni se reutilizan, aunque un dato deje de leerse.
 2. **Dos clases de posición:**
    - **hecho**, que nace en un capítulo y no cambia (por ejemplo, si vio a Valerie en el cap. 3);
    - **estado**, que cualquier capítulo posterior puede actualizar (la Verdad, el cuchillo, el dibujo).
 
    Cada posición se declara de una de las dos clases.
-3. **Códigos más cortos:** las posiciones que le faltan a un código antiguo valen `desconocido`, y el capítulo que las lee les da un valor neutro (regla 5 de `decisiones.md`, que se mantiene).
-4. **Registrar de más.** Al publicar un capítulo, su registro guarda todo lo que pueda importar después, aunque hoy no lo lea nadie. *Porqué (autor):* los caps. 4-7 son borradores, y un dato que no se guardó en un capítulo publicado no se recupera nunca.
-5. **Dónde va cada decisión** (cada `diseno.md` la clasifica):
+3. **El estado se guarda tal cual, no interpretado.** Cada posición copia una clave del estado del capítulo (o la combinación mínima de dos claves que dependen una de otra), no una lectura de varias. Así ningún dato está dos veces (por ejemplo, «no llegó al patio» no se guarda en Derek: ya lo dice la salida).
+4. **La PALABRA no se lee.** Ningún capítulo saca estado de ella; si la PALABRA y el registro parecen contradecirse, manda el registro. La PALABRA solo sirve para:
+   - que el código se siga «leyendo» (M-04);
+   - saber qué capítulo y qué versión lo generó, y con eso qué longitudes de registro son válidas (regla 6).
+
+   Una PALABRA que no está en la tabla del capítulo anterior es `erroneo`, como hoy.
+5. **Carácter de control.** El último carácter del registro se calcula con los demás. Si no cuadra, el código es `erroneo`: una letra mal copiada no cambia el estado sin avisar. *Porqué:* la suma de control se había descartado porque el código tenía que «leerse» (`decisiones.md`, regla 4). El registro ya no se lee, y crece en cada capítulo (autor, 2026-12-16).
+6. **Longitud y códigos antiguos.** Cada capítulo guarda las longitudes de registro que ha publicado cada versión del capítulo anterior (la PALABRA dice cuál):
+   - **igual a la de la versión actual:** válido;
+   - **igual a la de una versión anterior publicada:** código antiguo; las posiciones que le faltan valen `desconocido`, y quien las lee les da un valor neutro (regla 5 de `decisiones.md`);
+   - **cualquier otra longitud menor:** `incompleto` (solo se reintenta, como decidió el autor el 2026-11-10);
+   - **mayor:** `sobrante`.
+7. **`desconocido` dentro del registro.** Cuando un dato no se conoce, por ejemplo porque el cap. 3 empezó con la palabra antigua UNKNOWN, se escribe un carácter propio en esa posición.
+8. **Registrar de más.** Al publicar un capítulo, su registro guarda todo lo que pueda importar después, aunque hoy no lo lea nadie, **también lo que llegó de capítulos anteriores**. Lo que no se guarda se dice por escrito en el diseño del capítulo, con su motivo. *Porqué (autor):* los caps. 4-7 son borradores, y un dato que no se guardó en un capítulo publicado no se recupera nunca.
+9. **Dónde va cada decisión** (cada `diseno.md` la clasifica):
    - si solo la usa su propio capítulo, no viaja;
    - si la puede leer un capítulo posterior, va al registro;
-   - si ya está dentro de la afinidad o la cordura, no hace falta guardarla aparte, salvo que se quiera conocer el hecho concreto.
-6. **Lo que el registro no puede dejar ver:**
-   - la Verdad es totalmente oculta (M-11), así que su posición no puede ser un número legible;
-   - la afinidad sigue viajando solo en A (D-27).
-7. **Forma de cada carácter:** la fija arquitectura, con estas condiciones:
-   - mayúsculas, sin espacios ni «_», y un solo carácter por posición;
-   - que se copie bien a mano;
-   - que el código siga cumpliendo el apartado de M-04 sobre cómo aparece dentro de la ficción.
+   - si ya está dentro de la afinidad o la cordura, se guarda igualmente si se quiere conocer el hecho concreto. **Leerlo no vuelve a mover la afinidad ni la cordura:** ya están dentro del tramo y del número (regla 2 de `decisiones.md`).
+10. **Lo que el registro no puede dejar ver:**
+    - **la Verdad es totalmente oculta (M-11):** su posición usa una tabla barajada, sin orden alfabético ni numérico, para que comparar dos partidas no la delate;
+    - **la afinidad** sigue viajando solo en A (D-27).
+11. **Forma de los caracteres:** la fija arquitectura, con estas condiciones:
+    - mayúsculas, un solo carácter por posición, sin espacios, «_» ni «-»;
+    - **sin vocales,** para que la cadena no forme palabras reales que el lector lea como mensaje (por ejemplo, en los arañazos de la mujer);
+    - sin caracteres que se confundan al copiar (I, L, 1, O, 0…);
+    - que el código siga cumpliendo M-04 «Cómo aparece dentro de la ficción»: una sola vez, completo, sin partir, y con el «_» distinguible del «-» de palabras como RED-HANDED.
+12. **Las vistas previas no cuentan.** Los códigos con la cadena que mostraron las vistas previas del cap. 3 en Netlify no se aceptan en el cap. 4: nunca fueron producción (autor, 2026-12-16).
 
-**Del cap. 2 al 3 no cambia nada:** el código para empezar el cap. 3 sigue siendo la palabra del cap. 2 (sus 20 palabras y UNKNOWN).
+**Del cap. 2 al 3 no cambia nada:** el código para empezar el cap. 3 sigue siendo la palabra del cap. 2 (sus 20 palabras y UNKNOWN), con la tabla actual.
 
-**Registro que escribe el cap. 3** (lista aceptada por el autor, 2026-12-16; posiciones en este orden):
+**Registro que escribe el cap. 3** (lista del autor del 2026-12-16, ampliada con lo que llega del cap. 2; posiciones en este orden):
 
-| Pos. | Dato | Clase | Valores | De dónde sale (diseño del cap. 3) |
+| Pos. | Dato | Clase | Valores | De dónde sale |
 |---|---|---|---|---|
 | 1 | Verdad (fragmentos leídos en total) | estado | 0-6 (en el cap. 3, 0 o 1) | `$estado's verdad` |
-| 2 | Cuchillo | estado | nunca, guardado, usado, perdido | `cuchillo` (D-34), como hoy P3 |
-| 3 | Dibujo felino | estado | no, sí (desde el cap. 4: también dado, negado…, lo fija ese diseño) | inventario, como hoy P3 |
-| 4 | Salida del cap. 3 | hecho | puerta, patio | **clave nueva** (`Salida Puerta`, `Salida Patio`) |
-| 5 | Valerie | hecho | no la vio, la vio | `biblioteca` (la ve en la primera visita) |
-| 6 | Derek | hecho | no llegó al patio, le ayudó a levantarse, le ofreció el sándwich, fue directa con Cheshire | `deportista` y la salida |
-| 7 | Justin | hecho | no lo vio, lo vio, le pagó el sándwich | `cafeteria` y `cola` (que cogiera el dibujo ya está en la 3) |
-| 8 | Expedientes del escritorio | hecho | no los leyó, los leyó | **clave nueva** (`Consulta Escritorio`) |
+| 2 | Cuchillo | estado | nunca, guardado, usado, perdido | `cuchillo` del cap. 3 (D-34) |
+| 3 | Dibujo felino | estado | no, sí (desde el cap. 4 lo amplía su diseño: dado, negado…) | inventario |
+| 4 | La mujer de la planta 3 en el cap. 2 | hecho | no, sí, desconocido | `encuentro` del cap. 2 |
+| 5 | Herida en la cara en el cap. 2 | hecho | no, sí, desconocido | `herida` del cap. 2 |
+| 6 | Cuchillo en el cap. 2 | hecho | sin_ofrecer, rechazado, aceptado, utilizado, entregado, desconocido | `cuchillo` del cap. 2 |
+| 7 | Cheshire en la planta 1 del cap. 2 | hecho | sin_encuentro, ignorada, enfadada, plan, desconocido | `cheshire` del cap. 2 |
+| 8 | Salida del cap. 3 | hecho | puerta, patio | **clave nueva** (`Salida Puerta`, `Salida Patio`) |
+| 9 | Valerie y el acertijo | hecho | sin_encontrar (no la vio), encontrado (la vio), preguntado (además preguntó a Cheshire) | `acertijo` (a la pelirroja solo se la ve en `Biblioteca Pasillos`) |
+| 10 | Derek | hecho | sin_ayudar, levantado, sandwich | `deportista`. Si no llegó al patio lo dice la posición 8, y si fue directa con Cheshire, sin_ayudar con salida patio |
+| 11 | Justin | hecho | sin_visitar (no lo vio), visitada (lo vio), cola (además le pagó el sándwich) | `cafeteria` y `cola`, que depende de ella. Que cogiera el dibujo está en la 3 |
+| 12 | Expedientes del escritorio | hecho | sin_leer, leidos | **clave nueva** (`Consulta Escritorio`) |
+| — | carácter de control | — | — | regla 5 |
 
-*Lectura del editor:* la posición 1 es la suma de la Verdad, no los fragmentos de un capítulo. Al ser un estado, el capítulo que la lee no tiene que sumar nada, y desaparece la regla 1 de `decisiones.md` (sumar `fragmentos` de cada palabra).
+**Lo que el cap. 3 no guarda, y por qué** (regla 8):
+- **el expediente leído a medias:** no tiene efecto; el siguiente soporte vuelve a mostrar el fragmento 1 (M-11, V-6);
+- **los encuentros con Marta, el esquive y los encierros:** su efecto está en la cordura (C) y en el cuchillo (usado, perdido). Que hiriera a Marta lo dice el cuchillo (`usado`, `perdido`);
+- **la 207, la escalera y Cheshire en el hall:** su efecto está en la afinidad (A) y en la cordura, y ningún capítulo previsto los lee. *Lectura del editor:* son baratos; si el autor quiere registrar más de lo pedido, las candidatas son `cheshire_hall` (si siguió sus señas) y `habitacion_207` (si acabó encerrada, que da sentido a «parece que te gusta estar encerrada»). Se decide en T-157;
+- **el sándwich, el acertijo como objeto y la llave:** no cruzan (D-23, M-12).
+
+*Lectura del editor:*
+- La posición 1 es el total de la Verdad, no los fragmentos de un capítulo. Al ser un estado, el capítulo que la lee no tiene que sumar nada, y la regla 1 de `decisiones.md` (sumar `fragmentos` de cada palabra) se reescribe.
+- Hay combinaciones imposibles entre posiciones (Derek con el sándwich exige que Justin se lo pagara; «perdido» exige Verdad ≥ 1). No se validan una a una: el carácter de control ya detecta la copia equivocada, y un código inventado a propósito se acepta, como hoy (`docs/CODIGO-ENCADENADO.md` §9).
+
+**Cambios tras la A2** (respuestas del autor, 2026-12-16):
+- **C4 (BLOQUEA):** las cuatro dimensiones del cap. 2 pasan al registro como hechos (posiciones 4-7), con `desconocido` escrito para UNKNOWN (regla 7).
+- **C1:**
+  - la PALABRA no se lee (regla 4);
+  - el estado se guarda tal cual, sin datos repetidos (regla 3);
+  - los registros más cortos se distinguen por versión (regla 6).
+- **C2:** Valerie se lee de `acertijo` (posición 9).
+- **C5:** la Verdad, con tabla barajada (regla 10).
+- **N4:** la lista de lo que no se guarda.
+- **N7:** carácter de control (regla 5) y sin caracteres confundibles.
+- **N8:** sin vocales (regla 11).
+- **Pregunta 5:** los códigos de las vistas previas no se aceptan (regla 12).
 
 ## Por qué (qué problema resuelve)
 
-- **Crecimiento:** con la cadena, el código para empezar el cap. 4 ya admitía 782 combinaciones, y cada capítulo las multiplicaba por las suyas. Cada capítulo tenía que aceptar y probar todo el pasado.
-- **Lo que se lee y lo que viaja:** desde el cap. 4 nadie lee el eslabón del cap. 2, pero viajaba hasta el final. Con el registro solo viaja lo que se ha decidido guardar.
-- **Flexibilidad:** añadir un dato es añadir una posición. No hay que inventar una palabra por combinación ni rehacer tablas.
-- **Longitud fija para el jugador:** cuatro piezas desde el cap. 4 hasta el final. El registro sí se alarga poco a poco (unas 8 posiciones al salir del cap. 3).
+- **Leer el pasado:** con la cadena, cada capítulo tenía que aceptar y saber leer todas las palabras de todos los capítulos anteriores (782 códigos al entrar en el cap. 4), y la regla «manda el último eslabón» repartía un mismo dato entre varias palabras. Con el registro, **cada dato está en un solo sitio y se lee solo**.
+- *Lectura del editor, tras la A2:* el número de registros posibles **no** es menor que el de la cadena (el del cap. 3 admite miles de combinaciones con C y A). Lo que se gana es que ninguna tabla multiplica a otra y que no hay que inventar una palabra por combinación. Las pruebas recorren muestras, como hoy (`docs/TESTS.md`).
+- **Flexibilidad:** añadir un dato es añadir una posición.
+- **Longitud para el jugador:** cuatro piezas desde el cap. 4 hasta el final. El registro sí se alarga poco a poco: 13 caracteres al salir del cap. 3, control incluido.
 - **Momento:** el cap. 3 no está en producción, así que su código de salida cambia sin códigos de jugadores que mantener (autor, 2026-12-16).
 - *Descartado (autor, en la misma sesión):*
   - **la cadena actual;**
@@ -76,32 +118,34 @@ PALABRA_REGISTRO_C_A          (ejemplo orientativo: MARKS_KQBTAH_2_WIND)
 
 ## Qué abre y qué cierra (hilos)
 
-- No abre ni cierra hilos narrativos (H-xx): es una regla del juego, no de la historia.
-- **Lectura del editor, a revisar en A2 (C5 y MUJ-07):** en el epílogo del cap. 3, los arañazos de la mujer «parecen formar una palabra». Con un registro de **dígitos**, el código se parecería más a una contraseña que a una palabra. Con **letras**, se sigue leyendo como un conjunto de palabras. Recomiendo pedir a arquitectura letras (condición 7).
+- **Hilos:** no abre ni cierra ninguno (H-xx); es una regla del juego, no de la historia.
+- **Lo que hace posible:** que lleguen a los caps. 4-7 el cap. 2 (la mujer, el cuchillo, la herida, el plan de Cheshire), el dibujo y la salida del cap. 3, y los tres jóvenes de H-09 (borrador: Valerie y Derek en los caps. 5-6; la mujer como sombra).
 - **Lectura del editor (M-04):** se pierde la idea de que el código entero es un pequeño diario del recorrido (KNIFE_MARKS…). Queda en parte con la PALABRA del último capítulo. El autor lo aceptó al adoptar la propuesta.
+- **MUJ-07 (AVISO ya aceptado):** con letras sin vocales, el registro no se lee como «lo que hizo Samantha». No refuerza la insinuación de MUJ-05.
 
 ## Dependencias
 
 **Canon que da por supuesto:**
-- M-04: el código aparece una sola vez, completo, al final del epílogo y dentro de la ficción;
+- M-04 «Cómo aparece dentro de la ficción»: una sola vez, completo, al final del epílogo y dentro de la ficción;
 - M-05 y M-08: C y A, sin cambios;
 - M-11: la Verdad en orden fijo y oculta;
 - D-27: la afinidad, oculta;
-- reglas 2, 3 y 5 de `decisiones.md`.
+- reglas 2, 3 y 5 de `decisiones.md` (reescritas, ver abajo);
+- el eslabón del cap. 2 y su tabla, que siguen siendo la entrada al cap. 3.
 
 **Pasajes ya escritos que cambian** (cap. 3, no publicado en producción):
 - `Epílogo`: genera el formato nuevo;
 - `Salida Puerta` y `Salida Patio`: guardan la salida;
 - `Consulta Escritorio`: marca los expedientes.
 
-Son T-157 (diseño), T-158 (arquitectura) y T-159 (implementación).
-
-**Fuera del canon:**
-- `docs/CODIGO-ENCADENADO.md` y `shared/logic/codigo*.twee`: arquitectura;
-- `diseno/cap3/diseno.md` (D-25, D-34): diseno-capitulos;
+**Fuera del canon** (T-157, T-158 y T-159):
+- `diseno/cap3/diseno.md` (D-25, D-34, C-15, C-17), las fichas `epilogo.md` y `estado-inicial.md`, y las fichas de las reacciones de Cheshire (`diseno/comun/codigo-reaccion-*.md`: `incompleto` y `sobrante` hablan de eslabones): diseno-capitulos;
+- `docs/CODIGO-ENCADENADO.md`, `shared/logic/codigo*.twee`, `_datos/codigo/cap3`, `tests/combinaciones/capitulo-3.json` y `tools/test_codigo.py`: arquitectura;
+- `shared/comun/codigo_reacciones.twee` y los pasajes del cap. 3: implementacion;
 - `web/` (el lector de Jorge lleva el código de un capítulo a otro): aviso a Jorge en T-158.
 
 ## Informe de revisión
+### A2 de la versión 1
 A2, 2026-12-16, sesión distinta de A1 (subagente).
 
 **VEREDICTO:** REVISAR. El mecanismo (registro que solo crece, C y A sin cambios) es sólido y mejor que la cadena, pero la tabla del cap. 3 pierde estado del cap. 2 que el canon ya obliga a leer después (D-15, M-15, la sombra), deriva mal una posición y la lista de cambios de la Biblia está incompleta. Se arregla sin tocar la idea: reformular la tabla y las reglas 3 y 4 antes de A3.
@@ -151,16 +195,33 @@ A2, 2026-12-16, sesión distinta de A1 (subagente).
 4. ¿Se quita «no llegó al patio» de la posición 6 (ya está en la 4) o se quita la posición 4?
 5. Si las vistas previas del cap. 3 (Netlify) enseñaban ya el código de la cadena, ¿confirmas que no hay que aceptar esos códigos en el cap. 4?
 
+### A2 de la versión 2
+<!-- en otra sesión -->
+
 ## Decisión
 <!-- autor -->
 
 ## Cambios en la Biblia (A3, al integrar)
-- [ ] `mundo.md` M-04: el código en cuatro piezas desde la salida del cap. 3, con las reglas del registro; ejemplo nuevo; *Historia:* la cadena (2026-11-09 a 2026-12-16) y por qué se dejó.
+- [ ] `mundo.md`:
+  - **M-04 entero:**
+    - el código en cuatro piezas desde la salida del cap. 3, con las reglas del registro y un ejemplo nuevo;
+    - «Cómo aparece dentro de la ficción»: completo y sin partir, «_» distinguible de «-», el registro sin vocales;
+    - su porqué: «no se pierde información de capítulos anteriores» pasa a ser cierto por la regla 8, no por la cadena;
+    - *Historia:* la cadena (2026-11-09 a 2026-12-16) y por qué se dejó.
+  - **M-08,** «Entre capítulos viaja el tramo»: «basta un eslabón A» pasa a ser «basta la pieza A».
 - [ ] `decisiones.md`:
-  - «Formato y orden de los eslabones» pasa a ser «Formato del código».
-  - La regla 1 (Verdad), en la posición 1 del registro.
-  - La regla 4 (manda el último eslabón) desaparece: cada dato está una sola vez.
-  - «Eslabón del cap. 3» pasa a ser «PALABRA del cap. 3» (si se queda con las 14 de ahora, lo decide el autor en T-157) más la tabla de posiciones de arriba.
-  - «Eslabones de estado» se queda (C y A).
+  - **la entradilla** («qué codifica cada eslabón del código encadenado»);
+  - **«Formato y orden de los eslabones»** pasa a ser «Formato del código», con las reglas del registro;
+  - **regla 1 (Verdad):** se lee de la posición 1;
+  - **regla 2:** los hechos del registro que ya están en la afinidad o la cordura no las vuelven a mover;
+  - **regla 4:** «manda el último eslabón» pasa a ser «la PALABRA no se lee; manda el registro». «No hay suma de control» pasa a ser el carácter de control;
+  - **regla 5:** `desconocido` dentro del registro (su carácter propio) y en las posiciones que faltan a un código antiguo; «se arrastra por toda la cadena» pasa a ser «se copia en su posición»;
+  - **«Eslabón del cap. 3»** pasa a ser «PALABRA y registro del cap. 3»:
+    - la tabla de las 14 palabras, o las que elija el autor en T-157, sin valor de lectura;
+    - la tabla de posiciones de arriba;
+    - el porqué de «nunca» sin citar la regla 4;
+  - **«No entran en el eslabón del cap. 3»** pasa a ser «Lo que el cap. 3 no guarda» (la lista de arriba); la salida y el deportista ya entran;
+  - **«Eslabones de estado»** pasa a ser «Piezas de estado (C y A)», sin cambio de contenido;
+  - **la fila `verdad`** de «Estado dentro de un capítulo»: «cruza en la posición 1 del registro».
 - [ ] `mujer-planta3.md` MUJ-07: «la cadena entera del código de salida» pasa a ser «el código de salida entero» (sin cambio de sentido).
-- [ ] `hilos.md`: nada.
+- [ ] `hilos.md`, `contexto-minimo.md`, `cheshire.md` (CHE-08): nada (solo dicen «código»).
