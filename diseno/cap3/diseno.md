@@ -285,7 +285,7 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 | cuchillo | nunca, guardado, usado, perdido | **nunca:** no lo tenía al empezar (el cap. 3 no da ningún cuchillo). **guardado:** lo tiene y no lo ha usado contra Marta. **usado:** hirió a Marta una vez (M-15: herida reflejada) y lo conserva. **perdido:** hirió a Marta y en el segundo intento Marta se lo quitó (D-13) |
 | dibujo | si, no | si cogió la hoja de la mesa de la cafetería (JUS-01, D-22). No se pierde en el capítulo (G-4) |
 
-- **REGISTRO:** 14 posiciones y el carácter de control. Cada posición copia una clave **tal cual** (P-003, regla del registro 3), leída en el `Epílogo` al generar el código:
+- **REGISTRO:** 15 posiciones y el carácter de control. Cada posición copia una clave **tal cual** (P-003, regla del registro 3), leída en el `Epílogo` al generar el código:
 
 | Pos. | Dato | Clase | Valores | Clave que lee el `Epílogo` |
 |---|---|---|---|---|
@@ -303,19 +303,22 @@ Lo que el esquema y las decisiones del autor no fijaban y el grafo necesita. Las
 | 12 | Expedientes del escritorio | hecho | sin_leer, leidos | `c3's expedientes` (**clave nueva**, D-34) |
 | 13 | Cheshire en el hall | hecho | no, se_fue, esperando | `c3's cheshire_hall` |
 | 14 | Encerrada en la 207 | hecho | sin_explorar, explorada | `c3's habitacion_207` |
-| — | carácter de control | — | — | lo calcula `_frag/codigo/generar` con las 14 posiciones, C y A |
+| 15 | Escalera (Cheshire le enseñó el patio) | hecho | sin_visitar, visitada | `c3's escalera` |
+| — | carácter de control | — | — | lo calcula `_frag/codigo/generar` con las 15 posiciones, C y A |
 
   - **Posiciones 13 y 14:** las añadió el autor (2026-12-16, T-157) por la regla «registrar de más».
     - `cheshire_hall` dice si Cheshire esperaba tras la escalera (no: no hubo plan en el cap. 2), si Samantha la siguió (esperando: fue a la escalera) o si eligió otra cosa (se_fue).
     - `habitacion_207` dice si acabó encerrada en la 207 (explorada), que da sentido a «parece que te gusta estar encerrada».
+  - **Posición 15** (autor, 2026-12-16, T-163): `escalera` dice si Samantha visitó la escalera, es decir, si Cheshire le enseñó la puerta del patio (D-08, D-09). La necesita el cap. 4: a quien salió por la puerta, Cheshire solo lo espera en la valla rota si le enseñó el patio (borrador de los caps. 4-7, «Ubicaciones y escenas»). Antes solo se deducía con la salida por el patio o con `cheshire_hall` esperando.
+    - **Versión anterior:** el registro de 14 posiciones (longitud 15) se generó en `master` antes de T-163, así que se acepta como versión antigua (regla del registro 5): en esos códigos la escalera vale `desconocido`. Qué hace el cap. 4 con ese valor lo decide su diseño.
   - **Posiciones 4-7 con UNKNOWN:** el registro escribe `desconocido`, no «no ocurrió». D-33 sigue valiendo **dentro** del cap. 3 (lo que se ve en pantalla), pero el registro copia el valor tal cual (`bible/decisiones.md`, reglas del registro 3 y lectura 5).
   - **Combinaciones imposibles entre posiciones** (Derek con el sándwich exige Justin «cola»; perdido exige Verdad 1; «Dibujo» exige Justin visitada; `habitacion_207` explorada exige un encierro): no se validan; el control detecta las copias equivocadas (`bible/decisiones.md`, «PALABRA y registro del cap. 3»).
 - **C** (cordura final, 1-4) y **A** (palabra del tramo de afinidad) van como hasta ahora, y entran en el carácter de control.
 
-**Lo que no se guarda, y por qué:** la lista de `bible/decisiones.md` («Lo que el cap. 3 no guarda»), salvo `cheshire_hall` y `habitacion_207`, que ahora se guardan (posiciones 13 y 14). Se quedan fuera:
+**Lo que no se guarda, y por qué:** la lista de `bible/decisiones.md` («Lo que el cap. 3 no guarda»), salvo `cheshire_hall`, `habitacion_207` y `escalera`, que ahora se guardan (posiciones 13, 14 y 15). Se quedan fuera:
 - el expediente a medias;
 - los encuentros con Marta, el esquive y los encierros (ya en la cordura y el cuchillo);
-- la escalera, el susto y los aseos;
+- el susto y los aseos (la escalera se guarda desde T-163, posición 15);
 - `cheshire_207`;
 - el sándwich, el acertijo como objeto y la llave.
 
@@ -572,7 +575,7 @@ Abreviaturas: `c3` = `$estado's cap3` (D-34); `h2` = `$estado's heredado's cap2`
 | Patio Levantarse | escena | diseno/cap3/fichas/patio-levantarse.md | — | — | D-43; DER-01 |
 | Patio Cheshire | escena | diseno/cap3/fichas/patio-cheshire.md | c3's deportista | — | D-26, D-43; HOS-04 |
 | Salida Patio | escena | diseno/cap3/fichas/salida-patio.md | h2's encuentro | afinidad +10 y c3's salida = patio (en el enlace al epílogo) | D-26, D-36, D-43 |
-| Epílogo | escena | diseno/cap3/fichas/epilogo.md | $estado's verdad, inv (Dibujo), h2 (encuentro, herida, cuchillo, cheshire), c3 (cuchillo, salida, acertijo, deportista, cafeteria, cola, expedientes, cheshire_hall, habitacion_207) | $codigo_final (con _frag/codigo/generar) | D-25; C-17 (M-04, MUJ-07) |
+| Epílogo | escena | diseno/cap3/fichas/epilogo.md | $estado's verdad, inv (Dibujo), h2 (encuentro, herida, cuchillo, cheshire), c3 (cuchillo, salida, acertijo, deportista, cafeteria, cola, expedientes, cheshire_hall, habitacion_207, escalera) | $codigo_final (con _frag/codigo/generar) | D-25; C-17 (M-04, MUJ-07) |
 
 ## Grafo
 
@@ -949,5 +952,6 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
   - **2026-12-15:** las citas de los expedientes de `Consulta Escritorio` sobre papel (D-48; decisión del autor); implementado en el mismo commit.
   - **2026-12-16 (T-153):** el acertijo solo se pregunta en la escalera y antes de abrir la vitrina (D-10, D-41; decisión del autor): en la 207 ya está resuelto. Se quitan de `207 Cheshire` el enlace, el puente «—¡Espera!» y sus dos transiciones; el máximo de afinidad sigue en +50. Lo implementa T-154.
   - **2026-12-16 (T-157):** el código de salida pasa al registro posicional (P-003): D-25 reescrito (PALABRA con las 14 palabras de T-032, que el autor mantiene; registro de 14 posiciones con las 4 dimensiones del cap. 2 y, por decisión del autor, `cheshire_hall` y `habitacion_207`); claves nuevas `salida` y `expedientes` en D-34; tablas «Pasajes», C-15 y C-17 al día. Fichas: `epilogo`, `salida-puerta`, `salida-patio`, `consulta-escritorio`, `estado-inicial` y la reacción común `erroneo`. Lo implementan T-158 (arquitectura) y T-159 (implementacion).
+  - **2026-12-16 (T-163):** posición 15 del registro, `escalera` (sin_visitar, visitada), por decisión del autor para el cap. 4 (D-25); el registro de 14 queda como versión antigua (longitud 15). Tablas «Pasajes» y ficha del `Epílogo` al día. Lo implantan T-165 (arquitectura) y T-166 (implementacion); canon en T-164.
 - **Falta (de otros roles):** la «Narración» de las 51 fichas (T-060, 2026-12-09; T-090 y T-091, 2026-12-10) y su «Narración enriquecida» (T-095, generacion-pasaje, por zonas, 2026-12-10) están hechas, y las seis dudas de diseño de las fichas, resueltas y recogidas en este diseño (T-079…T-089). Falta: que el autor pase las fichas a `aprobada` (T-097, T-101 a T-108 y T-110 a T-112) y la migración a `fuente/` (T-005), tras la que se podrá pasar `python3 tools/comprobar_grafo.py 3`.
 - **Pendientes de otros roles que salen del grafo:** ninguno abierto. T-057 (`_frag/afinidad/cambiar`, en `shared/juego/juego.twee`) y T-059 (el lint y `comprobar_grafo.py` ya ven los destinos del menú del hall y el `_destino` del lector de la Verdad) están hechas (2026-12-10).

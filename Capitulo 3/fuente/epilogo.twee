@@ -1,8 +1,8 @@
 :: Epílogo [escena-sin-titulo no-hud]
-<!-- lee: $estado's verdad, $estado's inventario (Dibujo), $estado's heredado's cap2 (encuentro, herida, cuchillo, cheshire), $estado's cap3 (cuchillo, salida, acertijo, deportista, cafeteria, cola, expedientes, cheshire_hall, habitacion_207) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas, $codigo_control (con _frag/codigo/generar)
+<!-- lee: $estado's verdad, $estado's inventario (Dibujo), $estado's heredado's cap2 (encuentro, herida, cuchillo, cheshire), $estado's cap3 (cuchillo, salida, acertijo, deportista, cafeteria, cola, expedientes, cheshire_hall, habitacion_207, escalera) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas, $codigo_control (con _frag/codigo/generar)
      Final de las dos salidas: la mujer de la planta 3 araña el código de salida en la pared (MUJ-07, D-25).
      Código PALABRA_REGISTRO_C_A (P-003; T-159): la PALABRA sale de fragmentos (la Verdad, que en el cap. 3 solo puede venir
-     del fragmento 1), cuchillo al terminar y dibujo (_datos/codigo/cap3); el registro, de las 14 posiciones de
+     del fragmento 1), cuchillo al terminar y dibujo (_datos/codigo/cap3); el registro, de las 15 posiciones de
      diseno/cap3/diseno.md D-25 (claves de _datos/codigo/comun), copiadas tal cual. El código se enseña una vez, con
      (verbatim-print:), en el contenedor del papel del cap. 2 (docs/CODIGO-ENCADENADO.md §5). Ficha: diseno/cap3/fichas/epilogo.md. -->{
 (set:_capitulo to 3)
@@ -25,7 +25,8 @@
 "justin_cap3", _justin,
 "expedientes_cap3", _c3's expedientes,
 "cheshire_hall_cap3", _c3's cheshire_hall,
-"habitacion_207_cap3", _c3's habitacion_207))
+"habitacion_207_cap3", _c3's habitacion_207,
+"escalera_cap3", _c3's escalera))
 (set:_decisiones to (dm:"palabra", _palabra, "registro", _registro))
 (display:"_frag/codigo/generar")
 }Oscuridad.

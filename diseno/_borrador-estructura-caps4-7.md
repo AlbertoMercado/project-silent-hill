@@ -1,6 +1,6 @@
 # Borrador: estructura de los capítulos 4 a 7
 
-> **BORRADOR, NO ES CANON.** Sesión de brainstorming con el autor (rama `brainstorm-estructura`, 2026-12-16).
+> **BORRADOR, NO ES CANON.** Sesión de brainstorming con el autor (ramas `brainstorm-estructura` y `brainstorm-caps4-7`, 2026-12-16).
 > Nada de esto pasa a `bible/` ni a un diseño de capítulo hasta que el autor lo acepte capítulo a capítulo.
 > Cada apartado marca su estado: **ACORDADO** (el autor lo ha dicho o aceptado en la sesión),
 > **PROPUESTA** (idea de la IA sin confirmar) o **DUDA** (falta decidir).
@@ -64,6 +64,89 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 
 ## Cap. 4: el encuentro con Cheshire
 
+### Ubicaciones y escenas · ACORDADO (autor, 2026-12-16, rama `brainstorm-caps4-7`)
+
+> Sustituye a la tabla «Zonas posibles» de más abajo, y precisa «Sin el dibujo» y «Compañía o Verdad». Base de T-078.
+
+**Siete ubicaciones:**
+
+| Ubicación | Qué pasa |
+|---|---|
+| Puerta principal (fuera de Blackwood) | punto de partida si salió por la puerta en el cap. 3 (registro, posición 8) |
+| Valla rota | punto de partida si salió por el patio. Aquí aparece el dibujo (abajo) |
+| Campo abierto | Cheshire, ansiosa, buscando algo. El encuentro del dibujo |
+| Mirador | un sitio algo elevado: no hay adónde ir. Se ven el hospital y la mansión, que a Samantha le resulta extraña. Sustituye a la costa y al embarcadero |
+| Papeles | papeles tirados por el suelo: el **único** soporte de la Verdad del capítulo (abajo) |
+| Lago | +1 de cordura, una vez por visita (ver «El lago») |
+| Fachada de la mansión | la salida del capítulo; empieza la cuenta atrás (ver «La cuenta atrás») |
+
+**Blackwood se ve:** los dos puntos de partida están junto al edificio, y desde el mirador se ve el hospital (resuelve esa DUDA).
+
+**Valla rota:**
+- **Si empieza aquí** (salió por el patio): Cheshire está junto a Samantha, respira hondo y le dice, sonriendo, que ahora solo hay que seguir adelante. Se va corriendo entre risas y la deja sola. Afinidad **+5**.
+- **Si llega desde la puerta principal:**
+  - Cheshire **solo está** si en el cap. 3 le enseñó la puerta del patio (visitó la escalera; ver «Registro: la escalera») **y** Samantha no ha pasado todavía por el campo abierto (después, Cheshire ya está allí buscando).
+  - Si está, se sorprende y pregunta por dónde ha salido. Con cara de fastidio, acaba diciendo que lo importante es que esté fuera, y se va corriendo, diciendo que hay que seguir adelante. Afinidad **−5**: está decepcionada porque Samantha no la siguió.
+  - Si no está, no hay nadie. Visitar la valla es opcional, así que el −5 se puede evitar.
+- **El dibujo está aquí** (se le cayó a Cheshire al pasar, sin que se diga), solo para quien **no lo lleva**:
+  - si Cheshire **no** está en la valla cuando Samantha la visita, el dibujo se encuentra en esa visita;
+  - si Cheshire **está**, por haber empezado aquí o por encontrarla al llegar, el dibujo solo aparece al **volver** a la valla **después** de haberla visto buscando en el campo abierto.
+
+**Campo abierto:**
+- **Al llegar,** Samantha ve a Cheshire ansiosa, buscando algo. Interactuar con ella es una opción, no algo obligatorio.
+- **Si interactúa sin el dibujo:** pequeña discusión: Samantha le dice que no pierda el tiempo. Afinidad **−10**.
+- **Si interactúa con el dibujo:** Cheshire lo ve sobresalir del bolsillo y prácticamente exige que se lo dé. Samantha elige:
+  - **dárselo:** +10; Cheshire la acompaña el resto del capítulo (ver «Con el dibujo»);
+  - **negarse:** −20; Cheshire se va furiosa y **no vuelve a aparecer** en el capítulo.
+- **Cheshire se queda buscando** en el campo abierto hasta que recibe el dibujo o se le niega. Si no se interactúa con ella o se discute, sigue allí, y Samantha puede volver con el dibujo encontrado en la valla.
+
+**Papeles (soporte de la Verdad):** muestra el siguiente fragmento sin leer (M-11):
+- **con 0 fragmentos:** el expediente, tirado entre los demás papeles (F1, con la reacción de V-4);
+- **con 1:** una especie de grabadora con una grabación de Hartmann de una de sus sesiones con Samantha (F2; ver «F2 como grabación»).
+- **Solo hay un soporte en el exterior:** no pegaba poner más. Es una excepción a la regla mínima de T-038 (un soporte más de los fragmentos que se reparten). Quien llega con 0 sale del cap. 4 con 1 como mucho, y la mansión y el instituto, que tendrán más soportes, lo compensan.
+
+**F2 como grabación · ACORDADO (autor), cambio menor de canon:**
+- El contenido de cada fragmento es el de M-11, sin cambios.
+- Solo cambia la representación de F2: se ve igual, con estilo de hoja, como una **transcripción**, y el texto deja claro que Samantha está escuchando una cinta.
+- M-11 dice hoy que F1, F2 y F6 son expedientes de Hartmann: lo actualiza diseno-narrativo.
+
+**Fachada de la mansión:**
+- **sola:** Samantha se queda pensativa, sin terminar de convencerse de que sea buena idea entrar;
+- **con Cheshire:** Samantha duda («se suponía que buscábamos una salida»); Cheshire responde que al menos no es volver atrás y camina hacia la puerta.
+- **Puede elegir no entrar.** Con Cheshire, en el pasaje siguiente Cheshire la alcanza, le pregunta por qué retrocede y sigue con ella: afinidad **−5**.
+- Al no entrar **empieza la cuenta atrás**.
+- Ver la mansión desde el mirador **no** pone en marcha la cuenta atrás.
+
+**Mientras Cheshire acompaña** (solo si le dio el dibujo):
+- **Charlas:** al entrar en una ubicación aparece la opción de hablar con ella. Solo sale mientras queden diálogos y si la ubicación **no es repetida**: en una repetida, Cheshire se impacienta y no hay opción, aunque queden diálogos. Cada charla vale **+5**. No premia explorar: es que las dos van caminando juntas.
+- **Tres diálogos, en orden, todos sobre el dibujo:**
+  1. Samantha pregunta si de verdad es ella la del dibujo. Cheshire, evasiva y sarcástica: «¿Quién más va a ser? ¿Acaso resulto poco llamativa?».
+  2. **Si vio al chico en la cafetería** (registro del cap. 3, posición 11, distinto de `sin_visitar`), Samantha le dice que lo vio dibujando y le pregunta por él. Cheshire se queda paralizada un momento y luego intenta cambiar de tema.
+     **Si no lo vio,** le pregunta si lo dibujó ella misma. Cheshire se queda parada un momento, como mirando al vacío: «No… fue otra persona…».
+  3. Samantha pregunta por qué tiene aspecto felino. Cheshire se ríe, da un saltito de actuación delante de ella con las manos arriba, hace como que bufa y le dice, riendo: «No me subestimes».
+- **Pullitas al repetir ubicación:** frases sencillas, como «¿Otra vez?» o «¿Qué se supone que esperas encontrar?». Salen siempre que se repite una ubicación, pero restan **−5 una sola vez por ubicación**.
+- **Excepción, el lago:** repetirlo no tiene pullita ni resta, y llegar no suma ni resta. Cheshire suelta un comentario distinto según el **tramo de afinidad** (un reflejo de cómo está la relación).
+
+**Rango del cap. 4 (cálculo aproximado, sin contar la Verdad ni la fachada):**
+- **máximo:** valla +5, dibujo +10 y tres charlas +15, en total **+30**;
+- **mínimo:** valla −5 y negarle el dibujo −20, en total −25. Si se discute y se le da el dibujo después: −5 −10 +10. Las pullitas, hasta −5 por ubicación, solo mientras acompaña.
+
+Lo revisa diseno-capitulos con la tabla de afinidad del capítulo.
+
+**Registro: la escalera · URGENTE, antes de publicar el cap. 3 (T-144):**
+- La regla de la valla necesita saber si Cheshire le enseñó el patio, es decir, si visitó la escalera (`c3's escalera`).
+- Hoy el registro del cap. 3 no lo guarda:
+  - con la salida por el patio se deduce;
+  - con la salida por la puerta, solo si `cheshire_hall` es `esperando`.
+- Hace falta la **posición 15**, escalera (`sin_visitar`, `visitada`). Ver T-163.
+
+**Estado que pide el diseño** (para `$estado's cap4`; lo concreta diseno-capitulos):
+- por ubicación: visitada, y si ya se cobró la pullita;
+- el dibujo: el del cap. 3, encontrado, dado o negado;
+- el diálogo siguiente;
+- Cheshire: buscando, acompaña o se fue;
+- la cuenta atrás.
+
 ### Con el dibujo · ACORDADO (ya era la siembra de H-16)
 
 **Cheshire exige el dibujo.**
@@ -80,6 +163,8 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 - **Al canonizar:** añadir a M-08 un paso nuevo, «muy grave» (−20), que solo usa el dibujo (diseno-narrativo).
 
 ### Sin el dibujo · ACORDADO (idea del autor)
+
+> **Precisado (autor, 2026-12-16, «Ubicaciones y escenas»):** Cheshire busca en el campo abierto, no entre las rocas. El dibujo se encuentra en la valla rota, y Cheshire sigue buscando hasta que se lo dan. La discusión es una opción (interactuar con ella), no se produce sola. La afinidad sí puede subir en el capítulo: +5 si empezó junto a ella en la valla, y +10 si después le da el dibujo encontrado.
 
 - **La escena:** Samantha ve a Cheshire ansiosa, buscando algo: se toca los bolsillos, rebusca entre las rocas. «¿Dónde está? ¿Dónde está? No puedo haberlo perdido… eso no…». No se explica. Siembra H-16 también sin el dibujo.
 - **Las consecuencias:** Cheshire está más irascible de lo normal.
@@ -104,7 +189,7 @@ Ninguna rama es «la buena».
 
 El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo hay agua, y Samantha no se va a echar a nadar sin más. No se explica por qué el hospital está en una isla (M-07).
 
-**Zonas posibles · PROPUESTA** (unas 7-8; el lago ya está acordado):
+**Zonas posibles · SUSTITUIDA** por «Ubicaciones y escenas» (autor, 2026-12-16). Se conserva como historia:
 
 | Zona | Qué tiene | Papel |
 |---|---|---|
@@ -123,7 +208,7 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 - **Cómo llega al cap. 4:** con el registro posicional (ver «Código entre capítulos»), la salida va en el registro que genera el cap. 3. El cap. 3 no está en producción, así que no hay códigos antiguos sin ella.
 
 **Dudas:**
-- **¿Se ve Blackwood** a lo lejos durante el capítulo, o desaparece al salir?
+- ~~**¿Se ve Blackwood?**~~ Sí: se empieza junto al edificio y se ve desde el mirador (autor, 2026-12-16).
 - **¿Hay lugares de su infancia en la isla** (el colegio, la casa), deformados, o el exterior es neutro?
 - **¿Hora y clima?** Por ejemplo, anochecer o niebla, que oculta la otra orilla y deja ver las luces de la mansión.
 
@@ -284,7 +369,9 @@ PALABRA_REGISTRO_C_A          p. ej.  MARKS_2101300_2_WIND
 
 ## Qué falta (próximas sesiones)
 
-- **Cap. 4:** cómo es el exterior y por qué «no hay sitio adonde ir»; dónde están los soportes de la Verdad.
+- **Cap. 4:**
+  - ~~cómo es el exterior y por qué «no hay sitio adonde ir»; dónde están los soportes de la Verdad~~: ver «Ubicaciones y escenas»;
+  - quedan la hora y el clima, si hay lugares de la infancia y el mapa (qué ubicación conecta con cuál, con un camino a la mansión desde cualquiera).
 - **Enlace del 5 al 6** (a, b o c).
 - **Secretos de Valerie y Derek**, y en qué consiste «ayudar» en cada caso.
 - **Mecánica de la sombra**, y si su rastro cruza en el código (un eslabón nuevo o una dimensión de cada Pn).

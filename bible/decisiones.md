@@ -77,7 +77,7 @@ Afinidad inicial del cap. 3 (M-08), en valores netos: cuchillo aceptado o utiliz
 
 El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su registro salen del estado al terminar el capítulo (`diseno/cap3/diseno.md`, D-34).
 
-**Registro del cap. 3** (posiciones en este orden; las 13 y 14, por decisión del autor el 2026-12-16 en T-157, por la regla «registrar de más»):
+**Registro del cap. 3** (posiciones en este orden; las 13 y 14, por decisión del autor el 2026-12-16 en T-157, por la regla «registrar de más»; la 15, el mismo día en T-163, porque la necesita el cap. 4):
 
 | Pos. | Dato | Clase | Valores | De dónde sale |
 |---|---|---|---|---|
@@ -95,8 +95,11 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 | 12 | Expedientes del escritorio | hecho | sin_leer, leidos | clave `expedientes` (nueva, T-157) |
 | 13 | Cheshire tras la escalera, al empezar | hecho | no (no la esperaba: no hubo plan en el cap. 2), se_fue (eligió otra cosa), esperando (fue a la escalera con ella) | `cheshire_hall` |
 | 14 | Encerrada en la 207 | hecho | sin_explorar, explorada (acabó encerrada) | `habitacion_207` |
+| 15 | Escalera: Cheshire le enseñó la puerta del patio | hecho | sin_visitar, visitada, desconocido (código de la versión de 14 posiciones) | `escalera` |
 | — | carácter de control | — | — | regla del registro 4 |
 
+- **Escalera (posición 15):** al visitarla, Cheshire le enseña la puerta del patio (`diseno/cap3/diseno.md`, D-08 y D-09). La lee el cap. 4: a quien salió por la puerta principal, Cheshire solo lo espera en la valla rota si le enseñó el patio (borrador de los caps. 4-7).
+  - **Versiones:** el registro de 14 posiciones (longitud 15 con el control) se generó antes de T-163 y se acepta como versión antigua (regla del registro 5). En esos códigos la escalera vale `desconocido`; su lectura neutra la fija el diseño del cap. 4.
 - **Cuchillo (posición 2):** estado al **terminar** el cap. 3.
   - **nunca:** no lo tenía al empezar el capítulo.
   - **guardado:** lo tiene y no lo ha usado contra Marta.
@@ -133,7 +136,7 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 **Lo que el cap. 3 no guarda, y por qué** (regla del registro 6):
 - **el expediente leído a medias:** no tiene efecto; el siguiente soporte vuelve a mostrar el fragmento 1 (M-11, V-6);
 - **los encuentros con Marta, el esquive y los encierros:** su efecto está en la cordura (C) y en el cuchillo (usado, perdido). Que hiriera a Marta lo dice el cuchillo;
-- **la escalera y `cheshire_207`** (cómo trató a Cheshire en la 207): su efecto está en la afinidad y la cordura, y ningún capítulo previsto los lee. Cheshire en el hall y el encierro en la 207 sí se guardan (posiciones 13 y 14);
+- **`cheshire_207`** (cómo trató a Cheshire en la 207): su efecto está en la afinidad y la cordura, y ningún capítulo previsto lo lee. Cheshire en el hall, el encierro en la 207 y la escalera sí se guardan (posiciones 13, 14 y 15);
 - **el susto y los aseos:** van dentro de la cordura;
 - **el sándwich, el acertijo como objeto y la llave:** no cruzan (D-23, M-12).
 
