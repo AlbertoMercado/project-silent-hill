@@ -1,7 +1,7 @@
 ---
 id: P-003
 titulo: Código entre capítulos con registro posicional (sustituye la cadena de M-04)
-estado: en-revision   # A1 (T-156, 2026-12-16); A2: REVISAR; versión 2; segunda A2: ACEPTAR CON CAMBIOS; versión 3 con las cinco respuestas del autor (todo el 2026-12-16); falta la decisión del autor
+estado: integrada   # A1 (T-156); A2: REVISAR; versión 2; segunda A2: ACEPTAR CON CAMBIOS; versión 3; aceptada por el autor; A3 (todo el 2026-12-16)
 tipo: idea
 personajes: [cheshire, mujer]
 lugares: []
@@ -270,17 +270,17 @@ A2 de la versión 2, 2026-12-16, sesión distinta de A1 y de la A2 anterior (sub
 5. MUJ-07: con un registro de consonantes, ¿los arañazos siguen «pareciendo una palabra», o cambia la frase del `Epílogo` (por ejemplo, a que parecen escritura)?
 
 ## Decisión
-<!-- autor -->
+**Aceptada** por el autor (2026-12-16), en su versión 3, con las respuestas a las dos revisiones A2 ya incorporadas. No quedan AVISOS por aceptar: los de la segunda A2 se resolvieron en la versión 3.
 
-## Cambios en la Biblia (A3, al integrar)
-- [ ] `mundo.md`:
+## Cambios en la Biblia (A3, al integrar; hecha el 2026-12-16)
+- [x] `mundo.md`:
   - **M-04 entero:**
     - el código en cuatro piezas desde la salida del cap. 3, con las reglas del registro y un ejemplo nuevo;
     - «Cómo aparece dentro de la ficción»: completo y sin partir, «_» distinguible de «-», el registro sin vocales;
     - su porqué: «no se pierde información de capítulos anteriores» pasa a ser cierto por la regla 8, no por la cadena;
     - *Historia:* la cadena (2026-11-09 a 2026-12-16) y por qué se dejó.
   - **M-08,** «Entre capítulos viaja el tramo»: «basta un eslabón A» pasa a ser «basta la pieza A».
-- [ ] `decisiones.md`:
+- [x] `decisiones.md`:
   - **la entradilla** («qué codifica cada eslabón del código encadenado»);
   - **«Formato y orden de los eslabones»** pasa a ser «Formato del código», con las reglas del registro;
   - **regla 1 (Verdad):** se lee de la posición 1;
@@ -296,5 +296,7 @@ A2 de la versión 2, 2026-12-16, sesión distinta de A1 y de la A2 anterior (sub
   - **«Eslabón del cap. 2»:** se queda como entrada al cap. 3 (título y tabla), y su columna «dónde se usa» añade «registro del cap. 3, posiciones 4-7»;
   - **«Estado dentro de un capítulo (no es un eslabón)»:** el título pasa a «(no viaja en el código)»;
   - **la fila `verdad`** de «Estado dentro de un capítulo»: «cruza en la posición 1 del registro».
-- [ ] `mujer-planta3.md` MUJ-07: «la cadena entera del código de salida» pasa a ser «el código de salida entero», y su porqué: los arañazos «parecen formar una palabra» porque el código entero es una tira sin espacios; el registro, sin vocales, no se lee como mensaje. El texto del `Epílogo` no cambia.
-- [ ] `hilos.md`, `contexto-minimo.md`, `cheshire.md` (CHE-08): nada (solo dicen «código»).
+- [x] `mujer-planta3.md` MUJ-07: «la cadena entera del código de salida» pasa a ser «el código de salida entero», y su porqué: los arañazos «parecen formar una palabra» porque el código entero es una tira sin espacios; el registro, sin vocales, no se lee como mensaje. El texto del `Epílogo` no cambia.
+- [x] `hilos.md`, `contexto-minimo.md`, `cheshire.md` (CHE-08): nada (solo dicen «código»).
+
+*Nota de la A3:* el título «Eslabón del cap. 2» se queda (es la entrada al cap. 3). Ningún pasaje escrito cambia por el canon. Los cambios del cap. 3 (`Epílogo`, salidas, `Consulta Escritorio`) son T-157, T-158 y T-159.
