@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Confirma que el cap. 3 alcanza las 14 combinaciones de su eslabón y que cada una escribe su palabra (T-041).
+"""Confirma que el cap. 3 alcanza las 14 combinaciones de su PALABRA y que cada una escribe su palabra (T-041).
 
 `tools/contar_combinaciones.py` usa paseos aleatorios, que casi nunca llegan a «perdido» (leer el expediente
 entero y defenderse dos veces de Marta). Este script las juega de verdad, una ruta por combinación, sin pasajes de
 prueba ni atajos: con la clave del cap. 2 (SPEED sin cuchillo, GRATEFUL con él), el dibujo de la cafetería, el
-expediente completo, el candado y la salida por el patio. Compara la palabra del cap. 3 dentro del código de salida
+expediente completo, el candado y la salida por el patio. Compara la palabra del cap. 3 (la primera pieza del código de salida, P-003)
 con tests/combinaciones/capitulo-3.json (la tabla que también lee tools/test_codigo.py).
 
 Uso (desde la raíz; unos 5 minutos):
@@ -69,7 +69,7 @@ def main():
             errores.append(f'{combinacion}: {str(e).splitlines()[0][:150]}')
             print(f'✗ {combinacion}: no se alcanza', flush=True)
             continue
-        palabra = codigo.split('_')[1] if '_' in codigo else codigo
+        palabra = codigo.split('_')[0]   # PALABRA_REGISTRO_C_A (P-003): la palabra del cap. 3 es la primera pieza
         marca = 'ok' if palabra == esperada else f'✗ el fichero dice {esperada}'
         if palabra != esperada:
             errores.append(f'{combinacion}: {palabra}, el fichero dice {esperada}')
