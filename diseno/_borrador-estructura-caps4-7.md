@@ -119,8 +119,10 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 
 **Pistas para la persecución · PROPUESTA:** la mansión está en lo alto, y sus luces se ven desde varias zonas. Las zonas que van hacia ella **suben** («el camino empieza a subir», «las luces se ven más cerca»); las que no, bajan hacia la costa o se meten entre los árboles. El lector que se fijó a la ida reconoce el camino.
 
+**El punto de partida depende de cómo salió del cap. 3 · ACORDADO (autor, 2026-12-16):** por la puerta principal empieza en la fachada; por el patio, en la tapia del patio.
+- **Aviso técnico para arquitectura:** hoy la palabra del cap. 3 **no transmite la salida**. `bible/decisiones.md` lo dejó fuera porque ya contaba en la afinidad, con la nota «si un capítulo futuro la necesita, se añade con `desconocido` para las palabras anteriores». Añadir la dimensión `salida` (puerta, patio) duplica las palabras del cap. 3 (de 14 a unas 28) y obliga a regrabar los recorridos del cap. 3. Los códigos ya repartidos con las palabras de ahora tendrían `salida` = `desconocido`, y el cap. 4 necesita un punto de partida para ese caso (propuesta: la fachada). Es una tarea para arquitectura, y conviene hacerla **antes** de publicar más el cap. 3.
+
 **Dudas:**
-- **¿El punto de partida depende de cómo salió del cap. 3** (puerta principal o patio)? Es un detalle barato que hace que el cap. 3 se note en el 4.
 - **¿Se ve Blackwood** a lo lejos durante el capítulo, o desaparece al salir?
 - **¿Hay lugares de su infancia en la isla** (el colegio, la casa), deformados, o el exterior es neutro?
 - **¿Hora y clima?** Por ejemplo, anochecer o niebla, que oculta la otra orilla y deja ver las luces de la mansión.
