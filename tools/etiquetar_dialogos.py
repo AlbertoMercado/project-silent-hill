@@ -8,8 +8,9 @@ decide el hablante de cada línea sea una persona y no el script:
 2. Se cambia cada «?» por la clave del hablante (tabla ETIQUETAS; `python3 tools/etiquetar_dialogos.py --claves`)
    y se aplica. El texto de la tercera columna se comprueba contra el fichero: si la línea se movió, no toca nada.
 
-Una línea de diálogo empieza por la raya «—», al principio de la línea, tras el corchete de un `(if:)[`, `(else:)[`
-o `(else-if:)[`, o tras el fin de un comentario `-->`. La etiqueta se mete justo antes de la raya.
+Una línea de diálogo empieza por la raya «—», al principio de la línea, tras el cierre «}» de un bloque `{ }`, tras
+el corchete de un `(if:)[`, `(else:)[` o `(else-if:)[` (también tras «}»), o tras el fin de un comentario `-->`. La
+etiqueta se mete justo antes de la raya.
 
 Con `--fichas <carpeta>` la misma etiqueta se pone en las fichas (`*.md`) cuyas líneas tienen el mismo diálogo,
 también tras una condición en cursiva (`*Con la mujer:* —…`), para que `comprobar_pasaje.py` siga casando. Si un
@@ -45,7 +46,8 @@ ETIQUETAS = {
     'CJ': '(text-colour:grey)[Cajera:]',
     'R': '(text-colour:grey)[Recepcionista:]',
 }
-PASAJE_RE = re.compile(r'^(?:\((?:if|else-if|else|unless)[^\[]*\)\[|.*-->)?(?=—)')
+# Raya al principio, tras «}» (cierre de un bloque `{ }`, T-155), tras un `(if:)[` (también tras «}») o tras «-->».
+PASAJE_RE = re.compile(r'^(?:.*-->|\}*(?:\((?:if|else-if|else|unless)[^\[]*\)\[)?)(?=—)')
 FICHA_RE = re.compile(r'^(\*[^*]+:\* )?(?=—)')
 
 

@@ -81,5 +81,29 @@ comprobar('las claves usan los colores de bible/estilo.md', all(
     c in open(os.path.join(ed.ROOT, 'bible', 'estilo.md'), encoding='utf-8').read()
     for c in ('#ff69b4', '#c0803a', '#7a5c00', '#cece3b')))
 
+# T-155: diálogo justo detrás del cierre de un bloque `{ }`, como el puente «}—¡Espera!» de la 207
+with tempfile.TemporaryDirectory() as d:
+    tw = os.path.join(d, 'llave.twee')
+    with open(tw, 'w', encoding='utf-8') as fh:
+        fh.write('\n'.join([
+            ':: Prueba',
+            '}—¡Espera! —Cheshire se detiene a unos pasos.',
+            '}(if: _x)[—Hola.]',
+            '}Samantha saca un papel —con raya— del bolsillo.',
+            '}(text-colour:purple)[Cheshire: ] —Ya etiquetada.',
+        ]))
+    out = io.StringIO()
+    n = ed.listar([tw], out)
+    filas = out.getvalue().splitlines()
+    comprobar('tras «}»: encuentra la raya y el if, no la narración ni la etiquetada',
+              n == 2 and ':2\t' in filas[0] and ':3\t' in filas[1], filas)
+    mapa, err = ed.leer_asignacion('\n'.join(f.replace('\t?\t', '\tC\t') for f in filas), base=d)
+    ed.aplicar(mapa)
+    with open(tw, encoding='utf-8') as fh:
+        lineas = fh.read().split('\n')
+    comprobar('tras «}»: la etiqueta va después de la llave',
+              lineas[1] == '}(text-colour:purple)[Cheshire: ] —¡Espera! —Cheshire se detiene a unos pasos.'
+              and lineas[2] == '}(if: _x)[(text-colour:purple)[Cheshire: ] —Hola.]', lineas[1:3])
+
 print('\nTODO CORRECTO' if not fallos else f'\n{fallos} FALLO(S)')
 sys.exit(1 if fallos else 0)
