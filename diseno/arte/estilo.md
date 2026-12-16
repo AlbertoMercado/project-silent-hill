@@ -31,7 +31,7 @@ Do not add any text, letters, captions, labels, signatures or watermarks. Do not
 ```
 
 ## poster
-Pósters de capítulo. Se usa **junto con** `anime`. El título se pone después, en un editor, con la misma tipografía en todos los capítulos: Gemini cambia las letras y se come las tildes, como en los primeros bocetos de los caps. 1 y 2.
+Pósters de capítulo. Se usa **junto con** `anime`. El título se pone después con `tools/titulo_poster.py`, con la misma tipografía en todos los capítulos: Gemini cambia las letras y se come las tildes, como en los primeros bocetos de los caps. 1 y 2.
 ```
 Vertical 2:3 movie-poster composition. Leave the bottom fifth of the image as dark, empty space for a title that will be added later.
 ```
