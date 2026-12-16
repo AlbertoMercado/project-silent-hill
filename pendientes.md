@@ -8,12 +8,12 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 _Actualizado: 2026-12-16, al cerrar la sesión de arte (imágenes del tráiler del cap. 3)._
 
-**Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). Para seguir con el tráiler: `Rol: arte. Tarea: imagen del tráiler del cap. 3 (Hartmann en la consulta o la mujer de la planta 3)`. Arquitectura tiene T-150, corta.
+**Abre con:** `Rol: arquitectura. Tarea: T-150` (recomendación de `python3 tools/pendientes.py`; es corta). Lo que más desbloquea sigue siendo T-078, del autor. Para seguir con el tráiler: `Rol: arte. Tarea: imagen del tráiler del cap. 3 (Hartmann en la consulta o la mujer de la planta 3)`.
 
-**Qué es:** T-078, el esquema del cap. 4, desbloquea T-038, T-040 y T-076. El tráiler del cap. 3 lleva cinco escenas en `Concept Art/Escenas/` (acertijo, biblioteca, cafetería, patio y recepción; todas en `diseno/arte/registro.md`); faltan, si el autor las quiere, Hartmann y la mujer de la planta 3 (en una imagen pública, solo silueta: MUJ-05).
+**Qué es:** T-150 arregla `tools/comprobar_rol.py` con rutas con tildes (git las escapa). T-078, el esquema del cap. 4, desbloquea T-038, T-040 y T-076. El tráiler del cap. 3 lleva cinco escenas en `Concept Art/Escenas/` (acertijo, biblioteca, cafetería, patio y recepción; todas en `diseno/arte/registro.md`); faltan, si el autor las quiere, Hartmann y la mujer de la planta 3 (en una imagen pública, solo silueta: MUJ-05).
 
 **Proceso:**
-1. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño, como en T-002.
+1. T-150: leer las rutas con `git -c core.quotepath=off` (o `-z`) en `tools/comprobar_rol.py`, con un caso con tilde en `test_comprobar_rol.py`. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño, como en T-002.
 2. Arte: la skill `.claude/skills/arte/SKILL.md` y las trampas de `diseno/arte/README.md` (miradas cruzadas, gestos, contrapicado); formato 16:9 para el tráiler; nombres de fichero sin tildes hasta T-150. Al terminar, `python3 tools/comprobar_rol.py arte --contra <rama base>` y `tools/comprobar_flujo.sh`.
 3. Subidas (T-132): a la rama de trabajo sin preguntar si pasan las comprobaciones; a `integration` y `master`, con aprobación del autor.
 
