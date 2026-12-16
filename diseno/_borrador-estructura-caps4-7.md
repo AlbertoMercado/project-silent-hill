@@ -106,20 +106,26 @@ Ninguna rama es «la buena».
 - **El centro del capítulo es la trama del dibujo:**
   - **sin el dibujo:** el lector puede encontrarlo en el exterior (y dárselo a Cheshire);
   - **con el dibujo y Cheshire al lado:** hay conversaciones con ella que suben o bajan la afinidad. Por ejemplo, si se visita la misma zona varias veces, Cheshire se muestra irascible: «¿Otra vez quieres ir allí? ¿Se te ha perdido algo?».
-- **La sombra es una cuenta atrás invisible.** Limita cuánto puede investigar el lector. Si se agota, la sombra aparece con un **ataque ineludible** que baja la cordura, y hay dos salidas:
-  - **la cordura baja de 1:** Game Over (M-10);
-  - **si no, Samantha sale corriendo:**
-    - **con Cheshire al lado:** Cheshire la guía a la mansión y el capítulo termina;
-    - **sola:** el lector tiene que llegar a la mansión por su cuenta, con una mecánica de persecución. Cada zona equivocada es un ataque nuevo que baja la cordura.
+- **La sombra es la mujer de la planta 3 · ACORDADO** (ver «La sombra»).
 
-**Para afinar · PROPUESTA y DUDA:**
-- **Avisos de la cuenta atrás · PROPUESTA.** La cuenta es invisible, pero conviene que la sombra se anuncie con señales sensoriales al acercarse: un destello azulado, un reflejo en un charco o en un escaparate, un ruido de arañazos. Así el lector atento nota la presión sin ver un número, y el ataque no parece arbitrario.
-- **Qué gasta la cuenta · DUDA.** Propuesta: cada cambio de zona y cada acción larga (leer un soporte, buscar el dibujo). Las conversaciones con Cheshire no gastan.
-- **Cuánto baja la cordura · DUDA.** Propuesta: el ataque, −1; cada zona equivocada en la persecución, −1. Con eso, quien llega al ataque en Pánico (1) cae en Game Over. ¿Es lo que buscas, o el primer ataque debe dejar siempre un margen?
-- **Si se encuentra la mansión antes de que se agote la cuenta · PROPUESTA:** no hay ataque. El lector que va al grano se libra, y quien investiga paga con riesgo. Encaja con «deprisa o despacio».
-- **La persecución sola tiene que ser justa · PROPUESTA.** El lector solo puede orientarse si conoce el camino. Que el camino a la mansión se **aprenda explorando** (una verja, unas luces en lo alto, una calle que sube), de modo que explorar sola sea a la vez riesgo y preparación. Y una pista siempre visible (las luces de la mansión) para quien no la encontró.
-- **Cheshire y el camino rápido · PROPUESTA.** Con Cheshire al lado, el lector puede pedirle en cualquier momento que la lleve a la mansión («vámonos»), y el capítulo termina sin ataque. Es su camino rápido.
-- **Harlowe · DUDA técnica.** La cuenta se puede llevar en `$estado` y cambiar solo dentro de los `(link:)` de movimiento (regla 4). Antes de diseñarla, revisar `docs/HARLOWE-TRAMPAS.md`; no hace falta tiempo real.
+**La cuenta atrás y la persecución · ACORDADO (autor, 2026-12-16):**
+- **Antes de encontrar la mansión no hay cuenta atrás.** El lector explora libremente.
+- **La cuenta empieza al encontrar el camino:** cuando Samantha está ante la mansión. Si entra, el capítulo termina sin ataque. Si decide seguir explorando el exterior, **cada pasaje** acerca la llegada de la sombra.
+- **La intranquilidad se ve en el texto, nunca en un número:** ruidos a lo lejos, una presencia que parece seguirla, movimiento en los arbustos cercanos, etc., cada vez más cerca.
+- **Si la cuenta se agota, hay un ataque ineludible.**
+- **Cada ataque baja la cordura −1, siempre.** Si Samantha llegó al cap. 4 en Pánico (1) y recibe un ataque, es Game Over. Sin margen: es el coste de cómo llegó.
+- **Después del ataque, si sigue en pie, huye:**
+  - **con Cheshire:** Cheshire la guía a la mansión y el capítulo termina;
+  - **sola: persecución.** El lector ya «sabe» dónde está la mansión, porque ha estado delante. Los pasajes que van directos a la mansión no penalizan; cada pasaje que no lleva a la mansión es un ataque nuevo (−1).
+- **Exigencias de diseño del cap. 4:**
+  - **El mapa tiene que permitir trazar un camino** desde cualquier zona hasta la mansión.
+  - **Las descripciones de los pasajes dan las pistas** que necesita el lector para saber si va bien y evitar ataques: lo que ve, lo que recuerda del camino, hacia dónde queda la mansión.
+
+**Consecuencias, PROPUESTA:**
+- **El dilema llega al encontrar la mansión.** Si el dibujo o algún soporte de la Verdad siguen sin encontrar, el lector decide si vuelve a buscarlos con la sombra en camino. Conviene colocar alguno en una zona a la que sea fácil no haber llegado antes de dar con la mansión.
+- **En la persecución, las pistas tienen que ser las mismas** que el lector vio en el camino de ida (la verja, las luces, la cuesta), no información nueva.
+- **Cheshire y el camino rápido:** con Cheshire al lado, ante la mansión puede empujar a entrar ya («¿A qué esperas?»). Quedarse a explorar contra su consejo cuenta como desviarse (−5).
+- **Harlowe · DUDA técnica.** La cuenta se puede llevar en `$estado` y cambiar solo dentro de los `(link:)` de movimiento (regla 4); no hace falta tiempo real. Revisar `docs/HARLOWE-TRAMPAS.md` antes de diseñarla.
 - **Código · DUDA para arquitectura.** Qué cruza al cap. 5 de todo esto (el dibujo dado, negado o encontrado; si hubo ataque). La cordura ya cruza en C.
 
 ## Caps. 5 y 6: Valerie y Derek · PROPUESTA
@@ -135,15 +141,15 @@ Ninguna rama es «la buena».
 - **Vuelven en el cap. 7:** quien fue ayudado aparece en el hospital y ayuda contra la sombra, o deja un soporte de la Verdad. Llegar con 0, 1 o 2 aliados cambia el cap. 7.
 - Los secretos concretos de Valerie y Derek: **DUDA** (por desarrollar).
 
-## La sombra (caps. 4-7) · PROPUESTA
+## La sombra (caps. 4-7)
 
-- **Quién es:** la mujer de la planta 3 (MUJ-05), no un ente nuevo. El cap. 3 ya la siembra al salir por la puerta principal (el destello azulado, la figura a cuatro patas). Su «devuélveme mi cara» encaja con perseguirla. Sigue vigente MUJ-04: no se aclara qué es.
-- **Mecánica, ideas:**
+- **Quién es · ACORDADO (autor, 2026-12-16):** la mujer de la planta 3 (MUJ-05), no un ente nuevo. El cap. 3 ya la siembra al salir por la puerta principal (el destello azulado, la figura a cuatro patas). Su «devuélveme mi cara» encaja con perseguirla. Sigue vigente MUJ-04: no se aclara qué es.
+- **Modelo del cap. 4 · ACORDADO:** cuenta atrás invisible por pasajes, avisos en el texto, ataque ineludible (−1 de cordura) y persecución (ver «Cap. 4: forma del capítulo»). Sirve de base para los caps. 5-7, cada uno con su variación.
+- **Ideas para los caps. 5-7 · PROPUESTA:**
   - **Reglas que el lector aprende:** por ejemplo, la encuentra a través de los reflejos (espejos, cristales, charcos).
-  - **En cada encuentro:** esconderse, huir o enfrentarla, cada una con su coste de cordura.
-  - **Herirla con el cuchillo:** la herida se refleja en Samantha (M-15).
+  - **Opciones ante ella** (más allá del ataque ineludible del cap. 4): esconderse, huir o enfrentarla, cada una con su coste.
+  - **Herirla con el cuchillo:** la herida se refleja en Samantha (M-15). DUDA: ¿puede usarse ya en el ataque del cap. 4?
   - **Un «rastro» acumulado** entre capítulos, que decide cuánto cuesta el enfrentamiento del cap. 7.
-  - **Tensión de tiempo:** posible `(after:)`. Hay que confirmar que funciona en Harlowe 3.3.9 y mirar `docs/HARLOWE-TRAMPAS.md` antes de diseñarlo.
 
 ## El final (cap. 7) · ACORDADO en su estructura
 
