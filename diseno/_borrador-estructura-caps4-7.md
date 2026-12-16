@@ -30,6 +30,22 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
   - a) **Una puerta «207»** al fondo de la mansión que da a un pasillo del instituto. Reutiliza el motivo de H-03.
   - b) **Valerie la empuja hacia allí:** según la ayudara o no, le enseña la salida o la echa.
   - c) **El jugador elige el orden de los caps. 5 y 6.** Exige cambiar el código encadenado (arquitectura). Se aparca.
+  - d) **Cheshire le enseña el camino**, como en cada capítulo (ver «Cheshire como guía»). Se puede combinar con a): ella le señala la puerta.
+
+## Cheshire como guía · ACORDADO (autor, 2026-12-16)
+
+**Cheshire no es malvada.** Actúa como mecanismo de defensa y cree que protege a Samantha ocultándole cosas, pero **no la quiere encerrada y perdida para siempre**. Por eso, aunque no lo dice todo y su camino «rápido» no es el más adecuado, **le va mostrando la salida y la ayuda a avanzar**:
+- en el cap. 1 le abre la puerta;
+- en el cap. 3 le enseña la puerta del patio (no le impide investigar, aunque dice que es una «pérdida de tiempo»);
+- en el cap. 4 la puede guiar por el exterior;
+- **en cada capítulo le enseña cómo ir al siguiente.**
+
+**Para qué sirve la afinidad:** permite que Samantha sea capaz de **empatizar con ella**. Así, en la confrontación, puede decirle que no es mala y que pueden seguir avanzando **juntas**, en lugar de que Cheshire tenga que cargar sola con la protección. Es el «Ya no tienes que cargar con eso sola…» del final aliada (M-09).
+
+**Consecuencias para la estructura · PROPUESTA:**
+- **Cada capítulo tiene un tramo en que Cheshire señala el camino al siguiente.** Sin ella (si se fue enfadada o está buscando el dibujo), Samantha tiene que encontrarlo sola, con más coste (cordura, tiempo, sombra). Así la afinidad se nota en el recorrido, no solo en el tono.
+- **La ironía, sin explicarla:** Cheshire la saca de cada sitio por el camino que esquiva la Verdad, pero todos esos sitios son la vida de Samantha (progresión de lugares). Su camino rápido también lleva hacia la Verdad, solo que sin pararse a mirar.
+- **Al canonizar, revisar la redacción de M-09**, que dice que la afinidad «mide cuánto se deja guiar Samantha por su mecanismo de defensa». El autor añade el sentido de la empatía: la afinidad también es la confianza que hace posible el final aliada. No contradice el canon; lo completa. Le toca a diseno-narrativo.
 
 ## Cap. 4: el encuentro con Cheshire
 
@@ -51,11 +67,11 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 - La afinidad no sube en el capítulo, pero lo que la baja sigue funcionando, para que el capítulo no sea «gratis».
 - **Encontrar el dibujo en el exterior.** El dibujo puede aparecer en un sitio que exija explorar (entre las rocas, en un charco). Si Samantha se lo da, recupera el encuentro bueno.
 
-### Compañía o Verdad · PROPUESTA
+### Compañía o Verdad · PROPUESTA (revisada con «Cheshire como guía»)
 
-Cheshire es el mecanismo de defensa (CHE-10), así que tenerla al lado tiene un coste:
-- **Con ella:** protege de la sombra (menos pérdida de cordura) y aparta a Samantha de los soportes de la Verdad. Tapa un documento, la hace cambiar de calle, dice «eso no te interesa».
-- **Sola:** más peligro, más soportes al alcance.
+Con Cheshire al lado, Samantha va más rápida y más segura, pero se pierde cosas. Cheshire **no le impide investigar**:
+- **Con ella:** conoce el camino y protege de la sombra (menos pérdida de cordura). Ante un soporte de la Verdad o un desvío, dice que es «una pérdida de tiempo», pero deja hacer. Si Samantha se desvía, es decisión suya. **DUDA:** ¿desviarse contra su consejo baja la afinidad (M-08: llevarle la contraria), o no cuenta?
+- **Sola:** sin guía, tiene que encontrar ella el camino, y pasa más peligro. Nadie le dice que algo «es una pérdida de tiempo».
 
 Ninguna rama es «la buena».
 
