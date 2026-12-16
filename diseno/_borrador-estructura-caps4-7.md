@@ -35,7 +35,7 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 ## Cheshire como guía · ACORDADO (autor, 2026-12-16)
 
 **Cheshire no es malvada.** Actúa como mecanismo de defensa y cree que protege a Samantha ocultándole cosas, pero **no la quiere encerrada y perdida para siempre**. Por eso, aunque no lo dice todo y su camino «rápido» no es el más adecuado, **le va mostrando la salida y la ayuda a avanzar**:
-- en el cap. 1 le abre la puerta;
+- le abre la puerta (DUDA: ¿qué puerta y en qué capítulo? No se ha encontrado en el texto de los caps. 1-2);
 - en el cap. 3 le enseña la puerta del patio (no le impide investigar, aunque dice que es una «pérdida de tiempo»);
 - en el cap. 4 la puede guiar por el exterior;
 - **en cada capítulo le enseña cómo ir al siguiente.**
