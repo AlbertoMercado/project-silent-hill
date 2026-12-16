@@ -100,6 +100,28 @@ Con Cheshire al lado, Samantha va más rápida y más segura, pero se pierde cos
 
 Ninguna rama es «la buena».
 
+### Forma del capítulo: exterior explorable con cuenta atrás · ACORDADO (autor, 2026-12-16)
+
+- **El exterior es medianamente explorable:** varias zonas que se pueden recorrer y revisitar hasta encontrar el camino a la mansión. Es la única salida: no hay otro sitio adonde ir.
+- **El centro del capítulo es la trama del dibujo:**
+  - **sin el dibujo:** el lector puede encontrarlo en el exterior (y dárselo a Cheshire);
+  - **con el dibujo y Cheshire al lado:** hay conversaciones con ella que suben o bajan la afinidad. Por ejemplo, si se visita la misma zona varias veces, Cheshire se muestra irascible: «¿Otra vez quieres ir allí? ¿Se te ha perdido algo?».
+- **La sombra es una cuenta atrás invisible.** Limita cuánto puede investigar el lector. Si se agota, la sombra aparece con un **ataque ineludible** que baja la cordura, y hay dos salidas:
+  - **la cordura baja de 1:** Game Over (M-10);
+  - **si no, Samantha sale corriendo:**
+    - **con Cheshire al lado:** Cheshire la guía a la mansión y el capítulo termina;
+    - **sola:** el lector tiene que llegar a la mansión por su cuenta, con una mecánica de persecución. Cada zona equivocada es un ataque nuevo que baja la cordura.
+
+**Para afinar · PROPUESTA y DUDA:**
+- **Avisos de la cuenta atrás · PROPUESTA.** La cuenta es invisible, pero conviene que la sombra se anuncie con señales sensoriales al acercarse: un destello azulado, un reflejo en un charco o en un escaparate, un ruido de arañazos. Así el lector atento nota la presión sin ver un número, y el ataque no parece arbitrario.
+- **Qué gasta la cuenta · DUDA.** Propuesta: cada cambio de zona y cada acción larga (leer un soporte, buscar el dibujo). Las conversaciones con Cheshire no gastan.
+- **Cuánto baja la cordura · DUDA.** Propuesta: el ataque, −1; cada zona equivocada en la persecución, −1. Con eso, quien llega al ataque en Pánico (1) cae en Game Over. ¿Es lo que buscas, o el primer ataque debe dejar siempre un margen?
+- **Si se encuentra la mansión antes de que se agote la cuenta · PROPUESTA:** no hay ataque. El lector que va al grano se libra, y quien investiga paga con riesgo. Encaja con «deprisa o despacio».
+- **La persecución sola tiene que ser justa · PROPUESTA.** El lector solo puede orientarse si conoce el camino. Que el camino a la mansión se **aprenda explorando** (una verja, unas luces en lo alto, una calle que sube), de modo que explorar sola sea a la vez riesgo y preparación. Y una pista siempre visible (las luces de la mansión) para quien no la encontró.
+- **Cheshire y el camino rápido · PROPUESTA.** Con Cheshire al lado, el lector puede pedirle en cualquier momento que la lleve a la mansión («vámonos»), y el capítulo termina sin ataque. Es su camino rápido.
+- **Harlowe · DUDA técnica.** La cuenta se puede llevar en `$estado` y cambiar solo dentro de los `(link:)` de movimiento (regla 4). Antes de diseñarla, revisar `docs/HARLOWE-TRAMPAS.md`; no hace falta tiempo real.
+- **Código · DUDA para arquitectura.** Qué cruza al cap. 5 de todo esto (el dibujo dado, negado o encontrado; si hubo ataque). La cordura ya cruza en C.
+
 ## Caps. 5 y 6: Valerie y Derek · PROPUESTA
 
 - **Espejos de Samantha:**
