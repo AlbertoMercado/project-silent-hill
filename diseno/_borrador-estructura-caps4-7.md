@@ -35,16 +35,20 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 ## Cheshire como guía · ACORDADO (autor, 2026-12-16)
 
 **Cheshire no es malvada.** Actúa como mecanismo de defensa y cree que protege a Samantha ocultándole cosas, pero **no la quiere encerrada y perdida para siempre**. Por eso, aunque no lo dice todo y su camino «rápido» no es el más adecuado, **le va mostrando la salida y la ayuda a avanzar**:
-- le abre la puerta (DUDA: ¿qué puerta y en qué capítulo? No se ha encontrado en el texto de los caps. 1-2);
-- en el cap. 3 le enseña la puerta del patio (no le impide investigar, aunque dice que es una «pérdida de tiempo»);
-- en el cap. 4 la puede guiar por el exterior;
-- **en cada capítulo le enseña cómo ir al siguiente.**
+- **en el cap. 1:** la puerta de la 207 está cerrada hasta que, al salir del baño, Cheshire aparece en la habitación. Se deduce que la abrió ella. Además, le dice que la única forma de averiguar dónde está es salir de la habitación: la anima a salir;
+- **en el cap. 3:** si Samantha acaba encerrada, es Cheshire quien vuelve a abrir, y puede reprocharle que parece que le gusta estar encerrada. También le enseña la puerta del patio (no le impide investigar, aunque dice que es una «pérdida de tiempo»);
+- **en el cap. 4:** la puede guiar por el exterior;
+- **en cada capítulo:** le enseña cómo ir al siguiente.
+
+**Por qué su camino es el «rápido»:** Cheshire es la Samantha adolescente, no una adulta con la madurez necesaria para saber si lo que hace está del todo bien. Actúa «ayudando», pero, como es impulsiva, la guía para que se vaya **deprisa**. En el fondo, **no le da el tiempo necesario para afrontar el duelo**, porque es lo que ella misma no sabe hacer.
 
 **Para qué sirve la afinidad:** permite que Samantha sea capaz de **empatizar con ella**. Así, en la confrontación, puede decirle que no es mala y que pueden seguir avanzando **juntas**, en lugar de que Cheshire tenga que cargar sola con la protección. Es el «Ya no tienes que cargar con eso sola…» del final aliada (M-09).
 
 **Consecuencias para la estructura · PROPUESTA:**
 - **Cada capítulo tiene un tramo en que Cheshire señala el camino al siguiente.** Sin ella (si se fue enfadada o está buscando el dibujo), Samantha tiene que encontrarlo sola, con más coste (cordura, tiempo, sombra). Así la afinidad se nota en el recorrido, no solo en el tono.
 - **La ironía, sin explicarla:** Cheshire la saca de cada sitio por el camino que esquiva la Verdad, pero todos esos sitios son la vida de Samantha (progresión de lugares). Su camino rápido también lleva hacia la Verdad, solo que sin pararse a mirar.
+- **Deprisa o despacio, como principio de diseño:** en cada capítulo, el camino de Cheshire es el corto. Lo que da la Verdad (detenerse en los soportes, escuchar a Valerie y a Derek, explorar) es el camino largo, que cuesta tiempo, cordura y exposición a la sombra. **Tomarse el tiempo es hacer el duelo.** Un jugador puede llegar al final muy rápido, de la mano de Cheshire y sin la Verdad.
+- **En el final aliada**, Samantha le enseña a Cheshire lo que ella no sabía: que se puede parar y mirarlo, y que no hace falta huir ni hacerse daño (M-09: «el dolor no es la única forma»).
 - **Al canonizar, revisar la redacción de M-09**, que dice que la afinidad «mide cuánto se deja guiar Samantha por su mecanismo de defensa». El autor añade el sentido de la empatía: la afinidad también es la confianza que hace posible el final aliada. No contradice el canon; lo completa. Le toca a diseno-narrativo.
 
 ## Cap. 4: el encuentro con Cheshire
