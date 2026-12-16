@@ -19,7 +19,9 @@ Justin: a thin teenage boy of about seventeen. Messy dark brown hair falling ove
 
 ## Referencias
 - Concept Art/Personajes/Justin/Justin.png
-- Concept Art/Escenas/Justin & Samantha (17).png
+
+## Referencias que no se adjuntan
+- `Concept Art/Escenas/Justin & Samantha (17).png`: la chica, titulada «Samantha (17)», tiene el aspecto de Cheshire (pelo negro con puntas rubias, camiseta del gato, medias de rayas). Enseña que Cheshire es Samantha (CHE-09, `SPOILER-NO-REVELAR`) y, adjunta, Gemini puede pasarle esos rasgos a Samantha o añadir a Cheshire. No se adjunta en ninguna imagen pública; sale de «Referencias» para que `tools/prompt_arte.py` no la pida (decidido por el autor, 2026-12-16).
 
 ## Nunca
 - Cara nítida en escenas de la cafetería vistas por Samantha de lejos: es uno de los tres rostros que distingue (M-14), así que sí se ve, pero sin protagonismo.
