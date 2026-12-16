@@ -120,7 +120,7 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 **Pistas para la persecución · PROPUESTA:** la mansión está en lo alto, y sus luces se ven desde varias zonas. Las zonas que van hacia ella **suben** («el camino empieza a subir», «las luces se ven más cerca»); las que no, bajan hacia la costa o se meten entre los árboles. El lector que se fijó a la ida reconoce el camino.
 
 **El punto de partida depende de cómo salió del cap. 3 · ACORDADO (autor, 2026-12-16):** por la puerta principal empieza en la fachada; por el patio, en la tapia del patio.
-- **Aviso técnico para arquitectura:** hoy la palabra del cap. 3 **no transmite la salida**. `bible/decisiones.md` lo dejó fuera porque ya contaba en la afinidad, con la nota «si un capítulo futuro la necesita, se añade con `desconocido` para las palabras anteriores». Añadir la dimensión `salida` (puerta, patio) duplica las palabras del cap. 3 (de 14 a unas 28) y obliga a regrabar los recorridos del cap. 3. Los códigos ya repartidos con las palabras de ahora tendrían `salida` = `desconocido`, y el cap. 4 necesita un punto de partida para ese caso (propuesta: la fachada). Es una tarea para arquitectura, y conviene hacerla **antes** de publicar más el cap. 3.
+- **Cómo llega al cap. 4:** con el código en ranuras (ver «Código entre capítulos»), la salida va en la ranura de objetos que genera el cap. 3. El cap. 3 no está en producción, así que no hay códigos antiguos sin ella.
 
 **Dudas:**
 - **¿Se ve Blackwood** a lo lejos durante el capítulo, o desaparece al salir?
@@ -227,6 +227,30 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 La puerta de Cheshire solo aparece si es posible confrontarla, es decir, si Samantha conoce toda la Verdad y la ha admitido. Sin la Verdad no hay segunda puerta, y los finales los decide el tramo (tabla de arriba).
 
 *Descartado (autor, 2026-12-16):* que sin la Verdad y con afinidad aliada apareciera la puerta para huir con Cheshire («Él no quiere ayudarte»).
+
+## Código entre capítulos · ACORDADO (autor, 2026-12-16)
+
+**Se adopta la propuesta de Jorge, en ranuras fijas.**
+- **Cómo funciona:** desde la salida del cap. 3, el código deja de encadenar una palabra por capítulo y pasa a ser un **resumen del estado**, con lo que leerán los capítulos siguientes. Se **reemplaza** en cada capítulo en vez de alargarse.
+- **Por qué:** con la cadena, la entrada al cap. 4 ya tenía 782 combinaciones, y crecían en cada capítulo.
+- **Por qué en ranuras y no en una sola palabra:** una sola palabra tendría que cubrir todas las combinaciones del estado (miles para entrar en el cap. 7). Con una ranura por tema, cada tabla es pequeña.
+
+```
+VERDAD_OBJETOS_PERSONAS_C_A
+```
+
+| Ranura | Qué guarda | Palabras (aprox.) |
+|---|---|---|
+| Verdad | fragmentos leídos (0-6), palabras opacas (la Verdad es oculta, M-11) | 7 |
+| Objetos | cuchillo × dibujo, y la salida del cap. 3 (puerta o patio) | 10-15 |
+| Personas | cómo ayudó a Valerie × cómo ayudó a Derek (hasta el cap. 5, una palabra de «nadie todavía») | ~9 |
+| C | cordura, en número | 4 |
+| A | tramo de afinidad (RAIN, FOG, WIND, SNOW) | 4 |
+
+- **El código tiene longitud fija:** el jugador copia siempre cinco piezas, desde la salida del cap. 3 hasta el final. La entrada al cap. 3 (la palabra del cap. 2) no cambia.
+- **El cap. 3 no está en producción**, así que su código de salida pasa al formato nuevo sin códigos antiguos que mantener.
+- **Cambio de canon:** M-04 decía que cada palabra «se lee» como resumen del capítulo. Ahora las palabras describen el estado de Samantha, no lo que hizo en cada capítulo (P-003, diseno-narrativo).
+- **Tareas:** T-156 (canon y contenido de las ranuras, diseno-narrativo), T-157 (palabras, autor), T-158 (implantación, arquitectura), en `pendientes.md`.
 
 ## Qué falta (próximas sesiones)
 
