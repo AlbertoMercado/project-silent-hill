@@ -68,7 +68,19 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
 
 **Cheshire exige el dibujo.**
 - **Si se lo da:** afinidad +. Cheshire acompaña a Samantha el resto del capítulo. Lo mira, se gira y Samantha la ve abrazarlo con los ojos cerrados. El dibujo sale del inventario.
-- **Si no se lo da:** afinidad −− («muchísimo»). Cheshire se va enfadada, con algo como «apáñatelas por tu cuenta, a ver cómo te va…», y Samantha recorre el exterior sola.
+- **Si no se lo da:** la afinidad baja mucho. Cheshire se va enfadada, con algo como «apáñatelas por tu cuenta, a ver cómo te va…», y Samantha recorre el exterior sola.
+
+**El dibujo es un caso especial · ACORDADO (autor, 2026-12-16).** Es un objeto clave. Negárselo no es una discusión cualquiera (−10): pesa más que cualquier discusión.
+- **Cuánto, DUDA del autor:** −25 le parece quizá demasiado drástico (casi un tramo entero).
+- **Choque con el canon:** M-08 fija que ningún paso llega al ancho de un tramo (25), para que una decisión pueda llevar al tramo vecino, pero nunca saltarse uno. Con −25, desde aliada (75) se llega a 50, que es recelosa: se salta cómplice. Para mantener la regla, el paso tiene que ser **menor de 25**.
+- **Propuesta de la IA:** −20, un paso nuevo («muy grave») que solo usa el dibujo.
+  - Desde 75 (aliada) queda en 55 (cómplice).
+  - Desde 60 (cómplice) queda en 40 (recelosa).
+  - Desde 40 (recelosa) queda en 20 (hostil).
+  - Desde 25 (hostil) queda en 5.
+
+  Baja siempre un tramo entero y nunca se salta ninguno. Al canonizar, añadir el paso a M-08 (diseno-narrativo).
+- **Si se lo da:** DUDA, ¿+5, como estaba, o ++ (+10), en proporción a lo que pesa negarlo?
 
 ### Sin el dibujo · ACORDADO (idea del autor)
 
@@ -77,6 +89,7 @@ Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden f
   - No penaliza directamente.
   - No acompaña a Samantha ni le da pistas en todo el capítulo.
   - **La afinidad no puede subir en este capítulo.**
+  - **Sí puede bajar** si Samantha discute con ella (por ejemplo, «no tienes que perder el tiempo»): −10, como cualquier discusión (autor, 2026-12-16).
 
 **Matices · PROPUESTA, sin confirmar:**
 - La afinidad no sube en el capítulo, pero lo que la baja sigue funcionando, para que el capítulo no sea «gratis».
