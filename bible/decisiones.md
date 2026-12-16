@@ -77,7 +77,7 @@ Afinidad inicial del cap. 3 (M-08), en valores netos: cuchillo aceptado o utiliz
 
 El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su registro salen del estado al terminar el capítulo (`diseno/cap3/diseno.md`, D-34).
 
-**Registro del cap. 3** (posiciones en este orden):
+**Registro del cap. 3** (posiciones en este orden; las 13 y 14, por decisión del autor el 2026-12-16 en T-157, por la regla «registrar de más»):
 
 | Pos. | Dato | Clase | Valores | De dónde sale |
 |---|---|---|---|---|
@@ -93,6 +93,8 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 | 10 | Derek | hecho | sin_ayudar, levantado, sandwich | `deportista`. Si no llegó al patio lo dice la posición 8 |
 | 11 | Justin | hecho | sin_visitar (no lo vio), visitada (lo vio), cola (además le pagó el sándwich) | `cafeteria` y `cola` |
 | 12 | Expedientes del escritorio | hecho | sin_leer, leidos | clave `expedientes` (nueva, T-157) |
+| 13 | Cheshire tras la escalera, al empezar | hecho | no (no la esperaba: no hubo plan en el cap. 2), se_fue (eligió otra cosa), esperando (fue a la escalera con ella) | `cheshire_hall` |
+| 14 | Encerrada en la 207 | hecho | sin_explorar, explorada (acabó encerrada) | `habitacion_207` |
 | — | carácter de control | — | — | regla del registro 4 |
 
 - **Cuchillo (posición 2):** estado al **terminar** el cap. 3.
@@ -105,7 +107,7 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 - *Porqué «nunca» aunque se deduzca del cap. 2:* la posición describe el estado al terminar el capítulo y se lee sola; el detalle del cap. 2 está en la posición 6.
 - **Combinaciones imposibles entre posiciones** (Derek con el sándwich exige que Justin se lo pagara; «perdido» exige Verdad 1): no se validan una a una. El control detecta la copia equivocada, y un código inventado se acepta (regla de lectura 4).
 
-**PALABRA del cap. 3:** una por cada combinación alcanzable de Verdad, cuchillo y dibujo. Es la tabla de T-032, sin valor de lectura (regla de lectura 4). Si se queda con estas palabras o cambia, lo decide el autor en T-157.
+**PALABRA del cap. 3:** una por cada combinación alcanzable de Verdad, cuchillo y dibujo. Es la tabla de T-032, sin valor de lectura (regla de lectura 4). El autor las mantiene (2026-12-16, T-157).
 
 *Palabras* (T-032; espejo en `_datos/codigo/cap3` y `tests/combinaciones/capitulo-3.json`):
 
@@ -131,7 +133,7 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 **Lo que el cap. 3 no guarda, y por qué** (regla del registro 6):
 - **el expediente leído a medias:** no tiene efecto; el siguiente soporte vuelve a mostrar el fragmento 1 (M-11, V-6);
 - **los encuentros con Marta, el esquive y los encierros:** su efecto está en la cordura (C) y en el cuchillo (usado, perdido). Que hiriera a Marta lo dice el cuchillo;
-- **la 207, la escalera y Cheshire en el hall:** su efecto está en la afinidad y la cordura, y ningún capítulo previsto los lee. `cheshire_hall` y `habitacion_207` son candidatas baratas: se decide en T-157;
+- **la escalera y `cheshire_207`** (cómo trató a Cheshire en la 207): su efecto está en la afinidad y la cordura, y ningún capítulo previsto los lee. Cheshire en el hall y el encierro en la 207 sí se guardan (posiciones 13 y 14);
 - **el susto y los aseos:** van dentro de la cordura;
 - **el sándwich, el acertijo como objeto y la llave:** no cruzan (D-23, M-12).
 

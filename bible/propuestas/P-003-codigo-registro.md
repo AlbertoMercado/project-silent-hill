@@ -300,3 +300,5 @@ A2 de la versión 2, 2026-12-16, sesión distinta de A1 y de la A2 anterior (sub
 - [x] `hilos.md`, `contexto-minimo.md`, `cheshire.md` (CHE-08): nada (solo dicen «código»).
 
 *Nota de la A3:* el título «Eslabón del cap. 2» se queda (es la entrada al cap. 3). Ningún pasaje escrito cambia por el canon. Los cambios del cap. 3 (`Epílogo`, salidas, `Consulta Escritorio`) son T-157, T-158 y T-159.
+
+*Nota posterior (T-160, 2026-12-16):* en T-157 el autor mantuvo las 14 palabras del cap. 3 como PALABRA y añadió al registro las posiciones 13 (`cheshire_hall`) y 14 (`habitacion_207`). Están en `decisiones.md`.
