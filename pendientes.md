@@ -6,7 +6,7 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-16, en la rama `brainstorm-caps4-7`: esquema del cap. 4 cerrado (T-078), posición 15 del registro del cap. 3 (T-163 a T-166, ya en `integration` y `master`, `18fdbfa`) y vista previa de `master` en Netlify. El esquema y el borrador del cap. 4 solo están en `brainstorm-caps4-7`._
+_Actualizado: 2026-12-16, al cerrar la sesión de brainstorming del cap. 4 (rama `brainstorm-caps4-7`, sin rol fijo, a petición del autor): esquema del cap. 4 cerrado (T-078), posición 15 del registro del cap. 3 (T-163 a T-166) y vista previa de `master` en Netlify._
 
 **Abre con:** `Rol: autor. Tarea: T-144` (revisar la vista previa y pasarla a producción). Después, `Rol: diseno-capitulos. Tarea: T-168` (diseño del cap. 4), y T-167 (fragmento 2 como grabación) para diseno-narrativo.
 
@@ -17,12 +17,12 @@ _Actualizado: 2026-12-16, en la rama `brainstorm-caps4-7`: esquema del cap. 4 ce
 
 **Proceso:**
 1. **T-144:** revisar y publicar.
-2. **Antes de T-168:** llevar `brainstorm-caps4-7` a `integration` (con aprobación del autor), o diseñar desde esa rama.
-3. **T-168:** diseño, tabla de afinidad del capítulo, recorrido con aliada y la Verdad (T-038), qué pasa al registro del cap. 4. Al diseñar, cada decisión se clasifica: no viaja, va al registro o ya está en la afinidad o la cordura (`bible/decisiones.md`, «Reglas del registro» 6 y 7). El registro del cap. 3 queda **congelado** en cuanto se publique el cap. 4.
+2. **T-168:** leer `docs/ROLES.md`, `prompts/roles/diseno-capitulos.md`, el esquema, el borrador («Cap. 4») y `diseno/cap3/diseno.md` como modelo. Rama nueva desde `integration` (p. ej. `capitulo-4`).
+3. **Diseño:** tabla de afinidad del capítulo, recorrido con aliada y la Verdad (T-038), qué pasa al registro del cap. 4. Al diseñar, cada decisión se clasifica: no viaja, va al registro o ya está en la afinidad o la cordura (`bible/decisiones.md`, «Reglas del registro» 6 y 7). El registro del cap. 3 queda **congelado** en cuanto se publique el cap. 4.
 4. **Comprobaciones:** las de `AGENTS.md`.
 
 **Dónde se quedó:**
-- **Ramas:** `integration` = `master` = `18fdbfa`. `brainstorm-caps4-7` va por delante con el borrador, el esquema y estas tareas. Ramas para borrar (las borra el autor): `publicar-cap3` y `brainstorm-estructura`.
+- **Ramas:** `integration` lleva todo lo de la sesión (merge `2e1f6cf`, más este cierre si el autor lo aprueba). `master` = `18fdbfa`: tiene la posición 15 del cap. 3, pero no el borrador ni el esquema del cap. 4 (no se publican). Ramas para borrar (las borra el autor): `publicar-cap3`, `brainstorm-estructura` y `brainstorm-caps4-7`.
 - **Producción en Netlify:** sin tocar.
 - **Borrador de los caps. 4-7:** el cap. 4 está completo; quedan el enlace del 5 al 6, los secretos de Valerie y Derek y la mecánica de la sombra en los caps. 5-7.
 
