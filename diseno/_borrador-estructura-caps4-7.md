@@ -1,0 +1,129 @@
+# Borrador: estructura de los capítulos 4 a 7
+
+> **BORRADOR, NO ES CANON.** Sesión de brainstorming con el autor (rama `brainstorm-estructura`, 2026-12-16).
+> Nada de esto pasa a `bible/` ni a un diseño de capítulo hasta que el autor lo acepte capítulo a capítulo.
+> Cada apartado marca su estado: **ACORDADO** (el autor lo ha dicho o aceptado en la sesión),
+> **PROPUESTA** (idea de la IA sin confirmar) o **DUDA** (falta decidir).
+
+## Marco general
+
+- **Número de capítulos:** 7 (el autor lo da como casi seguro). Desbloquea en parte T-038 (Verdad desde el cap. 4).
+- **Idea original del autor** (resumen):
+  - **Cap. 4:** el exterior. Samantha descubre que no tiene adónde ir. Encuentro con Cheshire y el dibujo felino.
+  - **Cap. 5:** una mansión. La trama de Valerie y su secreto; Samantha decide si la ayuda.
+  - **Cap. 6:** los pasillos de un instituto. La trama de Derek; Samantha decide si lo ayuda y cómo.
+  - **Cap. 7:** un hospital. Los últimos fragmentos de la Verdad, la sombra que la persigue desde el cap. 4, la última consulta con Hartmann y el final.
+
+### Progresión de lugares · PROPUESTA
+
+Los lugares siguen la vida de Samantha (SAM-15). Los fragmentos salen en orden fijo (M-11), así que el lector puede leerlos «desfasados» respecto al lugar. No rompe nada: el lugar resuena igual.
+
+| Cap. | Lugar | Etapa que resuena | Fragmento natural |
+|---|---|---|---|
+| 4 | Exterior: barrio, calles; ¿su casa o el colegio, deformados? (DUDA) | infancia (8 y 11-12 años) | F2 (y F1 para quien no lo leyó en el cap. 3) |
+| 5 | Mansión de Valerie | la fachada perfecta (la protagonista es también una imagen idealizada, SAM-10) | F3 |
+| 6 | Instituto de Derek, y de Justin (cafetería, azotea, baños) | 16-17 años | F4, F5 |
+| 7 | **Hospital general, no Blackwood** (el del fragmento 6) | 17 años, el ingreso | F6 |
+
+- **Enlace del 6 al 7 · PROPUESTA:** el cap. 6 termina en la azotea con sirenas y el 7 empieza en un pasillo de urgencias. Es el orden real de la tragedia (SAM-16), y no se explica.
+- **Enlace del 5 al 6 · DUDA.** Opciones:
+  - a) **Una puerta «207»** al fondo de la mansión que da a un pasillo del instituto. Reutiliza el motivo de H-03.
+  - b) **Valerie la empuja hacia allí:** según la ayudara o no, le enseña la salida o la echa.
+  - c) **El jugador elige el orden de los caps. 5 y 6.** Exige cambiar el código encadenado (arquitectura). Se aparca.
+
+## Cap. 4: el encuentro con Cheshire
+
+### Con el dibujo · ACORDADO (ya era la siembra de H-16)
+
+**Cheshire exige el dibujo.**
+- **Si se lo da:** afinidad +. Cheshire acompaña a Samantha el resto del capítulo. Lo mira, se gira y Samantha la ve abrazarlo con los ojos cerrados. El dibujo sale del inventario.
+- **Si no se lo da:** afinidad −− («muchísimo»). Cheshire se va enfadada, con algo como «apáñatelas por tu cuenta, a ver cómo te va…», y Samantha recorre el exterior sola.
+
+### Sin el dibujo · ACORDADO (idea del autor)
+
+- **La escena:** Samantha ve a Cheshire ansiosa, buscando algo: se toca los bolsillos, rebusca entre las rocas. «¿Dónde está? ¿Dónde está? No puedo haberlo perdido… eso no…». No se explica. Siembra H-16 también sin el dibujo.
+- **Las consecuencias:** Cheshire está más irascible de lo normal.
+  - No penaliza directamente.
+  - No acompaña a Samantha ni le da pistas en todo el capítulo.
+  - **La afinidad no puede subir en este capítulo.**
+
+**Matices · PROPUESTA, sin confirmar:**
+- La afinidad no sube en el capítulo, pero lo que la baja sigue funcionando, para que el capítulo no sea «gratis».
+- **Encontrar el dibujo en el exterior.** El dibujo puede aparecer en un sitio que exija explorar (entre las rocas, en un charco). Si Samantha se lo da, recupera el encuentro bueno.
+
+### Compañía o Verdad · PROPUESTA
+
+Cheshire es el mecanismo de defensa (CHE-10), así que tenerla al lado tiene un coste:
+- **Con ella:** protege de la sombra (menos pérdida de cordura) y aparta a Samantha de los soportes de la Verdad. Tapa un documento, la hace cambiar de calle, dice «eso no te interesa».
+- **Sola:** más peligro, más soportes al alcance.
+
+Ninguna rama es «la buena».
+
+## Caps. 5 y 6: Valerie y Derek · PROPUESTA
+
+- **Espejos de Samantha:**
+  - **Valerie:** la doble vida y el secreto, como la negación.
+  - **Derek:** «nunca es suficiente», como el «soy un fraude» del fragmento 4.
+- **No es solo «ayudar o no», sino cómo:**
+  - **Valerie:** encubrir su secreto o ayudarla a admitirlo.
+  - **Derek:** alimentar su obsesión o ayudarle a parar.
+
+  Ayudarles a enfrentarse a su verdad es un ensayo de la decisión final, sin que nada lo diga.
+- **Vuelven en el cap. 7:** quien fue ayudado aparece en el hospital y ayuda contra la sombra, o deja un soporte de la Verdad. Llegar con 0, 1 o 2 aliados cambia el cap. 7.
+- Los secretos concretos de Valerie y Derek: **DUDA** (por desarrollar).
+
+## La sombra (caps. 4-7) · PROPUESTA
+
+- **Quién es:** la mujer de la planta 3 (MUJ-05), no un ente nuevo. El cap. 3 ya la siembra al salir por la puerta principal (el destello azulado, la figura a cuatro patas). Su «devuélveme mi cara» encaja con perseguirla. Sigue vigente MUJ-04: no se aclara qué es.
+- **Mecánica, ideas:**
+  - **Reglas que el lector aprende:** por ejemplo, la encuentra a través de los reflejos (espejos, cristales, charcos).
+  - **En cada encuentro:** esconderse, huir o enfrentarla, cada una con su coste de cordura.
+  - **Herirla con el cuchillo:** la herida se refleja en Samantha (M-15).
+  - **Un «rastro» acumulado** entre capítulos, que decide cuánto cuesta el enfrentamiento del cap. 7.
+  - **Tensión de tiempo:** posible `(after:)`. Hay que confirmar que funciona en Harlowe 3.3.9 y mirar `docs/HARLOWE-TRAMPAS.md` antes de diseñarlo.
+
+## El final (cap. 7) · ACORDADO en su estructura
+
+### Secuencia
+
+1. **La última sesión con Hartmann** (M-09, sin cambios). Hartmann pregunta «¿quién es Cheshire?». Con los 6 fragmentos, el jugador admite o niega la Verdad. Con 0-5 no puede admitirla.
+2. **Hartmann le pide que lo acompañe.**
+3. **Solo si admitió la Verdad aparece otra puerta.** Si Samantha la elige, dice algo como «Aún tengo algo que hacer…», y empieza la confrontación con Cheshire (M-09, por tramos, fijados al entrar).
+
+### Finales
+
+| Verdad | Puerta | Afinidad al entrar | Final |
+|---|---|---|---|
+| admitida | Cheshire | aliada | **Integración.** El único final en que Samantha sale del hospital (la maleta, el aspecto mezclado). Canon M-09 |
+| admitida | Cheshire | cómplice, recelosa u hostil | **Irreconciliables.** Sigue en el hospital, sin Cheshire, sin expresarse. Canon M-09 |
+| admitida | Hartmann | cualquiera | **NUEVO: lo sabe todo, pero no se enfrenta a sí misma** (abajo) |
+| sin Verdad (0-5 o la niega) | Hartmann | aliada | Cree a Cheshire: Hartmann es el malo. Canon M-09 |
+| sin Verdad | Hartmann | el resto | No confía en nadie, encerrada en la negación. Canon M-09 |
+
+### El final nuevo: la puerta de Hartmann con la Verdad · ACORDADO (con la precisión del autor)
+
+- **Cualquier afinidad lleva al mismo final.** La afinidad solo puede cambiar la última imagen de Cheshire.
+- **La terapia «avanza», pero Samantha no sale del hospital.** Precisión del autor:
+  - Integración es el único final con Samantha fuera del hospital, porque solo en él ha integrado a Cheshire, su versión «fuerte» para hacer frente a las adversidades.
+  - Sin ella, Samantha sigue siendo la «débil», que puede acabar recurriendo a la autolesión o a la negación para «salvarse» de los problemas.
+- **No recupera el «gracias…»:** solo se recupera en la confrontación, porque lo guarda Cheshire (CHE-15, SAM-16). Samantha sabe los hechos, pero se lleva la culpa intacta («gracias por enseñármelo»).
+- **Diferencia con «irreconciliables»:** allí rompió con Cheshire; aquí **lo ha aplazado**.
+- **Epílogo, PROPUESTA:** la puerta que no abrió, y al otro lado Cheshire esperando sola.
+  - **aliada:** triste, la deja ir («Cuando estés lista…»);
+  - **hostil:** dolida, de espaldas;
+  - **si le dio el dibujo en el cap. 4:** abrazándolo con los ojos cerrados.
+- **Qué le da al juego:** un dilema para quien admite la Verdad. Enfrentarse a Cheshire es el único camino a la integración, pero sin afinidad aliada sale peor que no ir. La afinidad es oculta, así que el jugador tiene que leer cómo le ha tratado Cheshire y apostar.
+- **Cuidado N8:** el riesgo de recaída se muestra con sobriedad (una conducta, un gesto), nunca con el método ni como algo inevitable o justificado. «Fuerte» y «débil» son palabras del autor para el diseño; el texto no debe presentar la autolesión ni la negación como una salvación.
+
+### Simetría sin la Verdad · PROPUESTA, sin confirmar
+
+Sin la Verdad, la otra puerta aparece solo con afinidad aliada, y Cheshire ofrece **huir con ella** («Él no quiere ayudarte»). Sería el camino al final «Hartmann es el malo», en vez de llegar a él siguiendo al doctor. Así hay elección en todas las ramas.
+
+## Qué falta (próximas sesiones)
+
+- **Cap. 4:** cómo es el exterior y por qué «no hay sitio adonde ir»; dónde están los soportes de la Verdad.
+- **Enlace del 5 al 6** (a, b o c).
+- **Secretos de Valerie y Derek**, y en qué consiste «ayudar» en cada caso.
+- **Mecánica de la sombra**, y si su rastro cruza en el código (un eslabón nuevo o una dimensión de cada Pn).
+- **Confirmar los matices sin el dibujo** y la simetría sin la Verdad.
+- **Reparto de soportes de la Verdad por capítulo** (T-038: al menos uno más de los fragmentos que reparte, y F6 legible en el cap. 7 para quien llegue con 5).
