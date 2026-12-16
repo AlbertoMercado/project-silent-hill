@@ -228,3 +228,9 @@ tw-story tw-passage[tags~="escena-principal"] .titulo {
   max-width:40rem; margin:0 auto; gap:1rem;
 }
 .nav-libro a{ font-weight:600; }
+/* El lector de la Verdad pinta los enlaces con (display:"_frag/verdad/navegacion"): Harlowe los mete en un
+   tw-expression y un tw-collapsed, y el flex solo vería un hijo. Con display:contents, cada hook es un hijo del
+   flex (Anterior a la izquierda, Siguiente a la derecha); los (if:) vacíos se quitan para que no ocupen hueco. */
+.nav-libro > tw-expression[name="display"],
+.nav-libro > tw-expression[name="display"] > tw-collapsed{ display:contents; }
+.nav-libro > tw-expression[name="display"] tw-expression[name="if"]{ display:none; }

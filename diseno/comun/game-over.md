@@ -54,15 +54,12 @@ Ninguna (D-04; DUDA-3 a).
 ## Narración
 <!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
 En un rincón de la habitación, sentada en el suelo, con la espalda contra la pared, está Samantha. La camisa de fuerza le sujeta los brazos cruzados sobre el pecho. Tiene el pelo desordenado y la mirada perdida en algún punto de las baldosas. De vez en cuando, un parpadeo que no controla le cruza la cara.
-
 En lo alto de la pared, la ventana pequeña con sus tres barrotes. Debajo, el escritorio metálico y su silla, la cama individual con el colchón hundido y, a un lado, la puerta del baño. Huele a desinfectante y a humedad.
-
 Al otro lado de la puerta de metal gris, en el pasillo, el Dr. Samuel Hartmann mira por la mirilla. Se queda así un momento. Da un pequeño suspiro y se aparta de la puerta.
 
 (text-colour:navy)[Dr. Hartmann:] —Lo siento, Sam…
 
 Sus pasos se alejan por el pasillo hasta que dejan de oírse.
-
 Samantha no se mueve.
 
 <span class="titulo">GAME OVER</span>
@@ -71,15 +68,12 @@ Samantha no se mueve.
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 En un rincón de la habitación, sentada en el suelo, con la espalda contra la pared fría, está Samantha. La camisa de fuerza le sujeta los brazos cruzados sobre el pecho; la tela, gruesa y áspera, apenas cede cuando respira. Tiene el pelo desordenado y la mirada perdida en algún punto de las baldosas. De vez en cuando, un parpadeo que no controla le cruza la cara.
-
 En lo alto de la pared, la ventana pequeña con sus tres barrotes. Debajo, el escritorio metálico y su silla, la cama individual con el colchón hundido y, a un lado, la puerta del baño. Huele a desinfectante, a metal oxidado y a humedad.
-
 Al otro lado de la puerta de metal gris, en el pasillo, el Dr. Samuel Hartmann mira por la mirilla. Se queda así un momento. Da un pequeño suspiro y se aparta de la puerta.
 
 (text-colour:navy)[Dr. Hartmann:] —Lo siento, Sam…
 
 Sus pasos se alejan por el pasillo, cada vez más débiles, hasta que dejan de oírse.
-
 Samantha no se mueve.
 
 <span class="titulo">GAME OVER</span>

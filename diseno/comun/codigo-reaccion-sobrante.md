@@ -68,6 +68,7 @@ Ironía ante el exceso («¿y todo esto?») que se agria nivel a nivel; enfado c
 Se inclina hacia delante, con los ojos entornados y la sonrisa intacta.
 
 (text-colour:purple)[Cheshire: ] —¿O es que vienes de más adelante y no me lo has contado?]
+
 (else-if:$codigo's intentos is 2)[Esta vez la risita no llega. Cheshire aparta la mirada del código como quien aparta un plato que no ha pedido.
 
 (text-colour:purple)[Cheshire: ] —Otra vez de más. ¿Qué es todo esto? ¿Te lo has inventado?
@@ -75,6 +76,7 @@ Se inclina hacia delante, con los ojos entornados y la sonrisa intacta.
 La oscuridad se encoge a su alrededor, apretada, como si contuviera el aliento.
 
 (text-colour:purple)[Cheshire: ] —Lo que te pedí. Nada más. ¿Tan difícil es?]
+
 (else:)[Cheshire da un paso hacia delante. Sus ojos brillan en la oscuridad, sin rastro de juego.
 
 (text-colour:purple)[Cheshire: ] —Basta de adornos. Quiero lo último que leíste antes de venir. Lo último, ¿entiendes? Tal cual estaba escrito —hace una pausa—. Ni más… ni menos.

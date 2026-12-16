@@ -12,6 +12,9 @@
 - En los fragmentos de la Verdad (papel claro, `.pagina-libro`) Samantha va en ocre `(text-colour:#7a5c00)`: el amarillo no se lee sobre el papel.
 - Raya larga `—`; acotaciones entre rayas. Samantha: dudas, preguntas cortas. Cheshire: ironía y frases abiertas. Hartmann: calma clínica. Marta: órdenes secas.
 
+## Maquetación
+- EST-02 [CANON] (decidido por el autor, 2026-12-15, T-141; así están los caps. 1 y 2). La narración va seguida, sin líneas vacías entre párrafos. Un bloque de diálogo lleva una línea vacía antes y, si sigue narración, otra después; sus líneas van juntas. Las opciones de cada pasaje, tras una línea vacía. *Porqué:* separa a simple vista lo que se cuenta de lo que se dice.
+
 ## Reglas para la IA que enriquece texto
 1. No cambiar hechos, orden de eventos ni diálogos (salvo ortografía) sin pedirlo.
 2. Detalles sensoriales nuevos: solo si son **neutros** (textura, luz, sonido ambiente) y **coherentes con el canon**; se listan en AÑADIDOS.

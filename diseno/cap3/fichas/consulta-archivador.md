@@ -41,7 +41,6 @@ Parálisis, miedo a saber.
 <!-- Texto del autor (T-060): caso 1, base «Archivador» del .twee, en presente, con «está», «son» y «el cajón entreabierto» (como en `consulta`); caso 2, borrador desde el caso 1, aprobado por el autor tal cual (2026-12-05). Enlaces decididos por el autor el mismo día (D1 a, D3 «Leer expediente»).
 Texto plano por casos: la implementación lo traduce a Harlowe. En el cap. 3 el lector siempre abre el fragmento 1 (V-1). -->
 **Caso 1. Primera visita**
-
 Samantha se coloca frente al archivador.
 El cajón entreabierto parece una boca a medio abrir, rebosante de carpetas apiladas con nombres que apenas reconoce.
 Recorre con sus dedos los lomos ásperos, uno tras otro. El roce del cartón y el sonido seco del papel son lo único que rompe el silencio de la sala.
@@ -62,9 +61,7 @@ Como si una voz susurrara en la oscuridad de su mente: *"No lo leas… no querr�
 Samantha traga saliva.
 Mira hacia la puerta, aún entreabierta.
 El doctor Hartmann puede regresar en cualquier momento.
-
 **Caso 2. Visitas siguientes (no lo leyó, o lo cerró a medias)**
-
 Samantha vuelve a colocarse frente al archivador.
 Esta vez no necesita buscar. Sus dedos van directos a la carpeta, sin rozar las demás, como si ya conocieran el camino.
 Ahí sigue. El mismo nombre, con la misma letra inclinada, firme, inconfundible:
@@ -77,7 +74,6 @@ La misma voz vuelve a susurrar en la oscuridad de su mente: *"No lo leas… no q
 Samantha traga saliva.
 Mira hacia la puerta, aún entreabierta.
 El doctor Hartmann puede regresar en cualquier momento.
-
 **Enlaces (los dos casos)**
 - «Leer expediente»: abre la lectura con el lector común (`_frag/verdad/enlace_abrir`, fragmento 1) y va a `Expediente`.
 - «Revisar el escritorio»: va a `Consulta Escritorio`.
@@ -86,7 +82,6 @@ El doctor Hartmann puede regresar en cualquier momento.
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Caso 1. Primera visita**
-
 Samantha se coloca frente al archivador. Huele a cartón y a polvo.
 El cajón entreabierto parece una boca a medio abrir, rebosante de carpetas apiladas con nombres que apenas reconoce.
 Recorre con sus dedos los lomos ásperos, uno tras otro. El roce del cartón y el sonido seco del papel son lo único que rompe el silencio de la sala.
@@ -107,9 +102,7 @@ Como si una voz susurrara en la oscuridad de su mente: *“No lo leas… no quer
 Samantha traga saliva.
 Mira hacia la puerta, aún entreabierta.
 El doctor Hartmann puede regresar en cualquier momento.
-
 **Caso 2. Visitas siguientes (no lo leyó, o lo cerró a medias)**
-
 Samantha vuelve a colocarse frente al archivador. El mismo olor a cartón y a polvo.
 Esta vez no necesita buscar. Sus dedos van directos a la carpeta, sin rozar las demás, como si ya conocieran el camino.
 Ahí sigue. El mismo nombre, con la misma letra inclinada, firme, inconfundible:
@@ -122,7 +115,6 @@ La misma voz vuelve a susurrar en la oscuridad de su mente: *“No lo leas… no
 Samantha traga saliva.
 Mira hacia la puerta, aún entreabierta.
 El doctor Hartmann puede regresar en cualquier momento.
-
 **Enlaces (los dos casos)**
 - «Leer expediente»: abre la lectura con el lector común (`_frag/verdad/enlace_abrir`, fragmento 1) y va a `Expediente`.
 - «Revisar el escritorio»: va a `Consulta Escritorio`.

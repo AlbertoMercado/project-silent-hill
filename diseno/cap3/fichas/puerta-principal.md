@@ -47,9 +47,7 @@ El vestíbulo parece contener la respiración con ella. Samantha se acerca despa
 Se detiene frente al portón doble de madera y cristal, tan imponente como las rejas de una prisión. Alza la mano hacia el pomo. Duda. Mira a su alrededor: la recepción está vacía. Nadie parece prestarle atención.
 Traga saliva.
 Sus dedos temblorosos se cierran sobre el pomo frío. Gira con fuerza.
-
 Clac.
-
 El sonido de un cerrojo basta para helarle la sangre. Tira con rabia, golpea la puerta con la palma. Nada.
 
 (text-colour:yellow)[Samantha:] —¡Maldita sea!
@@ -67,9 +65,7 @@ El plan de salir por la puerta principal ha fallado… pero tal vez aquel destel
 (else:)[
 Sus pasos la llevan otra vez hasta el portón doble, casi sin pensarlo, como si el cuerpo se negara a aceptar lo que la cabeza ya sabe. La madera y el cristal siguen ahí, inmóviles, indiferentes a su urgencia.
 Apoya la mano en el pomo. El metal está tan frío como la primera vez. Lo gira. Tira una vez, y otra. El cerrojo responde con el mismo chasquido seco, una negativa que ya conoce de memoria.
-
 Clac.
-
 Samantha apoya la frente contra la madera y suelta un pequeño suspiro, apenas un hilo de aire. Aun así, sus dedos vuelven a cerrarse sobre el pomo y tiran una última vez, sin fuerza, como quien llama a una puerta sabiendo que nadie va a abrir.
 A su espalda, el hall le devuelve el eco de su propio suspiro.
 ]
@@ -83,9 +79,7 @@ El vestíbulo parece contener la respiración con ella. Samantha se acerca despa
 Se detiene frente al portón doble de madera y cristal, tan imponente como las rejas de una prisión. Alza la mano hacia el pomo. Duda. Mira a su alrededor: la recepción está vacía. Nadie parece prestarle atención.
 Traga saliva.
 Sus dedos temblorosos se cierran sobre el pomo frío. Gira con fuerza.
-
 Clac.
-
 El sonido de un cerrojo basta para helarle la sangre. Tira con rabia, golpea la puerta con la palma. La madera responde con un golpe sordo y un escozor que le sube por la mano. Nada.
 
 (text-colour:yellow)[Samantha:] —¡Maldita sea!
@@ -103,9 +97,7 @@ El plan de salir por la puerta principal ha fallado… pero tal vez aquel destel
 (else:)[
 Sus pasos la llevan otra vez hasta el portón doble, casi sin pensarlo, como si el cuerpo se negara a aceptar lo que la cabeza ya sabe. La madera y el cristal siguen ahí, inmóviles, indiferentes a su urgencia. Huele a cera y a barniz viejo.
 Apoya la mano en el pomo. El metal está tan frío como la primera vez. Lo gira. Tira una vez, y otra. El cerrojo responde con el mismo chasquido seco, una negativa que ya conoce de memoria.
-
 Clac.
-
 Samantha apoya la frente contra la madera y suelta un pequeño suspiro, apenas un hilo de aire. Aun así, sus dedos vuelven a cerrarse sobre el pomo y tiran una última vez, sin fuerza, como quien llama a una puerta sabiendo que nadie va a abrir.
 A su espalda, el hall le devuelve el eco de su propio suspiro.
 ]

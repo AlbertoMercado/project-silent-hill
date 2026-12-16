@@ -37,7 +37,7 @@ Samantha se queda mirándola. Es la hoja sobre la que él estaba inclinado, est�
 (link: "Coger la hoja")[
 (set:$estado's inventario to it + (a: "Dibujo"))
 (go-to: "Cafetería Dibujo")
-]<br>
+]
 (if: $estado's cap3's cola is "pendiente")[(link-goto: "Ir a la barra", "Cafetería Cola")<br>]\
 (link: "Volver al hall")[
 (if: $estado's cap3's consulta is "oculta")[
@@ -80,15 +80,21 @@ Se queda parada delante de los sándwiches, dudando, hasta que alguien carraspea
 Al final de la barra la espera la cajera, una mujer de mediana edad con el pelo recogido en una redecilla y cara de haber visto pasar a demasiada gente. Mira el sándwich, teclea algo en la caja, que suelta un pitido seco, y le dice el precio sin levantar la vista.
 Samantha se lleva las manos a los bolsillos del pantalón. Nada. Prueba en el otro. Nada. Ni una moneda, ni un billete. No tiene dinero. Claro que no tiene dinero.
 La cajera levanta por fin la mirada y espera. Detrás, la fila espera también. Samantha nota el calor subiéndole por el cuello, las palabras atascadas en la garganta, la bandeja de repente demasiado pesada entre las manos…
+
 (text-colour:#c0803a)[Chico:] —Yo lo pago.
+
 La voz suena a su espalda. Samantha se gira.
 Es él. El chico de la mesa del fondo, con su sudadera negra. Le sonríe, y le tiende un billete a la cajera por encima del hombro de Samantha como si fuera lo más normal del mundo.
 Samantha vuelve a sentir que las mejillas le arden. Pero esta vez no aparta la mirada. La pregunta se le escapa antes de pensarla:
+
 (text-colour:yellow)[Samantha:] —¿Quién eres?
+
 La sonrisa del chico se apaga. No de golpe, sino poco a poco, como una luz que alguien baja con cuidado, y en su lugar queda un gesto triste. Hondo. Algo que Samantha no sabe leer.
 No dice nada. Se ajusta la capucha, que le cubre el pelo y los ojos, se da la vuelta y se aleja entre las mesas.
 Samantha se queda mirándolo, confundida, con la boca todavía entreabierta. Quiere decir algo más, ir tras él…
+
 (text-colour:grey)[Cajera:] —¿Lo vas a coger o no? —La cajera le pone el cambio sobre el mostrador. Detrás, alguien resopla. Otro se queja en voz alta.
+
 Samantha agarra el sándwich, lo guarda y se aparta de la fila.
 Cuando vuelve a buscarlo con la mirada, el chico ya no está.
 

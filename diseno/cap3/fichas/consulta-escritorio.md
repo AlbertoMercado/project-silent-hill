@@ -13,7 +13,7 @@ salidas: [cap3/consulta/archivador, cap3/hall]
 longitud: media
 ---
 <!--
-Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «Consulta Escritorio». Decisiones: D-31; H-09 (diseno/cap3/diseno.md).
+Esqueleto de diseno-capitulos (T-002, 2026-11-27). Pasaje: «Consulta Escritorio». Decisiones: D-31, D-48; H-09 (diseno/cap3/diseno.md).
 Lo que sale de una variable de estado se nombra con su clave de D-34. Siguiente paso: preparacion-pasaje («Narración»).
 Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
@@ -30,6 +30,7 @@ En el escritorio de Hartmann, tres expedientes llaman la atención de Samantha.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Base: «Escritorio» del `.twee`, con lo que quita D-31.
+- **Presentación de las citas (D-48; autor, 2026-12-15):** las líneas de los expedientes («> ») se ven sobre notas de papel pequeñas, con el estilo de los documentos (`.pagina-libro nota-papel`, como el acertijo de D-47). El texto no cambia.
 
 ## Prohibido
 - Nombrar a Justin, Valerie o Derek: ningún nombre aparece en el cap. 3 (JUS-02, VAL-04, DER-03); el de Derek, tachado como en el `.twee` (D-31)
@@ -48,33 +49,21 @@ Texto plano: la implementación lo traduce a Harlowe (las citas, en el estilo de
 Samantha se acerca al escritorio.
 El olor a papel viejo y a tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe de dónde procede.
 Los documentos están esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados. Entre el desorden destacan tres expedientes.
-
 El primero es grueso, de varias páginas grapadas, con la fecha de ingreso en la cabecera y una firma al pie. Habla de una joven de buena presencia, descrita con palabras pulidas:
-
 > *Porte elegante, conducta envidiable, modelo de perfección ante los demás.*
-
 Pero, conforme avanza la lectura, las frases se tuercen:
-
 > *Oculto secreto que genera vergüenza persistente.*
 > *Doble vida que amenaza con destruir su autoimagen.*
-
 Samantha traga saliva. Una punzada incómoda le recorre el pecho.
-
 El segundo, igual de completo, está encabezado por un nombre tachado con bolígrafo. Habla de un muchacho deportista, obsesionado con su rendimiento físico:
-
 > *Entrenamientos compulsivos, obsesión con la imagen corporal, dependencia creciente de sustancias dopantes. Conducta asociada a cuadros de drogadicción.*
-
 Las últimas líneas parecen escritas con más prisa:
-
 > *Pérdida de control, agresividad en aumento, riesgo para sí mismo y para otros.*
-
 El tercero es apenas una hoja suelta, metida entre los otros dos casi como por descuido. No tiene fecha de ingreso, ni registro de sesiones, ni tratamiento, ni firma. Solo notas a mano, apuntadas con prisa:
-
 > *Adolescente. Introvertido.*
 > *Le cuesta relacionarse con…*
 > *¿Conducta depresiva? ¿Desde cuándo?*
 > *No habla de…*
-
 En los márgenes hay dibujos de tinta negra: figuras de cuerpos caídos, paisajes derruidos.
 Samantha le da la vuelta a la hoja. Por detrás no hay nada más. Es mucho más pobre que los otros dos. Frunce el ceño, sin saber muy bien qué pensar de eso.
 Deja escapar un leve suspiro. No sabe por qué… pero cada expediente parece resonar con algo en su memoria, como si esas personas a las que nunca ha visto fueran más cercanas de lo que debería admitir.
@@ -89,33 +78,21 @@ De pronto, un leve ruido en el pasillo le hace levantar la cabeza. Nada. Solo el
 Samantha se acerca al escritorio.
 El olor a papel viejo y a tinta seca impregna el aire, mezclado con un leve aroma a tabaco que no sabe de dónde procede.
 Los documentos están esparcidos, algunos abiertos, otros apenas sujetos por clips oxidados. Entre el desorden destacan tres expedientes.
-
 El primero es grueso, de varias páginas grapadas, con la fecha de ingreso en la cabecera y una firma al pie. Habla de una joven de buena presencia, descrita con palabras pulidas:
-
 > *Porte elegante, conducta envidiable, modelo de perfección ante los demás.*
-
 Pero, conforme avanza la lectura, las frases se tuercen:
-
 > *Oculto secreto que genera vergüenza persistente.*
 > *Doble vida que amenaza con destruir su autoimagen.*
-
 Samantha traga saliva. Una punzada incómoda le recorre el pecho.
-
 El segundo, igual de completo, está encabezado por un nombre tachado con bolígrafo. Habla de un muchacho deportista, obsesionado con su rendimiento físico:
-
 > *Entrenamientos compulsivos, obsesión con la imagen corporal, dependencia creciente de sustancias dopantes. Conducta asociada a cuadros de drogadicción.*
-
 Las últimas líneas parecen escritas con más prisa:
-
 > *Pérdida de control, agresividad en aumento, riesgo para sí mismo y para otros.*
-
 El tercero es apenas una hoja suelta, metida entre los otros dos casi como por descuido. No tiene fecha de ingreso, ni registro de sesiones, ni tratamiento, ni firma. Solo notas a mano, apuntadas con prisa:
-
 > *Adolescente. Introvertido.*
 > *Le cuesta relacionarse con…*
 > *¿Conducta depresiva? ¿Desde cuándo?*
 > *No habla de…*
-
 En los márgenes hay dibujos de tinta negra: figuras de cuerpos caídos, paisajes derruidos.
 Samantha le da la vuelta a la hoja. Está fría al tacto. Por detrás no hay nada más. Es mucho más pobre que los otros dos. Frunce el ceño, sin saber muy bien qué pensar de eso.
 Deja escapar un leve suspiro. No sabe por qué… pero cada expediente parece resonar con algo en su memoria, como si esas personas a las que nunca ha visto fueran más cercanas de lo que debería admitir.

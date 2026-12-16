@@ -48,9 +48,13 @@ Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de f
 Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
 Saca el cuchillo.
 El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+
 (text-colour:red)[Enfermera Marta:] —¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+
 Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+
 (text-colour:red)[Enfermera Marta:] —No sabes lo que estás haciendo… —murmura, avanzando un paso más.
+
 De pronto, la enfermera se abalanza sobre ella.
 El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el antebrazo.
 El grito de la enfermera resuena por la estancia.
@@ -59,7 +63,9 @@ Cuando llega al hall principal, se detiene, apoyándose contra la pared. Se llev
 Mira.
 Una línea roja, idéntica a la herida que le ha hecho a Marta, se abre en su propia piel.
 Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+
 (text-colour:yellow)[Samantha:] —¿Qué… qué me está pasando…?
+
 El filo sigue manchado. Y ahora, también, lo está ella.
 
 **Enlaces**
@@ -71,9 +77,13 @@ Marta avanza hacia ella con pasos firmes, los labios apretados en una mueca de f
 Samantha retrocede, temblando. Sus dedos se deslizan por la cintura hasta sentir el frío del metal.
 Saca el cuchillo.
 El brillo apagado del filo hace que Marta se detenga unos segundos, arqueando una ceja.
+
 (text-colour:red)[Enfermera Marta:] —¿De dónde has sacado eso? —pregunta con tono de incredulidad y desprecio.
+
 Samantha no responde. Su respiración entrecortada es lo único que llena el silencio. Sujeta el cuchillo con ambas manos, temblorosas, pero con la punta siempre hacia adelante.
+
 (text-colour:red)[Enfermera Marta:] —No sabes lo que estás haciendo… —murmura, avanzando un paso más.
+
 De pronto, la enfermera se abalanza sobre ella.
 El instinto se impone. Samantha da un paso lateral y lanza un movimiento horizontal con el cuchillo. El filo roza la piel de Marta, abriéndole un corte superficial en el antebrazo.
 El grito de la enfermera resuena por la estancia.
@@ -82,7 +92,9 @@ Cuando llega al hall principal, se detiene, apoyándose contra la pared. Huele a
 Mira.
 Una línea roja, idéntica a la herida que le ha hecho a Marta, se abre en su propia piel.
 Su respiración se acelera aún más. El cuchillo tiembla en su mano.
+
 (text-colour:yellow)[Samantha:] —¿Qué… qué me está pasando…?
+
 El filo sigue manchado. Y ahora, también, lo está ella.
 
 **Enlaces**

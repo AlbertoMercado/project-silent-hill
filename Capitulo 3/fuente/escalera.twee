@@ -20,7 +20,7 @@
 (display:"_frag/afinidad/cambiar")
 }(display:"_frag/cap3/cheshire/acertijo")
 
-]]\
+]<br>]\
 [[Alejarse de la escalera->Hall]]
 
 
@@ -29,11 +29,17 @@
      Cheshire esperaba tras la escalera (D-07): el plan fallido del cap. 2 (CHE-07). Lo muestra Escalera.
      Ficha: diseno/cap3/fichas/escalera-plan.md. -->Samantha se acerca a la escalera con paso inseguro. El aire, junto a los peldaños, huele a polvo. Entre los barrotes de la barandilla, una silueta la observa. Cheshire.
 La chica gótica asoma medio rostro desde su escondite, con los ojos brillándole de picardía, y le hace señas con la mano para que se acerque más.
+
 (text-colour:purple)[Cheshire: ] —Espero que ese peñazo de doctor no te haya dado mucho la lata —dice, en un susurro que suena a canturreo—. Es una pena que el plan no saliera bien…
+
 Samantha suspira y baja la mirada un instante.
+
 (text-colour:yellow)[Samantha:] —No fue culpa tuya. Esa enfermera… ¿por qué me tendrá tanta manía?
+
 Cheshire pone los ojos en blanco y sale un poco más de su escondite. Sobre ellas, un fluorescente parpadea.
+
 (text-colour:purple)[Cheshire: ] —¿Y quién sabe? Olvídate de esa amargada. —Se balancea sobre los talones, como si no pudiera estarse quieta—. Tengo otra idea. Si aún quieres salir de aquí, claro.
+
 Samantha entrecierra los ojos, dudando. Pero al final asiente.
 
 
@@ -46,7 +52,6 @@ Samantha entrecierra los ojos, dudando. Pero al final asiente.
 }Samantha se acerca despacio a la escalera. Su pie se posa sobre el primer peldaño, y una punzada le recorre la espalda.
 (if: _mujer)[El recuerdo del tercer piso, de aquella mujer de movimientos antinaturales, todavía la persigue.]\
 (else:)[No sabría explicarlo, pero se siente observada por alguien en la oscuridad.]
-
 Le tiemblan las piernas. Desde arriba le llega un aire más frío.
 Alza la vista hacia la oscuridad que cubre los pisos superiores. Allí, en la penumbra, algo parece moverse. Una silueta.
 Se le agita la respiración.
@@ -55,24 +60,34 @@ Se le agita la respiración.
 (else:)[(text-colour:yellow)[Samantha:] —¿Qué es eso…?]
 
 Entrecierra los ojos, intentando distinguir si de verdad hay alguien… o si su mente le está jugando otra mala pasada. Entonces, un destello azul. La figura se inclina y, de pronto, salta hacia ella.
+
 (text-colour:purple)[Cheshire: ] —¡Buu!
+
 El grito retumba justo antes de que un cuerpo aterrice con agilidad frente a Samantha.
 La sorpresa es tan brutal que las piernas le fallan. Tropieza hacia atrás y la cabeza le choca contra la pared con un golpe seco. Samantha gime y se lleva una mano a la nuca. El golpe le deja un zumbido en los oídos. Se mira los dedos: no hay sangre. Cuando alza la mirada, la rabia le hierve en los ojos.
 Cheshire está al pie de la escalera, con las manos tapándose la boca, como una niña que ha llevado una broma demasiado lejos.
+
 (text-colour:yellow)[Samantha:] —¿Qué demonios crees que estás haciendo?
+
 Cheshire corre hacia ella y junta las manos frente a la cara, en un gesto teatral de disculpa.
+
 (text-colour:purple)[Cheshire: ] —¡Lo siento, lo siento! No pensé que te asustarías tanto…\
 (if: $estado's cap3's cheshire_207 is "vista")[
 (text-colour:purple)[Cheshire: ] —Primero te abro la puerta de tu cuarto y ahora te tiro al suelo —añade, con una mueca—. Una de cal y otra de arena, ¿eh?]
+
 Samantha la fulmina con la mirada.\
 (if: _mujer)[
 (text-colour:yellow)[Samantha:] —Creía que eras otra persona…
+
 Cheshire arquea una ceja y ladea la cabeza, con genuina curiosidad.
+
 (text-colour:purple)[Cheshire: ] —¿Y quién iba a ser?
 (text-colour:yellow)[Samantha:] —Olvídalo…]
 
 Una sonrisa traviesa vuelve a los labios de Cheshire, como si la tensión se hubiera desvanecido de un plumazo.
+
 (text-colour:purple)[Cheshire: ] —Te lo compensaré, ¿vale? Todavía quieres salir de aquí, ¿verdad?
+
 Samantha, todavía frotándose la nuca, asiente a regañadientes.
 
 
@@ -80,8 +95,13 @@ Samantha, todavía frotándose la nuca, asiente a regañadientes.
 <!-- lee: — | escribe: —
      Cheshire revela la puerta del patio tras la escalera (D-08, D-09, HOS-08) y se queda junto a ella, para que se le
      pueda preguntar por el acertijo (D-41). Lo muestra Escalera siempre. Ficha: diseno/cap3/fichas/escalera-patio.md. -->(text-colour:purple)[Cheshire: ] —Pues conozco un modo.
+
 La sonrisa de Cheshire se ensancha. Con un ademán amplio, cómplice, señala un rincón en sombra detrás de la escalera, donde Samantha no había reparado hasta ahora: una puerta pequeña, casi escondida, encajada bajo los peldaños. Del rincón llega un olor a humedad estancada.
+
 (text-colour:purple)[Cheshire: ] —Esa puerta da al patio. —Da un par de saltitos hasta ella y apoya la mano en el picaporte—. Y desde allí… bueno, digamos que hay un modo de salir al exterior. ¿O no te fías de mí?
+
 Le guiña un ojo, sin esperar respuesta.
+
 (text-colour:purple)[Cheshire: ] —Te espero fuera.
+
 Samantha mira la puerta, con el estómago encogido. Ese nuevo camino puede ser una salida tanto como una trampa.

@@ -42,9 +42,7 @@ Ninguna.
 <!-- Texto del autor (T-060): base, «Expediente» del .twee; el pasaje `Cerrar` desaparece (D-44) y el enlace va directo al pasaje de cierre. Enlace «Cerrar expediente», como el .twee (decidido por el autor el 2026-12-05: opción a, frente a dos textos según si llegó al final o «Cerrar la carpeta»).
 Texto plano por casos: la implementación lo traduce a Harlowe. Este pasaje no tiene texto narrativo propio: las páginas son fichas comunes (`diseno/verdad/fragmento-1-pagina-1.md`…`-3.md`) y «← Anterior / Siguiente →» es del lector común. Nota para implementacion: el envoltorio de la navegación (`<div class="nav-libro">` en el .twee) lo pone el capítulo (`docs/VERDAD.md`). -->
 **Todas las páginas**
-
 La página actual del expediente (común, `_frag/verdad/pagina`) y, debajo, la navegación común: «← Anterior» (salvo en la página 1) y «Siguiente →» (salvo en la última).
-
 **Enlace «Cerrar expediente»** (en todas las páginas; mismo texto en los dos casos)
 - Caso A. En esta lectura llegó a la última página, aunque después retrocediera (`$lectura's completo`): suma la Verdad (`_frag/verdad/completar`), `consulta` pasa a cerrada, afinidad −5 (`_frag/afinidad/cambiar`) y va a `Expediente Completo`.
 - Caso B. No llegó a la última página: no cambia nada y va a `Expediente Incompleto`.
@@ -52,9 +50,7 @@ La página actual del expediente (común, `_frag/verdad/pagina`) y, debajo, la n
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
 **Todas las páginas**
-
 La página actual del expediente (común, `_frag/verdad/pagina`) y, debajo, la navegación común: «← Anterior» (salvo en la página 1) y «Siguiente →» (salvo en la última).
-
 **Enlace «Cerrar expediente»** (en todas las páginas; mismo texto en los dos casos)
 - Caso A. En esta lectura llegó a la última página, aunque después retrocediera (`$lectura's completo`): suma la Verdad (`_frag/verdad/completar`), `consulta` pasa a cerrada, afinidad −5 (`_frag/afinidad/cambiar`) y va a `Expediente Completo`.
 - Caso B. No llegó a la última página: no cambia nada y va a `Expediente Incompleto`.

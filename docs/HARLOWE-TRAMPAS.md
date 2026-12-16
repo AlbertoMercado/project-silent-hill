@@ -33,8 +33,18 @@ Un `(if:)` falso deja su salto de línea, y la pantalla se llena de huecos. Con 
 ```
 El `<br>` va **dentro** del hook, para que el salto solo exista si el enlace se ve. Ejemplos: `cafeteria.twee`, `biblioteca.twee`, `aseos.twee`.
 
+### Opciones separadas por una línea en blanco
+Un `<br>` al final de una línea suma su salto al de la propia línea: entre esa opción y la siguiente queda una línea en blanco (T-146). Una opción que siempre se ve no lleva `<br>`; basta el salto de línea:
+```
+(link: "Coger la hoja")[
+(go-to: "Cafetería Dibujo")
+]
+(link: "Volver al hall")[
+```
+El `<br>` solo va con `\` detrás (la opción condicional de arriba) o dentro de un bloque `{ }`, donde los saltos del código no cuentan (el menú del hall, `hall.twee`). `python3 tools/lint_twee.py` lista en «Saltos dobles» las líneas que acaban en `<br>` fuera de `{ }`.
+
 ### Citas de documento
-En la ficha, las líneas de un documento se marcan con «> ». En el pasaje van en `<blockquote>`, porque Harlowe 3.3.9 pinta el «>» tal cual. Ejemplo: el escritorio de la consulta (`consulta.twee`).
+En la ficha, las líneas de un documento se marcan con «> ». En el pasaje van en `<blockquote>` o, si son un papel que lee el personaje, en `<div class="pagina-libro nota-papel">`, porque Harlowe 3.3.9 pinta el «>» tal cual. Ejemplos: el escritorio de la consulta (`consulta.twee`, D-48) y el acertijo (`biblioteca.twee`, D-47).
 
 ### Códigos con guion bajo
 Un código como `HELP_UNARMED_4_SNOW` escrito con `(print:)`, o la variable suelta en el texto, se rompe: Harlowe lee `_UNARMED` como una variable temporal. Se muestra con `(verbatim-print:)`:
@@ -65,6 +75,9 @@ Harlowe 3.3.9 elige el pasaje de arranque **antes** de ejecutar los scripts. El 
 Harlowe no tiene forma de cambiar el destino de todos los enlaces de un pasaje: `(click: ?Link)[(goto:)]` se probó, y gana el enlace original. Por eso el desvío al Game Over es un script (`docs/JUEGO.md` §3). Para el capítulo esto significa:
 - la cordura y la afinidad solo se cambian con `_frag/cordura/cambiar` y `_frag/afinidad/cambiar`; a mano, el desvío no se entera;
 - con cordura 0, lo que hiciera el enlace (un `(set:)`) no se ejecuta.
+
+### `(display:)` dentro de un contenedor flex
+`(display:)` mete todo lo que pinta en un `tw-expression` (y, con `{}`, en un `tw-collapsed`), así que un `display:flex` del contenedor solo ve un hijo y `justify-content` no separa nada. Pasó con los enlaces del lector de la Verdad dentro de `.nav-libro`: «← Anterior Siguiente →» salían juntos. Se arregla en el CSS con `display:contents` en esos envoltorios (`shared/style/base.css`).
 
 ### Etiquetas que cambian la pantalla
 - `no-hud`: el pasaje no muestra el HUD (cordura e inventario).

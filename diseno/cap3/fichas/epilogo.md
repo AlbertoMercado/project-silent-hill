@@ -64,7 +64,6 @@ La pared queda a la vista.
 Los arañazos se cruzan y se superponen, profundos, torcidos, como trazados por una mano que no sabe escribir. Y, sin embargo, parecen formar una palabra:
 
 **[Código de salida]** El que genera `_frag/codigo/generar` (D-25), una sola vez, con `(verbatim-print:)`, en el contenedor del papel del cap. 2 (`<div class="pagina-libro normas-juego"><h3>…</h3></div>`): mayúsculas, sin espacios, con los «_».
-
 FIN CAPÍTULO 3 (con el formato de título de los caps. 1 y 2)
 
 ## Narración enriquecida
@@ -86,7 +85,6 @@ La pared queda a la vista.
 Los arañazos se cruzan y se superponen, profundos, torcidos, como trazados por una mano que no sabe escribir. Y, sin embargo, parecen formar una palabra:
 
 **[Código de salida]** El que genera `_frag/codigo/generar` (D-25), una sola vez, con `(verbatim-print:)`, en el contenedor del papel del cap. 2 (`<div class="pagina-libro normas-juego"><h3>…</h3></div>`): mayúsculas, sin espacios, con los «_».
-
 FIN CAPÍTULO 3 (con el formato de título de los caps. 1 y 2)
 
 ## AÑADIDOS

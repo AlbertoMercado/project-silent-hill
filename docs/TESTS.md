@@ -55,6 +55,7 @@ Solo cuando el cambio es **intencionado** (texto reescrito, escena nueva). Flujo
 1. Compila y ejecuta el test: falla y lista las diferencias.
 2. Compruebas que son exactamente las que querías.
 3. `--actualizar`, y el cambio del dorado va **en el mismo commit** que el cambio de texto. Así el diff de `tests/dorado/` es el registro de qué ha cambiado en el juego.
+4. `python3 tools/comparar_dorado.py N` enseña qué líneas cambian en cada pantalla regrabada: el diff de git del dorado es ilegible, porque una pantalla que cambia sale como borrada y otra nueva (T-143).
 
 ## Refactors de estado (sin cambiar el texto)
 Un refactor que solo cambia **cómo se guarda** el estado no regraba el dorado: debe pasar tal cual. Para eso `tools/test_recorridos.py` normaliza el dorado y las pantallas nuevas antes de comparar:
@@ -69,4 +70,5 @@ Cuando el autor lo aprueba, se regraba el dorado con `--actualizar` y se quita l
 - Audio e imágenes: solo se comprueba que el texto no se rompe.
 - Calidad o coherencia del texto con el canon: eso es el control de calidad de la Biblia.
 - Maquetación visual (colores, tipografía): se compara el texto, no capturas.
+- Las líneas vacías: Harlowe las pinta como `<tw-consecutive-br>`, que `innerText` no cuenta, así que poner o quitar una línea vacía no cambia el dorado (T-143). Sí lo cambian un `<br>` y un bloque HTML (`<div>`). La maquetación la comprueba `tools/maquetar_texto.py`.
 - Si se añade `(random:)` o temporizadores (`(live:)`), el test deja de ser determinista y habría que fijarlos.

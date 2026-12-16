@@ -47,6 +47,7 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 - Si tocaste el aviso de contenido (`shared/logic/aviso.twee`, `shared/aviso/`): `python3 tools/test_aviso.py`.
 - Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.
 - Si tocaste el diseño o los enlaces de un capítulo: `python3 tools/comprobar_grafo.py N` sin diferencias.
+- Si tocaste texto de pasajes o fichas: `python3 tools/maquetar_texto.py <carpetas o ficheros>` sin líneas fuera de la maquetación (`bible/estilo.md`; `--aplicar` las arregla).
 - Antes de proponer una narración enriquecida al autor: `python3 tools/revisar_texto.py <ficha>` sin BLOQUEA (con `--ortografia --tiempo-verbal` si están instalados Hunspell es_ES y spaCy; ver su docstring).
 - Si tocaste fichas: `python3 tools/comprobar_ficha.py diseno` sin errores; si una ficha está implementada, `python3 tools/comprobar_pasaje.py diseno`.
 - Cambios de canon → actualizar `bible/` en el mismo commit.

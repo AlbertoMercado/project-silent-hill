@@ -83,7 +83,6 @@ Algo dentro de Samantha había cambiado. Y lo cierto es que no sé si para bien.
 <!-- lee: _brazos (temporal de quien muestra _frag/verdad/reaccion: "marcados" o "limpios", docs/VERDAD.md §2) | escribe: —
      Reacción al fragmento 1 leído completo (V-4): Samantha se mira los brazos. Con «marcados», las cicatrices y la marca
      fresca; con «limpios», la piel sin marcas (D-15, SAM-14). Ficha: diseno/verdad/fragmento-1-reaccion.md (T-029). -->Temblando, baja la mirada hacia sus brazos. Gira las muñecas, recorre la piel con los ojos como si buscara una prueba, una marca que confirmara las páginas del expediente. Nota el pulso golpeándole en las muñecas.
-
 (if: _brazos is "marcados")[La piel está marcada. Cicatrices antiguas, delgadas y pálidas, se cruzan como hilos desvaídos que parecen no tener principio ni fin. Algunas marcas son apenas sombras, otras más visibles, pero todas juntas dibujan un mapa que ella no recuerda haber trazado nunca.
 Entonces ve una marca más fresca.
 En su antebrazo derecho se distingue un corte rojizo. No es profundo, pero aún está sensible, enrojecido como una herida reciente. Al rozarla con los dedos, un leve ardor le recorre la piel.]\

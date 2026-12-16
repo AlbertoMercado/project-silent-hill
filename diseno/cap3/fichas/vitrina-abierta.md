@@ -44,9 +44,7 @@ Clic. Clic. Clic. La última ruedecilla encaja en su sitio con un chasquido dist
 Samantha se queda mirándolo un segundo, sin creérselo. Luego lo saca de las asas con dedos torpes. Al tirar de la primera hoja, la vitrina protesta: las bisagras chirrían y el vidrio vibra contra el marco con un tintineo agudo que rebota por toda la recepción. El candado se le escurre de la mano y golpea el suelo. El estruendo metálico parece no acabar nunca.
 Se queda quieta, encogida, conteniendo el aliento. Escucha. Solo el zumbido del fluorescente… y, muy lejos, algo que podría ser un paso. O no.
 Mete la mano en la vitrina y descuelga la llave del gancho. Pesa más de lo que esperaba, y el metal, frío, se le pega a la palma sudada. De la anilla cuelga una pequeña etiqueta de cartón amarillento, escrita a mano con letra apretada:
-
 //«Puerta Principal»//
-
 Samantha cierra el puño en torno a la llave y se la lleva al pecho.
 Tiene que salir de aquí. Ya.
 
@@ -58,9 +56,7 @@ Clic. Clic. Clic. La última ruedecilla encaja en su sitio con un chasquido dist
 Samantha se queda mirándolo un segundo, sin creérselo. Luego lo saca de las asas con dedos torpes. El latón está tibio de tanto manosearlo. Al tirar de la primera hoja, la vitrina protesta: las bisagras chirrían y el vidrio vibra contra el marco con un tintineo agudo que rebota por toda la recepción. El candado se le escurre de la mano y golpea el suelo. El estruendo metálico parece no acabar nunca.
 Se queda quieta, encogida, conteniendo el aliento. Escucha. Solo el zumbido del fluorescente… y, muy lejos, algo que podría ser un paso. O no.
 Mete la mano en la vitrina y descuelga la llave del gancho. Pesa más de lo que esperaba, y el metal, frío, se le pega a la palma sudada. De la anilla cuelga una pequeña etiqueta de cartón amarillento, áspera al tacto, escrita a mano con letra apretada:
-
 //«Puerta Principal»//
-
 Samantha cierra el puño en torno a la llave y se la lleva al pecho.
 Tiene que salir de aquí. Ya.
 
