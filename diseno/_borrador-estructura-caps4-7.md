@@ -115,9 +115,11 @@ Ninguna rama es «la buena».
 - **Qué le da al juego:** un dilema para quien admite la Verdad. Enfrentarse a Cheshire es el único camino a la integración, pero sin afinidad aliada sale peor que no ir. La afinidad es oculta, así que el jugador tiene que leer cómo le ha tratado Cheshire y apostar.
 - **Cuidado N8:** el riesgo de recaída se muestra con sobriedad (una conducta, un gesto), nunca con el método ni como algo inevitable o justificado. «Fuerte» y «débil» son palabras del autor para el diseño; el texto no debe presentar la autolesión ni la negación como una salvación.
 
-### Simetría sin la Verdad · PROPUESTA, sin confirmar
+### La puerta de Cheshire, solo con la Verdad admitida · ACORDADO
 
-Sin la Verdad, la otra puerta aparece solo con afinidad aliada, y Cheshire ofrece **huir con ella** («Él no quiere ayudarte»). Sería el camino al final «Hartmann es el malo», en vez de llegar a él siguiendo al doctor. Así hay elección en todas las ramas.
+La puerta de Cheshire solo aparece si es posible confrontarla, es decir, si Samantha conoce toda la Verdad y la ha admitido. Sin la Verdad no hay segunda puerta, y los finales los decide el tramo (tabla de arriba).
+
+*Descartado (autor, 2026-12-16):* que sin la Verdad y con afinidad aliada apareciera la puerta para huir con Cheshire («Él no quiere ayudarte»).
 
 ## Qué falta (próximas sesiones)
 
@@ -125,5 +127,5 @@ Sin la Verdad, la otra puerta aparece solo con afinidad aliada, y Cheshire ofrec
 - **Enlace del 5 al 6** (a, b o c).
 - **Secretos de Valerie y Derek**, y en qué consiste «ayudar» en cada caso.
 - **Mecánica de la sombra**, y si su rastro cruza en el código (un eslabón nuevo o una dimensión de cada Pn).
-- **Confirmar los matices sin el dibujo** y la simetría sin la Verdad.
+- **Confirmar los matices sin el dibujo.**
 - **Reparto de soportes de la Verdad por capítulo** (T-038: al menos uno más de los fragmentos que reparte, y F6 legible en el cap. 7 para quien llegue con 5).
