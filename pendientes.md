@@ -6,19 +6,18 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-16, al cerrar la sesión de arte (sin rol; trabajo de `diseno-narrativo` y `arquitectura` pedido por el autor) sobre T-134: escena del acertijo y póster del cap. 3 «La Huida», con `tools/titulo_poster.py`._
+_Actualizado: 2026-12-16, al cerrar la sesión de arquitectura sobre T-148 (rol nuevo `arte`, skill `.claude/skills/arte/` y `tools/imagen_arte.py`)._
 
-**Abre con:** `Rol: arquitectura. Tarea: T-148` (recomendación de `python3 tools/pendientes.py`; es corta). Lo que desbloquea más sigue siendo T-078, del autor.
+**Abre con:** `Rol: autor. Tarea: T-078` (recomendación de `python3 tools/pendientes.py`). Para imágenes, en cualquier momento: `Rol: arte. Tarea: <la imagen que quieras>`.
 
-**Qué es:** T-148 aclara quién guarda las imágenes aprobadas en `Concept Art/`, que `AGENTS.md` da por intocable y la guía de arte usa. T-078 es el esquema del cap. 4, que desbloquea T-038, T-040 y T-076.
+**Qué es:** T-078, el esquema del cap. 4 (como `diseno/cap3/esquema-autor.md`), que desbloquea T-038, T-040 y T-076. En paralelo, del autor: T-144 (vista previa de T-138 a T-143 y aviso a Jorge del papel del acertijo).
 
 **Proceso:**
-1. T-148: leer `docs/ROLES.md`, `prompts/roles/arquitectura.md`, `diseno/arte/README.md` y `docs/roles.json`. Proponer al autor el rol que guarda las imágenes aprobadas (lo natural: el que lleva el registro, `diseno-narrativo`) y cambiar a la vez `AGENTS.md`, `docs/ROLES.md` y `docs/roles.json` (son espejo). Comprobar con `python3 tools/comprobar_rol.py arquitectura --contra integration` y `tools/comprobar_flujo.sh`.
-2. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño, como en T-002. Antes de implementar: `python3 tools/preparar_implementacion.py 4`.
-3. Imágenes nuevas: `tools/prompt_arte.py` para el prompt; con muchos personajes, por capas (base con tres y una edición por personaje, como el póster del cap. 3 en `diseno/arte/registro.md`); los títulos de póster, con `tools/titulo_poster.py`.
-4. Subidas (T-132): a la rama de trabajo sin preguntar si pasan las comprobaciones; a `integration` y `master`, con aprobación del autor.
+1. T-078: el autor escribe o dicta el esquema; se guarda literal en `diseno/cap4/esquema-autor.md` y diseno-capitulos lo convierte en diseño (`diseno/cap4/diseno.md`), como en T-002. Antes de implementar: `python3 tools/preparar_implementacion.py 4`.
+2. Sesiones de arte: el rol `arte` sigue la skill `.claude/skills/arte/SKILL.md` (prompt con `tools/prompt_arte.py`, revisión con `tools/imagen_arte.py`, una edición cada vez, guardar sin sobrescribir, título con `tools/titulo_poster.py`, registro en `diseno/arte/registro.md`). Al terminar, `python3 tools/comprobar_rol.py arte --contra <rama base>`.
+3. Subidas (T-132): a la rama de trabajo sin preguntar si pasan las comprobaciones; a `integration` y `master`, con aprobación del autor.
 
-**Dónde se quedó:** todo en `integration`; falta el merge a `master`. Siguen abiertas del autor T-144 (vista previa de T-138 a T-143 y aviso a Jorge del papel del acertijo) y T-149 (opcional: el mismo título en los pósters de los caps. 1 y 2). Pendiente del autor, sin tarea: el formato del código para el cap. 4 que propuso Jorge (`docs/CODIGO-ENCADENADO.md` §4).
+**Dónde se quedó:** todo en `integration`; falta el merge a `master`. Pendiente del autor, sin tarea: el formato del código para el cap. 4 que propuso Jorge (`docs/CODIGO-ENCADENADO.md` §4).
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
@@ -27,5 +26,3 @@ _Actualizado: 2026-12-16, al cerrar la sesión de arte (sin rol; trabajo de `dis
 | T-076 | diseno-capitulos | Con el diseño del cap. 4: ficha común `diseno/comun/codigo-reaccion-incompleto.md` (`_frag/codigo/reaccion/incompleto`, faltan partes; por ejemplo, un código antiguo del cap. 2 solo), con los tres niveles de D-32 y las mismas reglas que las otras cinco (T-054), y la ficha del añadido del cap. 4 por posición (`_frag/cap4/codigo/erroneo`, dice qué parte falla con `$codigo's erroneos` y `orden`). Hasta que exista `incompleto`, el cap. 4 mostraría «ERROR DE MONTAJE» con ese resultado. No bloquea T-055, que solo necesita las cinco del cap. 3 **Espera (autor, 2026-12-02)** a la estructura del cap. 4 (T-078). | — | bloqueada (T-078) |
 | T-078 | autor | Estructura de la historia del cap. 4, al menos formal: un esquema como `diseno/cap3/esquema-autor.md` (qué ocurre, en qué orden, lugares y personajes, y las decisiones principales). **Requisito para diseñar el cap. 4** (decidido por el autor, 2026-12-02): sin él, diseno-capitulos no empieza T-038, T-040 ni T-076. Cuando llegue, se guarda literal en `diseno/cap4/esquema-autor.md` y se abre la tarea de diseño del cap. 4 | T-038, T-040, T-076 | abierta |
 | T-144 | autor | Revisar la vista previa de T-138 a T-143 (https://6b21462b44649076a209005e--the-samantha-sh-project.netlify.app) y, si vale, pasarla a producción; avisar a Jorge de que el acertijo va en un papel dentro de `Biblioteca Pasillos` (D-47; su lector solo trata como documento pasajes enteros); y decir si alguna pausa del cap. 3 que la maquetación pegó a la narración («Clac.» en la puerta principal, «Samantha no se mueve.» en el Game Over) debe quedarse como excepción | — | abierta |
-| T-148 | arquitectura | `AGENTS.md` (Estructura) dice que `Concept Art/` «no se toca», pero la guía de arte (`diseno/arte/README.md`, pasos 1 y 4) guarda allí cada imagen aprobada, y ningún rol la tiene en `docs/roles.json` (`comprobar_rol.py` la marca fuera de rol). Decidir qué rol guarda las imágenes aprobadas y ponerlo en `AGENTS.md`, `docs/ROLES.md` y `docs/roles.json` | — | abierta |
-| T-149 | autor | Si quiere la misma tipografía de título en los tres pósters: buscar las versiones sin texto de los pósters de los caps. 1 y 2 (o regenerarlos sin título) y ponerles el título con `tools/titulo_poster.py`, como el del cap. 3. Opcional | — | abierta |

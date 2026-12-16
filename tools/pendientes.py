@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESTADOS = ('abierta', 'en curso', 'bloqueada', 'hecha')
 FASES = ['diseno-narrativo', 'diseno-capitulos', 'preparacion-pasaje', 'generacion-pasaje',
-         'implementacion', 'arquitectura', 'autor']
+         'implementacion', 'arte', 'arquitectura', 'autor']
 FILA_LARGA = 1500  # caracteres de la columna «tarea» de una tarea abierta: más es aviso, no error
 CABECERA_ARCHIVO = (
     '# Pendientes: archivo\n\n'

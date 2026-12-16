@@ -51,6 +51,12 @@ prueba_rutas('generacion-pasaje', ['bible/estilo.md'], ['bible/estilo.md'])
 prueba_rutas('implementacion', ['Capitulo 3/fuente/hall.twee', 'tests/dorado/capitulo-3.json', 'diseno/cap3/fichas/hall.md'], [])
 prueba_rutas('implementacion', ['tools/build.sh', 'bible/lugares/hall.md'], ['tools/build.sh', 'bible/lugares/hall.md'])
 prueba_rutas('implementacion', ['web/index.html', 'Concept Art/a.png'], ['web/index.html', 'Concept Art/a.png'])
+prueba_rutas('arte', ['Concept Art/Posters/Capitulo 3/a.png', 'diseno/arte/registro.md', 'diseno/arte/personajes/marta.md',
+                      'diseno/arte/estilo.md', 'diseno/arte/README.md', 'pendientes.md'], [])
+prueba_rutas('arte', ['bible/personajes/marta.md', 'tools/prompt_arte.py', 'web/index.html'],
+             ['bible/personajes/marta.md', 'tools/prompt_arte.py', 'web/index.html'])
+prueba_rutas('diseno-narrativo', ['diseno/arte/personajes/marta.md'], ['diseno/arte/personajes/marta.md'])
+prueba_rutas('arquitectura', ['tools/prompt_arte.py', 'diseno/arte/estilo.md'], ['diseno/arte/estilo.md'])
 
 # --- Coherencia: un prompt de rol por cada rol de roles.json ----------------
 prompts = {f[:-3] for f in os.listdir(os.path.join(cr.ROOT, 'prompts', 'roles')) if f.endswith('.md')}

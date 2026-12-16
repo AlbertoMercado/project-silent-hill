@@ -29,7 +29,7 @@ Cómo se hacen con Gemini las imágenes de la parte narrativa (personajes, escen
    Si una referencia contradice la ficha (por ejemplo, la camiseta de Samantha sale crema en sus imágenes), dilo en la escena: «The reference image shows a cream t-shirt; draw it pure white.» Gemini hace más caso a la imagen que al texto.
 3. **Corregir:** sobre la imagen que más se acerque, se pide un solo cambio cada vez: «Change only X. Keep everything else exactly the same.»
    Editando, Gemini cambia detalles (un color, una prenda, un objeto, la postura de una mano), pero no la edad, la complexión ni las proporciones de un personaje: devuelve casi la misma imagen. Si un primer intento no cambia nada, no se insiste: se genera de cero con el mismo prompt y ese rasgo en la primera frase de la escena (por ejemplo, «Important: Cheshire is a young teenager of about sixteen, clearly smaller and younger-looking than Samantha»).
-4. **Aprobar:** se guarda en `Concept Art/` con su versión (`v1.0`) y se apunta en `registro.md` con el prompt exacto.
+4. **Aprobar:** se guarda en `Concept Art/` con su versión (`v1.0`) con `python3 tools/imagen_arte.py guardar <imagen> "Concept Art/…/<nombre> v1.0.png"` (pasa a PNG y nunca sobrescribe) y se apunta en `registro.md` con el prompt exacto y las ediciones. Para revisarla antes, `imagen_arte.py cuadricula` y `recortar` amplían una zona.
 
 ## Reglas
 - **El texto manda.** Si una imagen buena contradice el canon, se queda como referencia de estilo, pero la ficha visual sigue el canon (es el caso del dibujo de Justin).
@@ -38,4 +38,4 @@ Cómo se hacen con Gemini las imágenes de la parte narrativa (personajes, escen
 - **El título del póster** se pone después, con `tools/titulo_poster.py` (misma tipografía en todos los capítulos; el primero, el del cap. 3).
 
 ## Quién lo mantiene
-Las fichas visuales y el registro, **diseno-narrativo** (salen del canon), con la aprobación del autor. Los bloques de estilo y `tools/prompt_arte.py`, **arquitectura**.
+El rol **arte** (`prompts/roles/arte.md`; proceso paso a paso en la skill `.claude/skills/arte/`): esta guía, los bloques de estilo, las fichas visuales (salen del canon, con la aprobación del autor), el registro y las imágenes de `Concept Art/`. Los scripts que usa (`tools/prompt_arte.py`, `tools/imagen_arte.py` y `tools/titulo_poster.py`) los mantiene **arquitectura**; un hecho que falte en el canon, **diseno-narrativo** (T-148).

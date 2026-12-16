@@ -115,7 +115,7 @@ def main():
         print(f'  - {r}')
     for av in avisos:
         print(f'AVISO {av}')
-    print('\nSi la apruebas: guárdala en Concept Art/ con su versión y apunta el prompt en diseno/arte/registro.md.')
+    print('\nSi la apruebas: guárdala con `python3 tools/imagen_arte.py guardar` en Concept Art/ con su versión y apunta el prompt en diseno/arte/registro.md.')
     return 0
 
 

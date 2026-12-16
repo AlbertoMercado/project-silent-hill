@@ -30,7 +30,7 @@ El test necesita Playwright (`pip install playwright && playwright install chrom
 | `tests/` | `dorado/` (pantallas aprobadas de cada capítulo) y `semillas/` (paseos de prueba) |
 | `tools/` | build, lint, test de recorridos, portada del sitio, `prompt.py` (prompt listo para pegar), formato Harlowe; índice en `tools/README.md` |
 | `docs/` | metodología, guía de trabajo con la IA, tests y despliegue |
-| `Concept Art/` | bocetos de personajes; la web los usa como referencia para sus imágenes |
+| `Concept Art/` | imágenes aprobadas (personajes, escenas, pósters), registradas en `diseno/arte/registro.md`; la web los usa como referencia para sus imágenes. Las mantiene el rol `arte` |
 | `web/` | lo que necesita la web point & click además de los capítulos: escenas, sonido, biblia de arte e imágenes (ver `web/README.md`) |
 
 Los capítulos 1, 2 y 3 están en `fuente/`. El 3 se migró por fases (T-005, de T-122 a T-126); su versión original sigue en el historial de git.
