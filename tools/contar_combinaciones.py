@@ -84,13 +84,10 @@ def compilar(n):
     return sal
 
 
-def palabra_del_codigo(codigo, n):
-    """Palabra del capítulo n en su código de salida. Con el registro (P-003, T-158) es la primera pieza
-    (PALABRA_REGISTRO_C_A); con la cadena antigua (hasta T-159 en el cap. 3) era la pieza n-1."""
-    piezas = codigo.split('_')
-    if n >= 3 and piezas[0] in tr._palabras(f'cap{n}'):
-        return piezas[0]
-    return piezas[n - 2] if len(piezas) > n - 2 else ''
+def palabra_del_codigo(codigo, _n):
+    """Palabra del capítulo en su código de salida: la primera pieza (cap. 2: la palabra sola; desde el cap. 3,
+    PALABRA_REGISTRO_C_A, P-003)."""
+    return codigo.split('_')[0]
 
 
 def contar(html, n, paseos, procesos, desde):

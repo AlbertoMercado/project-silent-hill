@@ -228,28 +228,24 @@ true, "sobrante"))
 }
 
 :: _frag/codigo/generar [biblioteca fragmento]
-<!-- lee: _capitulo y _decisiones (temporales de quien lo muestra), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas; con registro, también $codigo_control
+<!-- lee: _capitulo y _decisiones (temporales de quien lo muestra), $estado (afinidad, cordura) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas; desde el cap. 3, también $codigo_control
      Final del capítulo N.
        N = 2: solo la palabra del cap. 2 (del 2 al 3 no viaja estado, M-08). _decisiones = las decisiones de la palabra.
-       N >= 3, código con registro (P-003): _decisiones = (dm:"palabra", <decisiones de la PALABRA>, "registro", <clave -> valor>).
+       N >= 3 (P-003): _decisiones = (dm:"palabra", <decisiones de la PALABRA>, "registro", <clave -> valor>).
          Da PALABRA_REGISTRO_C_A (_frag/codigo/generar_registro).
-       N >= 3 sin "registro" (ruta antigua, solo mientras el Epílogo del cap. 3 no pase el registro, T-159; la quita T-161):
-         la cadena de antes, eslabones recibidos + palabra + cordura + tramo (_frag/codigo/generar_estado).
      Si las decisiones no están en la tabla del capítulo (o están dos veces), o el registro no trae una posición con un valor de su tabla,
      $codigo_final queda vacío: es un error de la tabla o del capítulo.
      El código se enseña con (verbatim-print:): con (print:) Harlowe lee «_PALABRA» como una variable temporal. -->{
 (set:_hasta to _capitulo)
 (display:"_frag/codigo/cargar_tablas")
-(set:_nuevo to _capitulo > 2 and _decisiones contains "registro")
 (set:_buscar to _decisiones)
-(if:_nuevo)[
+(if:_capitulo > 2)[
 (set:_buscar to _decisiones's palabra)
 ]
 (set:_tabla to $codigo_tablas's ("cap" + (str:_capitulo)))
 (set:_palabras to (find:_p where _tabla's (_p) is _buscar, ...(dm-names:_tabla)))
 (set:$codigo_cadena to _palabras)
-(if:_capitulo > 2 and not _nuevo)[(display:"_frag/codigo/generar_estado")]
-(if:_nuevo)[(display:"_frag/codigo/generar_registro")]
+(if:_capitulo > 2)[(display:"_frag/codigo/generar_registro")]
 (set:$codigo_final to "")
 (if:_palabras's length is 1 and $codigo_cadena's length > 0)[
 (set:$codigo_final to (joined:"_", ...$codigo_cadena))
@@ -289,21 +285,4 @@ true, "aliada"))
 (if:_bien and _palabras's length is 1)[
 (set:$codigo_cadena to _palabras + (a:_cadena + $codigo_control, _c, _a))
 ]
-}
-
-:: _frag/codigo/generar_estado [biblioteca fragmento]
-<!-- lee: _capitulo y _palabras (temporales de _frag/codigo/generar), $codigo's eslabones, $estado (afinidad, cordura) | escribe: $codigo_cadena
-     Ruta antigua (la cadena P2_P3_C_A): solo mientras el Epílogo del cap. 3 no pase el registro (T-159); la quita T-161.
-     Tramo de afinidad (M-08): hostil <= 25 < recelosa <= 50 < cómplice < 75 <= aliada. -->{
-(set:_limites to $codigo_tablas's limites)
-(set:_a to $estado's afinidad)
-(set:_tramo to (cond:
-_a <= _limites's hostil_max, "hostil",
-_a <= _limites's recelosa_max, "recelosa",
-_a < _limites's aliada_min, "complice",
-true, "aliada"))
-(set:_afinidad to $codigo_tablas's afinidad)
-(set:_palabra_tramo to (find:_p where _afinidad's (_p) is _tramo, ...(dm-names:_afinidad)))
-(set:_cordura to (str:(min:4, (max:1, $estado's cordura))))
-(set:$codigo_cadena to (subarray:$codigo's eslabones, 1, _capitulo - 2) + _palabras + (a:_cordura) + _palabra_tramo)
 }

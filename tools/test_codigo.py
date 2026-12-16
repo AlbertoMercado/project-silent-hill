@@ -323,9 +323,6 @@ def casos_twee():
                  f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3["MARKS"])},"registro",{dm_valores(mal_valor)}))')
     filas.append('(dm:"tipo","generar","id","err-palabra","previa","KNIFE","afinidad",50,"cordura",4,'
                  f'"decisiones",(dm:"palabra",(dm:"fragmentos",9),"registro",{dm_valores(REG_A)}))')
-    # Ruta antigua (sin registro): la cadena de antes, hasta que el Epílogo del cap. 3 pase el registro (T-159)
-    filas.append(f'(dm:"tipo","generar","id","antigua-MARKS","previa","KNIFE","afinidad",75,"cordura",2,'
-                 f'"decisiones",{dm_harlowe(FILAS_CAP3["MARKS"])})')
     cap2 = tablas()['cap2']
     filas.append(f'(dm:"tipo","generar2","id","cap2-HELP","decisiones",{dm_harlowe(cap2["HELP"])})')
     # Harlowe tarda de forma cuadrática con muchos casos en un mismo pasaje: se reparten en lotes (una página cada uno)
@@ -400,8 +397,6 @@ def ejecutar():
     comprobar('se prueban todas las palabras del cap. 3', len(GENERADOS) >= len(FILAS_CAP3), len(GENERADOS))
     for clave in ('err-falta-posicion', 'err-valor', 'err-palabra'):
         comprobar(f'{clave}: código vacío', lineas.get(clave, ['x'])[0] == '', lineas.get(clave))
-    comprobar('ruta antigua (sin registro): la cadena de antes', lineas.get('antigua-MARKS', ['x'])[0] == 'KNIFE_MARKS_2_SNOW',
-              lineas.get('antigua-MARKS'))
     comprobar('cap. 2: generar da solo la palabra (HELP)', lineas.get('cap2-HELP') == ['HELP'], lineas.get('cap2-HELP'))
 
 

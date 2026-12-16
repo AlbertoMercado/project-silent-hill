@@ -148,7 +148,7 @@ def main(paths):
             only_set_here = reads[v] <= sets[v]
             if v not in sets:
                 print(f'  LEIDA y NUNCA escrita: ${v}  en {sorted(reads[v])}')
-            elif only_set_here and v not in ('codigo_final', 'codigo_cadena'):  # codigo_cadena: vuelta de _frag/codigo/generar_estado
+            elif only_set_here and v not in ('codigo_final', 'codigo_cadena'):  # codigo_cadena: vuelta de _frag/codigo/generar_registro
                 print(f'  ESCRITA y NUNCA leida: ${v}  en {sorted(sets[v])}')
         print('\n[Variables con posible typo (nombres casi iguales)]')
         names = sorted(set(sets) | set(reads))

@@ -94,7 +94,7 @@ Al terminar un capítulo, `_frag/codigo/generar` hace el camino inverso (§5):
 
 ### Historia: la cadena (2026-11-10 a 2026-12-16)
 
-El código fue `P2_P3_…_P(N−1)_C_A`: una palabra por capítulo con sus decisiones, y la Verdad era la suma de sus `fragmentos`. Se dejó (P-003) porque cada capítulo tenía que aceptar y leer todas las palabras del pasado (782 códigos al entrar en el cap. 4), un mismo dato podía estar en varias palabras («manda el último eslabón») y añadir un dato obligaba a inventar palabras. **Ruta antigua mientras tanto:** `_frag/codigo/generar` sin `"registro"` en `_decisiones` todavía da la cadena (`_frag/codigo/generar_estado`), para que el `Epílogo` del cap. 3 funcione hasta que T-159 le pase el registro. La quita T-161. Ningún capítulo la acepta como entrada: una cadena antigua da `incompleto` en el cap. 4.
+El código fue `P2_P3_…_P(N−1)_C_A`: una palabra por capítulo con sus decisiones, y la Verdad era la suma de sus `fragmentos`. Se dejó (P-003) porque cada capítulo tenía que aceptar y leer todas las palabras del pasado (782 códigos al entrar en el cap. 4), un mismo dato podía estar en varias palabras («manda el último eslabón») y añadir un dato obligaba a inventar palabras. Ningún capítulo la acepta como entrada: una cadena antigua da `incompleto` en el cap. 4. Durante la transición, `_frag/codigo/generar` sin `"registro"` daba todavía la cadena; se quitó en T-161, cuando el `Epílogo` del cap. 3 ya pasaba el registro (T-159).
 
 ## 5. Cómo lo usa un capítulo (contrato)
 
@@ -183,7 +183,7 @@ Comportamientos que obligan a hacer las cosas de cierta manera:
 - Las variables temporales de un pasaje mostrado con `(display:)` no vuelven al pasaje que lo muestra (punto 5).
 - `(range: 1, 0)` devuelve `(0, 1)`, no una lista vacía: los bucles no la usan con un límite que pueda ser 0.
 - `'s 1stto2ndlast` falla con cadenas de un carácter: solo se usa con un registro cuya longitud ya se comprobó.
-- **Leer una variable temporal que no existe es un error** («There isn't a temp variable named _x»), también dentro de `(if: _x is …)`. Por eso el registro va dentro de `_decisiones` (`"registro"`) y no en una temporal aparte: así se distingue la ruta antigua sin error (T-158).
+- **Leer una variable temporal que no existe es un error** («There isn't a temp variable named _x»), también dentro de `(if: _x is …)`. Por eso el registro va dentro de `_decisiones` (`"registro"`) y no en una temporal aparte (T-158): mientras convivió con la ruta antigua, así se distinguían sin error.
 - Con muchos casos en un mismo pasaje, Harlowe tarda de forma cuadrática. No afecta al juego, porque cada capítulo llama una sola vez, pero el test va por lotes.
 
 ## 8. Prueba
@@ -193,7 +193,7 @@ Comportamientos que obligan a hacer las cosas de cierta manera:
 - Desde el cap. 4: piezas de menos y de más, registro corto, vacío y largo, PALABRA mala o de otro capítulo, control cambiado, letra que no vale en su posición, vocal, cordura o afinidad cambiadas (las detecta el control), cordura y afinidad imposibles, orden cambiado, la cadena antigua, y un registro con `desconocido` del cap. 2.
 - La entrada al cap. 5 con la tabla de relleno `tests/codigo/cap4_relleno.twee`: la versión actual, una **versión antigua** (registro de 9) con sus posiciones que faltan en `desconocido` y una longitud que no es de ninguna versión.
 - La ida y vuelta: generar el código del cap. 3 con cada palabra, registros de ejemplo, cada borde de tramo y las 4 corduras, compararlo con el que calcula el propio test (`codificar()` y `control()`) y volver a leerlo en el cap. 4 con el mismo estado y el mismo registro.
-- Que un registro sin una posición, con un valor que no está en su tabla o con decisiones de PALABRA que no existen dan un código vacío; la ruta antigua (sin registro); la generación en el cap. 2.
+- Que un registro sin una posición, con un valor que no está en su tabla o con decisiones de PALABRA que no existen dan un código vacío; la generación en el cap. 2.
 - Sin navegador (`--estatico`): las tablas de palabras, el alfabeto, las posiciones, las secuencias prohibidas y las longitudes (§3).
 
 Va en el trabajo `codigo` de la CI. La parte sin navegador (`--estatico`) va en `tools/comprobar_flujo.sh`.
@@ -219,5 +219,4 @@ En `pendientes.md`:
 - **T-035 (implementacion):** el Final del cap. 2 con `_frag/codigo/generar` (las palabras no cambian). Hecha (2026-12-11).
 - **T-005:** cómo enganchar el código al migrar el cap. 3.
 - **T-158 (arquitectura):** el registro posicional (P-003). Hecha (2026-12-16).
-- **T-159 (implementacion):** el `Epílogo` del cap. 3 pasa el registro a `_frag/codigo/generar`; las claves `salida` y `expedientes`.
-- **T-161 (arquitectura):** quitar la ruta antigua de `_frag/codigo/generar` (`generar_estado`) cuando T-159 esté hecha.
+- **T-159 y T-161:** hechas (2026-12-16): el cap. 3 genera el código con registro y ya no queda la ruta antigua.
