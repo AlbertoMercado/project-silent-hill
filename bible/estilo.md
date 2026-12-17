@@ -14,6 +14,7 @@
 
 ## Maquetación
 - EST-02 [CANON] (decidido por el autor, 2026-12-15, T-141; así están los caps. 1 y 2). La narración va seguida, sin líneas vacías entre párrafos. Un bloque de diálogo lleva una línea vacía antes y, si sigue narración, otra después; sus líneas van juntas. Las opciones de cada pasaje, tras una línea vacía. *Porqué:* separa a simple vista lo que se cuenta de lo que se dice.
+- **Excepción: las transcripciones de la Verdad** (la cinta del fragmento 2, M-11): cada intervención va separada por una línea vacía (decidido por el autor, 2026-12-17, T-173). *Porqué:* son páginas solo de diálogo, y juntas se leerían como un bloque.
 
 ## Reglas para la IA que enriquece texto
 1. No cambiar hechos, orden de eventos ni diálogos (salvo ortografía) sin pedirlo.
