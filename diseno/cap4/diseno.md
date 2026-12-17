@@ -2,7 +2,7 @@
 
 > Rol: diseno-capitulos (T-168). Parte del esquema literal del autor, `diseno/cap4/esquema-autor.md` (no es una ficha), y de la versión ordenada de `diseno/_borrador-estructura-caps4-7.md` («Cap. 4», ACORDADO por el autor el 2026-12-16). Incluye T-038 (Verdad desde el cap. 4), T-040 (siembra de H-16) y T-076 (reacción `incompleto` y añadido del cap. 4 al código).
 > No hay `.twee` de partida: el capítulo es nuevo. Las tablas «Pasajes» y «Transiciones» y el grafo se comprobarán con `python3 tools/comprobar_grafo.py 4` cuando exista `Capitulo 4/fuente/`.
-> **Estado: diseño propuesto por el rol (2026-12-17) y revisado con el autor el mismo día:** título, soporte del código, palabras, el lago en la persecución y las decisiones D4-12, D4-14, D4-15, D4-18 y D4-20, decididos por el autor. Queda por aprobar el resto de decisiones (rol) (DUDA-4, con D4-25) y los comentarios del lago (DUDA-5); el canon de DUDA-7 a DUDA-9 es de diseno-narrativo (T-178).
+> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol). Quedan los comentarios del lago (DUDA-5, texto del autor en preparación) y el canon de DUDA-7 a DUDA-9 (diseno-narrativo, T-178).
 
 ## Objetivo del capítulo
 
@@ -181,7 +181,7 @@ Las decide el autor; el diseño no avanza a fichas `preparada` en las zonas afec
 - ~~**DUDA-1 Título.**~~ «El exterior» (autor, 2026-12-17).
 - ~~**DUDA-2 Soporte del código de salida.**~~ El dibujo del chico (D4-34; autor, 2026-12-17).
 - ~~**DUDA-3 Las 8 palabras.**~~ Las elige el rol (D4-33; autor, 2026-12-17).
-- **DUDA-4 Aprobar las decisiones (rol) que quedan.** Aprobadas por el autor (2026-12-17): D4-12 (discusión una vez), D4-14 (charlas desde que acompaña), D4-15 (vuelta de los papeles), D4-18 (un fragmento) y D4-20 (−5 al leer). Quedan: D4-25 (la fachada nunca dispara el ataque) y las técnicas D4-02, D4-05, D4-07, D4-08, D4-09, D4-11, D4-22, D4-23, D4-27, D4-29, D4-30, D4-32 y D4-33.
+- ~~**DUDA-4 Decisiones (rol).**~~ Aprobadas todas por el autor (2026-12-17), también D4-25 (la fachada nunca dispara el ataque).
 - **DUDA-5 Comentarios del lago por tramo** (D4-16): cuatro frases de Cheshire junto al agua, una por tramo (hostil, recelosa, cómplice, aliada). Las da el autor; sin ellas la ficha `lago-cheshire` se queda en esqueleto.
 - ~~**DUDA-6 Campo Abierto → Lago en la persecución.**~~ Acerca (D4-27; autor, 2026-12-17).
 - **DUDA-7 (canon, diseno-narrativo)** M-09: añadir el sentido de la empatía a la afinidad (borrador, «Cheshire como guía»). No bloquea el diseño.
