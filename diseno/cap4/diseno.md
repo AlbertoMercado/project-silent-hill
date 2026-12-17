@@ -2,7 +2,7 @@
 
 > Rol: diseno-capitulos (T-168). Parte del esquema literal del autor, `diseno/cap4/esquema-autor.md` (no es una ficha), y de la versión ordenada de `diseno/_borrador-estructura-caps4-7.md` («Cap. 4», ACORDADO por el autor el 2026-12-16). Incluye T-038 (Verdad desde el cap. 4), T-040 (siembra de H-16) y T-076 (reacción `incompleto` y añadido del cap. 4 al código).
 > No hay `.twee` de partida: el capítulo es nuevo. Las tablas «Pasajes» y «Transiciones» y el grafo se comprobarán con `python3 tools/comprobar_grafo.py 4` cuando exista `Capitulo 4/fuente/`.
-> **Estado: propuesta del rol (2026-12-17), pendiente de la aprobación del autor.** Lo marcado **(rol)** lo decide el rol y el autor lo aprueba o lo cambia; lo marcado **DUDA** solo lo puede decidir el autor (lista en «Decisiones pendientes»). El título del capítulo es provisional (DUDA-1).
+> **Estado: diseño propuesto por el rol (2026-12-17) y revisado con el autor el mismo día:** título, soporte del código, palabras, el lago en la persecución y las decisiones D4-12, D4-14, D4-15, D4-18 y D4-20, decididos por el autor. Queda por aprobar el resto de decisiones (rol) (DUDA-4, con D4-25) y los comentarios del lago (DUDA-5); el canon de DUDA-7 a DUDA-9 es de diseno-narrativo (T-178).
 
 ## Objetivo del capítulo
 
@@ -20,7 +20,8 @@ Samantha sale por fin de Blackwood y descubre que fuera no hay adónde ir: el ho
 - **El soporte de la Verdad del exterior** (T-038, excepción del autor: uno solo): papeles tirados ladera abajo del mirador. Con 0 fragmentos, el expediente (F1) y la reacción de los brazos (V-4); con 1, la grabadora (F2), que Samantha pone en marcha, y la reacción del pelo (`_cheshire`).
 - **La cuenta atrás, sin números:** si Samantha no entra en la mansión, cada interacción da un indicio de que algo no va bien (ruidos, sentirse observada, la hierba que se mueve), y Cheshire, si acompaña, cada vez más alterada.
 - **La mujer de la planta 3 la alcanza** si la cuenta se agota (MUJ-01, MUJ-02; MUJ-04: no se aclara qué es). Con Cheshire, la mujer se enfurece con ella («¡Tú!», «¡Fuera!»), nunca palabras que insinúen que las dos son Samantha (MUJ-05, CHE-09).
-- **El código de salida, dentro de la ficción, al final del `Epílogo`** (M-04; el soporte es DUDA-2).
+- **Samantha entra en la mansión** (`Mansión`), sola, con Cheshire, tras la huida con ella o tras la persecución.
+- **El código de salida, dentro de la ficción, en el `Epílogo`** (M-04; autor, 2026-12-17): una habitación oscura, el chico de la sudadera dibujando, y el dibujo que deja sobre la mesa es el código (D4-34).
 
 ## Decisiones importantes
 
@@ -98,7 +99,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 - **D4-26 El paso 4 es el ataque ineludible** (`Ataque`): la cordura baja **−1 siempre**, también con Cheshire (autor, mensaje 8: ella interviene después). El −1 va en el enlace que lleva a `Ataque` (D-05: el texto se ve completo con la cordura nueva). Con cordura 1, el desvío común lleva al Game Over.
   - **Con Cheshire:** se tira contra la mujer bufando (el bufido de la charla 3), la mujer se enfurece con ella («¡Tú!», «¡Fuera!»), trifulca, y Cheshire tira de Samantha: «¡Vamos, corre!». `Huida Cheshire` las muestra cruzando todo hasta la mansión, donde Cheshire grita «¡No queda más remedio, nos refugiaremos allí!». Fin del capítulo, sin persecución.
   - **Sola:** se la quita de encima y huye gritando «¡Déjame en paz!». Empieza la **persecución** (`c4's fase` persecucion).
-- **D4-27 Persecución** (autor; rol en el detalle): desde `Ataque`, y en cada ubicación mientras dure, solo hay caminos (no se bebe, no se lee, no hay charlas). Un camino que **acerca** a la fachada (distancia menor, D4-03) no penaliza (`_frag/cap4/persecucion/huida`); uno que no acerca es un **ataque nuevo, −1** en el enlace (`_frag/cap4/persecucion/ataque`). En la fachada solo queda entrar. **DUDA-6:** si `Campo Abierto` → `Lago` acerca (por distancia sí; el borrador dice que lo que baja «hacia el agua» no).
+- **D4-27 Persecución** (autor; rol en el detalle): desde `Ataque`, y en cada ubicación mientras dure, solo hay caminos (no se bebe, no se lee, no hay charlas). Un camino que **acerca** a la fachada (distancia menor, D4-03) no penaliza (`_frag/cap4/persecucion/huida`); uno que no acerca es un **ataque nuevo, −1** en el enlace (`_frag/cap4/persecucion/ataque`). En la fachada solo queda entrar. `Campo Abierto` → `Lago` **acerca** (autor, 2026-12-17): desde el lago se sube a la fachada sin volver al campo. *Regla del autor:* un camino acerca si desde allí no hace falta volver atrás para llegar a la mansión; si hay que volver, cuenta como ataque.
 
 ### Cordura
 - **Restan (−1):** cada ataque (D4-26, D4-27). Nada más.
@@ -162,18 +163,27 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 | 20 | La sombra al salir | hecho | no_salio, a_tiempo, ataque_cheshire, persecucion | `c4's sombra` |
 
 - **Lo que no guarda, y por qué:** las pullitas, las visitas y el lago (están en la afinidad o en la cordura); los pasos de la cuenta (solo el resultado, posición 20); si leyó a medias (V-6: el siguiente soporte vuelve a mostrar el mismo fragmento).
-- **D4-33 (rol) PALABRA del cap. 4:** una por combinación de dibujo al salir (no, si, dado, negado) × si leyó un fragmento en este capítulo (sí, no): 8 palabras. Las elige el autor (DUDA-3).
+- **D4-33 PALABRA del cap. 4** (rol; las palabras las elige el rol, porque al autor le valen las que sean, 2026-12-17): una por combinación de dibujo al salir × si hubo ataque. **No depende de la Verdad**, para que la palabra no deje ver lo que el registro esconde (C5 de P-003, M-11).
+
+| dibujo al salir | sin ataque (no_salio, a_tiempo) | con ataque (ataque_cheshire, persecucion) |
+|---|---|---|
+| no | ISLAND | CHASE |
+| si | POCKET | CLUTCH |
+| dado | EMBRACE | CLAWS |
+| negado | REFUSAL | ALONE |
+
+- **D4-34 El soporte del código de salida** (autor, 2026-12-17; M-04): `Epílogo` es una habitación oscura donde el silencio solo lo rompe un lápiz rasgando el papel. En medio, un chico con sudadera negra y la capucha puesta (JUS-01; sin nombre, JUS-02), inclinado sobre una hoja; el lápiz se mueve a trazos. De repente se gira, se ajusta la capucha y sale andando deprisa, sin llegar a correr, y deja el dibujo sobre la mesa. **El dibujo es el código:** sus trazos forman el código entero, legible, una sola vez (M-04, como los arañazos del cap. 3, MUJ-07). Samantha no está en la escena. *Porqué del pasaje `Mansión` aparte* (rol): el `Epílogo` ya no muestra a Samantha, así que la entrada en la mansión, con sus variantes, va en su propio pasaje.
 
 ## Decisiones pendientes
 
 Las decide el autor; el diseño no avanza a fichas `preparada` en las zonas afectadas hasta entonces.
 
-- **DUDA-1 Título del capítulo.** Provisional: «El exterior».
-- **DUDA-2 Soporte del código de salida** (M-04: un elemento de la escena, una sola vez, completo, al final del `Epílogo`). Opciones: a) grabado o escrito en la puerta de la mansión; b) Cheshire lo traza en el polvo o la niebla del cristal, al entrar; c) la mujer de la planta 3 lo araña fuera, como en el cap. 3 (eco, pero repite el recurso).
-- **DUDA-3 Las 8 palabras del cap. 4** (D4-33), en inglés como las demás (T-032).
-- **DUDA-4 Aprobar las decisiones (rol):** D4-02, D4-05, D4-07, D4-08, D4-09, D4-11 (no explicar el dibujo), D4-12 (discusión una vez), D4-14 (charlas desde que acompaña), D4-15 (vuelta de los papeles), D4-18, D4-20 (−5 al leer), D4-22, D4-23, D4-25 (la fachada nunca dispara el ataque), D4-27, D4-29, D4-30, D4-32 y D4-33.
-- **DUDA-5 Comentarios del lago por tramo** (D4-16): el texto lo da el autor en preparación; aquí solo se fija que hay cuatro.
-- **DUDA-6 Campo Abierto → Lago en la persecución** (D4-27): a) acerca (es un camino a la mansión, por el sendero lateral); b) no acerca (baja hacia el agua).
+- ~~**DUDA-1 Título.**~~ «El exterior» (autor, 2026-12-17).
+- ~~**DUDA-2 Soporte del código de salida.**~~ El dibujo del chico (D4-34; autor, 2026-12-17).
+- ~~**DUDA-3 Las 8 palabras.**~~ Las elige el rol (D4-33; autor, 2026-12-17).
+- **DUDA-4 Aprobar las decisiones (rol) que quedan.** Aprobadas por el autor (2026-12-17): D4-12 (discusión una vez), D4-14 (charlas desde que acompaña), D4-15 (vuelta de los papeles), D4-18 (un fragmento) y D4-20 (−5 al leer). Quedan: D4-25 (la fachada nunca dispara el ataque) y las técnicas D4-02, D4-05, D4-07, D4-08, D4-09, D4-11, D4-22, D4-23, D4-27, D4-29, D4-30, D4-32 y D4-33.
+- **DUDA-5 Comentarios del lago por tramo** (D4-16): cuatro frases de Cheshire junto al agua, una por tramo (hostil, recelosa, cómplice, aliada). Las da el autor; sin ellas la ficha `lago-cheshire` se queda en esqueleto.
+- ~~**DUDA-6 Campo Abierto → Lago en la persecución.**~~ Acerca (D4-27; autor, 2026-12-17).
 - **DUDA-7 (canon, diseno-narrativo)** M-09: añadir el sentido de la empatía a la afinidad (borrador, «Cheshire como guía»). No bloquea el diseño.
 - **DUDA-8 (canon, diseno-narrativo)** M-08: el paso «muy grave» (−20), que solo usa el dibujo. Hoy M-08 dice que el paso mayor es 10. Bloquea la implementación de `Campo Dibujo Negado`.
 - **DUDA-9 (canon, diseno-narrativo)** El exterior no está en `bible/`: la isla, el anochecer con niebla, el mirador, el lago (+1 de cordura), la mansión, y que la sombra es la mujer de la planta 3 con su ataque (−1). Hace falta un lugar nuevo en `bible/lugares/` y lo que toque en `mundo.md`.
@@ -239,7 +249,8 @@ Abreviaturas: `c4` = `$estado's cap4` (D4-29); `reg` = `$estado's registro`; `in
 | Fachada | escena | diseno/cap4/fichas/fachada.md | c4 (cheshire, fase, pasos, lugares) | en los enlaces: c4 (fase, sombra) con _frag/cap4/mover | D4-21, D4-24, D4-25 |
 | Ataque | escena | diseno/cap4/fichas/ataque.md | c4 (cheshire, lugar) | (el −1 y c4's fase/sombra van en el enlace que lleva aquí) | D4-26, D4-27 |
 | Huida Cheshire | escena | diseno/cap4/fichas/huida-cheshire.md | — | — | D4-26 |
-| Epílogo | escena | diseno/cap4/fichas/epilogo.md | c4 (cheshire, sombra, dibujo, valla, discusion, charlas, mirador), reg, $estado's verdad, inv | $codigo_final (con _frag/codigo/generar) | D4-31, D4-32, D4-33; M-04 |
+| Mansión | escena | diseno/cap4/fichas/mansion.md | c4 (cheshire, sombra) | — | D4-34 |
+| Epílogo | escena | diseno/cap4/fichas/epilogo.md | c4 (dibujo, sombra, valla, discusion, charlas, mirador), reg, $estado's verdad | $codigo_final (con _frag/codigo/generar) | D4-31, D4-32, D4-33, D4-34; M-04, JUS-01, JUS-02 |
 
 Ficha común nueva (T-076), fuera del capítulo: `diseno/comun/codigo-reaccion-incompleto.md` (`_frag/codigo/reaccion/incompleto`).
 
@@ -264,6 +275,7 @@ flowchart TD
   fac["Fachada"]
   ata["Ataque"]
   hui["Huida Cheshire"]
+  man["Mansión"]
   epi["Epílogo"]
   rec --> ini
   ini --> cam
@@ -307,7 +319,7 @@ flowchart TD
   lag --> cam
   lag --> fac
   lag --> ata
-  fac --> epi
+  fac --> man
   fac --> mir
   fac --> lag
   fue --> ata
@@ -328,7 +340,8 @@ flowchart TD
   ata --> pap
   ata --> lag
   ata --> fac
-  hui --> epi
+  hui --> man
+  man --> epi
 ```
 
 ## Transiciones
@@ -389,7 +402,7 @@ flowchart TD
 | Lago | Campo Abierto | caminos |
 | Lago | Fachada | caminos |
 | Lago | Ataque | paso 4 (moverse, beber o charlar) |
-| Fachada | Epílogo | «Entrar en la mansión» (siempre, también en la cuenta) |
+| Fachada | Mansión | «Entrar en la mansión» (siempre, también en la cuenta) |
 | Fachada | Mirador | caminos (la primera vez empieza la cuenta, D4-21) |
 | Fachada | Lago | caminos (la primera vez empieza la cuenta) |
 | Fachada | Ataque | paso 4 de una charla en la fachada (llegar nunca dispara el ataque, D4-25) |
@@ -401,5 +414,6 @@ flowchart TD
 | Ataque | Papeles | sola: caminos en persecución |
 | Ataque | Lago | sola: caminos en persecución |
 | Ataque | Fachada | sola: caminos en persecución |
-| Huida Cheshire | Epílogo | siempre |
+| Huida Cheshire | Mansión | siempre |
+| Mansión | Epílogo | siempre |
 | (cualquiera) | Game Over | desvío común con cordura 0 |

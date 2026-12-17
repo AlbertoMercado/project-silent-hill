@@ -9,7 +9,7 @@ personajes: [samantha, cheshire]
 lugares: []
 lee_estado: [c4 (cheshire, fase, pasos, lugares)]
 escribe_estado: [en los enlaces: c4 (fase, sombra) con _frag/cap4/mover]
-salidas: [Epílogo, Mirador, Lago, Ataque]
+salidas: [Mansión, Mirador, Lago, Ataque]
 longitud: media
 ---
 <!--
@@ -24,7 +24,7 @@ Samantha llega a la mansión, en lo alto, la única salida, y duda si entrar.
 - Empieza con `_frag/cap4/llegada` (lo que dejó el movimiento).
 - **Sola:** se queda pensativa, sin terminar de convencerse de que sea buena idea entrar.
 - **Con Cheshire:** Samantha duda («se suponía que buscábamos una salida»); Cheshire responde que al menos no es volver atrás y camina hacia la puerta.
-- Enlace «Entrar en la mansión» → `Epílogo`, siempre (también en la cuenta).
+- Enlace «Entrar en la mansión» → `Mansión`, siempre (también en la cuenta).
 - Los caminos de vuelta: el primero que se coge pone en marcha la cuenta (D4-21).
 - En la cuenta: el indicio del paso (llegar aquí nunca dispara el ataque, D4-25).
 - Las pistas del camino (D4-09): dónde quedan las luces de la mansión; los enlaces que acercan «suben».

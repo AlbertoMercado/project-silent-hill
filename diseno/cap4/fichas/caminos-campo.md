@@ -22,8 +22,8 @@ Tabla de los caminos que salen de Campo Abierto.
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Etiquetas `biblioteca datos`. Solo datos (regla 6): una fila por camino con «texto» (el del enlace), «pasaje» (destino, literal) y «sube» (cierto si acerca a la mansión).
-- Caminos: Fuera de Blackwood y Valla Rota (bajan hacia el hospital), Mirador (sube), Lago (DUDA-6).
-- «sube»: sube: Mirador; Lago según DUDA-6. Es lo que usa la persecución (D4-27).
+- Caminos: Fuera de Blackwood y Valla Rota (bajan hacia el hospital), Mirador (sube), Lago (sube: desde el lago se llega a la mansión sin volver al campo; autor, D4-27).
+- «sube»: sube: Mirador y Lago. Es lo que usa la persecución (D4-27).
 - El texto de cada enlace da la pista: los que suben dicen que suben o que van hacia las luces (D4-09).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)

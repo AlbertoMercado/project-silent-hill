@@ -23,7 +23,7 @@ Cheshire comenta algo junto al lago, y el comentario deja ver cómo está la rel
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Cuatro variantes según el tramo de la afinidad en ese momento: hostil, recelosa, cómplice, aliada (M-08).
 - Llegar al lago no suma ni resta.
-- El texto lo da el autor (DUDA-5).
+- El texto lo da el autor: cuatro frases, una por tramo (DUDA-5).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Anochecer, niebla sobre el agua, frío, humedad, hierba, el hospital a la espalda y las luces de la mansión en lo alto (borrador, «El exterior es una isla»).

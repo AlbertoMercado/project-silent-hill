@@ -9,7 +9,7 @@ personajes: [samantha, cheshire, mujer]
 lugares: []
 lee_estado: []
 escribe_estado: []
-salidas: [Epílogo]
+salidas: [Mansión]
 longitud: corta
 ---
 <!--
@@ -23,7 +23,7 @@ Cheshire arrastra a Samantha por toda la isla hasta la mansión.
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Corren pasando por todas partes hasta la mansión.
 - En la fachada, Cheshire grita: «¡No queda más remedio, nos refugiaremos allí!».
-- Enlace → `Epílogo`.
+- Enlace → `Mansión`.
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Anochecer, niebla sobre el agua, frío, humedad, hierba, el hospital a la espalda y las luces de la mansión en lo alto (borrador, «El exterior es una isla»).
