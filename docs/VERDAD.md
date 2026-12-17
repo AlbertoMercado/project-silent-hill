@@ -94,4 +94,4 @@ Va en el trabajo `codigo` de la CI.
 ## 5. Estado y lo que sigue
 
 - **Hechos:** el fragmento 1 (`shared/verdad/fragmento-1.twee`: tres páginas del expediente y la reacción V-4, T-005/T-029) y el fragmento 2 (`shared/verdad/fragmento-2.twee`: dos hojas de la cinta de Hartmann y la reacción con `_cheshire`, T-175). Las acotaciones de la cinta escapan los corchetes con verbatim (`docs/HARLOWE-TRAMPAS.md`, T-176).
-- **Sigue:** los soportes desde el cap. 4 (T-168, T-038). El soporte de la grabadora narra que Samantha pulsa play y su cierre define `_cheshire`; no narra que la cinta se para, porque ya lo hace la reacción.
+- **Sigue:** el soporte del cap. 4 está diseñado (`diseno/cap4/diseno.md`, D4-17 a D4-19: `Papeles`, con `_brazos` y `_cheshire`); los de los caps. 5-7, con T-038. El soporte de la grabadora narra que Samantha pulsa play y su cierre define `_cheshire`; no narra que la cinta se para, porque ya lo hace la reacción.
