@@ -1,7 +1,7 @@
 ---
 id: verdad/2/reaccion
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -74,9 +74,39 @@ Samantha se lleva una mano al pelo. Separa algunos mechones entre los dedos y se
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (los dos casos)**
+La cinta sisea unos segundos más, hasta que la grabadora se detiene con un clic seco.
+**Caso 1. Con Cheshire (`_cheshire` es `"presente"`)**
+Samantha se gira hacia su compañera. Sentada, como ajena a todo, está Cheshire: silba una melodía mientras se pasa los dedos por el pelo, haciéndose pequeños rizos. Samantha entorna los ojos, tratando de estudiar cada detalle. Entonces Cheshire se detiene y se queda mirándola también.
+
+(text-colour:purple)[Cheshire: ] —¿Qué ocurre?
+
+Samantha aparta la mirada para evitar sus ojos inquisitivos.
+
+(text-colour:yellow)[Samantha:] —Nada.
+
+Pero eso no parece convencer a la joven, que se incorpora y corretea, con un crujido de botas, hasta situarse delante de ella.
+
+(text-colour:purple)[Cheshire: ] —¿Nada? ¿Entonces por qué me estabas mirando?
+(text-colour:yellow)[Samantha:] —No te miraba…
+
+Cheshire parece meditar un momento; luego desvía la mirada.
+
+(text-colour:purple)[Cheshire: ] —No eres tan difícil de leer como crees…
+
+Después de decir eso, se da la vuelta y echa a andar.
+**Caso 2. Sin Cheshire (`_cheshire` es `"ausente"`)**
+Samantha se lleva una mano al pelo. Separa algunos mechones entre los dedos; se le escurren despacio mientras se los queda mirando.
+
+(text-colour:yellow)[Samantha:] —¿Un tinte? —murmura.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- Texto común: «La cinta sisea unos segundos más, hasta que la grabadora se detiene con un clic seco.» (sonido; enlaza la cinta con la reacción).
+- Caso 1: «con un crujido de botas» al correr Cheshire (sonido; las botas altas de cuero son canon, CHE-02).
+- Caso 2: los mechones «se le escurren despacio» entre los dedos (tacto). Sin color: nadie lo nombra (M-11).
+- Formato: la etiqueta de Cheshire pasa a `[Cheshire: ]`, con el espacio, como en `bible/estilo.md` y en los caps. 1-3.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+- **El clic del texto común (resuelta, autor, 2026-12-17, T-173):** se queda en la reacción; el soporte del capítulo no narra que la cinta se para.

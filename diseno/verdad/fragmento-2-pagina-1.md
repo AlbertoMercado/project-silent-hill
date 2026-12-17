@@ -1,7 +1,7 @@
 ---
 id: verdad/2/pagina/1
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -79,9 +79,77 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+<div class="pagina-libro">
+<div class="normas-juego"><h3>20 de mayo</h3></div>
+//[clic; siseo de la cinta]//
+
+(text-colour:navy)[Dr. Hartmann:] —Mi nombre es Samuel Hartmann. Hoy es 20 de mayo y me encuentro junto a la señorita Samantha Ward, de 11 años. ¿Te importa que grabe la sesión, Sam?
+
+(text-colour:#7a5c00)[Samantha:] —No, sin problema…
+
+(text-colour:navy)[Dr. Hartmann:] —Gracias, Sam. Bien, tus padres me han llamado y te han traído aquí porque hoy ha ocurrido algo en el colegio. ¿Te gustaría contármelo?
+
+(text-colour:#7a5c00)[Samantha:] —Pues… estaba siendo un día normal…
+
+(text-colour:navy)[Dr. Hartmann:] —Perdona la interrupción, Sam, pero ¿vas normalmente al colegio con esas sudaderas tan gordas? Ya empieza a hacer buen tiempo; debes de pasar mucho calor.
+
+(text-colour:#7a5c00)[Samantha:] —No, normalmente no. En verano solo voy con guantes, pero son finos… La sudadera me la trajo mamá antes de recogerme…
+
+(text-colour:navy)[Dr. Hartmann:] —Entiendo… //[roce de lápiz sobre papel]// Por favor, continúa.
+
+(text-colour:#7a5c00)[Samantha:] —Era un día normal. Tocaba educación física. Bajamos al gimnasio.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Y qué hicisteis?
+
+(text-colour:#7a5c00)[Samantha:] —Unas vueltas de calentamiento. Muchos se cansaron. Algunos se sentaron en el suelo. Yo fui a beber agua a la fuente. Luego jugamos a balón prisionero.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Balón prisionero?
+
+(text-colour:#7a5c00)[Samantha:] —Ya sabe. Te tiran pelotas de gomaespuma. Si te dan, te eliminan.
+
+(text-colour:navy)[Dr. Hartmann:] —Entiendo. ¿Y entonces?
+
+(text-colour:#7a5c00)[Samantha:] —A Sara le dieron en la cara. Las pelotas son blandas. Pensé que no sería para tanto. Pero se tapaba la cara con las manos. Lloraba.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Qué hiciste?
+
+(text-colour:#7a5c00)[Samantha:] —Fui hacia ella. Le pregunté si estaba bien. Le tendí la mano para levantarla.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Y ella?
+
+(text-colour:#7a5c00)[Samantha:] —Me miró un momento. Luego alargó la mano… Y Victoria empezó.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Victoria?
+
+(text-colour:#7a5c00)[Samantha:] —Una de las chicas populares. Le dijo que me dejara. Que a mí no me dolía nada… Que yo era un bicho raro.
+
+//[silencio]//
+
+(text-colour:navy)[Dr. Hartmann:] —¿Qué hizo Sara?
+
+(text-colour:#7a5c00)[Samantha:] —Apartó la mano. Salió corriendo. Dijo que no quería ser un bicho raro… Victoria y su grupo se fueron riéndose. El resto de las clases me miraban y cuchicheaban. Me señalaban y se reían.
+
+(text-colour:navy)[Dr. Hartmann:] —¿Y a la hora de comer?
+
+(text-colour:#7a5c00)[Samantha:] —Fui al baño… Quería estar un rato sola. Llorar, de verdad… Pero no me salía. //[pausa]// Solo quiero ser como las demás…
+
+//[un silencio; algo se deja sobre una mesa]//
+
+(text-colour:navy)[Dr. Hartmann:] —Sam, eres como las demás. No te pasa nada malo, de verdad. Te conozco desde hace ya tres años, y puedo decirte que no he conocido a nadie con más empatía que tú. ¿Por qué, si no, te acercaste a esa compañera, a Sara? La viste sufrir, sabías que no estaba bien. Reconoces todo lo que pasa a tu alrededor; no eres ajena a eso. Puede que te cueste expresar a los demás lo que quieres, pero eso no te convierte en rara. Piénsalo por un momento: la música, los dibujos de tus puzzles, los libros que tanto te gustan… Todo eso nació de gente que solo buscaba una forma de expresarse, igual que tú. El problema es que la forma que has encontrado de hacerlo, o la que crees que te ayuda a expresar lo que sientes, te hace daño, Sam. Y ni tus padres, ni tus profesores, ni por supuesto yo queremos que te hagas daño. Hay muchas formas de expresar lo que sientes, Sam, te lo aseguro; solo tenemos que encontrar una que se adapte a ti. A mí, por ejemplo, me ayuda escribir, como ves. //[ríe]// Puedes probarlo también: lleva un diario, por ejemplo. O prueba con la ropa; muchas chicas de tu edad juegan con los colores o los estilos. Experimenta a tu ritmo, sin presiones, y recuerda que siempre puedes apoyarte en los demás, Sam. Solo queremos ayudarte.
+
+//[clic]//
+</div>
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- Al empezar, *[clic; siseo de la cinta]*: sonido de la grabadora al arrancar.
+- «un silencio» antes de que algo se deje sobre la mesa (la acotación del autor era «algo se deja sobre una mesa»).
+- Al terminar la sesión, *[clic]*: la grabación se detiene.
+- **Voz seca (elegida por el autor, 2026-12-17, T-173):** el relato de clase de Samantha, partido en frases cortas, con los mismos hechos y en el mismo orden. Se cae «solo quería desahogarme de verdad» por «Llorar, de verdad», y lo de «tenía lágrimas» por «Lloraba».
+- **Líneas nuevas de Hartmann** que guían el relato: «¿Y qué hicisteis?», «¿Balón prisionero?», «Entiendo. ¿Y entonces?», «¿Qué hiciste?», «¿Y ella?», «¿Victoria?», «¿Qué hizo Sara?», «¿Y a la hora de comer?».
+- Acotaciones *[silencio]*, tras «bicho raro», y *[pausa]*, antes de «Solo quiero ser como las demás…».
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+- **Maquetación de la transcripción (resuelta, autor, 2026-12-17, T-173):** cada intervención de la cinta va separada por una línea vacía. Es una excepción a EST-02 escrita en `bible/estilo.md`.
+- **Voz de la niña (resuelta, autor, 2026-12-17, T-173):** la versión seca, con preguntas de Hartmann (ver AÑADIDOS).
