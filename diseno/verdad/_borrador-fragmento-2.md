@@ -39,6 +39,34 @@ Depende de si Cheshire está con Samantha:
 *Porqué (autor):* a esas alturas es evidente, pero no se pone delante del lector. Encaja con P2: ningún texto dice que Cheshire es Samantha.
 La reacción necesita una temporal que la defina el capítulo antes de mostrarla (como `_brazos` en el fragmento 1).
 
+### Texto del autor para la reacción con Cheshire (literal, 2026-12-17)
+
+Samantha se gira hacia la pequeña compañia que se encuentra con ella. Sentada como ajena e indiferente a todo esta Cheshire, silba una melodia mientras pasa sus dedos entre el pelo haciendo pequeños rizos. Samantha escudriña los ojos, tratando de estudiar cada detalle. Entonces Cheshire se detiene, se queda mirandola tambien.
+Cheshire: ¿Que ocurre?
+Samantha cambia la direccion de su mirada para evitar los ojos inquisitivos de ella.
+Samantha: Nada.
+Pero eso no parece convercer a la joven, que se incorpora y corretea hasta situarse delante
+Cheshire: ¿Nada? ¿entonces por qué me estabas mirando?
+Samantha: No te miraba...
+Cheshire: Puedo saber lo que piensas ¿sabes?
+Samantha: ¿Como podrias saberlo?
+Cheshire parece meditar un momento, luego desvia la mirada.
+Cheshire: No eres tan abstracta como crees...
+Despues de decir eso, se da la vuelta y comienza a andar hacia la salida
+
+### Notas de editor sobre la reacción con Cheshire · PROPUESTA (para T-170 y T-171)
+
+- **Funciona:** la mirada sostenida mientras Cheshire se riza el pelo, su pausa y el «¿Qué ocurre?»; el «Nada» de Samantha (la negación en pequeño); Cheshire que medita y aparta la mirada (sabe algo que Samantha no: siembra H-16 sin decirlo).
+- **Demasiado evidente:** «Puedo saber lo que piensas, ¿sabes?» y «¿Cómo podrías saberlo?». Justo después de la cinta, casi dicen que Cheshire está en la cabeza de Samantha (choca con P2 y M-01). Propuesta: quitar las dos.
+- **«No eres tan abstracta como crees»:** «abstracta» no significa «difícil de leer». Propuesta: «No eres tan difícil de leer como crees…», que es ambigua (la diría cualquiera que te conozca) y basta sin la de leer la mente.
+- **La reacción es del fragmento, no del capítulo:** sale igual en cualquier capítulo donde se escuche la cinta. «Hacia la salida» y «sentada» tienen que valer en cualquier sitio, o se redactan de forma genérica.
+- **Retoques:** «la pequeña compañía» → «su compañera» (es una adolescente); «ajena e indiferente» es redundante (si «ajena» es un eco buscado del «no eres ajena» de Hartmann, quedarse con esa); «escudriña los ojos» → «entorna los ojos».
+- **Final propuesto:**
+  > Samantha: No te miraba…
+  > Cheshire parece meditar un momento, luego desvía la mirada.
+  > Cheshire: No eres tan difícil de leer como crees…
+  > Se da la vuelta y echa a andar.
+
 ## Notas de estilo · PROPUESTA (para T-171)
 
 - **La voz de la niña es demasiado fluida.** El relato de educación física es largo, ordenado y explica las reglas del balón prisionero. En el fragmento 1, Samantha habla en frases cortas y «sin emoción alguna». Propuesta: Hartmann la guía con preguntas («¿Y entonces?», «¿Qué hizo Sara?») y ella contesta seco, a trozos.
