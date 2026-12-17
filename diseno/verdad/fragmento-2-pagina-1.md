@@ -1,7 +1,7 @@
 ---
 id: verdad/2/pagina/1
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -32,7 +32,7 @@ Samantha escucha en una cinta su sesión con Hartmann a los 11 años, el día en
 - Lo de clase, contado por ella: educación física, balón prisionero; Sara recibe un golpe en la cara y llora; Samantha se acerca y le tiende la mano; Victoria, una de las chicas populares, se burla de que **no siente** y la llama **«bicho raro»**; Sara aparta la mano y sale corriendo; el resto del día la señalan y se ríen (P6).
 - A la hora de comer fue al baño a estar sola y llorar, y **no le salía**. Quiere ser como las demás. Lo que pasó después **no se dice**: se deduce.
 - Se oye algo que se deja sobre la mesa. Hartmann (HAR-09): es como las demás; no ha conocido a nadie con más empatía, y por eso se acercó a Sara; la conoce **desde hace 3 años**; que le cueste expresarse no la hace rara; la música, los dibujos de sus puzzles y los libros nacen de gente que buscaba expresarse; el problema es que su forma **le hace daño**, y nadie quiere eso; hay muchas formas; a él le ayuda escribir (ríe) y le propone **llevar un diario**, o probar con la ropa, los colores o los estilos, a su ritmo; siempre puede apoyarse en los demás.
-- Forma de página: contenedor `<div class="pagina-libro">` y una cabecera, como en el fragmento 1. **DUDA (para el autor, en T-171):** el texto de la cabecera: a) «Sesión 1»; b) «Cinta · Sesión 1»; c) la fecha, «20 de mayo».
+- Forma de página: contenedor `<div class="pagina-libro">` y una cabecera, como en el fragmento 1. Cabecera: **la fecha**, «20 de mayo» (decidido por el autor, T-171).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Los del texto del autor (borrador): calentamiento en el gimnasio, la fuente, las pelotas de gomaespuma, los cuchicheos, el «solo queremos ayudarte».
@@ -52,7 +52,30 @@ Voz de niña de 11 años, seca y en frases cortas, que Hartmann guía con pregun
 Ninguna. Forma fija (M-11): el mismo texto en cualquier capítulo que muestre el fragmento 2.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-17, `diseno/verdad/_borrador-fragmento-2.md`), preparado en T-171: ortografía y puntuación; «10 años» → «11 años» y «2 años» → «tres años» (decisión 3); la burla sin contagio, «que me dejara, que a mí no me dolía nada» (P6, decisión 1); «ajeno» → «ajena»; sin el «no» de «ni… yo, no queremos»; acotaciones de sonido entre corchetes y en cursiva («posiblemente el lápiz» → «roce de lápiz sobre papel»). Cabecera: la fecha (autor, DUDA resuelta en T-171). La voz de la niña se queda como la escribió el autor; la propuesta de una voz más seca con preguntas de Hartmann (borrador, PROPUESTA) no se aplica sin su decisión.
+Texto plano: la implementación lo traduce a Harlowe. -->
+<div class="pagina-libro">
+<div class="normas-juego"><h3>20 de mayo</h3></div>
+(text-colour:navy)[Dr. Hartmann:] —Mi nombre es Samuel Hartmann. Hoy es 20 de mayo y me encuentro junto a la señorita Samantha Ward, de 11 años. ¿Te importa que grabe la sesión, Sam?
+
+(text-colour:#7a5c00)[Samantha:] —No, sin problema…
+
+(text-colour:navy)[Dr. Hartmann:] —Gracias, Sam. Bien, tus padres me han llamado y te han traído aquí porque hoy ha ocurrido algo en el colegio. ¿Te gustaría contármelo?
+
+(text-colour:#7a5c00)[Samantha:] —Pues… estaba siendo un día normal…
+
+(text-colour:navy)[Dr. Hartmann:] —Perdona la interrupción, Sam, pero ¿vas normalmente al colegio con esas sudaderas tan gordas? Ya empieza a hacer buen tiempo; debes de pasar mucho calor.
+
+(text-colour:#7a5c00)[Samantha:] —No, normalmente no. En verano solo voy con guantes, pero son finos… La sudadera me la trajo mamá antes de recogerme…
+
+(text-colour:navy)[Dr. Hartmann:] —Entiendo… //[roce de lápiz sobre papel]// Por favor, continúa.
+
+(text-colour:#7a5c00)[Samantha:] —Era un día normal. Hoy tocaba educación física, así que habíamos bajado al gimnasio. Nos habían hecho dar unas pocas vueltas de calentamiento, que dejaron cansados a muchos compañeros: algunos se sentaban en el suelo, otros se sujetaban las rodillas. Yo solo me acerqué a beber agua a la fuente. Después, el resto del tiempo estuvimos jugando a balón prisionero. Ya sabe, tienes unas pelotas de gomaespuma y tienes que tirárselas a los demás, y si te dan, te eliminan. Durante el juego vi cómo una compañera, Sara, se llevaba un golpe en la cara. Pensaba que no sería para tanto, porque las pelotas son blandas, pero la vi tapándose la cara con las manos, con lágrimas, así que me acerqué a ella. Le pregunté si estaba bien y le tendí la mano para ayudarla a ponerse en pie. Sara se quedó mirándome un momento, pero luego pareció que estaba bien y alargó su mano hacia mí… Y entonces empezaron las burlas… Victoria, una de las chicas populares, empezó a decirle que me dejara, que a mí no me dolía nada… que yo era un bicho raro. Entonces Sara apartó su mano de la mía y salió corriendo, diciendo que no quería ser un bicho raro… Victoria y su grupo se fueron riéndose. El resto de las clases solo las veía mirándome y cuchicheando. Me señalaban y volvían a reírse. A la hora de comer fui al baño… Solo quería desahogarme de verdad, un sitio donde estar un rato sola y poder llorar, pero no me salía… Solo quiero ser como las demás…
+
+//[algo se deja sobre una mesa]//
+
+(text-colour:navy)[Dr. Hartmann:] —Sam, eres como las demás. No te pasa nada malo, de verdad. Te conozco desde hace ya tres años, y puedo decirte que no he conocido a nadie con más empatía que tú. ¿Por qué, si no, te acercaste a esa compañera, a Sara? La viste sufrir, sabías que no estaba bien. Reconoces todo lo que pasa a tu alrededor; no eres ajena a eso. Puede que te cueste expresar a los demás lo que quieres, pero eso no te convierte en rara. Piénsalo por un momento: la música, los dibujos de tus puzzles, los libros que tanto te gustan… Todo eso nació de gente que solo buscaba una forma de expresarse, igual que tú. El problema es que la forma que has encontrado de hacerlo, o la que crees que te ayuda a expresar lo que sientes, te hace daño, Sam. Y ni tus padres, ni tus profesores, ni por supuesto yo queremos que te hagas daño. Hay muchas formas de expresar lo que sientes, Sam, te lo aseguro; solo tenemos que encontrar una que se adapte a ti. A mí, por ejemplo, me ayuda escribir, como ves. //[ríe]// Puedes probarlo también: lleva un diario, por ejemplo. O prueba con la ropa; muchas chicas de tu edad juegan con los colores o los estilos. Experimenta a tu ritmo, sin presiones, y recuerda que siempre puedes apoyarte en los demás, Sam. Solo queremos ayudarte.
+</div>
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

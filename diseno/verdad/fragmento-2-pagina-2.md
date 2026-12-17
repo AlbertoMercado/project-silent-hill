@@ -1,7 +1,7 @@
 ---
 id: verdad/2/pagina/2
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -32,7 +32,7 @@ Un mes después, Samantha llega pronto a la sesión con el pelo teñido, ríe po
 - En la cena, su madre se la quedó mirando; su padre bajó el periódico, casi se le cae, sonrió y le dijo que le gustaba cómo le había quedado; eso tranquilizó a su madre.
 - Hartmann se alegra de que haya encontrado algo para expresarse.
 - **Nadie nombra el color del pelo ni dice «mechón negro»** (autor, intencionado; M-11).
-- Cabecera de página: la que decida el autor para la hoja 1 (DUDA de esa ficha).
+- Cabecera de página: **la fecha**, «21 de junio» (decidido por el autor, T-171).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Los del texto del autor (borrador): el pasillo de cosméticos, la madre cogiendo y dejando productos, las risas de Samantha al contarlo.
@@ -52,7 +52,30 @@ Más ligero que la hoja 1: Samantha ríe y habla con soltura por primera vez; Ha
 Ninguna. Forma fija (M-11).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-17, `diseno/verdad/_borrador-fragmento-2.md`), preparado en T-171: ortografía y puntuación; «después del fin de clases» → «después de clase»; «Me alegro Sam. Que hayas…» → «Me alegro, Sam… de que hayas…»; acotaciones entre corchetes y en cursiva. Cabecera: la fecha (autor, T-171). Nadie nombra el color del pelo (M-11).
+Texto plano: la implementación lo traduce a Harlowe. -->
+<div class="pagina-libro">
+<div class="normas-juego"><h3>21 de junio</h3></div>
+(text-colour:navy)[Dr. Hartmann:] —Mi nombre es Samuel Hartmann. Hoy es 21 de junio. He citado a Samantha Ward para hacer un pequeño seguimiento. Me dirijo a mi consulta; es un poco tarde, pero Samantha suele retrasarse, así que no habr…
+
+//[una puerta se abre; la voz del doctor se apaga de repente]//
+
+(text-colour:#7a5c00)[Samantha:] —¡Hola, doctor!
+
+(text-colour:navy)[Dr. Hartmann:] —Sam, llegas pronto. //[la voz, algo entrecortada]// Te veo… diferente.
+
+(text-colour:#7a5c00)[Samantha:] —¿Esto? Solo es un experimento, ya sabe, un cambio de look…
+
+(text-colour:navy)[Dr. Hartmann:] —Te sienta estupendamente.
+
+(text-colour:#7a5c00)[Samantha:] —Gracias. //[ríe]// Mi padre dijo lo mismo.
+
+(text-colour:navy)[Dr. Hartmann:] —Y bien, ¿te importaría…? ¿Te importaría contármelo?
+
+(text-colour:#7a5c00)[Samantha:] —La verdad es que fue algo así como el mes pasado, cuando salí de su consulta. Mamá me llevó con ella a comprar; aún tenía que comprar las cosas para la cena. Luego se desvió por el pasillo de cosméticos y se pasó una eternidad allí: cogía un producto, lo dejaba, luego otro… Entonces vi unos tintes. No sé por qué, tal vez fue el dibujo de la caja… Había como un gato surfeando por el pelo de la modelo, así que lo metí en el carro sin que mamá se diera cuenta. //[ríe]// Pero el otro día, después de clase… Había sido un día muy duro, incluso con mamá. Le había dicho que no quería ir al «acto» del colegio, pero ella insistió. Cuando llegué a casa, después de todo el día, acabé encerrándome en el baño… Solo quería un momento para controlarme, pero mamá no dejaba de llamar a la puerta. Entonces fui hacia el armario para… Es igual… La cosa es que vi la caja del tinte y me acordé de la última vez que habíamos hablado. Lo puse todo perdido… Solo me atreví a salir cuando mamá llamó para cenar… Me acerqué al comedor. Papá ya estaba sentado, aunque aún con el periódico en las manos. Mamá se quedó mirándome; traté de no prestar atención y me senté preguntando qué había de cena. Vi cómo papá bajaba el periódico, y por un momento casi se le cae de las manos cuando me miró. Pero luego sonrió y me dijo que le gustaba cómo me había quedado. Eso pareció relajar también a mamá, que se puso a servir la comida sin decir nada más. //[ríe]//
+
+(text-colour:navy)[Dr. Hartmann:] —Me alegro, Sam… de que hayas encontrado algo para expresarte.
+</div>
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
