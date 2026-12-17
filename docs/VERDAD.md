@@ -91,7 +91,7 @@ Ejemplo de soporte en un capítulo:
 
 Va en el trabajo `codigo` de la CI.
 
-## 5. Lo que sigue
+## 5. Estado y lo que sigue
 
-- **T-005 / T-029 (implementacion):** Página 1-3 del `deployment` pasa a `shared/verdad/fragmento-1.twee` (`_frag/verdad/1/pagina/1…3`), con las erratas de T-029, desde sus fichas en `diseno/verdad/`. El expediente del cap. 3 usa el lector.
-- **diseno-capitulos:** esqueletos de ficha del fragmento 1 en `diseno/verdad/`: tres páginas y la reacción V-4.
+- **Hechos:** el fragmento 1 (`shared/verdad/fragmento-1.twee`: tres páginas del expediente y la reacción V-4, T-005/T-029) y el fragmento 2 (`shared/verdad/fragmento-2.twee`: dos hojas de la cinta de Hartmann y la reacción con `_cheshire`, T-175). Las acotaciones de la cinta escapan los corchetes con verbatim (`docs/HARLOWE-TRAMPAS.md`, T-176).
+- **Sigue:** los soportes desde el cap. 4 (T-168, T-038). El soporte de la grabadora narra que Samantha pulsa play y su cierre define `_cheshire`; no narra que la cinta se para, porque ya lo hace la reacción.
