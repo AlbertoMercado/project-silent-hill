@@ -33,7 +33,7 @@ Historia real de Samantha, tal como la cuentan los fragmentos de la Verdad (M-11
 | # | Parte | Forma | Notas |
 |---|---|---|---|
 | 1 | Infancia | expediente de Hartmann | ya escrito (cap. 3, Página 1-3; D-18) |
-| 2 | Preadolescencia | grabación de Hartmann (dos sesiones en una cinta; M-11, T-167) | Sus sesiones. El colegio y el baño de casa entran como lo que Samantha le cuenta y lo que él ve (el mechón negro). |
+| 2 | Preadolescencia | grabación de Hartmann (dos sesiones en una cinta; M-11, T-167) | Sus dos sesiones. El colegio, el baño y el tinte entran como lo que Samantha le cuenta; el daño se deduce y nadie nombra el mechón negro (T-169). |
 | 3 | Adolescencia | diario de Samantha | Empieza a escribirlo como otra forma de expresarse. Su voz adolescente recuerda a Cheshire (CHE-06). Describe su estilo y el dibujo felino: completa las pistas de CHE-09 sin decirlo nunca (Decisión, P2). |
 | 4 | Justin y recaída | diario de Samantha | Escenas que solo vive ella (el armario, el espejo, el baño). |
 | 5 | Tragedia | diario de Samantha | Termina en la última entrada, esperanzada: el mensaje de reconciliación de Justin («Perdona lo de ayer. Ven a nuestro sitio, quiero enseñarte algo», orientativo). El diario se corta ahí (Decisión, P3). |
@@ -48,16 +48,20 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 - Esa noche, la madre se corta al pelar verduras, se queja y va al baño. Samantha se corta con el mismo cuchillo. **Lectura del autor (aceptada; canon solo para quien escribe, no aparece en ningún texto: Decisión, C1 a):** el quejido que oye la madre desde el baño es el de Samantha, que imita el de su madre. Cuando la madre llega, Samantha ya no se queja: **sonríe** («Ahora soy como los demás»). Así no choca con «no lloraba, no se quejaba. Sonreía».
 - Al día siguiente, por primera vez, sonríe y saluda a Hartmann.
 
-### Parte 2 — Preadolescencia (11-12 años) · fragmento 2 · `[SPOILER HASTA EL FRAGMENTO 2]`
-- **Forma (T-167, autor 2026-12-16/17):** una cinta de Hartmann con dos sesiones seguidas, transcrita con estilo de hoja. Primera sesión: la sudadera, la tirita y lo de clase. Segunda: llega con el mechón negro y cuenta lo del tinte, las cuchillas y su padre. Lo que Hartmann ve solo entra si se dice en voz alta (M-11).
-- Sigue sin mostrar emociones. Tiene pocas amigas y en el colegio se meten con ella.
-- En educación física, una compañera cae y llora; Samantha le ofrece la mano con su tono neutro. Una de las chicas populares se burla de que **no siente** («Déjala, a esa no le duele nada», orientativo; Decisión, P6), y después de que ni siquiera se da cuenta de cuándo se meten con ella. La compañera rechaza su mano.
-- Ese día se hace un corte superficial en un cubículo de los baños (sin instrumento con nombre). Cuando el dolor la hace quejarse, para, y **llora** repitiéndose que no le pasa nada y que es como los demás.
-- En la consulta lleva sudadera en pleno verano. Hartmann ve la gota de sudor, le pide que se la quite y ve una tirita en el brazo. Ella le cuenta lo de clase.
-- **Hartmann (HAR-09):** esas chicas se equivocan. Quizá sea la persona más empática que ha conocido, porque reconoce enseguida cuándo alguien lo pasa mal. No saber expresar lo que reconoce no la hace rara. Hacerse daño es una forma de querer expresarse al mundo, pero no la mejor. La gente se expresa con la ropa o con el pelo. Le pide que, la próxima vez que lo necesite, busque una forma que no la lleve a hacerse daño.
-- Al volver a casa compra un tinte en el supermercado y lo guarda en su baño.
-- Días después, tras otro día horrible, siente el impulso. Busca en los cajones del baño las cuchillas de su padre y no las encuentra. Ve el tinte y recuerda a Hartmann.
-- Sale a cenar con **un mechón totalmente negro**. Su padre baja el periódico y le dice que le queda bien. Ella da las gracias con una sonrisa tímida. Es la primera vez que una forma de expresarse que no le hace daño recibe respuesta.
+### Parte 2 — Preadolescencia (11 años) · fragmento 2 · `[SPOILER HASTA EL FRAGMENTO 2]`
+*Reescrita por el autor el 2026-12-17 (T-169; borrador y texto del autor en `diseno/verdad/_borrador-fragmento-2.md`). Sustituye la versión del 2026-11-16, que contaba la tirita, el llanto en el cubículo y las cuchillas del padre.*
+- **Forma (M-11, T-167):** una cinta de Hartmann con **dos sesiones**, transcrita con estilo de hoja: una hoja por sesión. Cada sesión empieza con la presentación grabada de Hartmann (nombre, fecha y paciente). Fechas: 20 de mayo y 21 de junio, sin año. Lo que Hartmann ve solo entra si alguien lo dice en voz alta; las acotaciones recogen solo lo que se oye.
+- **Samantha tiene 11 años.** Hartmann la conoce «desde hace 3 años» (desde los 8, fragmento 1). Se llama **Samantha Ward** (SAM-17).
+- Sigue sin mostrar emociones. Desde pequeña lleva en verano **guantes finos** que tapan las marcas (CHE-12): sus padres lo saben.
+- **Primera sesión (el mismo día):** los padres llaman a Hartmann por lo ocurrido en el colegio. Samantha llega con una **sudadera gruesa** que su madre le llevó antes de recogerla. Hartmann le pregunta por ella («ya empieza a hacer buen tiempo»); ella dice que en verano solo lleva guantes finos. Se oye el lápiz de Hartmann. No hay tirita: el daño no se dice.
+- **Lo de clase (lo cuenta ella):** en educación física, jugando a balón prisionero, Sara recibe un golpe en la cara y llora. Samantha se acerca y le tiende la mano. Victoria, una de las chicas populares, se burla de que **no siente** («a esa no le duele nada», orientativo; P6) y la llama **«bicho raro»**. Sara aparta la mano y sale corriendo: no quiere ser un bicho raro. El resto del día la señalan y se ríen. **Sin contagio** (P6, se mantiene).
+- **El mecanismo (autor):** a la hora de comer va al baño a estar sola y llorar, y **no le sale**. Por eso se hace daño: **solo cuando se hace daño le salen las emociones**. La cinta no lo cuenta: se deduce (la sudadera, el lápiz, el «te hace daño, Sam» de Hartmann). Rima con el fragmento 1 («Ahora soy como los demás»).
+- **Hartmann (HAR-09):** es como las demás; no ha conocido a nadie con más empatía (se acercó a Sara porque la vio sufrir). Que le cueste expresarlo no la hace rara. La música, los dibujos de sus puzzles y los libros nacen de gente que buscaba expresarse. El problema es que su forma le hace daño. Hay muchas formas: a él le ayuda escribir, y le propone **llevar un diario** (siembra del fragmento 3) o probar con la ropa, los colores o los estilos, a su ritmo.
+- **Al salir de la consulta**, en el supermercado con su madre, mete a escondidas en el carro un tinte. Le llamó la caja: un **gato** que «surfea» por el pelo de la modelo (pista felina, P2).
+- **Segunda sesión, un mes después:** Hartmann empieza a grabar antes de que llegue, porque Samantha **suele retrasarse**; ella llega pronto. Su voz se le entrecorta al verla («Te veo… diferente»). Ella **ríe**: es la primera emoción que le sale sin hacerse daño.
+- **Lo que cuenta:** tras un día muy duro (discutió con su madre por un «acto» del colegio), se encierra en el baño. Va hacia el armario «para… es igual», ve la caja del tinte y se acuerda de Hartmann. Sale a cenar con el pelo teñido. Su padre baja el periódico, casi se le cae al verla, sonríe y le dice que le gusta cómo le ha quedado. Eso tranquiliza a su madre.
+- **El mechón es negro** (canon para quien escribe), pero **nadie lo nombra** en la cinta (autor, intencionado). Lo deja ver la reacción al terminar de escucharla (T-170): con Cheshire, Samantha la mira jugar con su pelo; sin ella, se mira los mechones y murmura «¿Un tinte?».
+- **Figurantes:** Sara y Victoria, compañeras de clase, sin ficha.
 
 ### Parte 3 — Adolescencia (instituto, 16 años) · fragmento 3 · `[SPOILER HASTA EL FRAGMENTO 3]`
 - Estilo gótico completo (CHE-01, CHE-02, CHE-14): pelo teñido de negro con las puntas rubias desteñidas, uñas y labios pintados, camiseta sin mangas con sonrisa y ojos (*Alicia*), shorts vaqueros, medias a rayas negras y moradas, **botas altas de cuero** (CHE-02) y guantes hasta el codo. Lleva **años sin hacerse heridas** (CHE-12).
@@ -142,7 +146,7 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 - **Cierra P-14 y P-11** (`bible/pendientes.md`). **P-11 = 6 de 6** (autor). *Porqué:* descubrir la Verdad es descubrir a Justin, su muerte y lo que ha hecho Cheshire, y sin el fragmento 6 no hay premisa para la confrontación. Con 0-5 fragmentos, el juego va a los finales sin la Verdad.
 
 ## Personajes, lugares y capítulos afectados
-- **Personajes:** Samantha (SAM-05, SAM-11), Cheshire (CHE-12), Hartmann (HAR-08, HAR-09), Justin (JUS-05, JUS-06), Marta (H-10). Los padres de Samantha y de Justin, las amigas, los abusones y la policía no tienen ficha: son figurantes del pasado (padres: autor).
+- **Personajes:** Samantha (SAM-05, SAM-11), Cheshire (CHE-12), Hartmann (HAR-08, HAR-09), Justin (JUS-05, JUS-06), Marta (H-10). Los padres de Samantha y de Justin, las amigas, los abusones (Victoria, en el fragmento 2), Sara y la policía no tienen ficha: son figurantes del pasado (padres: autor).
 - **Lugares:** Hospital Blackwood (ingreso). Habitación 207 de la planta 2 del cap. 2 (el diario es suyo). Lugares solo del pasado y sin ficha: el colegio, el instituto (con su azotea y su cafetería), la casa de Samantha y el hospital general.
 - **Capítulos:**
   - caps. 1-3 ya escritos: no cambia ningún texto;
@@ -253,11 +257,10 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 - **AVISO N8, resuelto por el autor 2026-11-16:**
   1. **El sacapuntas es el de Justin:** el filo de la azotea sale de su estuche de dibujo, y así el daño queda unido a lo que abandona. Lista única de instrumentos con nombre:
      - el cuchillo de cocina (fragmento 1);
-     - las cuchillas del padre, que busca y no encuentra (fragmento 2);
      - el filo del sacapuntas de Justin (fragmento 5);
      - el bisturí (fragmento 6).
 
-     El corte del fragmento 2 no lleva instrumento con nombre. La información sobre dónde están las cuchillas ya estaba aceptada y consta.
+     El fragmento 2 no nombra ningún instrumento. Las cuchillas del padre salieron de la historia con la reescritura de la Parte 2 (autor, 2026-12-17, T-169): «fui hacia el armario para… es igual».
   2. **«Increíblemente fuerte» se mantiene**, con reglas para la ficha del fragmento 5:
      - el diario registra el halago con incomodidad, no con orgullo;
      - la réplica «eso no es fortaleza» se repite y gana peso (ella conoce otra forma, el tinte, y le pone los dibujos como la suya);
