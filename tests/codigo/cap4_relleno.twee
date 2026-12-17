@@ -1,8 +1,0 @@
-:: _datos/codigo/cap4 [datos]
-<!-- Solo para tools/test_codigo.py: tabla de relleno de un cap. 4 hipotético, para probar la entrada al cap. 5.
-     Sus longitudes de registro simulan una versión antigua publicada (9: 8 posiciones y el control) y la actual (16: las 15 posiciones del cap. 3 y el control; el relleno no añade posiciones). -->{
-(set:$codigo_tablas's longitudes's cap4 to (a:9, 16))
-(set:$codigo_tablas's cap4 to (dm:
-"RELLENO-4-A", (dm:"fragmentos", 0),
-"RELLENO-4-B", (dm:"fragmentos", 1)))
-}

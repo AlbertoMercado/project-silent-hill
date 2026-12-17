@@ -20,7 +20,7 @@
 (set:$codigo_tablas's registro to (a:
 (dm:"clave", "verdad", "clase", "estado", "desde", 3, "valores", (dm:"0", "V", "1", "J", "2", "D", "3", "C", "4", "N", "5", "M", "6", "R")),
 (dm:"clave", "cuchillo", "clase", "estado", "desde", 3, "valores", (dm:"nunca", "V", "guardado", "P", "usado", "X", "perdido", "C")),
-(dm:"clave", "dibujo", "clase", "estado", "desde", 3, "valores", (dm:"no", "D", "si", "X")),
+(dm:"clave", "dibujo", "clase", "estado", "desde", 3, "valores", (dm:"no", "D", "si", "X", "dado", "K", "negado", "T")),
 (dm:"clave", "encuentro_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"no", "C", "si", "R", "desconocido", "K")),
 (dm:"clave", "herida_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"no", "C", "si", "X", "desconocido", "D")),
 (dm:"clave", "cuchillo_cap2", "clase", "hecho", "desde", 3, "valores", (dm:"sin_ofrecer", "T", "rechazado", "V", "aceptado", "R", "utilizado", "K", "entregado", "C", "desconocido", "J")),
@@ -32,7 +32,12 @@
 (dm:"clave", "expedientes_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_leer", "W", "leidos", "M")),
 (dm:"clave", "cheshire_hall_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"no", "R", "se_fue", "K", "esperando", "M")),
 (dm:"clave", "habitacion_207_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_explorar", "M", "explorada", "R")),
-(dm:"clave", "escalera_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_visitar", "T", "visitada", "K"))))
+(dm:"clave", "escalera_cap3", "clase", "hecho", "desde", 3, "valores", (dm:"sin_visitar", "T", "visitada", "K", "desconocido", "D")),
+(dm:"clave", "valla_cap4", "clase", "hecho", "desde", 4, "valores", (dm:"sin_encuentro", "C", "inicio", "M", "llegada", "P")),
+(dm:"clave", "discusion_cap4", "clase", "hecho", "desde", 4, "valores", (dm:"no", "H", "si", "W")),
+(dm:"clave", "charlas_cap4", "clase", "hecho", "desde", 4, "valores", (dm:"0", "J", "1", "R", "2", "N", "3", "V")),
+(dm:"clave", "mirador_cap4", "clase", "hecho", "desde", 4, "valores", (dm:"sin_visitar", "T", "visitado", "K")),
+(dm:"clave", "sombra_cap4", "clase", "hecho", "desde", 4, "valores", (dm:"no_salio", "X", "a_tiempo", "D", "ataque_cheshire", "M", "persecucion", "W"))))
 }
 
 :: _datos/codigo/cap2 [biblioteca datos]
@@ -92,4 +97,27 @@
 "MARKS", (dm:"fragmentos", 1, "cuchillo", "usado", "dibujo", "si"),
 "DISARMED", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "no"),
 "TRADE", (dm:"fragmentos", 1, "cuchillo", "perdido", "dibujo", "si")))
+}
+
+
+:: _datos/codigo/cap4 [biblioteca datos]
+<!-- PALABRA del cap. 4 -> decisiones del cap. 4 (diseno/cap4/diseno.md, D4-33; T-180). Como desde P-003, la PALABRA no transmite estado:
+     _frag/codigo/generar la elige y el cap. 5 solo comprueba que es del cap. 4. Una por combinación de dibujo al salir
+     (no, si, dado, negado: posición 3 del registro) × si hubo ataque de la sombra (no: no_salio o a_tiempo; si: ataque_cheshire o
+     persecucion; posición 20). No depende de la Verdad, para no dejar ver lo que el registro esconde (M-11). Palabras elegidas por el rol
+     con el visto bueno del autor (2026-12-17).
+     longitudes: 21 = 20 posiciones (las 15 del cap. 3 y las 16-20 del cap. 4, T-180) y el control (regla del registro 5).
+     Registro del cap. 4 (D4-32): actualiza verdad, cuchillo (no cambia) y dibujo (añade dado y negado), copia las posiciones 4-15
+     y añade 16 valla_cap4, 17 discusion_cap4, 18 charlas_cap4, 19 mirador_cap4 y 20 sombra_cap4. La escalera (15) admite
+     desconocido para copiar los códigos de la versión de 14 posiciones del cap. 3. -->{
+(set:$codigo_tablas's longitudes's cap4 to (a:21))
+(set:$codigo_tablas's cap4 to (dm:
+"ISLAND", (dm:"dibujo", "no", "ataque", "no"),
+"CHASE", (dm:"dibujo", "no", "ataque", "si"),
+"POCKET", (dm:"dibujo", "si", "ataque", "no"),
+"CLUTCH", (dm:"dibujo", "si", "ataque", "si"),
+"EMBRACE", (dm:"dibujo", "dado", "ataque", "no"),
+"CLAWS", (dm:"dibujo", "dado", "ataque", "si"),
+"REFUSAL", (dm:"dibujo", "negado", "ataque", "no"),
+"ALONE", (dm:"dibujo", "negado", "ataque", "si")))
 }

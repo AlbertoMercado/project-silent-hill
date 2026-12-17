@@ -33,7 +33,7 @@ FIN-PRUEBAS
 {
 (set:$codigo to 0)
 (set:$estado to (dm:))
-(set:_capitulo to 3)
+(set:_capitulo to _caso's capitulo)
 (set:_entrada to _caso's previa)
 (display:"_frag/codigo/comprobar")
 (display:"_frag/codigo/aplicar")
@@ -43,7 +43,7 @@ FIN-PRUEBAS
 (display:"_frag/codigo/generar")
 (set:_final to $codigo_final)
 (set:$estado to (dm:))
-(set:_capitulo to 4)
+(set:_capitulo to it + 1)
 (set:_entrada to _final)
 (display:"_frag/codigo/comprobar")
 (display:"_frag/codigo/aplicar")

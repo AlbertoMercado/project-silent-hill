@@ -55,6 +55,7 @@ Todas están en `shared/logic/codigo_datos.twee` y se cargan bajo demanda en `$c
 | `_datos/codigo/comun` | `cordura` (`"1"`…`"4"` → 1…4); `afinidad` (RAIN hostil, FOG recelosa, WIND cómplice, SNOW aliada; T-032); `tramo_inicio` (25/40/60/75, M-08); `limites`; `longitudes` (se llena en cada capítulo); `alfabeto` y `alfabeto_indice`; `control_afinidad` (RAIN 1 … SNOW 4); **`registro`**: una fila por posición, en orden, con `clave`, `clase` (hecho o estado), `desde` (capítulo que la escribe por primera vez) y `valores` (valor → carácter) |
 | `_datos/codigo/cap2` | la palabra del cap. 2 → decisiones del cap. 2 (T-023): las 19 que escribe el Final del cap. 2 y UNKNOWN (D-02). También `afinidad_cap2` y `cordura_cap2` |
 | `_datos/codigo/cap3` | `longitudes's cap3` (hoy `(a:15, 16)`: la versión de 14 posiciones, generada en `master` antes de T-163, y la actual, de 15 posiciones con la escalera; las dos con el control) y la tabla de la PALABRA del cap. 3: las 14 palabras de T-032, una por combinación de fragmentos, cuchillo y dibujo |
+| `_datos/codigo/cap4` | `longitudes's cap4` (hoy `(a:21)`: las 15 posiciones del cap. 3, las 16-20 del cap. 4 y el control) y la tabla de la PALABRA del cap. 4: 8 palabras, dibujo al salir × si hubo ataque (`diseno/cap4/diseno.md` D4-32 y D4-33; T-180) |
 | `_datos/codigo/capN` | uno por capítulo: su `longitudes's capN` y su tabla de PALABRA |
 
 **Reglas de las tablas** (las comprueba `tools/test_codigo.py --estatico`):
@@ -192,8 +193,8 @@ Comportamientos que obligan a hacer las cosas de cierta manera:
 - Las 20 palabras antiguas en el cap. 3, con la afinidad y la cordura esperadas; la normalización; vacíos, sobrantes y erróneos del cap. 3; el contador de intentos, con el tope de 3 (T-080).
 - Desde el cap. 4: piezas de menos y de más, registro corto, vacío y largo, PALABRA mala o de otro capítulo, control cambiado, letra que no vale en su posición, vocal, cordura o afinidad cambiadas (las detecta el control), cordura y afinidad imposibles, orden cambiado, la cadena antigua, y un registro con `desconocido` del cap. 2.
 - La versión del cap. 3 de 14 posiciones (antes de T-163) en el cap. 4: válida, con la escalera en `desconocido`.
-- La entrada al cap. 5 con la tabla de relleno `tests/codigo/cap4_relleno.twee`: la versión actual, una **versión antigua** (registro de 9) con sus posiciones que faltan en `desconocido` y una longitud que no es de ninguna versión.
-- La ida y vuelta: generar el código del cap. 3 con cada palabra, registros de ejemplo, cada borde de tramo y las 4 corduras, compararlo con el que calcula el propio test (`codificar()` y `control()`) y volver a leerlo en el cap. 4 con el mismo estado y el mismo registro.
+- La entrada al cap. 5 con la tabla real del cap. 4 (T-180): un código válido de 20 posiciones, un registro con la longitud del cap. 3 (`incompleto`: el cap. 4 solo tiene una versión) y una longitud que no es de ninguna versión, y una PALABRA del cap. 3.
+- La ida y vuelta: generar el código del cap. 3 con cada palabra, registros de ejemplo, cada borde de tramo y las 4 corduras, compararlo con el que calcula el propio test (`codificar()` y `control()`) y volver a leerlo en el cap. 4 con el mismo estado y el mismo registro. Lo mismo con cada palabra del cap. 4 (entrando con un código válido del cap. 3) y su relectura en el cap. 5 (T-180).
 - Que un registro sin una posición, con un valor que no está en su tabla o con decisiones de PALABRA que no existen dan un código vacío; la generación en el cap. 2.
 - Sin navegador (`--estatico`): las tablas de palabras, el alfabeto, las posiciones, las secuencias prohibidas y las longitudes (§3).
 

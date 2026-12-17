@@ -4,7 +4,8 @@
 Compila con Tweego shared/logic + tests/codigo/ + un pasaje de casos generado aquí, lo ejecuta en Chromium
 (Playwright) y comprueba cada caso: la palabra del cap. 2 al empezar el cap. 3 (antiguas, normalización, intentos);
 desde el cap. 4, PALABRA_REGISTRO_C_A (piezas de menos o de más, longitudes de versión, caracteres y control,
-versiones antiguas con «desconocido»), y la ida y vuelta (generar un código con registro y volver a leerlo).
+versiones antiguas con «desconocido»), y la ida y vuelta (generar un código con registro y volver a leerlo:
+cada palabra del cap. 3, releída en el cap. 4, y cada palabra del cap. 4, releída en el cap. 5; T-180).
 El carácter de control se replica aquí (control()), así que cada código generado se compara con el esperado.
 Además revisa sin navegador las tablas de shared/logic/codigo_datos.twee: palabras, alfabeto y posiciones del registro.
 
@@ -103,9 +104,8 @@ def registro():
             posiciones.append((m.group(1), m.group(2), int(m.group(3)), dict(re.findall(r'"([^"]+)", "([^"]+)"', m.group(4)))))
     alfabeto = re.search(r'alfabeto to "([A-Z]+)"', texto).group(1)
     longitudes = {}
-    for f in (DATOS, os.path.join(RAIZ, 'tests', 'codigo', 'cap4_relleno.twee')):
-        for cap, lista in re.findall(r"longitudes's (cap\d+) to \(a:([\d, ]+)\)", open(f, encoding='utf-8').read()):
-            longitudes[cap] = [int(x) for x in lista.split(',')]
+    for cap, lista in re.findall(r"longitudes's (cap\d+) to \(a:([\d, ]+)\)", texto):
+        longitudes[cap] = [int(x) for x in lista.split(',')]
     return posiciones, alfabeto, longitudes
 
 
@@ -149,14 +149,13 @@ def estaticas_registro():
     for cap, lista in longitudes.items():
         n = int(cap[3:])
         comprobar(f'longitudes {cap}: de la más antigua a la actual, sin repetir', lista == sorted(set(lista)), lista)
-        if os.path.basename(DATOS) and cap == 'cap3':
-            actual = sum(1 for p in posiciones if p[2] <= n) + 1
-            comprobar(f'longitudes {cap}: la actual es el número de posiciones + el control ({actual})', lista[-1] == actual, lista)
+        actual = sum(1 for p in posiciones if p[2] <= n) + 1
+        comprobar(f'longitudes {cap}: la actual es el número de posiciones + el control ({actual})', lista[-1] == actual, lista)
 
 
 def estaticas():
     t = tablas()
-    comprobar('hay tablas cap2, cap3 y afinidad', {'cap2', 'cap3', 'afinidad'} <= set(t), sorted(t))
+    comprobar('hay tablas cap2, cap3, cap4 y afinidad', {'cap2', 'cap3', 'cap4', 'afinidad'} <= set(t), sorted(t))
     for nombre, filas in t.items():
         if not (nombre.startswith('cap') or nombre == 'afinidad'):
             continue
@@ -213,6 +212,11 @@ REG_B = {'verdad': 0, 'cuchillo': 'nunca', 'dibujo': 'no', 'encuentro_cap2': 'de
          'salida_cap3': 'puerta', 'acertijo_cap3': 'sin_encontrar', 'deportista_cap3': 'sin_ayudar',
          'justin_cap3': 'sin_visitar', 'expedientes_cap3': 'sin_leer', 'cheshire_hall_cap3': 'se_fue',
          'habitacion_207_cap3': 'sin_explorar', 'escalera_cap3': 'sin_visitar'}
+# Registro de ejemplo del cap. 4 (20 posiciones): el del cap. 3 más las posiciones 16-20 (T-180)
+REG_A4 = dict(REG_A, verdad=2, dibujo='dado', valla_cap4='inicio', discusion_cap4='no', charlas_cap4=3,
+              mirador_cap4='visitado', sombra_cap4='ataque_cheshire')
+REG_B4 = dict(REG_B, escalera_cap3='desconocido', dibujo='negado', valla_cap4='sin_encuentro', discusion_cap4='si',
+              charlas_cap4=0, mirador_cap4='sin_visitar', sombra_cap4='persecucion')
 CASOS = []  # (id, capítulo, entrada, resultado, erróneos, afinidad, cordura, verdad, registro esperado o None)
 SECUENCIA = [('int-1', 'FOO', 1), ('int-2', 'BAR', 2), ('int-3', 'BAZ', 3), ('int-4', 'QUX', 3), ('int-5', '', 3),
              ('int-6', 'KNIFE', 3)]
@@ -224,6 +228,10 @@ TRAMO_INICIO = lambda a: 25 if a <= 25 else 40 if a <= 50 else 60 if a < 75 else
 GENERADOS = {}  # id -> (registro dict, palabra, afinidad, cordura)
 
 
+def n_cap3(posiciones):
+    return sum(1 for p in posiciones if p[2] <= 3)
+
+
 def linea_registro(valores, posiciones):
     return '|'.join(str(valores.get(p[0], 'desconocido')) for p in posiciones)
 
@@ -232,16 +240,16 @@ def preparar_casos():
     posiciones, alf, _l = registro()
     CASOS.clear()
     cod = lambda reg, c, a, hasta=None: codificar(reg, posiciones, c, a, alf, hasta)  # noqa: E731
-    ra = cod(REG_A, '2', 'SNOW')
-    rb = cod(REG_B, '4', 'FOG')
+    n3 = n_cap3(posiciones)
+    ra = cod(REG_A, '2', 'SNOW', n3)
+    rb = cod(REG_B, '4', 'FOG', n3)
+    ra4 = cod(REG_A4, '1', 'RAIN')
+    a4_lin = linea_registro(REG_A4, posiciones)
     otro = alf[(alf.index(ra[-1]) + 1) % len(alf)]
     invalida = next(ch for ch in alf if ch not in posiciones[2][3].values())
     malo3 = ra[:2] + invalida + ra[3:-1]                 # una letra del alfabeto que no vale en la posición 3 (dibujo)
     malo3 += control(malo3, '2', 'SNOW', alf)
     a_lin, b_lin = linea_registro(REG_A, posiciones), linea_registro(REG_B, posiciones)
-    viejo = {k: v for k, v in list(REG_A.items())[:8]}
-    r9 = cod(viejo, '1', 'RAIN', 8)
-    viejo_lin = linea_registro(viejo, posiciones)
     r12 = cod(REG_A, '1', 'RAIN', 11)
     v14 = {k: v for k, v in list(REG_A.items())[:14]}   # versión del cap. 3 sin la escalera (antes de T-163)
     r14 = cod(v14, '2', 'SNOW', 14)
@@ -279,10 +287,10 @@ def preparar_casos():
         ('cap4-cordura-0', 4, f'MARKS_{ra}_0_SNOW', 'erroneo', '3', None, None, None, None),
         ('cap4-afinidad-mala', 4, f'MARKS_{ra}_2_ALIADA', 'erroneo', '4', None, None, None, None),
         ('cap4-orden-cambiado', 4, f'MARKS_{ra}_SNOW_2', 'erroneo', '3,4', None, None, None, None),
-        ('cap5-valido', 5, f'RELLENO-4-B_{cod(REG_A, "1", "RAIN")}_1_RAIN', 'valido', '', 25, 1, 1, a_lin),
-        ('cap5-version-antigua', 5, f'RELLENO-4-A_{r9}_1_RAIN', 'valido', '', 25, 1, 1, viejo_lin),
-        ('cap5-longitud-sin-version', 5, f'RELLENO-4-A_{r12}_1_RAIN', 'incompleto', '', None, None, None, None),
-        ('cap5-palabra-cap3', 5, f'MARKS_{cod(REG_A, "1", "RAIN")}_1_RAIN', 'erroneo', '1', None, None, None, None),
+        ('cap5-valido', 5, f'CLAWS_{ra4}_1_RAIN', 'valido', '', 25, 1, 2, a4_lin),
+        ('cap5-registro-cap3', 5, f'CLAWS_{cod(REG_A, "1", "RAIN", n3)}_1_RAIN', 'incompleto', '', None, None, None, None),
+        ('cap5-longitud-sin-version', 5, f'CLAWS_{r12}_1_RAIN', 'incompleto', '', None, None, None, None),
+        ('cap5-palabra-cap3', 5, f'MARKS_{ra4}_1_RAIN', 'erroneo', '1', None, None, None, None),
     ]
     CASOS.extend(base)
     for palabra, (afi, cor) in ESPERADO_CAP3.items():
@@ -317,16 +325,28 @@ def casos_twee():
         reg = dict(REG_A if n % 2 else REG_B)
         reg['verdad'] = int(re.search(r'"fragmentos", (\d)', FILAS_CAP3[palabra]).group(1))
         clave = f'gen-{palabra}-{afi}-{cor}'
-        GENERADOS[clave] = (reg, palabra, afi, cor)
-        filas.append(f'(dm:"tipo","generar","id","{clave}","previa","KNIFE","afinidad",{afi},"cordura",{cor},'
+        GENERADOS[clave] = (reg, palabra, afi, cor, 3)
+        filas.append(f'(dm:"tipo","generar","id","{clave}","capitulo",3,"previa","KNIFE","afinidad",{afi},"cordura",{cor},'
                      f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3[palabra])},"registro",{dm_valores(reg)}))')
+    # Cap. 4 (T-180): todas sus palabras, entrando con un código válido del cap. 3 y releyendo en el cap. 5
+    posiciones, alf, _l = registro()
+    previa4 = f'MARKS_{codificar(REG_A, posiciones, "2", "SNOW", alf, n_cap3(posiciones))}_2_SNOW'
+    for n, (palabra, texto) in enumerate(tablas()['cap4'].items()):
+        dec = decisiones(texto)
+        reg = dict(REG_A4 if n % 2 else REG_B4, dibujo=dec['dibujo'])
+        reg['sombra_cap4'] = ('ataque_cheshire' if n % 4 == 1 else 'persecucion') if dec['ataque'] == 'si' else ('no_salio' if n % 4 == 0 else 'a_tiempo')
+        afi, cor = AFINIDADES[n % len(AFINIDADES)], n % 4 + 1
+        clave = f'gen4-{palabra}-{afi}-{cor}'
+        GENERADOS[clave] = (reg, palabra, afi, cor, 4)
+        filas.append(f'(dm:"tipo","generar","id","{clave}","capitulo",4,"previa","{previa4}","afinidad",{afi},"cordura",{cor},'
+                     f'"decisiones",(dm:"palabra",{dm_harlowe(texto)},"registro",{dm_valores(reg)}))')
     sin_salida = {k: v for k, v in REG_A.items() if k != 'salida_cap3'}
-    filas.append(f'(dm:"tipo","generar","id","err-falta-posicion","previa","KNIFE","afinidad",50,"cordura",4,'
+    filas.append(f'(dm:"tipo","generar","id","err-falta-posicion","capitulo",3,"previa","KNIFE","afinidad",50,"cordura",4,'
                  f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3["MARKS"])},"registro",{dm_valores(sin_salida)}))')
     mal_valor = dict(REG_A, salida_cap3='ventana')
-    filas.append(f'(dm:"tipo","generar","id","err-valor","previa","KNIFE","afinidad",50,"cordura",4,'
+    filas.append(f'(dm:"tipo","generar","id","err-valor","capitulo",3,"previa","KNIFE","afinidad",50,"cordura",4,'
                  f'"decisiones",(dm:"palabra",{dm_harlowe(FILAS_CAP3["MARKS"])},"registro",{dm_valores(mal_valor)}))')
-    filas.append('(dm:"tipo","generar","id","err-palabra","previa","KNIFE","afinidad",50,"cordura",4,'
+    filas.append('(dm:"tipo","generar","id","err-palabra","capitulo",3,"previa","KNIFE","afinidad",50,"cordura",4,'
                  f'"decisiones",(dm:"palabra",(dm:"fragmentos",9),"registro",{dm_valores(REG_A)}))')
     cap2 = tablas()['cap2']
     filas.append(f'(dm:"tipo","generar2","id","cap2-HELP","decisiones",{dm_harlowe(cap2["HELP"])})')
@@ -388,18 +408,20 @@ def ejecutar():
         comprobar(f'{i}: intentos = {n}', lineas.get(i, [''] * 4)[3] == str(n), lineas.get(i))
 
     # generar: final;resultado al leerlo en el cap. 4;afinidad;cordura;verdad;heredado;registro
-    for clave, (reg, palabra, afi, cor) in GENERADOS.items():
+    for clave, (reg, palabra, afi, cor, cap) in GENERADOS.items():
         r = lineas.get(clave)
         if r is None:
             comprobar(f'{clave}: hay resultado', False, 'sin línea')
             continue
         tramo = TRAMO_INICIO(int(afi))
         a = PALABRA_TRAMO[{25: 'hostil', 40: 'recelosa', 60: 'complice', 75: 'aliada'}[tramo]]
-        esperado = f'{palabra}_{codificar(reg, posiciones, str(cor), a, alf)}_{cor}_{a}'
+        hasta = n_cap3(posiciones) if cap == 3 else None
+        esperado = f'{palabra}_{codificar(reg, posiciones, str(cor), a, alf, hasta)}_{cor}_{a}'
         comprobar(f'{clave}: genera {esperado}', r[0] == esperado, r[0])
-        comprobar(f'{clave}: se vuelve a leer en el cap. 4 con el mismo estado',
-                  r[1:7] == ['valido', str(tramo), str(cor), str(reg['verdad']), 'cap3', linea_registro(reg, posiciones)], r[1:7])
-    comprobar('se prueban todas las palabras del cap. 3', len(GENERADOS) >= len(FILAS_CAP3), len(GENERADOS))
+        comprobar(f'{clave}: se vuelve a leer en el cap. {cap + 1} con el mismo estado',
+                  r[1:7] == ['valido', str(tramo), str(cor), str(reg['verdad']), f'cap{cap}', linea_registro(reg, posiciones)], r[1:7])
+    comprobar('se prueban todas las palabras del cap. 3', sum(1 for g in GENERADOS.values() if g[4] == 3) >= len(FILAS_CAP3), len(GENERADOS))
+    comprobar('se prueban todas las palabras del cap. 4', sum(1 for g in GENERADOS.values() if g[4] == 4) >= len(tablas()['cap4']), len(GENERADOS))
     for clave in ('err-falta-posicion', 'err-valor', 'err-palabra'):
         comprobar(f'{clave}: código vacío', lineas.get(clave, ['x'])[0] == '', lineas.get(clave))
     comprobar('cap. 2: generar da solo la palabra (HELP)', lineas.get('cap2-HELP') == ['HELP'], lineas.get('cap2-HELP'))
