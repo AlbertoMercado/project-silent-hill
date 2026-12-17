@@ -1,9 +1,9 @@
 ---
 id: verdad/2/reaccion
 capitulo: verdad
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-17
 tipo: fragmento
 personajes: [samantha, cheshire]
 lugares: []
