@@ -687,7 +687,7 @@
         ]
       },
       "file": "scenes/hall.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/hall.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/hall-edit-2.txt, the original art-originals/hall.jpg."
     },
     "recepcion": {
       "status": "generated",
@@ -708,7 +708,7 @@
         ]
       },
       "file": "scenes/recepcion.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/recepcion.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/recepcion-2-edit.txt, the original art-originals/recepcion.jpg."
     },
     "aseos": {
       "status": "generated",
@@ -721,7 +721,7 @@
         ]
       },
       "file": "scenes/aseos.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/aseos.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/aseos.txt, the original art-originals/aseos.jpg."
     },
     "cafeteria": {
       "status": "generated",
@@ -737,7 +737,7 @@
         ]
       },
       "file": "scenes/cafeteria.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/cafeteria.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/cafeteria-edit.txt, the original art-originals/cafeteria.jpg."
     },
     "biblioteca": {
       "status": "generated",
@@ -750,7 +750,7 @@
         ]
       },
       "file": "scenes/biblioteca.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/biblioteca.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/biblioteca.txt, the original art-originals/biblioteca.jpg."
     },
     "biblioteca-pasillos": {
       "status": "generated",
@@ -763,7 +763,7 @@
         ]
       },
       "file": "scenes/biblioteca-pasillos.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/biblioteca-pasillos.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/biblioteca-pasillos.txt, the original art-originals/biblioteca-pasillos.jpg."
     },
     "consulta-escritorio": {
       "status": "generated",
@@ -781,7 +781,7 @@
         ]
       },
       "file": "scenes/consulta-escritorio.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/consulta-escritorio.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/consulta.txt, the original art-originals/consulta-escritorio.jpg."
     },
     "patio": {
       "status": "generated",
@@ -797,7 +797,7 @@
         ]
       },
       "file": "scenes/patio.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/patio.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/patio-fence-edit.txt, the original art-originals/patio.jpg."
     },
     "patio-valla": {
       "status": "generated",
@@ -811,7 +811,7 @@
         ]
       },
       "file": "scenes/patio-valla.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/patio-valla.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/patio-valla-2.txt, the original art-originals/patio-valla.jpg."
     },
     "epilogo": {
       "status": "generated",
@@ -824,7 +824,7 @@
         ]
       },
       "file": "scenes/epilogo.jpg",
-      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is lillorepo tools/worlds/chapter3/prompts, the original art-originals/epilogo.jpg."
+      "prompt": "Chapter 3 room painted empty with tools/worlds/view.ts from the author's canon and approved by him (15 Dec); the prompt is 3d/prompts/ch3/epilogo.txt, the original art-originals/epilogo.jpg."
     }
   }
 }
