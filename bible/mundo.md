@@ -61,7 +61,7 @@
   - *N8:* la camisa de fuerza y los tics se cuentan con sobriedad, sin regodeo ni caricatura del trastorno. *N1:* Hartmann lo siente de verdad (HAR-09); no es el doctor malvado del tópico.
 
 ## Verdad e inventario (T-018, decidido por el autor el 2026-11-09)
-- M-11 [CANON] **La Verdad** son **6 fragmentos** que cuentan la historia de Samantha, una parte por fragmento (SAM-15; fijado por el autor, 2026-11-10, P-002). Aparecen dentro de la ficción como documentos: libro, diario o expediente, como el expediente del cap. 3 (Página 1-3), que es el **fragmento 1**. Su texto es Página 1-3 del `.twee` del cap. 3, con las erratas corregidas (D-18). Revela SAM-07, HAR-07 y MAR-06, que son spoiler hasta que se lee completo: **ningún texto ajeno al fragmento 1 puede adelantarlos** (decidido por el autor, 2026-11-09, T-020).
+- M-11 [CANON] **La Verdad** son **6 fragmentos** que cuentan la historia de Samantha, una parte por fragmento (SAM-15; fijado por el autor, 2026-11-10, P-002). Aparecen dentro de la ficción como documentos: libro, diario, expediente o grabación, como el expediente del cap. 3 (Página 1-3), que es el **fragmento 1**. Su texto es Página 1-3 del `.twee` del cap. 3, con las erratas corregidas (D-18). Revela SAM-07, HAR-07 y MAR-06, que son spoiler hasta que se lee completo: **ningún texto ajeno al fragmento 1 puede adelantarlos** (decidido por el autor, 2026-11-09, T-020).
   - **Orden fijo:** el documento de verdad que Samantha encuentra muestra siempre **el siguiente fragmento que no ha leído**, sea cual sea el capítulo. Si en el cap. 3 no lee el expediente, o no lo lee entero, el primer documento del cap. 4 vuelve a mostrar el fragmento 1. Un fragmento cuenta como descubierto solo si se lee **completo**.
   - **Forma fija:** cada fragmento se escribe **una sola vez y con una sola forma**: el fragmento 1 es siempre el expediente de Hartmann. El capítulo coloca un «soporte de verdad» que adopta la forma del fragmento que toque; por ejemplo, páginas sueltas de un expediente dentro de otro lugar (decidido por el autor, 2026-11-09). *Porqué:* conserva la voz de cada documento (la de Hartmann es lo mejor del expediente) sin multiplicar versiones ni contradicciones.
   - **Totalmente oculta:** no hay marcador en ningún sitio. El lector solo sabe lo que ha leído.
@@ -71,11 +71,13 @@
     | # | Parte | Forma | Reglas |
     |---|---|---|---|
     | 1 | Infancia (8 años) | expediente de Hartmann | ya escrito: cap. 3, Página 1-3 (D-18) |
-    | 2 | Preadolescencia (11-12) | expediente de Hartmann | sus sesiones; el colegio y el baño, como lo que ella le cuenta y lo que él ve |
+    | 2 | Preadolescencia (11-12) | grabación de Hartmann (dos sesiones en una cinta) | sus sesiones; el colegio y el baño, como lo que ella le cuenta y lo que él ve, dicho en voz alta |
     | 3 | Adolescencia (16) | diario de Samantha | voz adolescente que recuerda a Cheshire; completa las pistas de CHE-09 sin decirlo |
     | 4 | Justin y recaída (16-17) | diario de Samantha | escenas que solo vive ella |
     | 5 | Tragedia (17) | diario de Samantha | se corta en el mensaje de reconciliación; última entrada esperanzada; el halago, con incomodidad |
     | 6 | Ingreso y años encerrada (17-21) | expediente de Hartmann | solo lo que él vio y oyó y el atestado; sin el «gracias…»; sin diagnósticos |
+
+    **El fragmento 2 es una grabación** (autor, 2026-12-16, T-167; cambio menor: el contenido no cambia, solo la forma). Es una cinta de Hartmann con **dos sesiones seguidas**: la de la sudadera y la tirita, y la siguiente, en la que Samantha llega con el mechón negro y cuenta lo del tinte, las cuchillas y su padre (autor, 2026-12-17). Se ve como las demás páginas, con estilo de hoja, como una **transcripción**, y el texto deja claro que Samantha está escuchando una cinta. Al ser audio, lo que Hartmann ve (la gota de sudor, la tirita, el mechón) solo entra si alguien lo dice en voz alta. *Porqué:* Samantha oye su propia voz de niña, y el soporte deja de ser otro papel. Hacen falta dos sesiones porque el contenido de la Parte 2 (P-002) ocurre en dos momentos.
 
     En todos: nunca el cómo del daño, solo el antes y el después (N8). Instrumentos con nombre: el cuchillo de cocina (1), las cuchillas del padre que no encuentra (2), el filo del sacapuntas de Justin (5) y el bisturí (6).
   - *Porqué:* el autor quiere que la historia de Samantha se pueda reconstruir en orden, sin depender de qué documentos se encuentren, y que solo la narración guíe al lector (M-01).

@@ -321,6 +321,21 @@ El exterior es **una isla**. Por eso «no hay sitio adonde ir»: alrededor solo 
 - **Harlowe · DUDA técnica.** La cuenta se puede llevar en `$estado` y cambiar solo dentro de los `(link:)` de movimiento (regla 4); no hace falta tiempo real. Revisar `docs/HARLOWE-TRAMPAS.md` antes de diseñarla.
 - **Código · DUDA para arquitectura.** Qué cruza al cap. 5 de todo esto (el dibujo dado, negado o encontrado; si hubo ataque). La cordura ya cruza en C.
 
+### Riesgos para el diseño (T-168) · DUDA (revisión de la IA, 2026-12-16)
+
+Salen de una revisión de la propuesta pedida por el autor. Ninguno cambia lo acordado; los resuelve diseno-capitulos con el autor al diseñar.
+
+1. **Los papeles cobran pullita por obligación.** Cuelgan del mirador sin salida, así que volver obliga a repetir el mirador. Con Cheshire al lado, leer la Verdad cuesta −5 (soporte) y −5 (pullita del mirador), y además gasta pasos si la cuenta atrás está en marcha. El castigo sale del mapa, no de una decisión.
+   - **Propuesta:** la vuelta de los papeles al mirador no cuenta como repetición, ni para la pullita ni para la impaciencia de las charlas.
+2. **Muchos modificadores pequeños de afinidad:** +5 y −5 en la valla, +5 por charla, −5 por pullita, −5 por retroceder, −5 por desviarse, −10 por discutir, +10 o −20 por el dibujo. La afinidad es oculta, así que tanta cifra pequeña se diluye; lo que más se notará es el dibujo.
+   - **Comprobación:** tabla de afinidad del capítulo, con su máximo y su mínimo, y al menos un recorrido que llegue con aliada y la Verdad (T-038).
+3. **El volumen de texto.** Cada ubicación pide variantes: sola o con Cheshire, primera visita o repetida, tres pasos de la cuenta atrás y los comentarios del lago por tramo. Son unas 40 variantes.
+   - **Propuesta:** los indicios de la cuenta atrás, en fragmentos **por paso** (`_frag/cap4/cuenta/1` a `3`, con la variante de Cheshire dentro), no por ubicación; cada ubicación solo añade, si acaso, una línea propia (el reflejo del lago). Las pullitas, en un fragmento común con una tabla de frases (regla 6).
+4. **El origen del dibujo para quien no lo cogió en el cap. 3.** Si Samantha no se lo llevó de la mesa de Justin, ¿cómo lo tenía Cheshire para perderlo en la valla? Encaja con la lógica de sueño del juego y no se explica (M-07, CHE-10), pero el diseño tiene que fijarlo para que ningún texto lo contradiga.
+   - **Propuesta:** no se dice nada; el dibujo aparece en la valla, Cheshire lo busca, y nadie pregunta cómo llegó allí.
+5. **La persecución en solitario con poca cordura.** Cada pasaje equivocado es un ataque (−1); con cordura 1 o 2, un error de lectura acaba en Game Over enseguida.
+   - **Comprobación:** las pistas de «sube hacia las luces» tienen que leerse clarísimas en cada ubicación, y el lago (antes de la cuenta atrás) sigue siendo la forma de llegar con margen.
+
 ## Caps. 5 y 6: Valerie y Derek · PROPUESTA
 
 - **Espejos de Samantha:**

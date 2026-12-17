@@ -33,7 +33,7 @@ Historia real de Samantha, tal como la cuentan los fragmentos de la Verdad (M-11
 | # | Parte | Forma | Notas |
 |---|---|---|---|
 | 1 | Infancia | expediente de Hartmann | ya escrito (cap. 3, Página 1-3; D-18) |
-| 2 | Preadolescencia | expediente de Hartmann | Sus sesiones. El colegio y el baño de casa entran como lo que Samantha le cuenta y lo que él ve (el mechón negro). |
+| 2 | Preadolescencia | grabación de Hartmann (dos sesiones en una cinta; M-11, T-167) | Sus sesiones. El colegio y el baño de casa entran como lo que Samantha le cuenta y lo que él ve (el mechón negro). |
 | 3 | Adolescencia | diario de Samantha | Empieza a escribirlo como otra forma de expresarse. Su voz adolescente recuerda a Cheshire (CHE-06). Describe su estilo y el dibujo felino: completa las pistas de CHE-09 sin decirlo nunca (Decisión, P2). |
 | 4 | Justin y recaída | diario de Samantha | Escenas que solo vive ella (el armario, el espejo, el baño). |
 | 5 | Tragedia | diario de Samantha | Termina en la última entrada, esperanzada: el mensaje de reconciliación de Justin («Perdona lo de ayer. Ven a nuestro sitio, quiero enseñarte algo», orientativo). El diario se corta ahí (Decisión, P3). |
@@ -49,6 +49,7 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 - Al día siguiente, por primera vez, sonríe y saluda a Hartmann.
 
 ### Parte 2 — Preadolescencia (11-12 años) · fragmento 2 · `[SPOILER HASTA EL FRAGMENTO 2]`
+- **Forma (T-167, autor 2026-12-16/17):** una cinta de Hartmann con dos sesiones seguidas, transcrita con estilo de hoja. Primera sesión: la sudadera, la tirita y lo de clase. Segunda: llega con el mechón negro y cuenta lo del tinte, las cuchillas y su padre. Lo que Hartmann ve solo entra si se dice en voz alta (M-11).
 - Sigue sin mostrar emociones. Tiene pocas amigas y en el colegio se meten con ella.
 - En educación física, una compañera cae y llora; Samantha le ofrece la mano con su tono neutro. Una de las chicas populares se burla de que **no siente** («Déjala, a esa no le duele nada», orientativo; Decisión, P6), y después de que ni siquiera se da cuenta de cuándo se meten con ella. La compañera rechaza su mano.
 - Ese día se hace un corte superficial en un cubículo de los baños (sin instrumento con nombre). Cuando el dolor la hace quejarse, para, y **llora** repitiéndose que no le pasa nada y que es como los demás.
