@@ -45,6 +45,7 @@ Estado: `$estado's verdad` (fragmentos leídos completos, 0-6; no existe hasta q
 | fragmento | temporal | valores | quién la define |
 |---|---|---|---|
 | 1 | `_brazos` | `"marcados"` o `"limpios"` (V-4; ficha `diseno/verdad/fragmento-1-reaccion.md`) | en el cap. 3, «Expediente Completo», según D-15 |
+| 2 | `_cheshire` | `"presente"` o `"ausente"` (ficha `diseno/verdad/fragmento-2-reaccion.md`, T-170) | el cierre de cada soporte de la grabadora (desde el cap. 4), según si Cheshire acompaña a Samantha en ese momento (T-038) |
 
 Regla para el capítulo: **el pasaje de cierre define, antes de `(display:"_frag/verdad/reaccion")`, las temporales de todo fragmento que se pueda leer en ese capítulo.** Si falta una, Harlowe pinta un error en pantalla (§3). Un fragmento nuevo cuya reacción pida otra temporal se añade a esta tabla, y los capítulos donde se pueda leer la definen.
 

@@ -61,7 +61,7 @@
 }
 
 :: _frag/verdad/reaccion [biblioteca fragmento]
-<!-- lee: $lectura y las temporales que pida la reacción (de quien lo muestra; fragmento 1: _brazos) | escribe: —
+<!-- lee: $lectura y las temporales que pida la reacción (de quien lo muestra; fragmento 1: _brazos; fragmento 2: _cheshire) | escribe: —
      Tras una lectura completa, la reacción que va con ese fragmento (por ejemplo V-4 con el fragmento 1), si existe
      _frag/verdad/N/reaccion en shared/verdad/. Leer a medias no muestra nada. Las temporales por fragmento están en
      docs/VERDAD.md §2 (T-069): sin definir, Harlowe pinta un error. -->{
