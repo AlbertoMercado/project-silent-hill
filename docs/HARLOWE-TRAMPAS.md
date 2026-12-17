@@ -46,6 +46,13 @@ El `<br>` solo va con `\` detrás (la opción condicional de arriba) o dentro de
 ### Citas de documento
 En la ficha, las líneas de un documento se marcan con «> ». En el pasaje van en `<blockquote>` o, si son un papel que lee el personaje, en `<div class="pagina-libro nota-papel">`, porque Harlowe 3.3.9 pinta el «>» tal cual. Ejemplos: el escritorio de la consulta (`consulta.twee`, D-48) y el acertijo (`biblioteca.twee`, D-47).
 
+### Texto entre corchetes
+Harlowe 3.3.9 lee `[texto]` suelto como un hook sin nombre y lo pinta **sin los corchetes**: la acotación *[clic]* de una transcripción saldría como *clic*. Se escapa con verbatim, entre comillas invertidas, dentro de la cursiva:
+```
+//`[clic; siseo de la cinta]`//
+```
+En la ficha se escribe sin escapar (`//[clic]//`); `tools/comprobar_pasaje.py` acepta el escape al comparar por líneas (T-176). Ejemplo: `shared/verdad/fragmento-2.twee`.
+
 ### Códigos con guion bajo
 Un código como `HELP_UNARMED_4_SNOW` escrito con `(print:)`, o la variable suelta en el texto, se rompe: Harlowe lee `_UNARMED` como una variable temporal. Se muestra con `(verbatim-print:)`:
 ```

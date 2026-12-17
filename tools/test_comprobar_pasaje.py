@@ -41,6 +41,11 @@ caso('ficha literal: una línea solo de markup añadida vale (por líneas)',
 caso('ficha literal: el markup de un hook cambia y el texto no (por líneas)',
      cp.comparar(ficha(narracion_enriquecida='(if: $a)[Hola.]\n(link: "Ir")[(go-to: "X")]'),
                  pasajes('(if: $a)[Hola.]\\\n(link: "Ir")[\n(set:_y to 2)\n(go-to: "X")\n]')), True)
+ACOTACION = 'Habla.\n\n//[clic; siseo de la cinta]//\n\nCalla.'
+caso('acotación entre corchetes escapada con verbatim (T-176, por líneas)',
+     cp.comparar(ficha(narracion_enriquecida=ACOTACION), pasajes(ACOTACION.replace('//[', '//`[').replace(']//', ']`//'))), True)
+caso('acotación escapada con verbatim pero con el texto cambiado',
+     cp.comparar(ficha(narracion_enriquecida=ACOTACION), pasajes('Habla.\n\n//`[clic]`//\n\nCalla.')), False, 'no coincide')
 BLOQUES = ('**Entrada**\n\nSamantha entra.\n\n**Bloque A. Con llave**\n\n*Si ya la tiene:*\nLa llave pesa.\n\n'
            '**Enlace:** «Volver al hall».')
 caso('por bloques: todo el texto y el enlace están', cp.comparar(ficha(narracion_enriquecida=BLOQUES),

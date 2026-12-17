@@ -20,7 +20,7 @@ Primero se comparan el texto y el markup completos, línea a línea. No cuentan:
 principio y del final. Sí cuentan las palabras, las líneas vacías interiores y los saltos de párrafo.
 
 Si no coinciden, se comprueba **por líneas** (T-005), quitando de los dos el markup de Harlowe (macros, corchetes, llaves,
-«\\» de continuación), las etiquetas HTML y el «> » de las citas de la ficha (Harlowe 3.3.9 no tiene cita: en el pasaje
+«\\» de continuación, las comillas invertidas de verbatim con que se escapan los corchetes de una acotación, T-176), las etiquetas HTML y el «> » de las citas de la ficha (Harlowe 3.3.9 no tiene cita: en el pasaje
 van en <blockquote>). Sale «OK (por líneas)».
   - Ficha con el pasaje literal: el texto y los saltos de párrafo tienen que ser los mismos y en el mismo orden; solo se
     perdonan las líneas que son únicamente markup (el enlace de enviar de Recapitulación que pide el contrato, la guarda
@@ -87,6 +87,7 @@ CONDICION_EN_LINEA = re.compile(r'^\*[^*]+:\*\s+(?=\S)')
 NOTA_FINAL = re.compile(r'^(.*\S) \([^()]*\)$')
 # Texto citado en una línea sangrada bajo un elemento de una lista de enlaces («  Puente (los dos casos): «—¡Espera!…»»,
 # 207-cheshire, T-125): la etiqueta no es texto del pasaje, lo citado sí.
+VERBATIM_CORCHETES = re.compile(r'`(\[[^\]`]*\])`')   # Harlowe: `[…]` muestra los corchetes (docs/HARLOWE-TRAMPAS.md)
 CITA_SANGRADA = re.compile(r'^\s+[^«`]+:\s*«(.+)»\s*$')
 
 
@@ -143,6 +144,7 @@ def lineas_de_texto(texto):
     texto = re.sub(r'<!--.*?-->', '', texto, flags=re.S)
     salida = []
     for linea in texto.split('\n'):
+        linea = VERBATIM_CORCHETES.sub(r'\1', linea)   # `[acotación]` del pasaje = [acotación] de la ficha (T-176)
         cita = CITA_SANGRADA.match(linea)
         linea = cita.group(1).strip() if cita else linea.strip()
         linea = CONDICION_EN_LINEA.sub('', linea)
