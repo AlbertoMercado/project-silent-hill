@@ -40,15 +40,15 @@ Un campo abierto en el centro de la isla, donde Cheshire busca algo con ansiedad
 Inquietud; Cheshire fuera de su papel habitual.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-La descripción, siempre. Cheshire buscando: la escena la primera vez (guarda) y una frase en las visitas siguientes, también tras la discusión. Cheshire acompañando o ida: las huellas de su búsqueda. En la cuenta, lo que muestre `_frag/cap4/llegada`. **En la persecución no se muestran la descripción ni Cheshire**: solo `_frag/cap4/llegada` y los caminos (autor, 2026-12-18; D4-27).
+La descripción, siempre. Cheshire buscando: la escena la primera vez (guarda); en las visitas siguientes, una frase antes de la discusión y otra, del autor, después (`discusion`; la opción de acercarse ya no sale, D4-12). Cheshire acompañando o ida: las huellas de su búsqueda. En la cuenta, lo que muestre `_frag/cap4/llegada`. **En la persecución no se muestran la descripción ni Cheshire**: solo `_frag/cap4/llegada` y los caminos (autor, 2026-12-18; D4-27).
 
 ## Narración
-<!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje: la escena de Cheshire buscando (ortografía, formato de diálogo, «shorts» por CHE-02). **La descripción del campo, la frase de las visitas siguientes y la de las huellas las propuso la IA a petición del autor** («puedes proponerla […] y luego en la tarea de enriquecer saldrá mejor»); las huellas son idea suya. generacion-pasaje puede trabajarlas más que el resto, sin cambiar lo que muestran: el terreno que sube (mirador), el sendero que baja hacia el agua (lago), el hospital lejos y las luces en lo alto (D4-09). No se nombra la isla: Samantha lo descubre en el mirador (EXT-05).
+<!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje: la escena de Cheshire buscando (ortografía, formato de diálogo, «shorts» por CHE-02). **La descripción del campo, la frase de las visitas antes de la discusión y la de las huellas las propuso la IA a petición del autor** («puedes proponerla […] y luego en la tarea de enriquecer saldrá mejor»); las huellas son idea suya. generacion-pasaje puede trabajarlas más que el resto, sin cambiar lo que muestran: el terreno que sube (mirador), el sendero que baja hacia el agua (lago), el hospital lejos y las luces en lo alto (D4-09). No se nombra la isla: Samantha lo descubre en el mirador (EXT-05).
 Va después de `_frag/cap4/llegada`; «Acercarse a Cheshire», los caminos y la charla, al final, no van en el texto.
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Siempre: la descripción**
 El campo se abre ante Samantha, llano y despejado. La hierba, alta y húmeda, le moja los tobillos a cada paso, y la niebla flota a ras de suelo. A lo lejos queda la silueta del hospital. Hacia un lado, el terreno empieza a subir, cada vez más empinado; hacia el otro, un sendero estrecho baja entre la hierba y se pierde en la niebla, donde parece haber agua. En lo alto, las luces siguen brillando entre la niebla.
-**Cheshire buscando, la primera vez (guarda: `cheshire` pasa a buscando)**
+**Cheshire buscando, la primera vez (guarda: pasa a `buscando`)**
 Samantha se acerca y encuentra a Cheshire en mitad del campo, pero parece diferente. En lugar de su energía jovial y sarcástica, ahora parece ansiosa. Va de un lado a otro sin parar de tocarse los bolsillos de los shorts, e incluso se palpa el resto del cuerpo.
 
 (text-colour:purple)[Cheshire: ] —¿Dónde está? —repite una y otra vez, con la vista en el suelo—. No puedo haberlo perdido…
@@ -57,8 +57,10 @@ Se acerca a unas piedras y las aparta para mirar debajo. Llega incluso a rascar 
 
 (text-colour:purple)[Cheshire: ] —No… No, por favor, no…
 
-**Cheshire buscando, visitas siguientes (también tras la discusión)**
+**Cheshire buscando, visitas siguientes antes de la discusión**
 Cheshire sigue allí, rebuscando entre la hierba, sin levantar la vista.
+**Cheshire buscando, visitas después de la discusión (texto del autor)**
+Cheshire sigue en su búsqueda. Su cara muestra cada vez más desesperación, y sus gestos son cada vez más ansiosos. Samantha no quiere discutir, y sabe que ahora mismo llamar su atención solo conseguiría enfadarla más.
 **Cheshire acompaña o se fue**
 En el centro del campo, la tierra removida y las piedras apartadas recuerdan la búsqueda de Cheshire.
 
