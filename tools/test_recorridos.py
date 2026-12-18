@@ -213,6 +213,13 @@ def preparar_html(ruta):
     s2 = re.sub(r'(<tw-storydata\b[^>]*?) options="[^"]*"', r'\1 options="debug"', s, count=1)
     if s2 == s and 'options="debug"' not in s:
         raise SystemExit("No se pudo activar el modo debug en " + ruta)
+    # El panel de variables de Harlowe 3.3.9 deja de añadir filas pasadas 500 (contando las anidadas, hasta 4
+    # niveles): con tablas grandes (el registro del código, T-180) las últimas variables creadas no salían y el
+    # test las daba por ausentes. Solo en esta copia se sube el tope; el juego publicado no cambia.
+    tope = "500<o.length||(o.push(e)"
+    if s2.count(tope) != 1:
+        raise SystemExit("No se encontró el tope de filas del panel de Harlowe en " + ruta)
+    s2 = s2.replace(tope, "100000<o.length||(o.push(e)")
     f = tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf8")
     f.write(s2); f.close()
     return f.name

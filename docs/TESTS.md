@@ -20,7 +20,7 @@ Un capítulo **a medio migrar** (con `Capitulo N/deployment/`, como el 3 hasta T
 
 ## Cómo funcionan los recorridos
 1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).
-2. Una **pantalla** = texto visible (con sus saltos de línea) + opciones + valor de todas las variables de Harlowe (se leen con el modo debug de Harlowe, en una copia temporal).
+2. Una **pantalla** = texto visible (con sus saltos de línea) + opciones + valor de todas las variables de Harlowe (se leen con el modo debug de Harlowe, en una copia temporal). En esa copia se sube también el tope del panel de variables de Harlowe 3.3.9, que deja de añadir filas pasadas 500 contando las anidadas: con tablas grandes, como el registro del código del cap. 4 (T-180), las últimas variables creadas no salían y el test las daba por ausentes.
 3. Como el estado oculto (cuchillo, enfermera, etc.) multiplica las combinaciones, además se hacen **paseos aleatorios con semilla** completos. Las semillas no son al azar: `--seleccionar N` prueba N y guarda en `tests/semillas/` las que cubren más pantallas y más códigos finales.
 4. El resultado se compara, enlace a enlace y paso a paso, con el **dorado**: el último HTML aprobado, guardado en `tests/dorado/capitulo-N.json`.
 5. En cada pantalla también se busca: errores de Harlowe, `undefined`/`NaN`, macros sin interpretar y pantallas sin salida.
