@@ -83,7 +83,7 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 |---|---|---|---|---|
 | 1 | Verdad (fragmentos leídos en total) | estado | 0-6 (en el cap. 3, 0 o 1: 1 si leyó el expediente **completo**, M-11) | `$estado's verdad` |
 | 2 | Cuchillo | estado | nunca, guardado, usado, perdido | `cuchillo` del cap. 3 |
-| 3 | Dibujo felino (JUS-01) | estado | no, si (los capítulos siguientes añaden valores) | inventario |
+| 3 | Dibujo felino (JUS-01) | estado | no, si (el cap. 4 añade dado y negado) | inventario |
 | 4 | La mujer de la planta 3 en el cap. 2 | hecho | no, si, desconocido | `encuentro` del cap. 2 |
 | 5 | Herida en la cara en el cap. 2 | hecho | no, si, desconocido | `herida` del cap. 2 |
 | 6 | Cuchillo en el cap. 2 | hecho | sin_ofrecer, rechazado, aceptado, utilizado, entregado, desconocido | `cuchillo` del cap. 2 |
@@ -139,6 +139,38 @@ El cap. 3 es el primero que escribe el código nuevo (P-003). Su PALABRA y su re
 - **`cheshire_207`** (cómo trató a Cheshire en la 207): su efecto está en la afinidad y la cordura, y ningún capítulo previsto lo lee. Cheshire en el hall, el encierro en la 207 y la escalera sí se guardan (posiciones 13, 14 y 15);
 - **el susto y los aseos:** van dentro de la cordura;
 - **el sándwich, el acertijo como objeto y la llave:** no cruzan (D-23, M-12).
+
+## PALABRA y registro del cap. 4 [CANON]
+
+Sale del estado al terminar el cap. 4 (`diseno/cap4/diseno.md`, D4-32 y D4-33; aprobado por el autor el 2026-12-17). Implantado en `shared/logic/codigo_datos.twee` (T-180).
+
+**Registro del cap. 4:** actualiza las posiciones de estado, copia las demás tal cual y añade cinco hechos al final (20 posiciones y el control):
+
+| Pos. | Dato | Clase | Valores | De dónde sale |
+|---|---|---|---|---|
+| 1 | Verdad | estado | 0-6 (al salir del cap. 4, 0-2) | `$estado's verdad` |
+| 2 | Cuchillo | estado | nunca, guardado, usado, perdido (el cap. 4 no lo cambia) | se copia |
+| 3 | Dibujo felino | estado | no, si, **dado**, **negado** (valores nuevos del cap. 4) | `c4's dibujo`: lo lleva (del cap. 3 o encontrado en la valla) → si; nunca lo tuvo → no; se lo dio a Cheshire → dado; se lo negó → negado |
+| 4-15 | Los hechos de los caps. 2 y 3 | hecho | los suyos (la escalera, posición 15, también `desconocido`, que llega de un código de la versión de 14 posiciones del cap. 3) | se copian |
+| 16 | Cheshire en la valla rota | hecho | sin_encuentro, inicio (empezó con ella), llegada (la encontró allí) | `c4's valla` |
+| 17 | Discusión en el campo abierto | hecho | no, si | `c4's discusion` |
+| 18 | Charlas con Cheshire | hecho | 0, 1, 2, 3 | `c4's charlas` |
+| 19 | Mirador (vio que no hay adónde ir) | hecho | sin_visitar, visitado | `c4's mirador` |
+| 20 | La sombra al salir | hecho | no_salio (entró a la primera), a_tiempo (cuenta atrás sin ataque), ataque_cheshire, persecucion | `c4's sombra` |
+| — | carácter de control | — | — | regla del registro 4 |
+
+- **Dibujo dado o negado:** si Cheshire acompaña lo dice el dibujo (dado), así que no hay posición aparte para eso (regla del registro 3).
+
+**PALABRA del cap. 4:** una por combinación de dibujo al salir × si hubo ataque de la sombra (sí: ataque_cheshire o persecucion). **No depende de la Verdad**, para que la palabra no deje ver lo que el registro esconde (M-11; aviso C5 de P-003). Las elige el rol con el visto bueno del autor (2026-12-17: «las que sean»).
+
+| dibujo | sin ataque | con ataque |
+|---|---|---|
+| no | ISLAND | CHASE |
+| si | POCKET | CLUTCH |
+| dado | EMBRACE | CLAWS |
+| negado | REFUSAL | ALONE |
+
+**Lo que el cap. 4 no guarda, y por qué** (regla del registro 6): las pullitas, las visitas y el lago (están en la afinidad o en la cordura); los pasos de la cuenta atrás (solo el resultado, posición 20); la lectura a medias (el siguiente soporte vuelve a mostrar el mismo fragmento, M-11).
 
 ## Piezas de estado: C y A (desde el cap. 4) [CANON]
 
