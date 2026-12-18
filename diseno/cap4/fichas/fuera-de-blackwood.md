@@ -1,20 +1,20 @@
 ---
 id: cap4/fuera-de-blackwood
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, cheshire]
-lugares: []
-lee_estado: [c4 (lugares, fase)]
+lugares: [exterior]
+lee_estado: [c4 (lugares, fase, cheshire)]
 escribe_estado: []
 salidas: [Campo Abierto, Valla Rota, Ataque]
 longitud: media
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Fuera de Blackwood». Decisiones: D4-01, D4-03 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -22,7 +22,7 @@ Samantha vuelve a la puerta de Blackwood por fuera: el edificio cerrado detrás,
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Empieza con `_frag/cap4/llegada` (lo que dejó el movimiento).
-- Blackwood a la espalda, la tapia, la puerta cerrada. No se puede volver a entrar.
+- Blackwood a la espalda, la puerta cerrada. No se puede volver a entrar. (Sin «la tapia»: en el canon los muros altos son del patio, HOS-04; el autor la quita, 2026-12-18.)
 - Las pistas del camino (D4-09): dónde quedan las luces de la mansión; los enlaces que acercan «suben».
 - Termina con los caminos de la ubicación (su tabla de `_datos/cap4/caminos/` y `_frag/cap4/caminos`), y con la charla (`_frag/cap4/charla`) si toca.
 
@@ -37,10 +37,17 @@ Samantha vuelve a la puerta de Blackwood por fuera: el edificio cerrado detrás,
 Opresivo, el hospital como algo que no suelta.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Primera visita o repetida (`lugares`); con o sin Cheshire; en la cuenta y en la persecución, lo que muestre `_frag/cap4/llegada`.
+Primera visita o repetida (`lugares`): un solo texto para las dos. Con o sin Cheshire (`cheshire`): una frase más si la acompaña. En la cuenta, lo que muestre `_frag/cap4/llegada`. **En la persecución no se muestra la descripción**: solo `_frag/cap4/llegada` y los caminos (autor, 2026-12-18; como las charlas y el lago, D4-27).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje: ortografía, «la puerta principal sigue cerrada» (vale para la primera visita de quien salió por el patio), «entrada del hospital» (no confundir con «Fachada», la de la mansión) y, aceptada por el autor, la frase de las luces de la mansión (D4-09). Cheshire tarareando: CHE-06.
+Va después de `_frag/cap4/llegada`; los caminos y la charla, al final, no van en el texto. En la persecución este texto no se muestra (ver «Variantes»).
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+Samantha camina sin prestar mucha atención. El anochecer la envuelve mientras se lleva las manos a la boca y suspira sobre ellas para calentarse las palmas; luego se frota los brazos.
+**Solo si Cheshire la acompaña (estado `acompana`):**
+A su lado, Cheshire avanza dando pequeños saltos y tarareando una melodía, como si no notara el frío que siente Samantha.
+**Siempre:**
+Sus pasos acaban llevándola hasta la entrada del hospital. Allí, la puerta principal sigue cerrada. Samantha mira a su alrededor. Por un momento camina hacia la puerta, pero se detiene. No hay nada que la haga volver allí, piensa mientras se da la vuelta. En lo alto de la colina, las luces siguen brillando entre la niebla.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
