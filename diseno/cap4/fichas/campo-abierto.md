@@ -1,12 +1,12 @@
 ---
 id: cap4/campo-abierto
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: [c4 (cheshire, discusion, dibujo, lugares, fase), inventario]
 escribe_estado: [c4's cheshire = buscando (guarda)]
 salidas: [Fuera de Blackwood, Valla Rota, Mirador, Lago, Campo Cheshire, Ataque]
@@ -14,7 +14,7 @@ longitud: media
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Campo Abierto». Decisiones: D4-12, D4-13 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -22,7 +22,7 @@ Un campo abierto en el centro de la isla, donde Cheshire busca algo con ansiedad
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Empieza con `_frag/cap4/llegada` (lo que dejó el movimiento).
-- **Cheshire buscando** (si no acompaña ni se fue): se toca los bolsillos, rebusca, ansiosa: «¿Dónde está? ¿Dónde está? No puedo haberlo perdido… eso no…» (borrador, «Sin el dibujo»). Guarda de primera vez: `cheshire` buscando.
+- **Cheshire buscando** (si no acompaña ni se fue): se toca los bolsillos, rebusca, ansiosa: «¿Dónde está?… No puedo haberlo perdido…», «No… No, por favor, no…» (texto del autor, 2026-12-18; antes, la frase del borrador, «Sin el dibujo»). Guarda de primera vez: `cheshire` buscando.
 - Opción «Acercarse a Cheshire» → `Campo Cheshire` si lleva el dibujo o aún no ha discutido (D4-12).
 - Desde aquí se ve hacia dónde sube el terreno (el mirador) y el sendero del lago.
 - Las pistas del camino (D4-09): dónde quedan las luces de la mansión; los enlaces que acercan «suben».
@@ -40,10 +40,27 @@ Un campo abierto en el centro de la isla, donde Cheshire busca algo con ansiedad
 Inquietud; Cheshire fuera de su papel habitual.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Cheshire buscando, acompañando o ida; primera visita o repetida; cuenta y persecución.
+La descripción, siempre. Cheshire buscando: la escena la primera vez (guarda) y una frase en las visitas siguientes, también tras la discusión. Cheshire acompañando o ida: las huellas de su búsqueda. En la cuenta, lo que muestre `_frag/cap4/llegada`. **En la persecución no se muestran la descripción ni Cheshire**: solo `_frag/cap4/llegada` y los caminos (autor, 2026-12-18; D4-27).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje: la escena de Cheshire buscando (ortografía, formato de diálogo, «shorts» por CHE-02). **La descripción del campo, la frase de las visitas siguientes y la de las huellas las propuso la IA a petición del autor** («puedes proponerla […] y luego en la tarea de enriquecer saldrá mejor»); las huellas son idea suya. generacion-pasaje puede trabajarlas más que el resto, sin cambiar lo que muestran: el terreno que sube (mirador), el sendero que baja hacia el agua (lago), el hospital lejos y las luces en lo alto (D4-09). No se nombra la isla: Samantha lo descubre en el mirador (EXT-05).
+Va después de `_frag/cap4/llegada`; «Acercarse a Cheshire», los caminos y la charla, al final, no van en el texto.
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**Siempre: la descripción**
+El campo se abre ante Samantha, llano y despejado. La hierba, alta y húmeda, le moja los tobillos a cada paso, y la niebla flota a ras de suelo. A lo lejos queda la silueta del hospital. Hacia un lado, el terreno empieza a subir, cada vez más empinado; hacia el otro, un sendero estrecho baja entre la hierba y se pierde en la niebla, donde parece haber agua. En lo alto, las luces siguen brillando entre la niebla.
+**Cheshire buscando, la primera vez (guarda: `cheshire` pasa a buscando)**
+Samantha se acerca y encuentra a Cheshire en mitad del campo, pero parece diferente. En lugar de su energía jovial y sarcástica, ahora parece ansiosa. Va de un lado a otro sin parar de tocarse los bolsillos de los shorts, e incluso se palpa el resto del cuerpo.
+
+(text-colour:purple)[Cheshire: ] —¿Dónde está? —repite una y otra vez, con la vista en el suelo—. No puedo haberlo perdido…
+
+Se acerca a unas piedras y las aparta para mirar debajo. Llega incluso a rascar la tierra.
+
+(text-colour:purple)[Cheshire: ] —No… No, por favor, no…
+
+**Cheshire buscando, visitas siguientes (también tras la discusión)**
+Cheshire sigue allí, rebuscando entre la hierba, sin levantar la vista.
+**Cheshire acompaña o se fue**
+En el centro del campo, la tierra removida y las piedras apartadas recuerdan la búsqueda de Cheshire.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
