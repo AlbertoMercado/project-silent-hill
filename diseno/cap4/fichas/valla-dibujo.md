@@ -1,12 +1,12 @@
 ---
 id: cap4/valla-dibujo
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha]
-lugares: []
+lugares: [exterior]
 lee_estado: []
 escribe_estado: []
 salidas: [Campo Abierto, Fuera de Blackwood, Ataque]
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Valla Dibujo». Decisiones: D4-11 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -38,7 +38,13 @@ Extrañeza.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje. Por indicación del autor, la descripción del dibujo es la del cap. 3 (`Cafetería Dibujo`, Capitulo 3/fuente/cafeteria.twee; JUS-01, CHE-02): implementacion decide si la comparte en un fragmento común en vez de copiarla (regla 7). El final lo propuso la IA y lo aceptó el autor: no usa el del cap. 3 («¿De qué conoce él a Cheshire?»), que señalaría quién lo dibujó (Prohibido) y que no vale para quien no vio al chico. Sin variante por haber visto a Cheshire buscando (autor).
+Va antes de los caminos de la valla, que no van en el texto.
+Texto plano: la implementación lo traduce a Harlowe. -->
+Samantha se agacha y recoge el trozo de papel. Está doblado. Con curiosidad y cuidado, lo desdobla y se encuentra con un dibujo que le llama la atención.
+La figura que la mira desde el papel no podría ser de nadie más: una chica gótica con una camiseta sin mangas, un pantalón vaquero corto, medias de rayas y unos guantes que le cubren los antebrazos. Cheshire.
+Pero no es exactamente ella. Hay algo en el dibujo que la convierte en otra cosa. Entre el pelo le asoman unas orejas puntiagudas, los ojos son rasgados, con las pupilas finas como rendijas, y la sonrisa es un poco demasiado ancha. Es Cheshire, y a la vez es un gato.
+Samantha mira a su alrededor: la valla, la hierba, la niebla. No hay nadie. No sabe cómo ha llegado hasta aquí. Dobla el papel con cuidado y lo guarda.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
