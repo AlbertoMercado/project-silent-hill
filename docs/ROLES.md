@@ -43,7 +43,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | **arquitectura** | todo | repo, build, tests, refactor de código, reorganizar documentos | habría que cambiar **texto narrativo** (de `bible/` o de pasajes): lo mueve, nunca lo reescribe |
 | **diseno-narrativo** | `bible/`, hilos, control de calidad | cambios de canon con su porqué y estado; hace de **editor**: dice si una idea es buena, mala o mejorable, y propone descartarla si hace falta | una idea choca con el canon sin un motivo escrito |
 | **diseno-capitulos** | `bible/`, diseños previos, el `.twee` del capítulo si existe | `diseno.md` (grafo en Mermaid + tabla de transiciones, información que debe aparecer, decisiones importantes, pasajes necesarios) y un **esqueleto de ficha** por pasaje | falta canon: pendiente para diseno-narrativo |
-| **preparacion-pasaje** | ficha, `bible/`, **el texto del autor** | ficha completa con el campo `narración` (texto del autor, pulido tras un brainstorming) | no hay texto del autor: la ficha se queda en *esqueleto* y se anota pendiente para el autor |
+| **preparacion-pasaje** | ficha, `bible/`, **el texto del autor** y lo hablado con él (esquema y borradores del capítulo) | ficha completa con el campo `narración` (texto del autor, pulido tras un brainstorming; los huecos que deja o lo que pide proponer, con lo hablado, aceptado por él y marcado en la ficha; T-182) | no hay texto del autor ni nada hablado sobre la escena, ni pide que se proponga: la ficha se queda en *esqueleto* y se anota pendiente para el autor |
 | **generacion-pasaje** | ficha preparada, `bible/estilo.md` | `narración enriquecida`, más listas **AÑADIDOS** y **DUDAS** | la ficha no está preparada, o hace falta inventar algo |
 | **arte** | `bible/`, el texto y las fichas de la escena, `diseno/arte/`, `Concept Art/` | prompts para Gemini con `tools/prompt_arte.py`, revisión de cada resultado contra fichas y canon, ediciones de una en una, imagen aprobada en `Concept Art/` y su entrada en `diseno/arte/registro.md` (proceso: skill `.claude/skills/arte/`) | la imagen necesita un rasgo que no está en el canon ni en la ficha visual (DUDA; si es canon, pendiente para diseno-narrativo), o una imagen pública enseñaría un `SPOILER-NO-REVELAR` |
 | **implementacion** | ficha aprobada | pasaje en Harlowe 3.3.9 en `fuente/`; lint, build y test; corrección de pasajes ya publicados (siempre vía pendiente) | la ficha no tiene `narración enriquecida` **aprobada por el autor** |
@@ -62,7 +62,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | Paso | Lo hace | Condición |
 |---|---|---|
 | esqueleto | diseno-capitulos | — |
-| preparada | preparacion-pasaje | campo `narración` rellenado con texto del autor |
+| preparada | preparacion-pasaje | campo `narración` rellenado con texto del autor (con huecos completados a partir de lo hablado y aceptados por él, T-182) |
 | enriquecida | generacion-pasaje | campo `narración enriquecida` + AÑADIDOS y DUDAS |
 | aprobada | **autor** | revisión del autor (con informe de revisión mecánica cuando exista) |
 | implementada | implementacion | pasaje en `fuente/`, lint y build correctos |
