@@ -1,12 +1,12 @@
 ---
 id: cap4/papeles
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: [$estado's verdad, c4 (papeles, cheshire, fase)]
 escribe_estado: [$lectura (lector, en el enlace)]
 salidas: [Mirador, Papeles Lectura, Ataque]
@@ -14,7 +14,7 @@ longitud: media
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Papeles». Decisiones: D4-17, D4-18 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -42,10 +42,24 @@ Ladera abajo, papeles tirados entre los arbustos; entre ellos, un documento de l
 Curiosidad y aprensión.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Verdad 0 o 1; `papeles` sin_leer o leidos; con o sin Cheshire; cuenta y persecución.
+Un mismo texto para todas las visitas. Verdad 0 (el expediente) o 1 (la grabadora), mientras `papeles` sea sin_leer (leer a medias deja volver, D4-18); con `papeles` leidos, ya no queda nada. Con Cheshire: se sienta a esperar con fastidio (autor). En la cuenta, lo que muestre `_frag/cap4/llegada`. **En la persecución, solo una línea de prisa**: no es momento de leer (autor, 2026-12-20; D4-27).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA sobre las indicaciones del autor (2026-12-20; regla «Huecos», T-182), aceptado por él: del autor son los papeles clínicos y de gestión esparcidos, algo que llama la atención entre ellos (el expediente con su nombre o la grabadora), Cheshire esperando con fastidio en un tronco y la prisa en la persecución. De la IA, la redacción, los ejemplos de papeles, la carpeta color crema (como las del archivador de la consulta, cap. 3, `consulta.twee`) y las luces de la mansión (D4-09). No se menciona al enfermero del mirador (T-184). La grabadora: el texto se para antes de pulsar el botón, que es de la primera página del fragmento 2 (D4-17).
+Va después de `_frag/cap4/llegada`; los enlaces («Abrir el expediente», «Inspeccionar la grabadora»), los caminos y la charla no van en el texto.
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**Siempre (salvo en la persecución)**
+Samantha baja con cuidado por la ladera, agarrándose a las ramas para no resbalar. Abajo, entre los arbustos, el suelo está cubierto de papeles: hojas sueltas, carpetas abiertas, formularios a medio rellenar, muchos ya empapados por la humedad de la hierba. Samantha recoge uno: un parte de medicación con el membrete del hospital. Otro es un cuadrante de turnos; otro, una lista de pedidos de material. Papeles clínicos y de gestión, desperdigados por todas partes. Arriba, por encima del mirador, apenas se adivinan las luces de la mansión.
+**Con Cheshire (estado `acompana`):**
+Cheshire baja detrás de ella, resoplando. Echa un vistazo a los papeles con cara de fastidio, se sienta en un tronco caído y se cruza de brazos, esperando a que Samantha termine.
+**Verdad 0, sin leer:**
+Entre tanto papel, algo le llama la atención: una carpeta de color crema, más gruesa que las demás. En la etiqueta, escrito a mano, lee su propio nombre.
+**Verdad 1, sin leer:**
+Entre tanto papel, algo le llama la atención: una pequeña grabadora, medio hundida en la hierba, con la cinta todavía dentro.
+**Con `papeles` leidos:**
+Entre los papeles ya no queda nada que le interese.
+**Persecución (solo esto)**
+No hay tiempo. Samantha pasa entre los papeles desperdigados sin mirarlos siquiera. Lo único que importa ahora es escapar.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
