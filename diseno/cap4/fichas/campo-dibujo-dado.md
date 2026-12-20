@@ -1,7 +1,7 @@
 ---
 id: cap4/campo-dibujo-dado
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -56,9 +56,23 @@ Echa a andar a su lado. Esta vez no sale corriendo.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+La mirada de Cheshire acaba convenciendo a Samantha, que sonríe y le tiende el papel. Cheshire lo coge entre las manos como quien ha encontrado un tesoro. Lo mira un momento y, de pronto, se da la vuelta y le da la espalda.
+Samantha, extrañada, da un paso a un lado y se asoma, despacio. La hierba cruje bajo sus pies.
+Cheshire tiene los ojos cerrados. Aprieta el dibujo contra el pecho, abrazado con los dos brazos, como si temiera que alguien fuera a quitárselo.
+Samantha no se atreve a decir nada. Solo se oye la respiración de Cheshire, lenta.
+Al cabo de unos segundos, Cheshire abre los ojos, dobla la hoja con cuidado y la guarda, y deja un momento la mano sobre el bolsillo. Cuando se vuelve hacia Samantha, ya sonríe como siempre.
+
+(text-colour:purple)[Cheshire: ] —Bueno, ¿a qué esperas? —canturrea, con un saltito—. Hay que seguir adelante.
+
+Echa a andar a su lado. Esta vez no sale corriendo.
+**Al final**
+`_frag/cap4/caminos` con la tabla del campo.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «La hierba cruje bajo sus pies» (sonido).
+- «Solo se oye la respiración de Cheshire, lenta» (sonido; sin decir lo que siente, como pide la ficha).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

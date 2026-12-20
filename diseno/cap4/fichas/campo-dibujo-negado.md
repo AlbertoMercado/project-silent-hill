@@ -1,7 +1,7 @@
 ---
 id: cap4/campo-dibujo-negado
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -58,9 +58,29 @@ Cheshire se aleja, pero antes de perderse en la niebla se gira una última vez.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Pese a esa mirada, Samantha gira el cuerpo y encoge los brazos para alejar el papel de Cheshire. El gesto la desconcierta, y su expresión se convierte enseguida en rabia.
+
+(text-colour:purple)[Cheshire: ] —¿Qué estás haciendo? —pregunta, gesticulando con las manos, exigente—. ¡Dámelo!
+(text-colour:yellow)[Samantha:] —¿Por qué es tan importante?
+(text-colour:purple)[Cheshire: ] —¿Y eso qué más da? —dice, cada vez más enfadada—. ¿De qué te sirve a ti? Es mío. ¡Dámelo!
+(text-colour:yellow)[Samantha:] —Soy yo quien lo ha encontrado…
+
+Samantha dobla el dibujo con cuidado y se lo guarda. El papel cruje al doblarse. Cheshire se enfurece por completo: baja los brazos y aprieta los puños.
+
+(text-colour:purple)[Cheshire: ] —Muy bien, pues como tú quieras. Si vas a ir a tu bola, a partir de ahora apáñatelas por tu cuenta.
+
+Cheshire se aleja a grandes zancadas, pisando la hierba con rabia, pero antes de perderse en la niebla se gira una última vez.
+
+(text-colour:purple)[Cheshire: ] —A ver qué tal te va…
+
+**Al final**
+`_frag/cap4/caminos` con la tabla del campo.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «El papel cruje al doblarse» (sonido).
+- «a grandes zancadas, pisando la hierba con rabia», al irse Cheshire (movimiento, sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

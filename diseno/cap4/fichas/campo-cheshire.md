@@ -1,7 +1,7 @@
 ---
 id: cap4/campo-cheshire
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -110,9 +110,83 @@ Cheshire se gira. Al principio su cara aún muestra parte del enfado de la discu
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Arranque común de los casos 1 y 2 (no ha discutido)**
+Samantha se acerca a Cheshire, que sigue mirando de aquí para allá. Por primera vez, al menos desde que Samantha recuerda, no le presta atención.
+
+(text-colour:yellow)[Samantha:] —¿Ocurre algo?
+(text-colour:purple)[Cheshire: ] —No está… —dice, con una desesperación casi palpable en la voz—. No está por ningún lado… No puedo haberlo perdido, eso no…
+(text-colour:yellow)[Samantha:] —¿Qué buscas? ¿Qué es tan importante?
+
+**Caso 1. Sin el dibujo: la discusión**
+Cheshire se gira por primera vez hacia ella y la mira un momento, casi como si le reprochara algo. Luego la ignora y vuelve a lo suyo.
+
+(text-colour:purple)[Cheshire: ] —Tiene que estar en algún lado…
+
+Samantha se atreve a acercarse y le pone una mano en el hombro mientras Cheshire, agachada de nuevo, revisa el suelo. El hombro, desnudo y frío, está tenso como un cable.
+
+(text-colour:yellow)[Samantha:] —Se hace tarde. Puede que incluso nos estén buscando. No podemos perder el tiempo. ¿No podemos buscarlo en otro momento?
+
+Aquello parece molestar a Cheshire. Se revuelve, le aparta la mano del hombro y la mira por encima de él, con el gesto serio.
+**Si leyó expedientes en el cap. 3:**
+
+(text-colour:purple)[Cheshire: ] —¿Tú puedes ir de un lado a otro registrando escritorios y archivadores, pero si yo me detengo un momento es perder el tiempo? —le reprocha.
+
+**Si no:**
+
+(text-colour:purple)[Cheshire: ] —¿Tú puedes ir de un lado a otro husmeando por todo el hospital, pero si yo me detengo un momento es perder el tiempo? —le reprocha.
+
+**Sigue:**
+
+(text-colour:yellow)[Samantha:] —No tienes que ponerte así. Solo digo que cuanto más tarde se haga, menos se verá, y más difícil será encontrar lo que sea que hayas perdido…
+(text-colour:purple)[Cheshire: ] —¡Pues márchate! Nadie te detiene, ¿verdad? —responde, más enfadada—. Yo tengo que encontrarlo… Tiene que estar. Yo nunca lo perdería…
+
+Samantha tiene que contenerse para no seguir discutiendo. Suelta un resoplido de frustración y se aleja de ella. A su espalda, oye cómo Cheshire vuelve a remover las piedras.
+**Caso 2. Con el dibujo, sin haber discutido**
+Cheshire se gira por primera vez hacia ella, y entonces ve una esquina blanca que asoma del bolsillo del pantalón de Samantha. Se le ilumina la cara y señala el bolsillo.
+
+(text-colour:purple)[Cheshire: ] —¡Lo tienes tú! —repite, señalándolo sin parar.
+
+Samantha se mira el bolsillo, saca la hoja que había doblado con cuidado y la despliega. Cheshire se acerca a mirarla, y el color le vuelve a la cara; la ansiedad de antes se desvanece.
+
+(text-colour:purple)[Cheshire: ] —¡Sí! ¡Lo tienes tú! —salta de un lado a otro—. ¿Por qué lo tienes tú?
+
+**Si lo cogió en el cap. 3:**
+
+(text-colour:yellow)[Samantha:] —Lo encontré en la cafetería del hospital, sobre una mesa…
+
+**Si lo encontró en la valla:**
+
+(text-colour:yellow)[Samantha:] —Lo encontré tirado cerca de una valla rota…
+
+**Sigue: final común**
+Cheshire se queda pensativa unos segundos. Luego sacude la cabeza, como si apartara pensamientos que ahora no quiere afrontar, y se planta delante de Samantha con las manos extendidas.
+
+(text-colour:purple)[Cheshire: ] —Dámelo, por favor… —Empieza en tono firme, pero acaba sonando casi como una súplica.
+
+Samantha observa por un momento a Cheshire, que sigue frente a ella con los brazos extendidos. Sus ojos azules se clavan en ella pero, al contrario que otras veces, no hay en ellos esa mirada inquisitiva, como si quisiera leerla por dentro. Parece más bien un gatito con los ojos muy abiertos, tratando de despertar compasión.
+**Caso 3. Con el dibujo, después de haber discutido**
+Samantha vuelve a acercarse a Cheshire, que sigue buscando como una obsesa por cada rincón mientras murmura lo mismo una y otra vez.
+
+(text-colour:yellow)[Samantha:] —¿Buscabas esto?
+
+Cheshire se gira. Al principio su cara aún muestra parte del enfado de la discusión. Luego se fija en la hoja que le enseña Samantha y la alegría le vuelve de golpe. Se levanta tan deprisa que casi tropieza; tiene las rodillas manchadas de tierra.
+
+(text-colour:purple)[Cheshire: ] —¡Lo tienes tú! —dice, saltando a su alrededor—. ¿Por qué lo tienes tú?
+(text-colour:yellow)[Samantha:] —Lo encontré tirado cerca de la valla.
+
+**Sigue: el final común del caso 2** («Cheshire se queda pensativa…», «Dámelo, por favor…» y la mirada de Cheshire).
+**Enlaces (casos 2 y 3)**
+- «Darle el dibujo»: lleva a `Campo Dibujo Dado`.
+- «Negarse»: lleva a `Campo Dibujo Negado`.
+**Al final (caso 1)**
+`_frag/cap4/caminos` con la tabla del campo.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «El hombro, desnudo y frío, está tenso como un cable» (tacto, temperatura; camiseta sin mangas, CHE-02).
+- «A su espalda, oye cómo Cheshire vuelve a remover las piedras» (sonido; las piedras de `Campo Abierto`).
+- «tiene las rodillas manchadas de tierra», en el caso 3 (vista; lleva rato rebuscando en el suelo).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
