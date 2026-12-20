@@ -1,7 +1,7 @@
 ---
 id: cap4/fuera-de-blackwood
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -53,9 +53,21 @@ La puerta del hospital, cerrada a su espalda.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+Samantha camina sin prestar mucha atención. El anochecer la envuelve mientras se lleva las manos a la boca y suspira sobre ellas para calentarse las palmas; el aliento se le escapa en una nube blanca. Luego se frota los brazos.
+*Con Cheshire:* A su lado, Cheshire avanza dando pequeños saltos y tarareando una melodía, como si no notara el frío que siente Samantha.
+Sus pasos acaban llevándola hasta la entrada del hospital. Allí, la puerta principal sigue cerrada. Samantha mira a su alrededor. Por un momento camina hacia la puerta, pero se detiene. Por las rendijas parece escaparse un olor a desinfectante. No hay nada que la haga volver allí, piensa mientras se da la vuelta. En lo alto de la colina, las luces siguen brillando entre la niebla.
+**Persecución (solo esto)**
+La puerta del hospital, cerrada a su espalda.
+**Al final**
+`_frag/cap4/caminos` y `_frag/cap4/charla`.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «el aliento se le escapa en una nube blanca» (temperatura; el frío, detalle permitido).
+- «Por las rendijas parece escaparse un olor a desinfectante» (olor; el del hospital, `bible/estilo.md`; «parece»: no confirma que sea real, regla 4).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

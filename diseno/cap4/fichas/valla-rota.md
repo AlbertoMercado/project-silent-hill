@@ -1,7 +1,7 @@
 ---
 id: cap4/valla-rota
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -76,9 +76,47 @@ La valla rota, junto a los muros del hospital.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+**Caso 1. Cheshire espera en la valla (estado `en_valla`)**
+Samantha recorre el pequeño sendero, con el muro a su lado, húmedo y frío cuando lo roza con los dedos. Puede ver el punto en que el muro se convierte en una valla, rodeada de arbustos por el lado del patio. Conforme se acerca, distingue una figura agachada junto al hueco. Es Cheshire. Se asoma hacia dentro desde fuera, como si quisiera comprobar algo.
+Antes de que Samantha pueda llamar su atención, Cheshire pega un salto hacia atrás, que hace crujir las ramas, y gira la cabeza, con una mano en alto, en guardia. Al ver a Samantha parpadea varias veces y relaja el gesto, pero mira a la valla y a Samantha, una y otra vez, como si buscara alguna explicación. Al final se pone en pie, se sacude el polvo de las rodillas y se acerca a ella.
+
+(text-colour:purple)[Cheshire: ] —¿Por dónde has salido? —pregunta, con un tono que deja ver algo de reproche.
+(text-colour:yellow)[Samantha:] —Por la puerta principal… Encontré una llave…
+(text-colour:purple)[Cheshire: ] —Ah…
+
+Cheshire se aleja de Samantha con la cabeza gacha.
+
+(text-colour:yellow)[Samantha:] —¿Te has enfadado?
+
+Cheshire suelta un pequeño bufido, se cruza de brazos y aparta la cara, claramente indignada.
+
+(text-colour:purple)[Cheshire: ] —¿Yo? Ja. ¿Por qué iba a enfadarme?
+
+Samantha no puede evitar sonreír al verla así.
+
+(text-colour:purple)[Cheshire: ] —Lo importante es que estás fuera, supongo… —dice, recuperando su actitud jovial y enérgica de siempre—. Ahora solo tenemos que seguir adelante.
+
+Cheshire coge aire y echa a correr. Samantha levanta el brazo un segundo para detenerla, pero la chica ya se ha perdido entre los árboles. En lo alto de la colina, las luces brillan entre la niebla.
+**Caso 2. El dibujo caído (condición de «Hechos obligatorios», D4-11)**
+Samantha sigue los altos muros del hospital hasta que se convierten en una valla, rodeada de arbustos por el lado del patio, y llega hasta el pequeño hueco. En la hierba, junto al hueco, un pequeño trozo de papel doblado llama su atención. En lo alto de la colina, las luces brillan entre la niebla.
+**Caso 3. Sin nada**
+Samantha sigue los altos muros del hospital hasta que se convierten en una valla, rodeada de arbustos por el lado del patio, y llega hasta el pequeño hueco. Los alambres sueltos tintinean con la brisa. No hay nada que hacer aquí, piensa, y niega con la cabeza ante la idea de cruzar ese hueco y volver al hospital. En lo alto de la colina, las luces brillan entre la niebla.
+**Persecución (solo esto)**
+La valla rota, junto a los muros del hospital.
+**Enlaces**
+- «Recoger el papel»: solo en el caso 2; lleva a `Valla Dibujo`.
+**Al final**
+`_frag/cap4/caminos` y `_frag/cap4/charla`.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «húmedo y frío cuando lo roza con los dedos», el muro (tacto, temperatura; humedad, detalle permitido).
+- «que hace crujir las ramas», en el salto de Cheshire (sonido; los arbustos del hueco, HOS-04).
+- «doblado», en el papel del caso 2 (vista; como lo recoge `Valla Dibujo`).
+- «Los alambres sueltos tintinean con la brisa» (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
