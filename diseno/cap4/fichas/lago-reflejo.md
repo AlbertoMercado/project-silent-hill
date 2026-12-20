@@ -1,12 +1,12 @@
 ---
 id: cap4/lago/reflejo
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [samantha]
-lugares: []
+lugares: [exterior]
 lee_estado: []
 escribe_estado: []
 salidas: []
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/lago/reflejo». Decisiones: D4-23 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -36,7 +36,9 @@ Escalofrío.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA a petición del autor (regla «Huecos», T-182), aceptado por él (2026-12-20). EXT-06, N1: muestra, nunca explica; la mujer no se ve con claridad.
+Texto plano: la implementación lo traduce a Harlowe. -->
+Mientras mira el agua, algo se mueve en el reflejo, justo detrás de ella. Samantha se gira de golpe. No hay nada. Solo la niebla.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

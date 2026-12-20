@@ -1,12 +1,12 @@
 ---
 id: cap4/lago
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: [c4 (lago, cheshire, fase, pasos), cordura, afinidad]
 escribe_estado: [en el enlace «Beber»: cordura +1, c4 (lago, pasos)]
 salidas: [Campo Abierto, Fachada, Ataque]
@@ -14,7 +14,7 @@ longitud: media
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Lago». Decisiones: D4-16, D4-22, D4-23 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -41,10 +41,17 @@ Un pequeño lago de agua quieta donde Samantha puede tomarse un respiro y beber.
 Calma breve.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Con o sin Cheshire; bebido o no; cuenta y persecución.
+Un solo texto para todas las visitas. Tras «Beber» (`lago` bebido), la línea de beber. Con Cheshire, `_frag/cap4/lago/cheshire`. En la cuenta, el indicio y `_frag/cap4/lago/reflejo`. **En la persecución, solo una línea de ubicación** (autor, 2026-12-20; D4-27).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA a petición del autor (regla «Huecos», T-182), aceptado por él (2026-12-20). EXT-06 (agua quieta, un respiro). El sendero que sube a la fachada es la pista del camino (D4-09). Lo que muestran los fragmentos (Cheshire, el reflejo, el indicio de la cuenta), el enlace «Beber», los caminos y la charla no van en el texto.
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**Siempre (salvo en la persecución)**
+El sendero baja entre la hierba hasta un pequeño lago. El agua está tan quieta que parece un espejo, y la niebla flota sobre ella sin llegar a rozarla. Todo está en silencio. Samantha se acerca a la orilla y, durante un momento, se permite respirar despacio. Al otro lado, un sendero estrecho sube hacia las luces de la mansión.
+**Tras «Beber» (`lago` bebido):**
+Samantha se arrodilla en la orilla, junta las manos y bebe. El agua está helada, pero le despeja la cabeza.
+**Persecución (solo esto)**
+El lago, oscuro e inmóvil. No hay tiempo para detenerse.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
