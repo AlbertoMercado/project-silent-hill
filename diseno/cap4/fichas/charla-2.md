@@ -40,7 +40,7 @@ Un instante de grieta en Cheshire.
 ## Narración
 <!-- Borrador de la IA (regla «Huecos», T-182) sobre las frases del autor (esquema, mensaje 3), aceptado por él (2026-12-20). Del autor, las dos preguntas, la parálisis y «No… fue otra persona…»; de la IA, el cambio de tema («Mira qué niebla…»), que no nombra a Justin (JUS-02) ni dice nada del pasado (H-16). «Vi a un chico dibujando» vale tanto si cogió el dibujo en el cap. 3 como si lo encontró en la valla.
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
-**Si vio al chico en el cap. 3 (registro: cafetería visitada):**
+**Si vio al chico en la cafetería del cap. 3:**
 
 (text-colour:yellow)[Samantha:] —En la cafetería vi a un chico dibujando. ¿Lo conoces?
 
