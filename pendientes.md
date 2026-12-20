@@ -6,20 +6,22 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-18, al cerrar la sesión de arquitectura sobre T-182._
+_Actualizado: 2026-12-20, al cerrar la sesión de preparacion-pasaje del cap. 4 (las 44 fichas, preparadas)._
 
-**Abre con:** `Rol: preparacion-pasaje. Tarea: Campo Dibujo Dado y Campo Dibujo Negado (cap. 4)` (lo pidió el autor al cerrar la sesión anterior; `tools/pendientes.py` recomienda T-038, que no corre prisa).
+**Abre con:** `Rol: generacion-pasaje. Tarea: cap. 4, empezando por Inicio` (lo que sigue en el flujo del capítulo; `tools/pendientes.py` recomienda T-184, el canon del enfermero del mirador, que solo afecta a `mirador.md` y puede ir en otra sesión en paralelo).
 
-**Qué es:** preparar las dos fichas de lo que pasa con el dibujo en el campo abierto: dárselo a Cheshire (lo abraza a escondidas y la acompaña) o negarse (se va furiosa y no vuelve).
+**Qué es:** escribir la «Narración enriquecida» de las fichas del cap. 4, con AÑADIDOS y DUDAS, a partir de su «Narración».
 
 **Proceso:**
-1. Leer `docs/ROLES.md`, `prompts/roles/preparacion-pasaje.md` (sección «Huecos», T-182), `diseno/cap4/fichas/campo-dibujo-dado.md`, `campo-dibujo-negado.md`, `campo-cheshire.md` (la escena anterior), `diseno/cap4/diseno.md` (D4-12) y `diseno/cap4/esquema-autor.md`. Canon: CHE-10, H-16 en `bible/hilos.md`. Rama `capitulo-4`, puesta al día con `integration`.
-2. Pedir el texto al autor u ofrecerle un borrador con lo hablado (T-040 y el esquema: abrazar el dibujo con los ojos cerrados; «apáñatelas por tu cuenta, a ver cómo te va…»). Lo propuesto entra en la ficha con su visto bueno y se marca en el comentario de `narración`.
-3. Comprobaciones: `python3 tools/comprobar_ficha.py diseno`, `python3 tools/maquetar_texto.py <ficha>`, `python3 tools/revisar_texto.py <ficha>`, `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py preparacion-pasaje --contra integration`.
+1. Leer `docs/ROLES.md`, `prompts/roles/generacion-pasaje.md`, `bible/estilo.md`, `diseno/_plantilla.md` (formas admitidas, paso 3 bis del rol) y la ficha. El comentario de «Narración» dice qué partes son del autor y cuáles propuso la IA y aceptó él: las del autor se enriquecen sin sustituirlas; las de la IA admiten más trabajo. Rama `capitulo-4`.
+2. Por ficha, en el orden del recorrido (`inicio`, `fuera-de-blackwood`, `valla-rota`, `valla-dibujo`, `campo-abierto`, `campo-cheshire`…): borrador con `python3 tools/rellenar_ficha.py`, `python3 tools/revisar_texto.py` a la copia y, con el visto bueno del autor, `--estado enriquecida`. Las fichas sin texto visible (`estado-inicial`, `mover`, `caminos-menu`) y las de datos (`caminos-*`, `pullitas`) se ven con el autor: pueden no necesitar enriquecerse.
+3. Comprobaciones: `python3 tools/comprobar_ficha.py diseno`, `python3 tools/maquetar_texto.py <ficha>`, `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py generacion-pasaje --contra integration`.
 
 **Dónde se quedó:**
-- **Cap. 4, fichas preparadas:** `inicio`, `fuera-de-blackwood`, `valla-rota`, `valla-dibujo`, `campo-abierto` y `campo-cheshire`. Las demás siguen en esqueleto. Las cuatro frases de Cheshire en el lago son T-179. En la persecución, las ubicaciones no muestran su descripción (decisión del autor; va al diseño en T-183): aplicarlo también a las ubicaciones que falten.
-- **Ramas:** `regla-preparacion` (T-182) subida; `capitulo-4` = `integration` (`bebd168`) si el autor no ha fusionado aún T-182. `master` = `integration` de antes del 2026-12-18. Ramas fusionadas que siguen en GitHub y hay que borrar a mano (el proxy rechaza el borrado): `borrador-fragmento-2`, `borrador-f2-reaccion`, `cierre-fragmento-2`, `cierre-sesion-f2`, `verdad-f2-canon`, `verdad-f2-fichas`, `verdad-f2-narracion`, `verdad-f2-enriquecida`, `verdad-f2-aprobada`, `verdad-f2-implementacion`, `verdad-f2-temporal`, `web-ch3-prompts` y `web-ch2-marta-cutout`.
+- **Cap. 4:** las 44 fichas en `preparada` (rama `capitulo-4`, subida, sin fusionar en `integration`). La narración marca los casos con etiquetas en negrita («**Con Cheshire:**», «**Persecución (solo esto)**»); la enriquecida tiene que usar las formas de `diseno/_plantilla.md`.
+- **Decisiones del autor de estas sesiones, ya en las fichas:** en la persecución, cada ubicación da una línea breve de ubicación (T-183 lo lleva al diseño); el enfermero que huye del mirador (T-184, canon); la «Recapitulación» repite el texto del cap. 3 y el final de «Campo Cheshire», la de «Valla Dibujo» y la de «Recapitulación» se comparten como fragmento (lo anota cada ficha para implementacion); el camino al campo abierto desde Fuera de Blackwood y Valla Rota «sube» (D4-27). T-179 hecha (frases del lago).
+- **Abiertas:** T-038, T-177, T-183, T-184, T-185.
+- **Ramas:** `capitulo-4` por delante de `integration` (fusión con aprobación del autor). `master` = `integration` de antes del 2026-12-18. Ramas fusionadas que siguen en GitHub y hay que borrar a mano (el proxy rechaza el borrado): `regla-preparacion`, `borrador-fragmento-2`, `borrador-f2-reaccion`, `cierre-fragmento-2`, `cierre-sesion-f2`, `verdad-f2-canon`, `verdad-f2-fichas`, `verdad-f2-narracion`, `verdad-f2-enriquecida`, `verdad-f2-aprobada`, `verdad-f2-implementacion`, `verdad-f2-temporal`, `web-ch3-prompts` y `web-ch2-marta-cutout`.
 - **PR:** ninguna abierta.
 
 | id | rol responsable | tarea | bloquea a | estado |
