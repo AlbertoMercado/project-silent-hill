@@ -1,7 +1,7 @@
 ---
 id: cap4/inicio
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -67,9 +67,39 @@ Antes de que Samantha pueda decir nada, Cheshire sale corriendo entre risas mien
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar (guarda de primera vez)**
+`_frag/cap4/estado_inicial`.
+**Caso 1. Salió por la puerta (`salida_cap3` es puerta)**
+La puerta se cierra a la espalda de Samantha con un golpe sordo. El exterior la recibe con una brisa fría que la obliga, por un momento, a abrazarse para buscar algo de calor. Huele a hierba mojada y a tierra, a nada que recuerde al desinfectante.
+Está anocheciendo, y una niebla espesa lo cubre todo. Echa un último vistazo a la puerta. No tiene intención de volver, así que mira hacia delante, lista para continuar.
+Ante ella se abren dos senderos: uno parece rodear la fachada del hospital y el otro se pierde entre enormes arbustos, colina arriba. A lo lejos, en lo alto de la colina, unas luces tratan de llamar su atención entre la niebla. Samantha mira a su alrededor. No reconoce el paisaje, así que suspira.
+
+(text-colour:yellow)[Samantha:] —Tiene que haber alguna forma de ubicarme…
+
+**Caso 2. Salió por el patio (`salida_cap3` es patio)**
+Samantha hace un último esfuerzo para pasar por el pequeño hueco de la valla que le había señalado Cheshire. Se encoge como puede para que los alambres sueltos no le arañen la piel. Uno le roza el hombro, frío. Cuando lo consigue y está fuera, se pone de pie, aunque tiene que apoyarse un momento en las rodillas para tomar aire. La hierba está húmeda bajo sus pies. A su lado, Cheshire da saltos y palmadas.
+
+(text-colour:purple)[Cheshire: ] —¡Te dije que podrías salir! —ríe, con el pecho henchido de orgullo.
+
+Samantha mira a su alrededor. La brisa la envuelve y la obliga a abrazarse para buscar algo de calor. Huele a hierba mojada y a tierra. Está anocheciendo, y una niebla espesa lo cubre todo. Ve algunos caminos: uno rodea el edificio y otro parece perderse entre arbustos y árboles, colina arriba.
+
+(text-colour:yellow)[Samantha:] —¿Y ahora qué?
+
+Cheshire la mira por un momento. Luego se lleva teatralmente una mano sobre los ojos, como si tratara de vislumbrar algo a través de la niebla, y señala hacia la colina, donde unas luces asoman en lo alto. Después respira hondo y sonríe.
+
+(text-colour:purple)[Cheshire: ] —Ahora solo hay que seguir adelante.
+
+Antes de que Samantha pueda decir nada, Cheshire sale corriendo entre risas mientras le hace gestos para que la siga, y se pierde rápidamente entre los árboles.
+**Al final**
+`_frag/cap4/caminos` con la tabla de partida.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «con un golpe sordo», al cerrarse la puerta (sonido).
+- «Huele a hierba mojada y a tierra, a nada que recuerde al desinfectante» (caso 1) y «Huele a hierba mojada y a tierra» (caso 2) (olor; el desinfectante es el olor recurrente del hospital, `bible/estilo.md`).
+- «Uno le roza el hombro, frío», en los alambres de la valla (tacto, temperatura).
+- «La hierba está húmeda bajo sus pies» (tacto; hierba y humedad, detalles permitidos).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
