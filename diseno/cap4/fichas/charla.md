@@ -1,12 +1,12 @@
 ---
 id: cap4/charla
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: [c4 (cheshire, charlas, lugares, lugar, fase, pasos)]
 escribe_estado: [en el enlace: c4 (charlas, pasos), afinidad +5]
 salidas: [Ataque]
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/charla». Decisiones: D4-14, D4-22 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -38,7 +38,9 @@ Sin texto propio salvo el del enlace.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Sin texto propio: solo el del enlace (aceptado por el autor, 2026-12-20). Lo que se dice está en `_frag/cap4/charla/1`, `/2` y `/3`.
+Texto plano: la implementación lo traduce a Harlowe. -->
+**Texto del enlace:** Hablar con Cheshire
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
