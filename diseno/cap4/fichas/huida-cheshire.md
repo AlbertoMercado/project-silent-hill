@@ -1,7 +1,7 @@
 ---
 id: cap4/huida-cheshire
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -46,9 +46,14 @@ Corren sin mirar atrás. Cruzan la hierba, saltan entre los arbustos y suben la 
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Corren sin mirar atrás. Cruzan la hierba, saltan entre los arbustos y suben la ladera a trompicones, con la niebla abriéndose a su paso. A su espalda, los gritos de la mujer se van quedando atrás, pero no se apagan. Cheshire no suelta la mano de Samantha ni un segundo; tiene los dedos helados y aprieta fuerte. Cuando por fin aparece la mansión, con sus ventanas encendidas, Cheshire grita sin dejar de correr:
+
+(text-colour:purple)[Cheshire: ] —¡No queda más remedio, nos refugiaremos allí!
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «tiene los dedos helados y aprieta fuerte», la mano de Cheshire (tacto, temperatura; los guantes no tienen dedos, CHE-02).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/cuenta/2
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -51,9 +51,16 @@ Cheshire camina pegada a ella, mirando a todos lados, sin rastro de su sonrisa.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha no consigue quitarse de encima la sensación de que alguien la mira. Se gira varias veces. Tiene la piel de la nuca erizada. Solo hay niebla, hierba y sombras. Aun así, la sensación no se va.
+**Con Cheshire (estado `acompana`):**
+Cheshire camina pegada a ella, mirando a todos lados, sin rastro de su sonrisa.
+
+(text-colour:purple)[Cheshire: ] —No me gusta esto. No me gusta nada. Vamos a la mansión, ¿vale?
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «Tiene la piel de la nuca erizada» (tacto).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/ataque
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -76,9 +76,43 @@ Grita y se abalanza sobre Cheshire. Durante unos segundos todo es un forcejeo de
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Siempre**
+No hay aviso. Algo sale de entre la hierba y se le echa encima. Samantha cae de espaldas, y el golpe contra el suelo le vacía los pulmones. Unas manos de uñas largas buscan su cara.
+
+(text-colour:#cece3b)[Mujer] —Devuelve…
+
+Samantha le sujeta las muñecas a duras penas. Las uñas se quedan a un palmo de su cara, casi rozándola. Huele a humedad y a algo rancio.
+**Sola:**
+Samantha la empuja con todas sus fuerzas y consigue quitársela de encima.
+**Sola, si la vio en el cap. 2 (`encuentro_cap2` si):**
+Entonces la ve bien, y la reconoce. Es la misma de aquella vez: el pelo rubio y apagado cayéndole sobre la cara, la bata blanca, manchada y demasiado grande, la piel casi transparente, las uñas largas.
+**Sola, si no la vio (no o desconocido):**
+Entonces la ve bien: una mujer de pelo rubio y apagado que le cae sobre la cara, con una bata blanca, manchada y demasiado grande, la piel casi transparente y las uñas largas.
+**Sola, sigue:**
+La mujer se recompone despacio, sin dejar de mirarla. Entre los mechones que le tapan la cara, Samantha distingue un destello azulado.
+Samantha echa a correr.
+
+(text-colour:yellow)[Samantha:] —¡Déjame en paz!
+
+**Con Cheshire (estado `acompana`):**
+Entonces una figura se lanza contra la mujer y la aparta de un empujón. Es Cheshire, encorvada, con las manos como garras, bufando como un gato furioso.
+
+(text-colour:purple)[Cheshire: ] —¡Corre!
+
+La mujer se vuelve hacia ella. Al verla, estalla de rabia y la señala, como si de pronto se hubiera olvidado de Samantha.
+
+(text-colour:#cece3b)[Mujer] —¡Tú! ¡Fuera!
+
+Grita y se abalanza sobre Cheshire. Durante unos segundos todo es un forcejeo de brazos, pelo y gritos, y la hierba alrededor queda aplastada. Cuando por fin Cheshire consigue quitársela de encima, agarra a Samantha de la muñeca y echa a correr, tirando de ella.
+
+(text-colour:purple)[Cheshire: ] —¿No te dije que corrieras? ¡Vamos!
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «y el golpe contra el suelo le vacía los pulmones» (tacto).
+- «Huele a humedad y a algo rancio», la mujer (olor; sin detalle gráfico, N8).
+- «y la hierba alrededor queda aplastada» (vista).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/charla
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -44,9 +44,12 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto del enlace:** Hablar con Cheshire
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

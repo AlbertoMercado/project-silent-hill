@@ -1,7 +1,7 @@
 ---
 id: cap4/charla/3
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -47,9 +47,16 @@ Cheshire se echa a reír. Se planta delante de ella de un salto, con las manos e
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+(text-colour:yellow)[Samantha:] —¿Y por qué pareces un gato en el dibujo?
+
+Cheshire se echa a reír. Se planta delante de ella de un salto, con las manos en alto y los dedos curvados como garras, y le bufa.
+
+(text-colour:purple)[Cheshire: ] —No me subestimes —dice, riendo.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

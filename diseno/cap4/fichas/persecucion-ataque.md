@@ -1,7 +1,7 @@
 ---
 id: cap4/persecucion/ataque
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -47,9 +47,12 @@ El camino baja, y las luces de la mansión desaparecen tras la ladera. Demasiado
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+El camino baja, y las luces de la mansión desaparecen tras la ladera. Demasiado tarde: la mujer vuelve a alcanzarla y se le echa encima. Samantha forcejea, logra soltarse y sigue corriendo, con el corazón a punto de estallar.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

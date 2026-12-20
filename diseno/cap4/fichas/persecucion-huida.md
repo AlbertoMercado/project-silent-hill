@@ -1,7 +1,7 @@
 ---
 id: cap4/persecucion/huida
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -44,9 +44,12 @@ Samantha sube sin mirar atrás. Los pasos de la mujer suenan más lejos, y las l
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha sube sin mirar atrás, con el aire quemándole en la garganta. Los pasos de la mujer suenan más lejos, y las luces de la mansión, más cerca.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «con el aire quemándole en la garganta» (tacto).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

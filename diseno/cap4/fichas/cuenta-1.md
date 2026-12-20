@@ -1,7 +1,7 @@
 ---
 id: cap4/cuenta/1
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -50,9 +50,15 @@ A lo lejos se oye algo: un crujido, o un roce, demasiado lejos para saber qué e
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+A lo lejos se oye algo: un crujido, o un roce, demasiado lejos para saber qué es. Samantha se detiene a escuchar, conteniendo la respiración. Antes no estaba ahí. ¿O es que no lo había oído?
+**Con Cheshire (estado `acompana`):**
+
+(text-colour:purple)[Cheshire: ] —Oye, ¿no estaríamos mejor dentro de la mansión? —dice, mirando hacia las luces—. Aquí fuera empieza a hacer frío… y ruido.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «conteniendo la respiración» (tacto).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

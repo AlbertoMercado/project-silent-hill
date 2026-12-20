@@ -1,7 +1,7 @@
 ---
 id: cap4/charla/1
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -49,9 +49,18 @@ Cheshire le lanza una mirada de reojo y una sonrisa torcida.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha camina un rato junto a Cheshire, en silencio. Solo se oyen sus pasos sobre la hierba. Al final se decide.
+
+(text-colour:yellow)[Samantha:] —El dibujo… ¿De verdad eres tú?
+
+Cheshire le lanza una mirada de reojo y una sonrisa torcida.
+
+(text-colour:purple)[Cheshire: ] —¿Quién más va a ser? —Se lleva una mano al pecho, fingiéndose ofendida—. ¿Acaso resulto poco llamativa?
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «Solo se oyen sus pasos sobre la hierba» (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

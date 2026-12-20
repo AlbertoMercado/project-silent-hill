@@ -1,7 +1,7 @@
 ---
 id: cap4/cuenta/3
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -50,9 +50,15 @@ Algo se mueve entre la hierba, a unos metros. Samantha se queda clavada en el si
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Algo se mueve entre la hierba, a unos metros. Un roce, y luego nada. Samantha se queda clavada en el sitio. Juraría que los arbustos se han agitado, y no sopla nada de viento. La sensación de que algo la sigue es ya tan fuerte que le cuesta respirar.
+**Con Cheshire (estado `acompana`):**
+
+(text-colour:purple)[Cheshire: ] —¡Para! —Cheshire la agarra del brazo, con los ojos muy abiertos—. No vuelvas atrás. Por favor. Hacia la mansión, ahora.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «Un roce, y luego nada» (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

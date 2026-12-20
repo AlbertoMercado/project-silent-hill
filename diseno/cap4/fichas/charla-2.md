@@ -1,7 +1,7 @@
 ---
 id: cap4/charla/2
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -60,9 +60,28 @@ Un momento después parpadea y sigue caminando, como si nada.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Si vio al chico en la cafetería del cap. 3:**
+
+(text-colour:yellow)[Samantha:] —En la cafetería vi a un chico dibujando. ¿Lo conoces?
+
+Cheshire se queda paralizada un instante, con un pie todavía en el aire. Luego sigue andando, más deprisa.
+
+(text-colour:purple)[Cheshire: ] —Mira qué niebla —dice, sin mirarla—. Así no hay quien vea nada, ¿eh?
+
+**Si no lo vio:**
+
+(text-colour:yellow)[Samantha:] —¿Lo dibujaste tú?
+
+Cheshire se detiene. Se queda mirando al frente, a ninguna parte, como si de pronto estuviera muy lejos.
+
+(text-colour:purple)[Cheshire: ] —No… fue otra persona…
+
+Un momento después parpadea y sigue caminando, como si nada.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «con un pie todavía en el aire» (vista; la parálisis en mitad del paso).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
