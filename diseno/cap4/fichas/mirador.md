@@ -1,7 +1,7 @@
 ---
 id: cap4/mirador
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -75,9 +75,42 @@ El mirador. Abajo, el agua; arriba, las luces de la mansión.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+**Primera visita (guarda: `mirador` visitado)**
+El sendero sube hasta un pequeño saliente, algo más alto que el resto del terreno. Samantha llega sin aliento, con el corazón golpeándole en el pecho, y, por primera vez desde que salió, puede verlo todo. Aquí arriba el viento sopla más fuerte y le enfría el sudor de la frente.
+Abajo queda el hospital, gris y enorme, con sus hileras de ventanas. A su alrededor se extienden la hierba, los arbustos y el campo abierto por el que ha pasado. Más allá, la tierra se acaba. Samantha gira despacio sobre sí misma: mire hacia donde mire, el terreno termina en agua, una superficie oscura y quieta que se pierde en la niebla. No se ve ninguna otra orilla. Solo se oye, muy abajo, el agua lamiendo las rocas.
+En lo alto, por encima de ella, se recorta una mansión con las ventanas encendidas. Hay algo en ella que le resulta extraño, aunque no sabría decir qué.
+**Con Cheshire:**
+
+(text-colour:yellow)[Samantha:] —¿Es una isla?
+
+Samantha mira a Cheshire, buscando en su cara alguna respuesta. Cheshire solo se encoge de hombros, sin decir nada.
+**Sola:**
+
+(text-colour:yellow)[Samantha:] —¿Es una isla? —murmura—. ¿Cómo se supone que voy a salir de aquí…?
+
+**Sigue (primera visita):**
+Un crujido de ramas la hace girarse. Ladera abajo, entre los arbustos, una figura se incorpora de golpe y echa a correr. Al hacerlo se le caen unos papeles, que quedan desperdigados entre la maleza. Antes de que Samantha pueda distinguir quién es, la figura se pierde en la niebla.
+**Con Cheshire:**
+
+(text-colour:purple)[Cheshire: ] —Ni lo pienses —dice, señalando la mansión con la barbilla—. Eso es perder el tiempo.
+
+**Visitas repetidas**
+Desde el mirador se ven el hospital, el agua y la niebla. En lo alto, las luces de la mansión siguen encendidas.
+**Si los papeles siguen sin leer:**
+Ladera abajo, entre los arbustos, siguen los papeles desperdigados que nadie ha recogido.
+**Persecución (solo esto)**
+El mirador. Abajo, el agua; arriba, las luces de la mansión.
+**Al final**
+`_frag/cap4/caminos` y `_frag/cap4/charla`.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «con el corazón golpeándole en el pecho» (tacto; viene de subir sin aliento).
+- «Aquí arriba el viento sopla más fuerte y le enfría el sudor de la frente» (tacto, temperatura; el frío, detalle permitido).
+- «Solo se oye, muy abajo, el agua lamiendo las rocas» (sonido; el agua alrededor, EXT-01).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

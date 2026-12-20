@@ -1,7 +1,7 @@
 ---
 id: cap4/papeles-cierre
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -49,9 +49,17 @@ Samantha pulsa el botón y la cinta se detiene con un clic. Se queda mirando la 
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**A medias, el expediente (fragmento 1):**
+La respiración de Samantha se vuelve agitada. Cierra la carpeta de golpe, con un chasquido de cartón mojado, y la deja caer entre los demás papeles. No puede seguir. Ahora no.
+**A medias, la grabadora (fragmento 2):**
+Samantha pulsa el botón y la cinta se detiene con un clic. El siseo se corta en seco. Se queda mirando la grabadora, con la respiración agitada, y la deja otra vez en la hierba. No puede seguir escuchando. Ahora no.
+**Completa:** sin texto propio (la reacción común).
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «con un chasquido de cartón mojado», la carpeta (sonido; los papeles húmedos).
+- «El siseo se corta en seco» (sonido; el siseo de la cinta del fragmento 2).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

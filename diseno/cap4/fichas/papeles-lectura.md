@@ -1,7 +1,7 @@
 ---
 id: cap4/papeles-lectura
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -46,9 +46,13 @@ Samantha coge la grabadora. Está fría y húmeda. Duda un momento y pulsa el bo
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Fragmento 2, solo antes de la primera página:**
+Samantha coge la grabadora. Está fría y húmeda, y pesa más de lo que esperaba. Duda un momento y pulsa el botón de play.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «y pesa más de lo que esperaba», la grabadora (tacto).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

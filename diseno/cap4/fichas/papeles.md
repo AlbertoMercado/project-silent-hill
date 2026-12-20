@@ -1,7 +1,7 @@
 ---
 id: cap4/papeles
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -63,9 +63,28 @@ No hay tiempo. Samantha pasa entre los papeles desperdigados sin mirarlos siquie
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+**Siempre (salvo en la persecución)**
+Samantha baja con cuidado por la ladera, agarrándose a las ramas para no resbalar. Las hojas, mojadas, le dejan las palmas frías. Abajo, entre los arbustos, el suelo está cubierto de papeles: hojas sueltas, carpetas abiertas, formularios a medio rellenar, muchos ya empapados por la humedad de la hierba. Samantha recoge uno: un parte de medicación con el membrete del hospital. Otro es un cuadrante de turnos; otro, una lista de pedidos de material. Papeles clínicos y de gestión, desperdigados por todas partes. Huelen a tinta corrida y a tierra. Arriba, por encima del mirador, apenas se adivinan las luces de la mansión.
+**Con Cheshire (estado `acompana`):**
+Cheshire baja detrás de ella, resoplando. Echa un vistazo a los papeles con cara de fastidio, se sienta en un tronco caído y se cruza de brazos, esperando a que Samantha termine.
+**Verdad 0, sin leer:**
+Entre tanto papel, algo le llama la atención: una carpeta de color crema, más gruesa que las demás. En la etiqueta, escrito a mano, lee su propio nombre.
+**Verdad 1, sin leer:**
+Entre tanto papel, algo le llama la atención: una pequeña grabadora, medio hundida en la hierba, con la cinta todavía dentro.
+**Con `papeles` leidos:**
+Entre los papeles ya no queda nada que le interese.
+**Persecución (solo esto)**
+No hay tiempo. Samantha pasa entre los papeles desperdigados sin mirarlos siquiera. Lo único que importa ahora es escapar.
+**Al final**
+`_frag/cap4/caminos` y `_frag/cap4/charla`.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «Las hojas, mojadas, le dejan las palmas frías» (tacto, temperatura).
+- «Huelen a tinta corrida y a tierra», los papeles (olor; papeles húmedos, hecho de la ficha).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
