@@ -1,12 +1,12 @@
 ---
 id: cap4/cuenta/1
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: [c4's cheshire]
 escribe_estado: []
 salidas: []
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/cuenta/1». Decisiones: D4-23 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -41,7 +41,12 @@ Inquietud leve.
 `c4's cheshire` acompana o no.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA (regla «Huecos», T-182) sobre el esquema (mensajes 7 y 8), aceptado por el autor (2026-12-20). Del autor, el indicio (ruidos lejanos) y que Cheshire anime a ir a la mansión; de la IA, la redacción y la frase de Cheshire. No nombra el lugar (D4-23).
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+A lo lejos se oye algo: un crujido, o un roce, demasiado lejos para saber qué es. Samantha se detiene a escuchar. Antes no estaba ahí. ¿O es que no lo había oído?
+**Con Cheshire (estado `acompana`):**
+
+(text-colour:purple)[Cheshire: ] —Oye, ¿no estaríamos mejor dentro de la mansión? —dice, mirando hacia las luces—. Aquí fuera empieza a hacer frío… y ruido.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
