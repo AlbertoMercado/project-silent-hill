@@ -1,7 +1,7 @@
 ---
 id: cap4/epilogo
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
@@ -14,7 +14,7 @@ longitud: media
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Epílogo». Decisiones: D4-31, D4-32, D4-33, D4-34; M-04 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Sin lugar: una habitación oscura, fuera del exterior (D4-34).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -43,7 +43,18 @@ Silencio, intimidad y una urgencia sin explicar.
 Ninguna en la escena; el código cambia con el estado.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA (regla «Huecos», T-182) sobre D4-34 (autor), aceptado por él (2026-12-20). Misma estructura que el epílogo del cap. 3 (oscuridad, un sonido, el código, el rótulo). Sin nombrar al chico (JUS-02). «Como si hubiera oído algo», de la IA.
+El código se pinta con `_frag/codigo/generar` como en el cap. 3 (`<div class="pagina-libro normas-juego"><h3>…</h3></div>`), y el rótulo con `<span class="titulo">`.
+Texto plano: la implementación lo traduce a Harlowe. -->
+Oscuridad.
+Durante unos segundos no hay nada más. Solo un sonido: el rasgar de un lápiz contra el papel.
+Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación pequeña: una mesa y una luz escasa que apenas la alcanza.
+En medio, un chico con una sudadera negra y la capucha puesta, inclinado sobre una hoja. El lápiz se mueve a trazos cortos y seguros. Se detiene. Vuelve. Se detiene otra vez.
+De repente, el chico se gira, como si hubiera oído algo. Se ajusta la capucha, se levanta y sale andando deprisa, sin llegar a correr.
+La hoja se queda sobre la mesa.
+Los trazos se cruzan y se superponen, y sin embargo forman algo que se puede leer:
+**El código de salida (una sola vez).**
+FIN CAPÍTULO 4
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
