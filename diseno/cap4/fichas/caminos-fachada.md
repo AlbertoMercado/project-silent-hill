@@ -1,12 +1,12 @@
 ---
 id: cap4/caminos/fachada
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: datos
 personajes: [samantha]
-lugares: []
+lugares: [exterior]
 lee_estado: []
 escribe_estado: []
 salidas: []
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_datos/cap4/caminos/fachada». Decisiones: D4-03, D4-07, D4-09 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -40,7 +40,10 @@ Textos de enlace cortos, de movimiento.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Textos de enlace propuestos por la IA (regla «Huecos», T-182) y aceptados por el autor (2026-12-20). D4-09: los que acercan dicen «subir» o «hacia las luces».
+Una fila por camino: texto del enlace → pasaje (sube). La implementación lo traduce a la tabla de datos. -->
+«Dar media vuelta y bajar hacia el mirador» → Mirador (sube: no)
+«Dar media vuelta y bajar hacia el lago» → Lago (sube: no)
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
