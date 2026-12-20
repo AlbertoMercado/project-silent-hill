@@ -1,7 +1,7 @@
 ---
 id: cap4/lago/cheshire
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -58,9 +58,26 @@ Texto plano por casos: la implementación lo traduce a Harlowe. -->
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Hostil:**
+
+(text-colour:purple)[Cheshire: ] —Bebe, si quieres. A ver si así se te aclaran las ideas.
+
+**Recelosa:**
+
+(text-colour:purple)[Cheshire: ] —Agua quieta… —Mira la superficie y luego a Samantha, de reojo—. No te fíes de lo que parece tranquilo.
+
+**Cómplice:**
+
+(text-colour:purple)[Cheshire: ] —¿Ves? No todo aquí fuera es tan horrible —dice, agachándose a su lado para mojarse los dedos.
+
+**Aliada:**
+
+(text-colour:purple)[Cheshire: ] —Descansa un poco. —Se sienta en la orilla, muy cerca de ella—. Yo vigilo.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/fachada
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -72,9 +72,37 @@ La mansión. La puerta está ahí mismo. No hay vuelta atrás.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+**Primera llegada**
+El sendero termina en lo más alto de la isla, frente a la mansión. Es enorme y oscura, y hay luz en muchas de sus ventanas, como si dentro hubiera alguien despierto. La niebla se arremolina en los escalones de piedra que suben hasta la puerta. Desde dentro no llega ningún ruido.
+**Sola:**
+
+(text-colour:yellow)[Samantha:] —¿Una mansión? No es lo que estoy buscando… Solo quiero salir de aquí…
+
+Samantha se queda mirándola un buen rato. Es la única salida que ha encontrado, pero algo en ella le encoge el estómago. No termina de convencerse de que entrar sea buena idea.
+**Con Cheshire:**
+
+(text-colour:yellow)[Samantha:] —¿Una mansión? ¿Qué pinta aquí una mansión?
+(text-colour:purple)[Cheshire: ] —Tal vez sea donde duerme ese peñazo de doctor, con los demás enfermeros.
+
+Cheshire echa a andar hacia la puerta.
+
+(text-colour:yellow)[Samantha:] —Espera. ¿No se supone que buscamos una salida?
+(text-colour:purple)[Cheshire: ] —¿Y qué quieres hacer? —pregunta, mirándola por encima del hombro—. ¿Volver atrás? No te lo recomiendo… Esto, al menos, es avanzar.
+
+**Al volver (en la cuenta)**
+La mansión sigue allí, con sus ventanas encendidas, esperando.
+**Persecución (solo esto)**
+La mansión. La puerta está ahí mismo. No hay vuelta atrás.
+**Al final**
+`_frag/cap4/caminos` y `_frag/cap4/charla`.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «de piedra», los escalones (vista; no describe el interior, que es del cap. 5).
+- «Desde dentro no llega ningún ruido» (sonido; no explica la mansión).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/lago/reflejo
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -42,9 +42,12 @@ Mientras mira el agua, algo se mueve en el reflejo, justo detrás de ella. Saman
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Mientras mira el agua, algo se mueve en el reflejo, justo detrás de ella. Samantha se gira de golpe, con un escalofrío en la nuca. No hay nada. Solo la niebla.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «con un escalofrío en la nuca» (tacto).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

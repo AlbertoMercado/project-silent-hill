@@ -1,7 +1,7 @@
 ---
 id: cap4/lago
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -55,9 +55,20 @@ El lago, oscuro e inmóvil. No hay tiempo para detenerse.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+**Siempre (salvo en la persecución)**
+El sendero baja entre la hierba hasta un pequeño lago. El agua está tan quieta que parece un espejo, y la niebla flota sobre ella sin llegar a rozarla. Todo está en silencio. El aire huele a agua quieta y a musgo. Samantha se acerca a la orilla y, durante un momento, se permite respirar despacio. Al otro lado, un sendero estrecho sube hacia las luces de la mansión.
+**Tras «Beber» (`lago` bebido):**
+Samantha se arrodilla en la orilla, junta las manos y bebe. El agua está helada y sabe a tierra, pero le despeja la cabeza.
+**Persecución (solo esto)**
+El lago, oscuro e inmóvil. No hay tiempo para detenerse.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «El aire huele a agua quieta y a musgo» (olor; EXT-06, agua quieta).
+- «y sabe a tierra», el agua al beber (gusto).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/mansion
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -58,9 +58,24 @@ Samantha sube los escalones a trompicones y se lanza contra la puerta con todo e
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Sola, tras dudar en la fachada:**
+Samantha respira hondo, sube los escalones y empuja la puerta. La madera está fría bajo su mano. Cede con un quejido largo. Dentro, todo está en penumbra. Cruza el umbral y, a su espalda, el silencio de fuera se cierra como una cortina.
+**Con Cheshire (estado `acompana`, sin ataque):**
+Cheshire ya la espera en lo alto de los escalones, con la mano en el pomo.
+
+(text-colour:purple)[Cheshire: ] —¿Vienes o no?
+
+Empuja la puerta, que cede con un quejido largo, y se cuela dentro. Samantha la sigue. Dentro, todo está en penumbra. A su espalda, el silencio de fuera se cierra como una cortina.
+**Tras la huida con Cheshire (después del ataque):**
+Cheshire sube los escalones de dos en dos sin soltarla, empuja la puerta con el hombro y las dos caen dentro, sin aliento. La puerta se cierra tras ellas con un golpe sordo. Dentro, todo está en penumbra. Fuera, los gritos se apagan de golpe.
+**Tras la persecución (`sombra` persecucion):**
+Samantha sube los escalones a trompicones y se lanza contra la puerta con todo el cuerpo. Cede. Entra, la cierra a su espalda y se apoya en ella para no caer, jadeando. Dentro, todo está en penumbra. Fuera, de pronto, solo hay silencio.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «La madera está fría bajo su mano», la puerta (tacto, temperatura; solo el umbral).
+- «jadeando», tras la persecución (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
