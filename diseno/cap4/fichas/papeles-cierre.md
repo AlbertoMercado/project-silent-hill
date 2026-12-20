@@ -1,12 +1,12 @@
 ---
 id: cap4/papeles-cierre
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha]
-lugares: []
+lugares: [exterior]
 lee_estado: [$lectura, $estado's registro (cuchillo, cuchillo_cap2), c4 (cheshire, pasos)]
 escribe_estado: []
 salidas: [Mirador, Papeles Lectura, Ataque]
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Papeles Cierre». Decisiones: D4-18, D4-19, D4-30 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -38,7 +38,14 @@ Conmoción contenida.
 Completa o a medias; cuenta agotada o no.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA (regla «Huecos», T-182), aceptado por el autor (2026-12-20), sobre el cierre a medias del cap. 3 (`Expediente Incompleto`, consulta.twee). Con la lectura completa no hay texto propio: la reacción común del fragmento (`_frag/verdad/reaccion`, docs/VERDAD.md).
+El enlace para volver a abrir, los caminos y, en la cuenta agotada, el enlace a `Ataque` no van en el texto.
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**A medias, el expediente (fragmento 1):**
+La respiración de Samantha se vuelve agitada. Cierra la carpeta de golpe y la deja caer entre los demás papeles. No puede seguir. Ahora no.
+**A medias, la grabadora (fragmento 2):**
+Samantha pulsa el botón y la cinta se detiene con un clic. Se queda mirando la grabadora, con la respiración agitada, y la deja otra vez en la hierba. No puede seguir escuchando. Ahora no.
+**Completa:** sin texto propio (la reacción común).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
