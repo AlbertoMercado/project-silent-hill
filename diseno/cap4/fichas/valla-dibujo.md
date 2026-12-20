@@ -1,7 +1,7 @@
 ---
 id: cap4/valla-dibujo
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -48,9 +48,18 @@ Samantha mira a su alrededor: la valla, la hierba, la niebla. No hay nadie. No s
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Samantha se agacha y recoge el trozo de papel. Está doblado y algo húmedo por la hierba. Con curiosidad y cuidado, lo desdobla y se encuentra con un dibujo que le llama la atención.
+La figura que la mira desde el papel no podría ser de nadie más: una chica gótica con una camiseta sin mangas, un pantalón vaquero corto, medias de rayas y unos guantes que le cubren los antebrazos. Cheshire.
+Pero no es exactamente ella. Hay algo en el dibujo que la convierte en otra cosa. Entre el pelo le asoman unas orejas puntiagudas, los ojos son rasgados, con las pupilas finas como rendijas, y la sonrisa es un poco demasiado ancha. Es Cheshire, y a la vez es un gato.
+Samantha mira a su alrededor: la valla, la hierba, la niebla. No hay nadie. Solo se oye la brisa entre los alambres. No sabe cómo ha llegado hasta aquí. Dobla el papel con cuidado y lo guarda.
+**Al final**
+`_frag/cap4/caminos` con la tabla de la valla.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «y algo húmedo por la hierba», el papel (tacto; humedad y hierba, detalles permitidos).
+- «Solo se oye la brisa entre los alambres» (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

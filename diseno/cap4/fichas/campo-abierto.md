@@ -1,7 +1,7 @@
 ---
 id: cap4/campo-abierto
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -68,9 +68,39 @@ El campo abierto, con la niebla a ras de suelo.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Al empezar**
+`_frag/cap4/llegada`.
+**Siempre (salvo en la persecución): la descripción**
+El campo se abre ante Samantha, llano y despejado. La hierba, alta y húmeda, le moja los tobillos a cada paso, y la niebla flota a ras de suelo. No se oye nada más que el roce de la hierba contra sus piernas. A lo lejos queda la silueta del hospital.
+Hacia un lado, el terreno empieza a subir, cada vez más empinado; hacia el otro, un sendero estrecho baja entre la hierba y se pierde en la niebla, donde parece haber agua. En lo alto, las luces siguen brillando entre la niebla.
+**Cheshire buscando, la primera vez (guarda: pasa a `buscando`)**
+Samantha se acerca y encuentra a Cheshire en mitad del campo, pero parece diferente. En lugar de su energía jovial y sarcástica, ahora parece ansiosa. Va de un lado a otro, aplastando la hierba con las botas, sin parar de tocarse los bolsillos de los shorts, e incluso se palpa el resto del cuerpo.
+
+(text-colour:purple)[Cheshire: ] —¿Dónde está? —repite una y otra vez, con la vista en el suelo—. No puedo haberlo perdido…
+
+Se acerca a unas piedras y las aparta para mirar debajo. Llega incluso a rascar la tierra con sus uñas negras.
+
+(text-colour:purple)[Cheshire: ] —No… No, por favor, no…
+
+**Cheshire buscando, visitas siguientes antes de la discusión**
+Cheshire sigue allí, rebuscando entre la hierba, sin levantar la vista.
+**Cheshire buscando, visitas después de la discusión**
+Cheshire sigue en su búsqueda. Su cara muestra cada vez más desesperación, y sus gestos son cada vez más ansiosos. Samantha no quiere discutir, y sabe que ahora mismo llamar su atención solo conseguiría enfadarla más.
+**Cheshire acompaña o se fue**
+En el centro del campo, la tierra removida y las piedras apartadas recuerdan la búsqueda de Cheshire.
+**Persecución (solo esto)**
+El campo abierto, con la niebla a ras de suelo.
+**Enlaces**
+- «Acercarse a Cheshire»: si busca y (lleva el dibujo o no han discutido); lleva a `Campo Cheshire`.
+**Al final**
+`_frag/cap4/caminos` y `_frag/cap4/charla`.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «No se oye nada más que el roce de la hierba contra sus piernas» (sonido, tacto).
+- «aplastando la hierba con las botas», Cheshire buscando (botas altas de cuero, CHE-02).
+- «con sus uñas negras», al rascar la tierra (uñas negras, CHE-01).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
