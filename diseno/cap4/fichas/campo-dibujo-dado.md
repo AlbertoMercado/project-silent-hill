@@ -1,12 +1,12 @@
 ---
 id: cap4/campo-dibujo-dado
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: escena
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: []
 escribe_estado: []
 salidas: [Fuera de Blackwood, Valla Rota, Mirador, Lago, Ataque]
@@ -14,7 +14,7 @@ longitud: media
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «Campo Dibujo Dado». Decisiones: D4-12; T-040, H-16 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -41,7 +41,18 @@ Un instante tierno, que Cheshire tapa enseguida.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Borrador de la IA con lo hablado (T-040, D4-12; regla «Huecos», T-182), corregido y aceptado por el autor (2026-12-20): suyos son el arranque («La mirada de Cheshire acaba convenciendo…», «como quien ha encontrado un tesoro») y la mano sobre el bolsillo; el resto es del borrador. La IA recuperó, con el visto bueno del autor, «se da la vuelta y le da la espalda» (hecho obligatorio).
+Viene de la mirada de Cheshire al final de «Campo Cheshire». «Hay que seguir adelante»: como en «Inicio» y «Valla Rota». Los caminos del campo, al final, no van en el texto.
+Texto plano: la implementación lo traduce a Harlowe. -->
+La mirada de Cheshire acaba convenciendo a Samantha, que sonríe y le tiende el papel. Cheshire lo coge entre las manos como quien ha encontrado un tesoro. Lo mira un momento y, de pronto, se da la vuelta y le da la espalda.
+Samantha, extrañada, da un paso a un lado y se asoma, despacio.
+Cheshire tiene los ojos cerrados. Aprieta el dibujo contra el pecho, abrazado con los dos brazos, como si temiera que alguien fuera a quitárselo.
+Samantha no se atreve a decir nada.
+Al cabo de unos segundos, Cheshire abre los ojos, dobla la hoja con cuidado y la guarda, y deja un momento la mano sobre el bolsillo. Cuando se vuelve hacia Samantha, ya sonríe como siempre.
+
+(text-colour:purple)[Cheshire: ] —Bueno, ¿a qué esperas? —canturrea, con un saltito—. Hay que seguir adelante.
+
+Echa a andar a su lado. Esta vez no sale corriendo.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

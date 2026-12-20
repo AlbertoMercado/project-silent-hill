@@ -39,7 +39,7 @@ Sin el dibujo (la discusión, una vez); con el dibujo sin haber discutido (respu
 
 ## Narración
 <!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje: ortografía y formato de diálogo. La IA propuso, y el autor aceptó, la versión genérica del reproche («husmeando por todo el hospital») para quien no leyó expedientes. «Puede que incluso nos estén buscando»: lectura confirmada por el autor. Samantha lleva vaqueros (cap. 2, `planta3.twee`): el dibujo asoma del bolsillo del pantalón. «Cafetería»: cap. 3, `Cafetería Mesa`.
-Los casos 2 y 3 comparten el final («Cheshire se queda pensativa…» y «Dámelo»): implementacion lo hace fragmento común en vez de copiarlo (regla 7); el arranque de los casos 1 y 2 también es común.
+Los casos 2 y 3 comparten el final («Cheshire se queda pensativa…», «Dámelo» y la mirada de Cheshire, texto del autor del 2026-12-20, antes de los enlaces; lo leen «Campo Dibujo Dado» y «Campo Dibujo Negado»): implementacion lo hace fragmento común en vez de copiarlo (regla 7); el arranque de los casos 1 y 2 también es común.
 Los enlaces («Darle el dibujo», «Negarse») y, sin el dibujo, los caminos del campo no van en el texto.
 Texto plano por casos: la implementación lo traduce a Harlowe. -->
 **Arranque común de los casos 1 y 2 (no ha discutido)**
@@ -95,6 +95,7 @@ Cheshire se queda pensativa unos segundos. Luego sacude la cabeza, como si apart
 
 (text-colour:purple)[Cheshire: ] —Dámelo, por favor… —Empieza en tono firme, pero acaba sonando casi como una súplica.
 
+Samantha observa por un momento a Cheshire, que sigue frente a ella con los brazos extendidos. Sus ojos azules se clavan en ella pero, al contrario que otras veces, no hay en ellos esa mirada inquisitiva, como si quisiera leerla por dentro. Parece más bien un gatito con los ojos muy abiertos, tratando de despertar compasión.
 **Caso 3. Con el dibujo, después de haber discutido**
 Samantha vuelve a acercarse a Cheshire, que sigue buscando como una obsesa por cada rincón mientras murmura lo mismo una y otra vez.
 
@@ -105,7 +106,7 @@ Cheshire se gira. Al principio su cara aún muestra parte del enfado de la discu
 (text-colour:purple)[Cheshire: ] —¡Lo tienes tú! —dice, saltando a su alrededor—. ¿Por qué lo tienes tú?
 (text-colour:yellow)[Samantha:] —Lo encontré tirado cerca de la valla.
 
-**Sigue: el final común del caso 2** («Cheshire se queda pensativa…» y «Dámelo, por favor…»).
+**Sigue: el final común del caso 2** («Cheshire se queda pensativa…», «Dámelo, por favor…» y la mirada de Cheshire).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
