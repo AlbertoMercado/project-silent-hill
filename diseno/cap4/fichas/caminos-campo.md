@@ -1,7 +1,7 @@
 ---
 id: cap4/caminos/campo
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: datos
@@ -49,9 +49,17 @@ Una fila por camino: texto del enlace → pasaje (sube). La implementación lo t
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+| sube | texto | pasaje |
+|---|---|---|
+| (sube: sí) | Subir por la pendiente | Mirador |
+| (sube: sí) | Seguir el sendero del agua, hacia las luces | Lago |
+| (sube: no) | Volver hacia la puerta del hospital | Fuera de Blackwood |
+| (sube: no) | Bajar hacia el muro del hospital | Valla Rota |
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/estado-inicial
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -47,9 +47,12 @@ Sin texto visible.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Sin texto visible.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

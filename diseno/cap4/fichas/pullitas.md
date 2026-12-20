@@ -1,7 +1,7 @@
 ---
 id: cap4/pullitas
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: datos
@@ -48,9 +48,17 @@ Si buscas la salida, te aviso: no está aquí.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+¿Otra vez?
+¿Qué se supone que esperas encontrar?
+¿Vamos a dar vueltas toda la noche?
+Esto ya lo hemos visto, por si no te acuerdas.
+Qué emocionante. Igual que hace un rato.
+Si buscas la salida, te aviso: no está aquí.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

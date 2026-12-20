@@ -1,7 +1,7 @@
 ---
 id: cap4/llegada
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -51,9 +51,17 @@ Unos pasos rápidos suenan a su espalda. Cheshire la alcanza y se le planta al l
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**`aviso` alcanza:**
+Unos pasos rápidos suenan a su espalda. Cheshire la alcanza, todavía jadeando por la carrera, y se le planta al lado, con los brazos cruzados.
+
+(text-colour:purple)[Cheshire: ] —¿Se puede saber por qué retrocedes? —Resopla—. Venga, vamos. No pienso dejarte sola.
+
+**Los demás avisos:** sin texto propio (muestran su fragmento).
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «todavía jadeando por la carrera» (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

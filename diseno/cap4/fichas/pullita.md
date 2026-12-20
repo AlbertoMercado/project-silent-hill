@@ -1,7 +1,7 @@
 ---
 id: cap4/pullita
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -43,9 +43,12 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+(text-colour:purple)[Cheshire: ] —[una frase de la tabla de pullitas]
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: cap4/caminos/fuera
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: datos
@@ -47,9 +47,15 @@ Una fila por camino: texto del enlace → pasaje (sube). La implementación lo t
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+| sube | texto | pasaje |
+|---|---|---|
+| (sube: sí) | Subir por el sendero entre los arbustos | Campo Abierto |
+| (sube: no) | Rodear el edificio, junto al muro | Valla Rota |
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

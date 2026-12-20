@@ -1,7 +1,7 @@
 ---
 id: cap4/recapitulacion
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -66,9 +66,31 @@ Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus d
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Primera petición:**
+La oscuridad es densa, casi tangible. El aire está quieto, frío, y huele a cerrado.
+En el centro de la habitación, apenas iluminada por un resplandor invisible, se distingue una figura: Cheshire, sentada de espaldas. Balancea las piernas, tarareando una melodía infantil que suena extrañamente distorsionada en el silencio.
+De repente, la chica se detiene. La melodía se corta a media nota. Con un movimiento lento, gira la cabeza sobre el hombro. Su sonrisa pícara brilla en la penumbra.
+
+(text-colour:purple)[Cheshire: ] —Así que has decidido volver, ¿eh? Muy bien… pero debes saber que el camino que hayas seguido es inalterable.
+
+Se pone en pie despacio, sacudiéndose el polvo de las rodillas. Las motas flotan un instante en el resplandor. Su sonrisa se alarga, demasiado amplia, como si ocultara algo que no se atreve a decir en voz alta.
+
+(text-colour:purple)[Cheshire: ] —Antes de dejarte continuar, necesito que me digas la clave. Vamos, no te hagas de rogar… seguro que te llevaste una al final del último capítulo, ¿no es así?
+
+**Reintento (ya hay un código cargado):**
+La oscuridad vibra como si respirara. Huele a polvo y a aire encerrado. En medio de ella, Cheshire tamborilea los dedos contra su propio brazo, mientras su pie golpea el suelo con un compás nervioso. Cada golpe de la bota suena seco, sin eco.
+Da un par de vueltas alrededor del espacio vacío, casi como una fiera enjaulada.
+
+(text-colour:purple)[Cheshire: ] —Vamos, vamos… ¿qué esperas? Enséñame una clave nueva. Quiero ver hasta dónde has llegado…
+
+Se detiene de golpe, inclinándose hacia adelante. Su sonrisa se ensancha. Sus dientes apenas visibles brillan en la penumbra.
+
+(text-colour:purple)[Cheshire: ] —No me hagas esperar. Odio esperar…
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

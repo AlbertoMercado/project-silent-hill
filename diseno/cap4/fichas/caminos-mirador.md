@@ -1,7 +1,7 @@
 ---
 id: cap4/caminos/mirador
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: datos
@@ -48,9 +48,16 @@ Una fila por camino: texto del enlace → pasaje (sube). La implementación lo t
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+| sube | texto | pasaje |
+|---|---|---|
+| (sube: sí) | Subir hacia las luces de la mansión | Fachada |
+| (sube: no) | Bajar al campo abierto | Campo Abierto |
+| (sube: no) | Bajar por la ladera, entre los arbustos | Papeles |
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

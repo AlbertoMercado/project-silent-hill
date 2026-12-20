@@ -1,7 +1,7 @@
 ---
 id: cap4/epilogo
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: escena
@@ -58,9 +58,20 @@ FIN CAPÍTULO 4
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Oscuridad.
+Durante unos segundos no hay nada más. Solo un sonido: el rasgar de un lápiz contra el papel.
+Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación pequeña: una mesa y una luz escasa que apenas la alcanza. El aire huele a polvo y a grafito.
+En medio, un chico con una sudadera negra y la capucha puesta, inclinado sobre una hoja. El lápiz se mueve a trazos cortos y seguros. Se detiene. Vuelve. Se detiene otra vez.
+De repente, el chico se gira, como si hubiera oído algo. Se ajusta la capucha, se levanta y sale andando deprisa, sin llegar a correr.
+La hoja se queda sobre la mesa.
+Los trazos se cruzan y se superponen, y sin embargo forman algo que se puede leer:
+**El código de salida (una sola vez).**
+FIN CAPÍTULO 4
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «El aire huele a polvo y a grafito» (olor; el lápiz).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

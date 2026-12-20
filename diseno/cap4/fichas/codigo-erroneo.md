@@ -1,7 +1,7 @@
 ---
 id: cap4/codigo/erroneo
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -63,9 +63,28 @@ Cheshire ladea la cabeza y repasa la clave con un dedo, en el aire, trozo a troz
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Siempre (si falla alguna pieza):**
+Cheshire ladea la cabeza y repasa la clave con un dedo, en el aire, trozo a trozo.
+**Pieza 1 (la primera palabra):**
+
+(text-colour:purple)[Cheshire: ] —La primera palabra no es la que te di. Esa no la reconozco.
+
+**Pieza 2 (el trozo de letras):**
+
+(text-colour:purple)[Cheshire: ] —Ese trozo de letras de en medio… no cuadra. Algo has copiado mal.
+
+**Pieza 3 (el número):**
+
+(text-colour:purple)[Cheshire: ] —Y ese número no me suena de nada.
+
+**Pieza 4 (la última palabra):**
+
+(text-colour:purple)[Cheshire: ] —La última palabra tampoco es la buena.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
