@@ -1,12 +1,12 @@
 ---
 id: cap4/mover
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [samantha]
-lugares: []
+lugares: [exterior]
 lee_estado: [c4 (lugar, lugares, cheshire, fase, pasos, lago)]
 escribe_estado: [c4 (lugar, lugares, aviso, pasos, lago, fase, sombra); afinidad −5 (pullita, alcanza); cordura −1 (ataque y persecución)]
 salidas: []
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/mover». Decisiones: D4-08, D4-15, D4-22, D4-24, D4-27, D4-30 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -43,7 +43,8 @@ Sin texto.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Sin texto visible (aceptado por el autor, 2026-12-20): lo que cuenta el movimiento lo muestra `_frag/cap4/llegada` en el destino. -->
+Sin texto visible.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

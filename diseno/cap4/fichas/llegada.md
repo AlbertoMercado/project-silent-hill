@@ -1,12 +1,12 @@
 ---
 id: cap4/llegada
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [samantha, cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: [c4 (aviso, pasos, fase, cheshire)]
 escribe_estado: []
 salidas: []
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/llegada». Decisiones: D4-08, D4-15, D4-23, D4-24, D4-27 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -40,7 +40,14 @@ El de cada pieza.
 Ninguna.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Propuesto por la IA (regla «Huecos», T-182) y aceptado por el autor (2026-12-20). Texto propio solo en «alcanza» (esquema, mensaje 3, respuesta 4: Cheshire la alcanza, le pregunta por qué retrocede y sigue con ella); el resto muestra fragmentos ya preparados (pullita, indicios de la cuenta, persecución).
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**`aviso` alcanza:**
+Unos pasos rápidos suenan a su espalda. Cheshire la alcanza y se le planta al lado, con los brazos cruzados.
+
+(text-colour:purple)[Cheshire: ] —¿Se puede saber por qué retrocedes? —Resopla—. Venga, vamos. No pienso dejarte sola.
+
+**Los demás avisos:** sin texto propio (muestran su fragmento).
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

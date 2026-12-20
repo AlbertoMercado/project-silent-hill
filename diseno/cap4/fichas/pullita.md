@@ -1,12 +1,12 @@
 ---
 id: cap4/pullita
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
 personajes: [cheshire]
-lugares: []
+lugares: [exterior]
 lee_estado: []
 escribe_estado: []
 salidas: []
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/pullita». Decisiones: D4-15 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Lugar: exterior (bible/lugares/exterior.md, T-178).
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -37,7 +37,9 @@ Impaciencia.
 Qué frase sale (una de la tabla).
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Propuesto por la IA (regla «Huecos», T-182) y aceptado por el autor (2026-12-20): solo el formato; la frase sale de `_datos/cap4/pullitas`.
+Texto plano: la implementación lo traduce a Harlowe. -->
+(text-colour:purple)[Cheshire: ] —[una frase de la tabla de pullitas]
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

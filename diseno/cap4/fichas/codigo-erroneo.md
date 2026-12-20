@@ -1,7 +1,7 @@
 ---
 id: cap4/codigo/erroneo
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -14,7 +14,7 @@ longitud: corta
 ---
 <!--
 Esqueleto de diseno-capitulos (T-168, 2026-12-17). Pasaje: «_frag/cap4/codigo/erroneo». Decisiones: D4-31; T-076 (diseno/cap4/diseno.md).
-Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). El exterior aún no está en bible/ (DUDA-9): lugares vacío.
+Lo que sale de una variable de estado se nombra con su clave de D4-29 (c4 = $estado's cap4). Sin lugar.
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -41,7 +41,25 @@ Cheshire, irritada como en la reacción común, pero concreta.
 Una frase por pieza que falla; si fallan varias, las nombra todas.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Propuesto por la IA (regla «Huecos», T-182) y aceptado por el autor (2026-12-20). Sin tecnicismos: la primera palabra, el trozo de letras, el número, la última palabra; del registro no dice qué letra falla (regla del registro 4). Si fallan varias piezas, salen todas, en orden.
+Texto plano por casos: la implementación lo traduce a Harlowe. -->
+**Siempre (si falla alguna pieza):**
+Cheshire ladea la cabeza y repasa la clave con un dedo, en el aire, trozo a trozo.
+**Pieza 1 (la primera palabra):**
+
+(text-colour:purple)[Cheshire: ] —La primera palabra no es la que te di. Esa no la reconozco.
+
+**Pieza 2 (el trozo de letras):**
+
+(text-colour:purple)[Cheshire: ] —Ese trozo de letras de en medio… no cuadra. Algo has copiado mal.
+
+**Pieza 3 (el número):**
+
+(text-colour:purple)[Cheshire: ] —Y ese número no me suena de nada.
+
+**Pieza 4 (la última palabra):**
+
+(text-colour:purple)[Cheshire: ] —La última palabra tampoco es la buena.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
