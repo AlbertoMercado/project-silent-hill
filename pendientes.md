@@ -6,21 +6,20 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-20, al cerrar la sesión de preparacion-pasaje del cap. 4 (las 44 fichas, preparadas)._
+_Actualizado: 2026-12-20, al cerrar la sesión de generacion-pasaje del cap. 4 (las 44 fichas, enriquecidas)._
 
-**Abre con:** `Rol: generacion-pasaje. Tarea: cap. 4, empezando por Inicio` (lo que sigue en el flujo del capítulo; `tools/pendientes.py` recomienda T-184, el canon del enfermero del mirador, que solo afecta a `mirador.md` y puede ir en otra sesión en paralelo).
+**Abre con:** la revisión del autor de las fichas del cap. 4 (no es un rol de la IA: «aprobada» la pone el autor, `docs/ROLES.md`). Si prefiere hacerlo con ayuda, una sesión nueva, sin el contexto de la que redactó: `Rol: diseno-narrativo. Tarea: T-184` puede ir en paralelo (`tools/pendientes.py` la recomienda).
 
-**Qué es:** escribir la «Narración enriquecida» de las fichas del cap. 4, con AÑADIDOS y DUDAS, a partir de su «Narración».
+**Qué es:** leer en cada ficha de `diseno/cap4/fichas/` la «Narración enriquecida» y la lista de AÑADIDOS, quitar lo que no quiera y aprobarla: `estado: aprobada` y la fecha en `aprobacion:` (lo comprueba `python3 tools/comprobar_ficha.py`).
 
 **Proceso:**
-1. Leer `docs/ROLES.md`, `prompts/roles/generacion-pasaje.md`, `bible/estilo.md`, `diseno/_plantilla.md` (formas admitidas, paso 3 bis del rol) y la ficha. El comentario de «Narración» dice qué partes son del autor y cuáles propuso la IA y aceptó él: las del autor se enriquecen sin sustituirlas; las de la IA admiten más trabajo. Rama `capitulo-4`.
-2. Por ficha, en el orden del recorrido (`inicio`, `fuera-de-blackwood`, `valla-rota`, `valla-dibujo`, `campo-abierto`, `campo-cheshire`…): borrador con `python3 tools/rellenar_ficha.py`, `python3 tools/revisar_texto.py` a la copia y, con el visto bueno del autor, `--estado enriquecida`. Las fichas sin texto visible (`estado-inicial`, `mover`, `caminos-menu`) y las de datos (`caminos-*`, `pullitas`) se ven con el autor: pueden no necesitar enriquecerse.
-3. Comprobaciones: `python3 tools/comprobar_ficha.py diseno`, `python3 tools/maquetar_texto.py <ficha>`, `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py generacion-pasaje --contra integration`.
+1. Leer las fichas en el orden del recorrido (`inicio`, `fuera-de-blackwood`, `valla-rota`, `valla-dibujo`, `campo-abierto`, `campo-cheshire`, `campo-dibujo-dado`/`negado`, `mirador`, `papeles*`, `lago*`, `fachada`, `cuenta-*`, `ataque`, `huida-cheshire`, `persecucion-*`, `mansion`, `epilogo`); las de datos y sin texto (`caminos-*`, `estado-inicial`, `mover`, `pullita`, `pullitas`, `llegada`, `codigo-erroneo`, `recapitulacion`, `charla*`) son rápidas.
+2. Cambiar `estado:` a `aprobada` y poner `aprobacion: AAAA-MM-DD`. Comprobar: `python3 tools/comprobar_ficha.py diseno` y `tools/comprobar_flujo.sh`.
+3. Con todo aprobado: `python3 tools/preparar_implementacion.py 4` y abrir `Rol: implementacion. Tarea: cap. 4`.
 
 **Dónde se quedó:**
-- **Cap. 4:** las 44 fichas en `preparada` (rama `capitulo-4`, subida, sin fusionar en `integration`). La narración marca los casos con etiquetas en negrita («**Con Cheshire:**», «**Persecución (solo esto)**»); la enriquecida tiene que usar las formas de `diseno/_plantilla.md`.
-- **Decisiones del autor de estas sesiones, ya en las fichas:** en la persecución, cada ubicación da una línea breve de ubicación (T-183 lo lleva al diseño); el enfermero que huye del mirador (T-184, canon); la «Recapitulación» repite el texto del cap. 3 y el final de «Campo Cheshire», la de «Valla Dibujo» y la de «Recapitulación» se comparten como fragmento (lo anota cada ficha para implementacion); el camino al campo abierto desde Fuera de Blackwood y Valla Rota «sube» (D4-27). T-179 hecha (frases del lago).
-- **Abiertas:** T-038, T-177, T-183, T-184, T-185.
+- **Cap. 4:** las 44 fichas en `enriquecida` (rama `capitulo-4`, subida; sin fusionar en `integration` la generación). Cada comentario de «Narración» dice qué texto es del autor y qué propuso la IA; cada AÑADIDOS, qué detalle sensorial es nuevo. Las de texto compartido (`recapitulacion` = cap. 3; la descripción del dibujo en `valla-dibujo` = cap. 3; el final común de `campo-cheshire`) llevan nota para implementacion (regla 7).
+- **Abiertas:** T-038, T-177, T-183 (diseño: la persecución y DUDA-5), T-184 (canon: el enfermero), T-185 (avisos falsos de `revisar_texto.py`).
 - **Ramas:** `capitulo-4` por delante de `integration` (fusión con aprobación del autor). `master` = `integration` de antes del 2026-12-18. Ramas fusionadas que siguen en GitHub y hay que borrar a mano (el proxy rechaza el borrado): `regla-preparacion`, `borrador-fragmento-2`, `borrador-f2-reaccion`, `cierre-fragmento-2`, `cierre-sesion-f2`, `verdad-f2-canon`, `verdad-f2-fichas`, `verdad-f2-narracion`, `verdad-f2-enriquecida`, `verdad-f2-aprobada`, `verdad-f2-implementacion`, `verdad-f2-temporal`, `web-ch3-prompts` y `web-ch2-marta-cutout`.
 - **PR:** ninguna abierta.
 
