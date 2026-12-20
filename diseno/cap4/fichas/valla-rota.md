@@ -40,7 +40,7 @@ La valla rota por la que se sale del patio; puede estar Cheshire, o el dibujo ca
 Tenso con Cheshire; neutro sola.
 
 ## Variantes (opcional: texto que cambia según el estado; qué variable y qué cambia)
-Tres casos: Cheshire en la valla (`cheshire` en_valla), el dibujo (condición de «Hechos») o sin nada. Un solo texto por caso para la primera visita y las repetidas, y para quien salió por la puerta o por el patio (nada de «volver sobre sus pasos»). Con Cheshire acompañando, sin frase propia (autor, 2026-12-18). **En la persecución no se muestran la descripción ni el papel**: solo `_frag/cap4/llegada` y los caminos (autor, 2026-12-18; D4-27).
+Tres casos: Cheshire en la valla (`cheshire` en_valla), el dibujo (condición de «Hechos») o sin nada. Un solo texto por caso para la primera visita y las repetidas, y para quien salió por la puerta o por el patio (nada de «volver sobre sus pasos»). Con Cheshire acompañando, sin frase propia (autor, 2026-12-18). **En la persecución, solo una línea de ubicación** (caso «Persecución» de «Narración»), `_frag/cap4/llegada` y los caminos (autor, 2026-12-18 y 2026-12-20; D4-27).
 
 ## Narración
 <!-- Texto del autor (2026-12-18), pulido con él en preparacion-pasaje: ortografía, formato de diálogo, texto neutro para quien llega por primera vez (salió por la puerta), el papel «en la hierba, junto al hueco» (los arbustos están del lado del patio, HOS-04) y, aceptada por el autor, la frase de las luces de la mansión (D4-09) al final de cada caso. «Encontré una llave»: cap. 3, `Salida Puerta`.
@@ -71,6 +71,8 @@ Cheshire coge aire y echa a correr. Samantha levanta el brazo un segundo para de
 Samantha sigue los altos muros del hospital hasta que se convierten en una valla, rodeada de arbustos por el lado del patio, y llega hasta el pequeño hueco. En la hierba, junto al hueco, un pequeño trozo de papel llama su atención. En lo alto de la colina, las luces brillan entre la niebla.
 **Caso 3. Sin nada**
 Samantha sigue los altos muros del hospital hasta que se convierten en una valla, rodeada de arbustos por el lado del patio, y llega hasta el pequeño hueco. No hay nada que hacer aquí, piensa, y niega con la cabeza ante la idea de cruzar ese hueco y volver al hospital. En lo alto de la colina, las luces brillan entre la niebla.
+**Persecución (solo esto; propuesta de la IA aceptada por el autor, 2026-12-20)**
+La valla rota, junto a los muros del hospital.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
