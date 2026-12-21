@@ -1,9 +1,9 @@
 ---
 id: comun/codigo-reaccion-incompleto
 capitulo: comun
-estado: enriquecida
-pasaje:
-aprobacion:
+estado: implementada
+pasaje: _frag/codigo/reaccion/incompleto
+aprobacion: 2026-12-21
 tipo: fragmento
 personajes: [cheshire]
 lugares: []
