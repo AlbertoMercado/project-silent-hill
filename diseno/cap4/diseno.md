@@ -64,7 +64,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
   - **con el dibujo:** Cheshire lo ve sobresalir del bolsillo y prácticamente exige que se lo dé. Dos opciones:
     - **dárselo** (`Campo Dibujo Dado`): **+10**; el dibujo sale del inventario; Cheshire lo mira, se gira y Samantha, extrañada, se asoma y la ve abrazarlo con los ojos cerrados (T-040). Desde aquí acompaña;
     - **negarse** (`Campo Dibujo Negado`): **−20**; Cheshire se va furiosa («apáñatelas por tu cuenta, a ver cómo te va…») y no vuelve en el capítulo. El dibujo se queda en el inventario.
-  - **Cheshire sigue buscando** hasta que recibe el dibujo o se le niega.
+  - **Cheshire sigue buscando** hasta que recibe el dibujo, se le niega o Samantha no entra en la mansión (D4-21).
 - **D4-13 Sin el dibujo,** Cheshire no acompaña ni da pistas (borrador, «Sin el dibujo»).
 
 ### Charlas, pullitas y el lago (con Cheshire)
@@ -92,6 +92,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 
 ### Cuenta atrás, ataque y persecución
 - **D4-21 La cuenta empieza al no entrar en la mansión** (autor): el primer enlace de la `Fachada` que no es entrar pone `c4's fase` en cuenta. Ver la mansión desde el mirador no la pone en marcha.
+  - **Si Cheshire seguía buscando, se va** (autor, 2026-12-21): ese mismo enlace pone `c4's cheshire` en se_fue. En el `Campo Abierto` ya no está; quedan las huellas de su búsqueda (el texto de «Cheshire acompaña o se fue» de la ficha). Sin texto propio ni coste de afinidad. *Porqué:* Samantha pasó de largo y perdió la ocasión de darle el dibujo; sin esto, en plena cuenta podía volver al campo y dárselo (+10). **(rol)** Sin coste: ya pierde el +10 del dibujo y las charlas. El dibujo, si lo lleva, se queda en el inventario y el registro lo apunta como «si» (D4-32). Para llegar a la fachada hay que pasar por el campo (D4-03), así que al empezar la cuenta Cheshire solo puede estar buscando, acompañando o ida.
 - **D4-22 Qué gasta un paso** (autor, mensajes 8 y 9): **cada interacción** desde entonces: moverse (también el primer movimiento que sale de la fachada), beber en el lago, la charla con Cheshire y leer los papeles. **(rol)** Leer gasta el paso **al cerrar** la lectura (una lectura es una interacción, la pagine como la pagine).
 - **D4-23 Los indicios** (autor, mensaje 7): el paso 1, 2 y 3 muestran `_frag/cap4/cuenta/1`, `/2` y `/3` (ruidos lejanos; sentirse observada; la hierba que se mueve), con la variante de Cheshire dentro (incita a ir a la mansión; más alterada; pide no seguir hacia atrás). En el lago, el indicio lleva además el reflejo (`_frag/cap4/lago/reflejo`: algo se mueve en el agua, detrás de Samantha; N1: el agua muestra, nunca explica). **(rol, riesgo 3 del borrador)** Un fragmento por paso, no por ubicación.
 - **D4-24 Con Cheshire, al no entrar,** Cheshire la alcanza en el pasaje siguiente, le pregunta por qué retrocede y sigue con ella: **−5**, una vez (autor, mensaje 3).
@@ -134,7 +135,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 | `lugar` | fuera, valla, campo, mirador, papeles, lago, fachada | fuera o valla, según `salida_cap3` | `_frag/cap4/mover` |
 | `lugares` | datamap ubicación → sin_visitar, visitada, con_cheshire, pullita | la de partida, visitada | `_frag/cap4/mover` (y `Inicio`) |
 | `aviso` | ninguno, pullita, alcanza, huida, ataque | ninguno | `_frag/cap4/mover`; lo lee `_frag/cap4/llegada` |
-| `cheshire` | en_valla, adelante, buscando, acompana, se_fue | en_valla si salió por la puerta y `escalera_cap3` es visitada; si no, adelante | `Valla Rota` (guarda: adelante), `Campo Abierto` (guarda: buscando), enlaces de `Campo Cheshire` |
+| `cheshire` | en_valla, adelante, buscando, acompana, se_fue | en_valla si salió por la puerta y `escalera_cap3` es visitada; si no, adelante | `Valla Rota` (guarda: adelante), `Campo Abierto` (guarda: buscando), enlaces de `Campo Cheshire`; `_frag/cap4/mover` al empezar la cuenta (buscando → se_fue, D4-21) |
 | `valla` | sin_encuentro, inicio, llegada | inicio si salió por el patio; si no, sin_encuentro | `Valla Rota` (guarda: llegada) |
 | `discusion` | no, si | no | enlace de `Campo Cheshire` |
 | `dibujo` | desde_cap3, en_valla, encontrado, dado, negado | desde_cap3 si `dibujo` es si; si no, en_valla | enlace de `Valla Rota` (encontrado); enlaces de `Campo Cheshire` |
@@ -220,7 +221,7 @@ Abreviaturas: `c4` = `$estado's cap4` (D4-29); `reg` = `$estado's registro`; `in
 | _datos/cap4/caminos/lago | datos | diseno/cap4/fichas/caminos-lago.md | — | caminos de Lago | D4-03, D4-07 |
 | _datos/cap4/caminos/fachada | datos | diseno/cap4/fichas/caminos-fachada.md | — | caminos de Fachada | D4-03, D4-07 |
 | _frag/cap4/caminos | fragmento | diseno/cap4/fichas/caminos-menu.md | la tabla que muestra la ubicación; c4 (fase) | en los enlaces, con _frag/cap4/mover | D4-07, D4-09, D4-27 |
-| _frag/cap4/mover | fragmento | diseno/cap4/fichas/mover.md | c4 (lugar, lugares, cheshire, fase, pasos, lago) | c4 (lugar, lugares, aviso, pasos, lago, sombra), afinidad −5 (pullita, alcanza), cordura −1 (persecución) | D4-08, D4-15, D4-22, D4-24, D4-27, D4-30 |
+| _frag/cap4/mover | fragmento | diseno/cap4/fichas/mover.md | c4 (lugar, lugares, cheshire, fase, pasos, lago) | c4 (lugar, lugares, aviso, pasos, lago, fase, sombra, cheshire), afinidad −5 (pullita, alcanza), cordura −1 (persecución) | D4-08, D4-15, D4-21, D4-22, D4-24, D4-27, D4-30 |
 | _frag/cap4/llegada | fragmento | diseno/cap4/fichas/llegada.md | c4 (aviso, pasos, fase, cheshire) | — | D4-08, D4-15, D4-23, D4-24, D4-27 |
 | _datos/cap4/pullitas | datos | diseno/cap4/fichas/pullitas.md | — | frases de las pullitas | D4-15 |
 | _frag/cap4/pullita | fragmento | diseno/cap4/fichas/pullita.md | _datos/cap4/pullitas | — | D4-15 |
