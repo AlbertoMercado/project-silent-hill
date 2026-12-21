@@ -1,7 +1,7 @@
 ---
 id: cap4/indicio
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -40,7 +40,8 @@ Sin texto.
 `pasos` 1-3 (indicio) o 4 (enlace al ataque); el lago añade el reflejo.
 
 ## Narración
-<!-- La rellena preparacion-pasaje. -->
+<!-- Aceptado por el autor (2026-12-21, T-192). Fragmento de código: sin texto propio. -->
+Sin texto propio: muestra `_frag/cap4/cuenta/1`, `/2` o `/3` (y en el lago `_frag/cap4/lago/reflejo`), o el enlace «Continuar».
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

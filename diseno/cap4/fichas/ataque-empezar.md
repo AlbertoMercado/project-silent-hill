@@ -1,7 +1,7 @@
 ---
 id: cap4/ataque-empezar
 capitulo: 4
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -39,7 +39,8 @@ Sin texto.
 Ninguna.
 
 ## Narración
-<!-- La rellena preparacion-pasaje. -->
+<!-- Aceptado por el autor (2026-12-21, T-192). Fragmento de código: sin texto propio. -->
+Sin texto visible.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
