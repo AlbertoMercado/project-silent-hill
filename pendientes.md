@@ -6,21 +6,20 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-21, al cerrar la sesión de T-184 (diseno-narrativo), T-183 (diseno-capitulos), T-185 y T-177 (arquitectura)._
+_Actualizado: 2026-12-21, al aprobar el autor las 44 fichas del cap. 4._
 
-**Abre con:** la revisión del autor de las fichas del cap. 4 (no es un rol de la IA: «aprobada» la pone el autor, `docs/ROLES.md`). `tools/pendientes.py` recomienda T-038, pero esa se hace con el diseño de los caps. 5-7, después de implementar el 4.
+**Abre con:** `Rol: implementacion. Tarea: cap. 4` (sesión nueva). `tools/pendientes.py` recomienda T-038, pero esa se hace con el diseño de los caps. 5-7, después de implementar el 4.
 
-**Qué es:** leer en cada ficha de `diseno/cap4/fichas/` la «Narración enriquecida» y la lista de AÑADIDOS, quitar lo que no se quiera y aprobarla: `estado: aprobada` y la fecha en `aprobacion:` (lo comprueba `python3 tools/comprobar_ficha.py`).
+**Qué es:** escribir en Harlowe 3.3.9 los 44 pasajes del cap. 4 en `Capitulo 4/fuente/`, un fichero por localización o escena, desde las fichas aprobadas de `diseno/cap4/fichas/` (aprobadas por el autor el 2026-12-21). `python3 tools/preparar_implementacion.py 4` da 0 BLOQUEA, 0 ADAPTAR y 0 AVISO.
 
 **Proceso:**
-1. Leer las fichas en el orden del recorrido (`inicio`, `fuera-de-blackwood`, `valla-rota`, `valla-dibujo`, `campo-abierto`, `campo-cheshire`, `campo-dibujo-dado`/`negado`, `mirador`, `papeles*`, `lago*`, `fachada`, `cuenta-*`, `ataque`, `huida-cheshire`, `persecucion-*`, `mansion`, `epilogo`); las de datos y sin texto (`caminos-*`, `estado-inicial`, `mover`, `pullita`, `pullitas`, `llegada`, `codigo-erroneo`, `recapitulacion`, `charla*`) son rápidas. `python3 tools/revisar_texto.py <ficha>` ya no da los avisos falsos de `[Mujer]` ni de las formas de la plantilla (T-185).
-2. Cambiar `estado:` a `aprobada` y poner `aprobacion: AAAA-MM-DD`. Comprobar: `python3 tools/comprobar_ficha.py diseno` y `tools/comprobar_flujo.sh`.
-3. Con todo aprobado: `python3 tools/preparar_implementacion.py 4` y abrir `Rol: implementacion. Tarea: cap. 4`.
+1. Leer `docs/ROLES.md`, `prompts/roles/implementacion.md`, `docs/HARLOWE-TRAMPAS.md`, `diseno/cap4/diseno.md` (D4-01 a D4-34, tablas «Pasajes» y «Transiciones») y, por pasaje, su ficha. Prompt D: `python3 tools/prompt.py` (ver `prompts/`).
+2. Montar el capítulo como el 3: piezas comunes de `shared/` (código, Verdad, HUD y cordura, aviso), `_datos/cap4/…` y `_frag/cap4/…`. Texto compartido con el cap. 3 (`recapitulacion`, la descripción del dibujo en `valla-dibujo`, el final común de `campo-cheshire`): con `(display:)` o variantes, nunca copiado (regla 7). Registro del cap. 4 (D4-32): lo implanta arquitectura en `shared/logic/codigo*.twee`; si falta, pendiente para arquitectura.
+3. Al terminar: `lint_twee.py "Capitulo 4/fuente" shared/logic`, `tools/build.sh 4`, `test_recorridos.py 4` (grabar), `comprobar_grafo.py 4`, `comprobar_pasaje.py diseno`, `comprobar_flujo.sh`; fichas a `implementada`.
 
 **Dónde se quedó:**
-- **Cap. 4:** las 44 fichas en `enriquecida`. Canon y diseño al día con lo decidido el 2026-12-20: el enfermero del mirador es EXT-08 (`bible/lugares/exterior.md`, T-184); la persecución, en D4-27 (T-183).
-- **Verdad:** `tools/test_verdad.py` juega ya los fragmentos reales de `shared/verdad/` (T-177); un fragmento nuevo se prueba solo (si su reacción usa una temporal, añadir su caso en `REACCIONES`; `docs/VERDAD.md` §4).
-- **Abiertas:** T-038 (reparto de la Verdad en los caps. 5-7, con su diseño). El diseño del cap. 4 ya no tiene dudas abiertas (T-186, 2026-12-21).
+- **Cap. 4:** las 44 fichas en `aprobada` (2026-12-21). Última decisión de diseño: si Samantha no entra en la mansión mientras Cheshire busca, Cheshire se va (D4-21; ficha `mover`). Sin dudas abiertas en el diseño.
+- **Abiertas:** T-038 (reparto de la Verdad en los caps. 5-7, con su diseño).
 - **Ramas:** `capitulo-4` subida y por delante de `integration` (fusión con aprobación del autor). `master` = `integration` de antes del 2026-12-18. Ramas fusionadas que siguen en GitHub y hay que borrar a mano (el proxy rechaza el borrado): `regla-preparacion`, `borrador-fragmento-2`, `borrador-f2-reaccion`, `cierre-fragmento-2`, `cierre-sesion-f2`, `verdad-f2-canon`, `verdad-f2-fichas`, `verdad-f2-narracion`, `verdad-f2-enriquecida`, `verdad-f2-aprobada`, `verdad-f2-implementacion`, `verdad-f2-temporal`, `web-ch3-prompts` y `web-ch2-marta-cutout`.
 - **PR:** ninguna abierta.
 

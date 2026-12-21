@@ -1,9 +1,9 @@
 ---
 id: cap4/papeles-cierre
 capitulo: 4
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha]
 lugares: [exterior]
