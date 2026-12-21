@@ -44,6 +44,10 @@ no_salta('paréntesis dentro de un comentario', 'Texto <!-- ( -->', 'paréntesis
 salta('doble espacio', 'Hola  mundo.', 'doble espacio', rt.AVISO)
 no_salta('espacio simple', 'Hola mundo.', 'doble espacio')
 no_salta('doble espacio tras la etiqueta del hablante (HTML lo colapsa)', '(text-colour:purple)[Cheshire: ]  —Hola.', 'doble espacio')
+no_salta('celda de tabla con paréntesis que parece macro (T-185)', '| (sube: sí) | Subir por la pendiente | Mirador |', 'doble espacio')
+salta('doble espacio junto a una macro', 'Hola  (print: $a) mundo.', 'doble espacio', rt.AVISO)
+salta('falta espacio tras los dos puntos', 'Dijo:hola.', 'falta espacio tras «:»', rt.AVISO)
+no_salta('condición en cursiva de la ficha (T-185)', '*Con Cheshire:* A su lado, Cheshire avanza.', 'falta espacio')
 salta('espacio antes de la coma', 'Hola , mundo.', 'espacio antes', rt.AVISO)
 no_salta('puntos suspensivos con espacio', 'Pues... bien.', 'espacio antes')
 salta('falta espacio tras la coma', 'Hola,mundo.', 'falta espacio tras', rt.AVISO)
@@ -58,6 +62,7 @@ no_salta('comillas rectas dentro de una macro', '(set: $a to "x")', 'comillas re
 no_salta('macro multilínea con cadenas', '(set: $a to (cond:\n  $b, "SI",\n  "NO"))', 'comillas rectas')
 salta('palabra repetida', 'Entra en en la sala.', 'repetida', rt.AVISO)
 salta('diálogo con guion', '- Hola, dice ella.', 'raya larga', rt.AVISO)
+no_salta('enlace de la plantilla de fichas (T-185)', '- «Recoger el papel»: solo en el caso 2; lleva a `Valla Dibujo`.', 'raya larga')
 salta('cursiva sin cerrar', 'Es //muy raro.', 'cursiva', rt.AVISO)
 
 # --- AVISO: diálogo -------------------------------------------------------------------
@@ -69,6 +74,7 @@ no_salta('chica pelirroja no es Cheshire', '(text-colour:#ff69b4)[Chica pelirroj
 salta('falta la raya tras la etiqueta', '(text-colour:yellow)[Samantha:] Hola.', 'raya larga', rt.AVISO)
 no_salta('acotación entre etiqueta y raya', '(text-colour:yellow)[Samantha] (nerviosa): —Hola.', 'raya larga')
 salta('etiqueta sin dos puntos', '(text-colour:yellow)[Samantha] —Hola.', 'sin dos puntos', rt.AVISO)
+no_salta('[Mujer] va sin dos puntos (bible/estilo.md, T-185)', '(text-colour:#cece3b)[Mujer] —¡Tú! ¡Fuera!', 'sin dos puntos')
 
 # --- AVISO: estilo ----------------------------------------------------------------------
 salta('nombre mal escrito', 'Samanta abre la puerta.', 'se parece', rt.AVISO)

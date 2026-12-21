@@ -18,6 +18,9 @@ AVISO (nunca bloquea; lo decide el autor):
   encadenados, más de una comparación por párrafo, nombres de canon mal escritos,
   longitud fuera de ±20 % de «Narración», diálogos cambiados respecto a «Narración», y maquetación
   (líneas vacías entre narración, diálogo y opciones: bible/estilo.md, «Maquetación»; tools/maquetar_texto.py).
+  No avisan (T-185): la etiqueta `[Mujer]` sin dos puntos (bible/estilo.md, «Diálogo»), y estas formas de
+  diseno/_plantilla.md: la condición en cursiva «*Con Cheshire:* …», el enlace «- «Texto»: …» y una celda
+  que parece macro, como «(sube: sí)» (el doble espacio solo se avisa si está escrito en la línea).
 Ortografía (opcional, --ortografia; T-056, docs/informes/T-009-revision-texto.md §1): Hunspell es_ES con
 `spylls` (pip install spylls; apt-get install hunspell-es, o la ruta del .dic/.aff en HUNSPELL_ES sin
 extensión) y `tools/diccionario-proyecto.txt` (una palabra por línea; «#» para comentarios). Acepta los
@@ -53,6 +56,10 @@ HABLANTES = [(r'pelirroja|valerie', ('#ff69b4',)), (r'deportista|derek', ('green
 COMODIN = [r'extra[ñn]\w*', r'inquietante\w*', r'de repente', r'de pronto', r'misterios[oa]\w*']
 EXTRAS_CANON = ['Sam', 'Samuel', 'Blackwood']
 NO_SON_NOMBRES = {'mujer'}  # ids de bible/personajes que son nombres comunes
+# Etiquetas que bible/estilo.md («Diálogo») escribe sin dos puntos, como los caps. 2-3: `(text-colour:#cece3b)[Mujer]` (T-185).
+SIN_DOS_PUNTOS = {'mujer'}
+# Enlace de la plantilla de fichas (diseno/_plantilla.md): `- «Hacer cola»: solo si …`. No es un diálogo con guion (T-185).
+ENLACE_FICHA_RE = re.compile(r'\s*[-–]\s*«[^»]*»\s*:')
 HABLANTE_RE = re.compile(r'\(text-colour:\s*(#?\w+)\)\[([^\]]*)\]')
 
 
@@ -148,11 +155,14 @@ def revisar(texto, nombre_canon=None, ortografia=None):
         if not linea.strip():
             continue
         p = pros[n - 1]
-        if re.search(r'\S {2,}\S', p.strip()):
+        # Solo si el doble espacio está en la línea escrita: quitar una macro también deja dos espacios,
+        # p. ej. la celda «(sube: sí)» de una tabla de ficha (T-185).
+        if re.search(r'\S {2,}\S', p.strip()) and re.search(r'\S {2,}\S', linea.strip()):
             add(AVISO, n, 'doble espacio')
         if re.search(r'\s[,;:.!?»]', p) and not re.search(r'\s\.\.\.|\s…', p):
             add(AVISO, n, 'espacio antes de un signo de puntuación')
-        m = re.search(r'[,;:][^\s\d"”»)\]]', p)
+        # Tras el signo puede cerrarse un énfasis: la condición en cursiva de las fichas, «*Con Cheshire:* …» (T-185).
+        m = re.search(r'[,;:][^\s\d"”»)\]*]', p)
         if m and not re.search(r'\d[,.:]\d', p):
             add(AVISO, n, f'falta espacio tras «{m.group(0)[0]}»')
         m = re.search(r'[a-záéíóúñ][.!?][A-ZÁÉÍÓÚÑ¿¡]', p)
@@ -169,7 +179,7 @@ def revisar(texto, nombre_canon=None, ortografia=None):
         m = re.search(r'\b(\w{2,})\s+\1\b', p, re.I)
         if m:
             add(AVISO, n, f'palabra repetida seguida: «{m.group(0)}»')
-        if re.match(r'\s*[-–]\s*\S', p):
+        if re.match(r'\s*[-–]\s*\S', p) and not ENLACE_FICHA_RE.match(p):
             add(AVISO, n, 'diálogo con guion «-» o «–»: usa la raya larga «—»')
         if linea.count('//') % 2:
             add(AVISO, n, 'cursiva «//» sin cerrar en la línea')
@@ -182,7 +192,7 @@ def revisar(texto, nombre_canon=None, ortografia=None):
             resto = linea.split(']', 1)[1] if ']' in linea else ''
             # Se admite una acotación entre la etiqueta y la raya: «[Samantha] (nerviosa): —...»
             antes_raya = resto.split('—', 1)[0]
-            if ':' not in etiqueta and ':' not in antes_raya:
+            if ':' not in etiqueta and ':' not in antes_raya and quien.strip() not in SIN_DOS_PUNTOS:
                 add(AVISO, n, f'etiqueta de hablante sin dos puntos: «[{etiqueta.strip()}]»')
             if resto.strip() and not re.match(r'\s*(\([^)]*\))?\s*:?\s*—', resto):
                 add(AVISO, n, 'tras la etiqueta del hablante falta la raya larga «—»')
