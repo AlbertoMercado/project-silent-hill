@@ -1,0 +1,170 @@
+:: Campo Abierto [escena-sin-titulo]
+<!-- lee: $estado's cap4 (fase, cheshire, discusion; aviso, pasos y lugares con _frag/cap4/llegada), inventario (Dibujo) | escribe: con guarda de primera vez (cheshire en_valla o adelante): $estado's cap4's cheshire = buscando; en el enlace «Acercarse a Cheshire» sin el dibujo: $estado's cap4's discusion = si y afinidad −10 (una vez, D4-12)
+     Ubicación revisitable (D4-12, D4-13). Siempre la descripción; Cheshire buscando: la escena la primera vez y, después,
+     una línea antes o después de la discusión; si acompaña o se fue (también al empezar la cuenta, D4-21), las huellas
+     de su búsqueda. «Acercarse a Cheshire» si busca y (lleva el dibujo o no han discutido); va fuera de ?opciones porque,
+     mientras busca, no acompaña y no hay charla que agote la cuenta aquí. En la persecución, solo una línea, la llegada y
+     los caminos (D4-27). Ficha: diseno/cap4/fichas/campo-abierto.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_persecucion to _c4's fase is "persecucion")
+(set:_primera to (not _persecucion) and ((a:"en_valla", "adelante") contains _c4's cheshire))
+(if:_primera)[
+(set:$estado's cap4's cheshire to "buscando")
+]
+(set:_busca to (_c4's cheshire is "buscando") or _primera)
+(set:_dibujo to $estado's inventario contains "Dibujo")
+(set:_discutida to _c4's discusion is "si")
+(set:_acercarse to _busca and (not _persecucion) and (_dibujo or (not _discutida)))
+}(if:_persecucion)[El campo abierto, con la niebla a ras de suelo.
+
+]\
+(display:"_frag/cap4/llegada")\
+(unless:_persecucion)[El campo se abre ante Samantha, llano y despejado. La hierba, alta y húmeda, le moja los tobillos a cada paso, y la niebla flota a ras de suelo. No se oye nada más que el roce de la hierba contra sus piernas. A lo lejos queda la silueta del hospital.
+Hacia un lado, el terreno empieza a subir, cada vez más empinado; hacia el otro, un sendero estrecho baja entre la hierba y se pierde en la niebla, donde parece haber agua. En lo alto, las luces siguen brillando entre la niebla.
+
+]\
+(if:_primera)[Samantha se acerca y encuentra a Cheshire en mitad del campo, pero parece diferente. En lugar de su energía jovial y sarcástica, ahora parece ansiosa. Va de un lado a otro, aplastando la hierba con las botas, sin parar de tocarse los bolsillos de los shorts, e incluso se palpa el resto del cuerpo.
+
+(text-colour:purple)[Cheshire: ] —¿Dónde está? —repite una y otra vez, con la vista en el suelo—. No puedo haberlo perdido…
+
+Se acerca a unas piedras y las aparta para mirar debajo. Llega incluso a rascar la tierra con sus uñas negras.
+
+(text-colour:purple)[Cheshire: ] —No… No, por favor, no…
+
+]\
+(if:_busca and (not _primera) and (not _persecucion) and (not _discutida))[Cheshire sigue allí, rebuscando entre la hierba, sin levantar la vista.
+
+]\
+(if:_busca and (not _primera) and (not _persecucion) and _discutida)[Cheshire sigue en su búsqueda. Su cara muestra cada vez más desesperación, y sus gestos son cada vez más ansiosos. Samantha no quiere discutir, y sabe que ahora mismo llamar su atención solo conseguiría enfadarla más.
+
+]\
+(if:(not _busca) and (not _persecucion))[En el centro del campo, la tierra removida y las piedras apartadas recuerdan la búsqueda de Cheshire.
+
+]\
+(if:_acercarse)[(link:"Acercarse a Cheshire")[
+(set:_delta to (cond:_dibujo, 0, -10))
+(display:"_frag/afinidad/cambiar")
+(set:$estado's cap4's discusion to (cond:_dibujo, $estado's cap4's discusion, "si"))
+(go-to:"Campo Cheshire")
+]<br>]\
+|opciones>[(display:"_datos/cap4/caminos/campo")(display:"_frag/cap4/caminos")]\
+(display:"_frag/cap4/charla")
+
+
+:: Campo Cheshire [escena-sin-titulo]
+<!-- lee: inventario (Dibujo), $estado's cap4 (discusion, dibujo), $estado's registro's expedientes_cap3, $estado's verdad | escribe: en los enlaces (con _frag/afinidad/cambiar): «Darle el dibujo» (afinidad +10, inventario sin Dibujo, $estado's cap4 dibujo dado y cheshire acompana); «Negarse» (afinidad −20, $estado's cap4 dibujo negado y cheshire se_fue)
+     Samantha se acerca a Cheshire (D4-12). Sin el dibujo, la discusión (el −10 y discusion si ya están en el enlace de
+     Campo Abierto; solo pasa una vez) y los caminos del campo. Con el dibujo, sin haber discutido (respuesta según dónde
+     lo encontró) o después (siempre en la valla), y los dos enlaces. El reproche, según el cap. 3: expedientes leídos o
+     la Verdad 1 o más, «escritorios y archivadores»; si no, «husmeando por todo el hospital».
+     Ficha: diseno/cap4/fichas/campo-cheshire.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_dibujo to $estado's inventario contains "Dibujo")
+(set:_caso to (cond:(not _dibujo), 1, _c4's discusion is "no", 2, true, 3))
+(set:_expedientes to ($estado's registro's expedientes_cap3 is "leidos") or ($estado's verdad >= 1))
+}(if:_caso < 3)[Samantha se acerca a Cheshire, que sigue mirando de aquí para allá. Por primera vez, al menos desde que Samantha recuerda, no le presta atención.
+
+(text-colour:yellow)[Samantha:] —¿Ocurre algo?
+(text-colour:purple)[Cheshire: ] —No está… —dice, con una desesperación casi palpable en la voz—. No está por ningún lado… No puedo haberlo perdido, eso no…
+(text-colour:yellow)[Samantha:] —¿Qué buscas? ¿Qué es tan importante?
+
+]\
+(if:_caso is 1)[Cheshire se gira por primera vez hacia ella y la mira un momento, casi como si le reprochara algo. Luego la ignora y vuelve a lo suyo.
+
+(text-colour:purple)[Cheshire: ] —Tiene que estar en algún lado…
+
+Samantha se atreve a acercarse y le pone una mano en el hombro mientras Cheshire, agachada de nuevo, revisa el suelo. El hombro, desnudo y frío, está tenso como un cable.
+
+(text-colour:yellow)[Samantha:] —Se hace tarde. Puede que incluso nos estén buscando. No podemos perder el tiempo. ¿No podemos buscarlo en otro momento?
+
+Aquello parece molestar a Cheshire. Se revuelve, le aparta la mano del hombro y la mira por encima de él, con el gesto serio.
+
+(if:_expedientes)[(text-colour:purple)[Cheshire: ] —¿Tú puedes ir de un lado a otro registrando escritorios y archivadores, pero si yo me detengo un momento es perder el tiempo? —le reprocha.]\
+(else:)[(text-colour:purple)[Cheshire: ] —¿Tú puedes ir de un lado a otro husmeando por todo el hospital, pero si yo me detengo un momento es perder el tiempo? —le reprocha.]
+(text-colour:yellow)[Samantha:] —No tienes que ponerte así. Solo digo que cuanto más tarde se haga, menos se verá, y más difícil será encontrar lo que sea que hayas perdido…
+(text-colour:purple)[Cheshire: ] —¡Pues márchate! Nadie te detiene, ¿verdad? —responde, más enfadada—. Yo tengo que encontrarlo… Tiene que estar. Yo nunca lo perdería…
+
+Samantha tiene que contenerse para no seguir discutiendo. Suelta un resoplido de frustración y se aleja de ella. A su espalda, oye cómo Cheshire vuelve a remover las piedras.
+
+(display:"_datos/cap4/caminos/campo")(display:"_frag/cap4/caminos")]\
+(if:_caso is 2)[Cheshire se gira por primera vez hacia ella, y entonces ve una esquina blanca que asoma del bolsillo del pantalón de Samantha. Se le ilumina la cara y señala el bolsillo.
+
+(text-colour:purple)[Cheshire: ] —¡Lo tienes tú! —repite, señalándolo sin parar.
+
+Samantha se mira el bolsillo, saca la hoja que había doblado con cuidado y la despliega. Cheshire se acerca a mirarla, y el color le vuelve a la cara; la ansiedad de antes se desvanece.
+
+(text-colour:purple)[Cheshire: ] —¡Sí! ¡Lo tienes tú! —salta de un lado a otro—. ¿Por qué lo tienes tú?
+(if:_c4's dibujo is "desde_cap3")[(text-colour:yellow)[Samantha:] —Lo encontré en la cafetería del hospital, sobre una mesa…]\
+(else:)[(text-colour:yellow)[Samantha:] —Lo encontré tirado cerca de una valla rota…]
+
+]\
+(if:_caso is 3)[Samantha vuelve a acercarse a Cheshire, que sigue buscando como una obsesa por cada rincón mientras murmura lo mismo una y otra vez.
+
+(text-colour:yellow)[Samantha:] —¿Buscabas esto?
+
+Cheshire se gira. Al principio su cara aún muestra parte del enfado de la discusión. Luego se fija en la hoja que le enseña Samantha y la alegría le vuelve de golpe. Se levanta tan deprisa que casi tropieza; tiene las rodillas manchadas de tierra.
+
+(text-colour:purple)[Cheshire: ] —¡Lo tienes tú! —dice, saltando a su alrededor—. ¿Por qué lo tienes tú?
+(text-colour:yellow)[Samantha:] —Lo encontré tirado cerca de la valla.
+
+]\
+(if:_caso > 1)[Cheshire se queda pensativa unos segundos. Luego sacude la cabeza, como si apartara pensamientos que ahora no quiere afrontar, y se planta delante de Samantha con las manos extendidas.
+
+(text-colour:purple)[Cheshire: ] —Dámelo, por favor… —Empieza en tono firme, pero acaba sonando casi como una súplica.
+
+Samantha observa por un momento a Cheshire, que sigue frente a ella con los brazos extendidos. Sus ojos azules se clavan en ella pero, al contrario que otras veces, no hay en ellos esa mirada inquisitiva, como si quisiera leerla por dentro. Parece más bien un gatito con los ojos muy abiertos, tratando de despertar compasión.
+
+(link:"Darle el dibujo")[
+(set:_delta to 10)
+(display:"_frag/afinidad/cambiar")
+(set:$estado's inventario to it - (a:"Dibujo"))
+(set:$estado's cap4's dibujo to "dado")
+(set:$estado's cap4's cheshire to "acompana")
+(go-to:"Campo Dibujo Dado")
+]
+(link:"Negarse")[
+(set:_delta to -20)
+(display:"_frag/afinidad/cambiar")
+(set:$estado's cap4's dibujo to "negado")
+(set:$estado's cap4's cheshire to "se_fue")
+(go-to:"Campo Dibujo Negado")
+]]
+
+
+:: Campo Dibujo Dado [escena-sin-titulo]
+<!-- lee: — | escribe: — (los caminos, en sus enlaces)
+     Samantha le da el dibujo (D4-12; T-040, H-16): Cheshire lo abraza con los ojos cerrados. Nada se explica. Desde
+     aquí la acompaña. El estado ya cambió en «Darle el dibujo». Termina con los caminos del campo.
+     Ficha: diseno/cap4/fichas/campo-dibujo-dado.md. -->La mirada de Cheshire acaba convenciendo a Samantha, que sonríe y le tiende el papel. Cheshire lo coge entre las manos como quien ha encontrado un tesoro. Lo mira un momento y, de pronto, se da la vuelta y le da la espalda.
+Samantha, extrañada, da un paso a un lado y se asoma, despacio. La hierba cruje bajo sus pies.
+Cheshire tiene los ojos cerrados. Aprieta el dibujo contra el pecho, abrazado con los dos brazos, como si temiera que alguien fuera a quitárselo.
+Samantha no se atreve a decir nada. Solo se oye la respiración de Cheshire, lenta.
+Al cabo de unos segundos, Cheshire abre los ojos, dobla la hoja con cuidado y la guarda, y deja un momento la mano sobre el bolsillo. Cuando se vuelve hacia Samantha, ya sonríe como siempre.
+
+(text-colour:purple)[Cheshire: ] —Bueno, ¿a qué esperas? —canturrea, con un saltito—. Hay que seguir adelante.
+
+Echa a andar a su lado. Esta vez no sale corriendo.
+
+(display:"_datos/cap4/caminos/campo")(display:"_frag/cap4/caminos")
+
+
+:: Campo Dibujo Negado [escena-sin-titulo]
+<!-- lee: — | escribe: — (los caminos, en sus enlaces)
+     Samantha se niega (D4-12, D4-13): Cheshire se va furiosa y no vuelve en el capítulo. El dibujo sigue en el
+     inventario. El estado ya cambió en «Negarse». Termina con los caminos del campo.
+     Ficha: diseno/cap4/fichas/campo-dibujo-negado.md. -->Pese a esa mirada, Samantha gira el cuerpo y encoge los brazos para alejar el papel de Cheshire. El gesto la desconcierta, y su expresión se convierte enseguida en rabia.
+
+(text-colour:purple)[Cheshire: ] —¿Qué estás haciendo? —pregunta, gesticulando con las manos, exigente—. ¡Dámelo!
+(text-colour:yellow)[Samantha:] —¿Por qué es tan importante?
+(text-colour:purple)[Cheshire: ] —¿Y eso qué más da? —dice, cada vez más enfadada—. ¿De qué te sirve a ti? Es mío. ¡Dámelo!
+(text-colour:yellow)[Samantha:] —Soy yo quien lo ha encontrado…
+
+Samantha dobla el dibujo con cuidado y se lo guarda. El papel cruje al doblarse. Cheshire se enfurece por completo: baja los brazos y aprieta los puños.
+
+(text-colour:purple)[Cheshire: ] —Muy bien, pues como tú quieras. Si vas a ir a tu bola, a partir de ahora apáñatelas por tu cuenta.
+
+Cheshire se aleja a grandes zancadas, pisando la hierba con rabia, pero antes de perderse en la niebla se gira una última vez.
+
+(text-colour:purple)[Cheshire: ] —A ver qué tal te va…
+
+(display:"_datos/cap4/caminos/campo")(display:"_frag/cap4/caminos")

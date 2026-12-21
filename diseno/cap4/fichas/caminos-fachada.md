@@ -1,8 +1,8 @@
 ---
 id: cap4/caminos/fachada
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _datos/cap4/caminos/fachada
 aprobacion: 2026-12-21
 tipo: datos
 personajes: [samantha]

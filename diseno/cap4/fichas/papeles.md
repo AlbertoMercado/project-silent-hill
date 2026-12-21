@@ -1,8 +1,8 @@
 ---
 id: cap4/papeles
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Papeles
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire]

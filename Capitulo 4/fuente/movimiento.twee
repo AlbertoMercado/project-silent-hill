@@ -1,0 +1,198 @@
+:: _frag/cap4/caminos [biblioteca fragmento]
+<!-- lee: $cap4_caminos (la tabla que acaba de mostrar la ubicación), $estado's cap4 (fase, pasos) | escribe: en cada enlace, con _frag/cap4/mover: $estado's cap4, afinidad, cordura
+     Menú de caminos de la ubicación (D4-07, regla 6): un enlace por fila de la tabla. Cada enlace ejecuta
+     _frag/cap4/mover y va a su destino o a Ataque (D4-30). En la persecución los mismos caminos: mover decide si el
+     camino es huida o ataque (D4-27). Con la cuenta agotada por una interacción (pasos 4) no pinta nada: el único
+     enlace es el del ataque (_frag/cap4/indicio). Ficha: diseno/cap4/fichas/caminos-menu.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_pendiente to (_c4's fase is "cuenta") and (_c4's pasos >= 4))
+(set:_filas to (cond:_pendiente, (a:), $cap4_caminos))
+(for:each _fila, ..._filas)[
+(link:_fila's texto)[
+(set:_ir to _fila's pasaje)
+(display:"_frag/cap4/mover")
+(goto:_ir)
+]<br>
+]
+}
+
+:: _frag/cap4/mover [biblioteca fragmento]
+<!-- lee: _fila (temporal de _frag/cap4/caminos: pasaje y sube), $estado's cap4 | escribe: _ir (temporal de quien lo muestra: pasaje al que se va), $estado's cap4 (lugar, lugares, aviso, fase, pasos, lago, sombra, cheshire), afinidad (con _frag/afinidad/cambiar), cordura (con _frag/cordura/cambiar o _frag/cap4/ataque/empezar)
+     Todo lo que pasa al moverse (D4-08); solo dentro del enlace de un camino (regla 4). Deja en aviso lo que la
+     ubicación de destino cuenta al llegar (_frag/cap4/llegada).
+     - lugares con Cheshire (D4-14, D4-15): sin_visitar/visitada -> con_cheshire (llegada nueva: puede haber charla);
+       con_cheshire/charlada -> pullita, −5 y aviso pullita; pullita -> aviso pullita, sin restar. El lago nunca tiene
+       pullita (D4-16): al repetirlo pasa a pullita sin aviso ni coste, para que no vuelva a ofrecer charla. La vuelta de
+       Papeles al Mirador no cuenta como repetición: no cambia nada (D4-15). Sin Cheshire: sin_visitar -> visitada.
+     - Primer camino que sale de la fachada (D4-21): fase cuenta y sombra a_tiempo; con Cheshire, −5 y aviso alcanza
+       (D4-24); si Cheshire seguía buscando, se_fue, sin coste. Si ese destino es además una repetición con ella, la pullita
+       también cuenta (−5) y _frag/cap4/llegada la muestra tras el alcance.
+     - En la cuenta (D4-22, D4-25, D4-30): pasos +1; con la fachada de destino no pasa de 3; si llega a 4, _ir es Ataque
+       (con _frag/cap4/ataque/empezar) y lugar pasa igual al destino (la persecución sale de allí).
+     - En la persecución (D4-27): camino que no sube, cordura −1 y aviso ataque; que sube, aviso huida.
+     - Al salir del lago, lago vuelve a sin_beber. Ficha: diseno/cap4/fichas/mover.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_lugar to (dm:"Fuera de Blackwood", "fuera", "Valla Rota", "valla", "Campo Abierto", "campo", "Mirador", "mirador", "Papeles", "papeles", "Lago", "lago", "Fachada", "fachada")'s (_fila's pasaje))
+(set:_antes to _c4's lugares's (_lugar))
+(set:_acompana to _c4's cheshire is "acompana")
+(set:_sale to (_c4's fase is "explorando") and (_c4's lugar is "fachada"))
+(set:_vuelta to (_c4's lugar is "papeles") and (_lugar is "mirador"))
+(set:_fase to (cond:_sale, "cuenta", _c4's fase))
+(set:_pasos to (cond:_fase is "cuenta", (min:4, _c4's pasos + 1), _c4's pasos))
+(set:_pasos to (cond:_lugar is "fachada", (min:3, _pasos), _pasos))
+(set:_ataque to (_fase is "cuenta") and (_pasos >= 4))
+(set:_repite to (a:"con_cheshire", "charlada", "pullita") contains _antes)
+(set:_pullita to _acompana and _repite and (not _vuelta) and (not _ataque) and (_lugar is not "lago"))
+(set:_cobra to _pullita and (_antes is not "pullita"))
+(set:_nuevo to (cond:
+_ataque or _vuelta, _antes,
+_acompana and _repite, "pullita",
+_acompana, "con_cheshire",
+_antes is "sin_visitar", "visitada",
+true, _antes))
+(set:_aviso to (cond:
+(_fase is "persecucion") and _fila's sube, "huida",
+_fase is "persecucion", "ataque",
+_sale and _acompana, "alcanza",
+_pullita, "pullita",
+true, "ninguno"))
+(set:$estado's cap4's lugar to _lugar)
+(set:$estado's cap4's lugares's (_lugar) to _nuevo)
+(set:$estado's cap4's aviso to _aviso)
+(set:$estado's cap4's fase to _fase)
+(set:$estado's cap4's pasos to _pasos)
+(if:_c4's lugar is "lago")[
+(set:$estado's cap4's lago to "sin_beber")
+]
+(if:_sale)[
+(set:$estado's cap4's sombra to "a_tiempo")
+]
+(if:_sale and (_c4's cheshire is "buscando"))[
+(set:$estado's cap4's cheshire to "se_fue")
+]
+(set:_delta to (cond:_cobra, -5, 0) + (cond:_sale and _acompana, -5, 0))
+(display:"_frag/afinidad/cambiar")
+(if:(_fase is "persecucion") and (not _fila's sube))[
+(set:_delta to -1)
+(display:"_frag/cordura/cambiar")
+]
+(if:_ataque)[
+(set:_ir to "Ataque")
+(display:"_frag/cap4/ataque/empezar")
+]
+}
+
+:: _frag/cap4/ataque/empezar [biblioteca fragmento]
+<!-- lee: $estado's cap4's cheshire | escribe: $estado's cap4 (sombra, fase), cordura −1 (con _frag/cordura/cambiar)
+     El paso 4 de la cuenta (D4-26, D4-30): sombra ataque_cheshire o persecucion; sola, fase persecucion; cordura −1
+     siempre. Solo dentro del enlace que lleva a Ataque (D-05: Ataque se ve entero con la cordura nueva): el de un camino
+     (_frag/cap4/mover) o el «Continuar» de _frag/cap4/indicio tras una interacción. -->{
+(set:_sola to $estado's cap4's cheshire is not "acompana")
+(set:$estado's cap4's sombra to (cond:_sola, "persecucion", "ataque_cheshire"))
+(if:_sola)[
+(set:$estado's cap4's fase to "persecucion")
+]
+(set:_delta to -1)
+(display:"_frag/cordura/cambiar")
+}
+
+:: _frag/cap4/llegada [biblioteca fragmento]
+<!-- lee: $estado's cap4 (aviso, lugar, lugares, pasos) | escribe: —
+     Lo que dejó el movimiento (D4-08), al empezar cada ubicación: Cheshire la alcanza (D4-24), la pullita (D4-15; tras
+     el alcance si el destino era una repetición con ella), la huida o el ataque de la persecución (D4-27) y, en la cuenta,
+     el indicio del paso (_frag/cap4/indicio; con la fachada en el paso 4, el 3: D4-25). Solo lee estado.
+     Ficha: diseno/cap4/fichas/llegada.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_aviso to _c4's aviso)
+(set:_aqui to _c4's lugares's (_c4's lugar))
+(set:_pullita to (_aviso is "pullita") or ((_aviso is "alcanza") and (_aqui is "pullita") and (_c4's lugar is not "lago")))
+}(if:_aviso is "alcanza")[Unos pasos rápidos suenan a su espalda. Cheshire la alcanza, todavía jadeando por la carrera, y se le planta al lado, con los brazos cruzados.
+
+(text-colour:purple)[Cheshire: ] —¿Se puede saber por qué retrocedes? —Resopla—. Venga, vamos. No pienso dejarte sola.
+
+]\
+(if:_pullita)[(display:"_frag/cap4/pullita")
+
+]\
+(if:_aviso is "huida")[(display:"_frag/cap4/persecucion/huida")
+
+]\
+(if:_aviso is "ataque")[(display:"_frag/cap4/persecucion/ataque")
+
+]\
+(if:_c4's pasos < 4)[(display:"_frag/cap4/indicio")]
+
+:: _frag/cap4/indicio [biblioteca fragmento]
+<!-- lee: $estado's cap4 (fase, pasos, lugar, cheshire) | escribe: en el enlace «Continuar»: $estado's cap4 (sombra, fase) y cordura −1 (con _frag/cap4/ataque/empezar)
+     La consecuencia de un paso de la cuenta (D4-23): con pasos 1 a 3, su indicio (_frag/cap4/cuenta/N) y, en el lago, el
+     reflejo (_frag/cap4/lago/reflejo); con pasos 4 (la interacción que agota la cuenta: charla, beber o cerrar la
+     lectura, D4-22), vacía las opciones de la ubicación (gancho ?opciones) y deja solo el enlace al ataque (D4-30).
+     Fuera de la cuenta no pinta nada. Lo muestran _frag/cap4/llegada, _frag/cap4/charla y Papeles Cierre. -->{
+(set:_c4 to $estado's cap4)
+(set:_cuenta to _c4's fase is "cuenta")
+(set:_indicio to _cuenta and (_c4's pasos < 4))
+}(if:_indicio)[(display:"_frag/cap4/cuenta/" + (str:_c4's pasos))
+
+]\
+(if:_indicio and (_c4's lugar is "lago"))[(display:"_frag/cap4/lago/reflejo")
+
+]\
+(if:_cuenta and (_c4's pasos >= 4))[(replace:?opciones)[](link:"Continuar")[(display:"_frag/cap4/ataque/empezar")(go-to:"Ataque")]]
+
+:: _datos/cap4/pullitas [biblioteca datos]
+<!-- lee: — | escribe: $cap4_pullitas (solo datos)
+     Frases de Cheshire al repetir una ubicación con ella (D4-15, regla 6). Las muestra _frag/cap4/pullita.
+     Ficha: diseno/cap4/fichas/pullitas.md. -->{
+(set:$cap4_pullitas to (a:
+"¿Otra vez?",
+"¿Qué se supone que esperas encontrar?",
+"¿Vamos a dar vueltas toda la noche?",
+"Esto ya lo hemos visto, por si no te acuerdas.",
+"Qué emocionante. Igual que hace un rato.",
+"Si buscas la salida, te aviso: no está aquí."))
+}
+
+:: _frag/cap4/pullita [biblioteca fragmento]
+<!-- lee: $cap4_pullitas, $estado's cap4's lugares, visits | escribe: —
+     Una frase de _datos/cap4/pullitas con el formato de diálogo de Cheshire (D4-15). Sin azar (los tests serían
+     indeterministas, docs/TESTS.md): la elige el número de visitas al pasaje más las ubicaciones ya repetidas con ella.
+     El −5 está en el enlace (_frag/cap4/mover). Ficha: diseno/cap4/fichas/pullita.md. -->{
+(display:"_datos/cap4/pullitas")
+(set:_n to (count:(dm-values:$estado's cap4's lugares), "pullita"))
+(set:_i to ((visits + _n) % $cap4_pullitas's length) + 1)
+}(text-colour:purple)[Cheshire: ] —(print:$cap4_pullitas's (_i))
+
+:: _frag/cap4/cuenta/1 [biblioteca fragmento]
+<!-- lee: $estado's cap4's cheshire | escribe: —
+     Indicio del paso 1 de la cuenta (D4-23): ruidos a lo lejos; con Cheshire, incita a ir a la mansión. Vale para
+     cualquier ubicación. Ficha: diseno/cap4/fichas/cuenta-1.md. -->A lo lejos se oye algo: un crujido, o un roce, demasiado lejos para saber qué es. Samantha se detiene a escuchar, conteniendo la respiración. Antes no estaba ahí. ¿O es que no lo había oído?\
+(if:$estado's cap4's cheshire is "acompana")[
+
+(text-colour:purple)[Cheshire: ] —Oye, ¿no estaríamos mejor dentro de la mansión? —dice, mirando hacia las luces—. Aquí fuera empieza a hacer frío… y ruido.]
+
+:: _frag/cap4/cuenta/2 [biblioteca fragmento]
+<!-- lee: $estado's cap4's cheshire | escribe: —
+     Indicio del paso 2 de la cuenta (D4-23): se siente observada; con Cheshire, más alterada. Vale para cualquier
+     ubicación. Ficha: diseno/cap4/fichas/cuenta-2.md. -->Samantha no consigue quitarse de encima la sensación de que alguien la mira. Se gira varias veces. Tiene la piel de la nuca erizada. Solo hay niebla, hierba y sombras. Aun así, la sensación no se va.\
+(if:$estado's cap4's cheshire is "acompana")[
+Cheshire camina pegada a ella, mirando a todos lados, sin rastro de su sonrisa.
+
+(text-colour:purple)[Cheshire: ] —No me gusta esto. No me gusta nada. Vamos a la mansión, ¿vale?]
+
+:: _frag/cap4/cuenta/3 [biblioteca fragmento]
+<!-- lee: $estado's cap4's cheshire | escribe: —
+     Indicio del paso 3 de la cuenta (D4-23): algo se mueve en la hierba; con Cheshire, le pide no volver atrás. Vale para
+     cualquier ubicación. Ficha: diseno/cap4/fichas/cuenta-3.md. -->Algo se mueve entre la hierba, a unos metros. Un roce, y luego nada. Samantha se queda clavada en el sitio. Juraría que los arbustos se han agitado, y no sopla nada de viento. La sensación de que algo la sigue es ya tan fuerte que le cuesta respirar.\
+(if:$estado's cap4's cheshire is "acompana")[
+
+(text-colour:purple)[Cheshire: ] —¡Para! —Cheshire la agarra del brazo, con los ojos muy abiertos—. No vuelvas atrás. Por favor. Hacia la mansión, ahora.]
+
+:: _frag/cap4/persecucion/huida [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Camino que acerca a la mansión en la persecución (D4-27). Vale para cualquier ubicación.
+     Ficha: diseno/cap4/fichas/persecucion-huida.md. -->Samantha sube sin mirar atrás, con el aire quemándole en la garganta. Los pasos de la mujer suenan más lejos, y las luces de la mansión, más cerca.
+
+:: _frag/cap4/persecucion/ataque [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Camino que no acerca a la mansión en la persecución: un ataque nuevo (D4-27); el −1 de cordura está en el enlace
+     (_frag/cap4/mover). Sin el cuchillo. Ficha: diseno/cap4/fichas/persecucion-ataque.md. -->El camino baja, y las luces de la mansión desaparecen tras la ladera. Demasiado tarde: la mujer vuelve a alcanzarla y se le echa encima. Samantha forcejea, logra soltarse y sigue corriendo, con el corazón a punto de estallar.

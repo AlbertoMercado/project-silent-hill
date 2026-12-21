@@ -1,0 +1,53 @@
+:: Lago [escena-sin-titulo]
+<!-- lee: $estado's cap4 (fase, cheshire, lago; aviso, pasos y lugares con _frag/cap4/llegada) | escribe: en el enlace «Beber»: cordura +1 (con _frag/cordura/cambiar), $estado's cap4 (lago bebido, aviso ninguno, pasos +1 en la cuenta)
+     Agua quieta, un respiro (D4-16, D4-22, D4-23; EXT-06). «Beber» una vez por visita (mover lo vuelve a dejar al
+     salir) y nunca en la persecución: vuelve a mostrar el lago con la línea de beber y, en la cuenta, el indicio del
+     paso nuevo (con el reflejo, _frag/cap4/indicio) o, si era el cuarto, solo el enlace al ataque. Con Cheshire, su
+     comentario según el tramo (_frag/cap4/lago/cheshire); sin pullita. En la persecución, solo una línea, la llegada y
+     los caminos (D4-27). Ficha: diseno/cap4/fichas/lago.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_persecucion to _c4's fase is "persecucion")
+(set:_acompana to _c4's cheshire is "acompana")
+(set:_bebido to _c4's lago is "bebido")
+}(if:_persecucion)[El lago, oscuro e inmóvil. No hay tiempo para detenerse.
+
+]\
+(display:"_frag/cap4/llegada")\
+(unless:_persecucion)[El sendero baja entre la hierba hasta un pequeño lago. El agua está tan quieta que parece un espejo, y la niebla flota sobre ella sin llegar a rozarla. Todo está en silencio. El aire huele a agua quieta y a musgo. Samantha se acerca a la orilla y, durante un momento, se permite respirar despacio. Al otro lado, un sendero estrecho sube hacia las luces de la mansión.
+(if:_bebido)[Samantha se arrodilla en la orilla, junta las manos y bebe. El agua está helada y sabe a tierra, pero le despeja la cabeza.
+]\
+(if:_acompana)[
+(display:"_frag/cap4/lago/cheshire")
+]
+]\
+(if:(not _bebido) and (not _persecucion))|opciones>[(link:"Beber")[
+(set:_cuenta to $estado's cap4's fase is "cuenta")
+(set:$estado's cap4's lago to "bebido")
+(set:$estado's cap4's aviso to "ninguno")
+(set:$estado's cap4's pasos to (cond:_cuenta, (min:4, $estado's cap4's pasos + 1), $estado's cap4's pasos))
+(set:_delta to 1)
+(display:"_frag/cordura/cambiar")
+(go-to:"Lago")
+]<br>]\
+|opciones>[(display:"_datos/cap4/caminos/lago")(display:"_frag/cap4/caminos")]\
+(display:"_frag/cap4/charla")
+
+
+:: _frag/cap4/lago/cheshire [biblioteca fragmento]
+<!-- lee: $estado's afinidad, $codigo_tablas's limites (tramos de M-08) | escribe: —
+     El comentario de Cheshire junto al agua según el tramo de la afinidad en ese momento (D4-16): hostil hasta 25,
+     recelosa hasta 50, cómplice por debajo de 75 y aliada desde 75 (los mismos límites que _frag/codigo/generar_registro).
+     Llegar al lago no suma ni resta. Ficha: diseno/cap4/fichas/lago-cheshire.md. -->{
+(set:_limites to $codigo_tablas's limites)
+(set:_afinidad to $estado's afinidad)
+(set:_tramo to (cond:_afinidad <= _limites's hostil_max, "hostil", _afinidad <= _limites's recelosa_max, "recelosa", _afinidad < _limites's aliada_min, "complice", "aliada"))
+}(if:_tramo is "hostil")[(text-colour:purple)[Cheshire: ] —Bebe, si quieres. A ver si así se te aclaran las ideas.]\
+(if:_tramo is "recelosa")[(text-colour:purple)[Cheshire: ] —Agua quieta… —Mira la superficie y luego a Samantha, de reojo—. No te fíes de lo que parece tranquilo.]\
+(if:_tramo is "complice")[(text-colour:purple)[Cheshire: ] —¿Ves? No todo aquí fuera es tan horrible —dice, agachándose a su lado para mojarse los dedos.]\
+(if:_tramo is "aliada")[(text-colour:purple)[Cheshire: ] —Descansa un poco. —Se sienta en la orilla, muy cerca de ella—. Yo vigilo.]
+
+
+:: _frag/cap4/lago/reflejo [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     En la cuenta, el indicio del lago lleva además el reflejo (D4-23; N1: el agua muestra, nunca explica). Lo muestra
+     _frag/cap4/indicio cuando la ubicación es el lago. Ficha: diseno/cap4/fichas/lago-reflejo.md. -->Mientras mira el agua, algo se mueve en el reflejo, justo detrás de ella. Samantha se gira de golpe, con un escalofrío en la nuca. No hay nada. Solo la niebla.

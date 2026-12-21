@@ -1,8 +1,8 @@
 ---
 id: cap4/campo-dibujo-dado
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Campo Dibujo Dado
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire]

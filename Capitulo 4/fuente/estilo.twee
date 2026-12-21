@@ -1,0 +1,7 @@
+:: Estilo del capitulo 4 [stylesheet]
+/* Lo común está en shared/style/base.css y el HUD en shared/juego/hud.css. Aquí solo el hueco para la barra fija del
+   HUD en los pasajes que la muestran (sin la etiqueta no-hud), la misma regla que el CSS del cap. 3 (T-005, T-121):
+   --alto-hud la pone el script «HUD JS» con la altura real de la barra; 4.5rem si aún no la ha medido. */
+tw-story tw-passage:not([tags~="no-hud"]) {
+  padding-top: calc(var(--alto-hud, 4.5rem) + 1rem) !important;
+}

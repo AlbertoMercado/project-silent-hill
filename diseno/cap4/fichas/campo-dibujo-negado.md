@@ -1,8 +1,8 @@
 ---
 id: cap4/campo-dibujo-negado
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Campo Dibujo Negado
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire]

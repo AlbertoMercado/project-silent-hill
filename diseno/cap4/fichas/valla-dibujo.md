@@ -1,8 +1,8 @@
 ---
 id: cap4/valla-dibujo
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Valla Dibujo
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha]

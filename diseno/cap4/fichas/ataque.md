@@ -1,8 +1,8 @@
 ---
 id: cap4/ataque
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Ataque
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire, mujer]

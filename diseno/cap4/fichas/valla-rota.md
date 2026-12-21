@@ -1,8 +1,8 @@
 ---
 id: cap4/valla-rota
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Valla Rota
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire]

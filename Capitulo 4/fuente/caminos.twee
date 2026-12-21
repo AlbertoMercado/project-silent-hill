@@ -1,0 +1,70 @@
+:: _datos/cap4/caminos/fuera [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Fuera de Blackwood (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-fuera.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Subir por el sendero entre los arbustos", "pasaje", "Campo Abierto", "sube", true),
+(dm:"texto", "Rodear el edificio, junto al muro", "pasaje", "Valla Rota", "sube", false)))
+}
+
+
+:: _datos/cap4/caminos/valla [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Valla Rota (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-valla.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Subir hacia la colina, entre los árboles", "pasaje", "Campo Abierto", "sube", true),
+(dm:"texto", "Rodear el edificio hacia la puerta principal", "pasaje", "Fuera de Blackwood", "sube", false)))
+}
+
+
+:: _datos/cap4/caminos/campo [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Campo Abierto (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-campo.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Subir por la pendiente", "pasaje", "Mirador", "sube", true),
+(dm:"texto", "Seguir el sendero del agua, hacia las luces", "pasaje", "Lago", "sube", true),
+(dm:"texto", "Volver hacia la puerta del hospital", "pasaje", "Fuera de Blackwood", "sube", false),
+(dm:"texto", "Bajar hacia el muro del hospital", "pasaje", "Valla Rota", "sube", false)))
+}
+
+
+:: _datos/cap4/caminos/mirador [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Mirador (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-mirador.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Subir hacia las luces de la mansión", "pasaje", "Fachada", "sube", true),
+(dm:"texto", "Bajar al campo abierto", "pasaje", "Campo Abierto", "sube", false),
+(dm:"texto", "Bajar por la ladera, entre los arbustos", "pasaje", "Papeles", "sube", false)))
+}
+
+
+:: _datos/cap4/caminos/papeles [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Papeles (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-papeles.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Subir de vuelta al mirador", "pasaje", "Mirador", "sube", true)))
+}
+
+
+:: _datos/cap4/caminos/lago [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Lago (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-lago.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Subir por el sendero lateral, hacia las luces", "pasaje", "Fachada", "sube", true),
+(dm:"texto", "Bajar de vuelta al campo", "pasaje", "Campo Abierto", "sube", false)))
+}
+
+
+:: _datos/cap4/caminos/fachada [biblioteca datos]
+<!-- lee: — | escribe: $cap4_caminos (solo datos)
+     Caminos de Fachada (D4-03, D4-07, regla 6), en el orden de la ficha: texto del enlace, pasaje de destino y si sube
+     hacia la mansión (lo usa la persecución, D4-27). Los pinta _frag/cap4/caminos. Ficha: diseno/cap4/fichas/caminos-fachada.md. -->{
+(set:$cap4_caminos to (a:
+(dm:"texto", "Dar media vuelta y bajar hacia el mirador", "pasaje", "Mirador", "sube", false),
+(dm:"texto", "Dar media vuelta y bajar hacia el lago", "pasaje", "Lago", "sube", false)))
+}

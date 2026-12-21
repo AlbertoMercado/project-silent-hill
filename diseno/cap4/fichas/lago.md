@@ -1,8 +1,8 @@
 ---
 id: cap4/lago
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: Lago
 aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire]

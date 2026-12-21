@@ -1,0 +1,21 @@
+:: Mansión [escena-sin-titulo]
+<!-- lee: $estado's cap4 (sombra, cheshire) | escribe: —
+     Final del capítulo (D4-34): Samantha entra en la mansión. Cuatro entradas: sola, con Cheshire (sin ataque), tras la
+     huida con Cheshire (sombra ataque_cheshire) o tras la persecución (sombra persecucion). Solo el umbral: el interior
+     es del cap. 5. Ficha: diseno/cap4/fichas/mansion.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_caso to (cond:
+_c4's sombra is "persecucion", "persecucion",
+_c4's sombra is "ataque_cheshire", "huida",
+_c4's cheshire is "acompana", "cheshire",
+true, "sola"))
+}(if:_caso is "sola")[Samantha respira hondo, sube los escalones y empuja la puerta. La madera está fría bajo su mano. Cede con un quejido largo. Dentro, todo está en penumbra. Cruza el umbral y, a su espalda, el silencio de fuera se cierra como una cortina.]\
+(if:_caso is "cheshire")[Cheshire ya la espera en lo alto de los escalones, con la mano en el pomo.
+
+(text-colour:purple)[Cheshire: ] —¿Vienes o no?
+
+Empuja la puerta, que cede con un quejido largo, y se cuela dentro. Samantha la sigue. Dentro, todo está en penumbra. A su espalda, el silencio de fuera se cierra como una cortina.]\
+(if:_caso is "huida")[Cheshire sube los escalones de dos en dos sin soltarla, empuja la puerta con el hombro y las dos caen dentro, sin aliento. La puerta se cierra tras ellas con un golpe sordo. Dentro, todo está en penumbra. Fuera, los gritos se apagan de golpe.]\
+(if:_caso is "persecucion")[Samantha sube los escalones a trompicones y se lanza contra la puerta con todo el cuerpo. Cede. Entra, la cierra a su espalda y se apoya en ella para no caer, jadeando. Dentro, todo está en penumbra. Fuera, de pronto, solo hay silencio.]
+
+(link-goto:"Continuar", "Epílogo")

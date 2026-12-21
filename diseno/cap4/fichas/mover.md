@@ -1,8 +1,8 @@
 ---
 id: cap4/mover
 capitulo: 4
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/cap4/mover
 aprobacion: 2026-12-21
 tipo: fragmento
 personajes: [samantha]

@@ -1,0 +1,47 @@
+:: Epílogo [escena-sin-titulo no-hud]
+<!-- lee: $estado's verdad, $estado's registro (cuchillo y las posiciones 4 a 15), $estado's cap4 (dibujo, sombra, valla, discusion, charlas, mirador) | escribe: $codigo_final, $codigo_cadena, $codigo_tablas, $codigo_control (con _frag/codigo/generar)
+     Escena aparte que da el código (D4-34; M-04): el chico de la sudadera (JUS-01, sin nombre, JUS-02) deja un dibujo
+     sobre la mesa, y el dibujo es el código. Samantha no está. Código PALABRA_REGISTRO_C_A (P-003): la PALABRA sale del
+     dibujo al salir (desde_cap3 o encontrado: si; en_valla: no; dado; negado) y de si hubo ataque (D4-33,
+     _datos/codigo/cap4); el registro, de las 20 posiciones de D4-32: verdad, cuchillo (no cambia) y dibujo actualizados,
+     4 a 15 copiadas del registro de entrada y 16 a 20 del cap. 4. Se enseña una vez, con (verbatim-print:), como en el
+     cap. 3 (docs/CODIGO-ENCADENADO.md §5). Ficha: diseno/cap4/fichas/epilogo.md. -->{
+(set:_capitulo to 4)
+(set:_reg to $estado's registro)
+(set:_c4 to $estado's cap4)
+(set:_dibujo to (cond:(a:"desde_cap3", "encontrado") contains _c4's dibujo, "si", _c4's dibujo is "en_valla", "no", _c4's dibujo))
+(set:_ataque to (cond:(a:"ataque_cheshire", "persecucion") contains _c4's sombra, "si", "no"))
+(set:_registro to (dm:
+"verdad", $estado's verdad,
+"cuchillo", _reg's cuchillo,
+"dibujo", _dibujo,
+"encuentro_cap2", _reg's encuentro_cap2,
+"herida_cap2", _reg's herida_cap2,
+"cuchillo_cap2", _reg's cuchillo_cap2,
+"cheshire_cap2", _reg's cheshire_cap2,
+"salida_cap3", _reg's salida_cap3,
+"acertijo_cap3", _reg's acertijo_cap3,
+"deportista_cap3", _reg's deportista_cap3,
+"justin_cap3", _reg's justin_cap3,
+"expedientes_cap3", _reg's expedientes_cap3,
+"cheshire_hall_cap3", _reg's cheshire_hall_cap3,
+"habitacion_207_cap3", _reg's habitacion_207_cap3,
+"escalera_cap3", _reg's escalera_cap3,
+"valla_cap4", _c4's valla,
+"discusion_cap4", _c4's discusion,
+"charlas_cap4", _c4's charlas,
+"mirador_cap4", _c4's mirador,
+"sombra_cap4", _c4's sombra))
+(set:_decisiones to (dm:"palabra", (dm:"dibujo", _dibujo, "ataque", _ataque), "registro", _registro))
+(display:"_frag/codigo/generar")
+}Oscuridad.
+Durante unos segundos no hay nada más. Solo un sonido: el rasgar de un lápiz contra el papel.
+Poco a poco, la oscuridad se aclara lo justo para distinguir una habitación pequeña: una mesa y una luz escasa que apenas la alcanza. El aire huele a polvo y a grafito.
+En medio, un chico con una sudadera negra y la capucha puesta, inclinado sobre una hoja. El lápiz se mueve a trazos cortos y seguros. Se detiene. Vuelve. Se detiene otra vez.
+De repente, el chico se gira, como si hubiera oído algo. Se ajusta la capucha, se levanta y sale andando deprisa, sin llegar a correr.
+La hoja se queda sobre la mesa.
+Los trazos se cruzan y se superponen, y sin embargo forman algo que se puede leer:
+
+<div class="pagina-libro normas-juego"><h3>(verbatim-print:$codigo_final)</h3></div>
+
+<span class="titulo">FIN CAPÍTULO 4</span>

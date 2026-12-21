@@ -1,0 +1,45 @@
+:: Ataque [escena-sin-titulo]
+<!-- lee: $estado's cap4 (cheshire, lugar), $estado's registro's encuentro_cap2 | escribe: — (el −1 de cordura, sombra y fase ya van en el enlace que lleva aquí, _frag/cap4/ataque/empezar; los caminos, en sus enlaces)
+     La mujer de la planta 3 la alcanza (D4-26; MUJ-01, MUJ-02). Sin opción de usar el cuchillo. Con Cheshire: la
+     trifulca y «Correr» a Huida Cheshire. Sola: la descripción de la mujer según encuentro_cap2, huye y empiezan los
+     caminos de la ubicación donde estaba (c4's lugar) en la persecución (D4-27). Ficha: diseno/cap4/fichas/ataque.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_con to _c4's cheshire is "acompana")
+(set:_vio to $estado's registro's encuentro_cap2 is "si")
+}No hay aviso. Algo sale de entre la hierba y se le echa encima. Samantha cae de espaldas, y el golpe contra el suelo le vacía los pulmones. Unas manos de uñas largas buscan su cara.
+
+(text-colour:#cece3b)[Mujer] —Devuelve…
+
+Samantha le sujeta las muñecas a duras penas. Las uñas se quedan a un palmo de su cara, casi rozándola. Huele a humedad y a algo rancio.
+(unless:_con)[Samantha la empuja con todas sus fuerzas y consigue quitársela de encima.
+(if:_vio)[Entonces la ve bien, y la reconoce. Es la misma de aquella vez: el pelo rubio y apagado cayéndole sobre la cara, la bata blanca, manchada y demasiado grande, la piel casi transparente, las uñas largas.]\
+(else:)[Entonces la ve bien: una mujer de pelo rubio y apagado que le cae sobre la cara, con una bata blanca, manchada y demasiado grande, la piel casi transparente y las uñas largas.]
+La mujer se recompone despacio, sin dejar de mirarla. Entre los mechones que le tapan la cara, Samantha distingue un destello azulado.
+Samantha echa a correr.
+
+(text-colour:yellow)[Samantha:] —¡Déjame en paz!
+
+(display:"_datos/cap4/caminos/" + _c4's lugar)(display:"_frag/cap4/caminos")]\
+(if:_con)[Entonces una figura se lanza contra la mujer y la aparta de un empujón. Es Cheshire, encorvada, con las manos como garras, bufando como un gato furioso.
+
+(text-colour:purple)[Cheshire: ] —¡Corre!
+
+La mujer se vuelve hacia ella. Al verla, estalla de rabia y la señala, como si de pronto se hubiera olvidado de Samantha.
+
+(text-colour:#cece3b)[Mujer] —¡Tú! ¡Fuera!
+
+Grita y se abalanza sobre Cheshire. Durante unos segundos todo es un forcejeo de brazos, pelo y gritos, y la hierba alrededor queda aplastada. Cuando por fin Cheshire consigue quitársela de encima, agarra a Samantha de la muñeca y echa a correr, tirando de ella.
+
+(text-colour:purple)[Cheshire: ] —¿No te dije que corrieras? ¡Vamos!
+
+(link-goto:"Correr", "Huida Cheshire")]
+
+
+:: Huida Cheshire [escena-sin-titulo]
+<!-- lee: — | escribe: —
+     Con Cheshire, tras el ataque (D4-26): corren hasta la mansión. Sin persecución: el capítulo termina en Mansión.
+     Ficha: diseno/cap4/fichas/huida-cheshire.md. -->Corren sin mirar atrás. Cruzan la hierba, saltan entre los arbustos y suben la ladera a trompicones, con la niebla abriéndose a su paso. A su espalda, los gritos de la mujer se van quedando atrás, pero no se apagan. Cheshire no suelta la mano de Samantha ni un segundo; tiene los dedos helados y aprieta fuerte. Cuando por fin aparece la mansión, con sus ventanas encendidas, Cheshire grita sin dejar de correr:
+
+(text-colour:purple)[Cheshire: ] —¡No queda más remedio, nos refugiaremos allí!
+
+(link-goto:"Entrar en la mansión", "Mansión")

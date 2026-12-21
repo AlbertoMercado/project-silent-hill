@@ -2,7 +2,7 @@
 id: cap4/pullitas
 capitulo: 4
 estado: aprobada
-pasaje:
+pasaje: _datos/cap4/pullitas
 aprobacion: 2026-12-21
 tipo: datos
 personajes: [cheshire]

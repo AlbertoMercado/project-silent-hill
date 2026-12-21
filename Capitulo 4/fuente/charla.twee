@@ -1,0 +1,56 @@
+:: _frag/cap4/charla [biblioteca fragmento]
+<!-- lee: $estado's cap4 (cheshire, charlas, lugares, lugar, fase, pasos) | escribe: en el enlace: $estado's cap4 (charlas, lugares, pasos), afinidad +5 (con _frag/afinidad/cambiar)
+     Al final de cada ubicación (D4-14). «Hablar con Cheshire» sale si acompaña, quedan charlas, la llegada es nueva con
+     ella (lugares del lugar es con_cheshire: lo pone _frag/cap4/mover) y no es la persecución. El enlace pone el lugar en
+     «charlada» (valor añadido a lugares de D4-29: ya hablaron en esta llegada; mover lo trata como con_cheshire), así que
+     solo hay una charla por llegada aunque la ubicación se vuelva a mostrar (Beber). Muestra la charla siguiente, en
+     orden, y en la cuenta gasta un paso y muestra su indicio después del diálogo o, si era el cuarto, el enlace al ataque
+     (D4-22, D4-30; _frag/cap4/indicio). Si la cuenta ya está agotada (tras Beber), pinta ese enlace.
+     Ficha: diseno/cap4/fichas/charla.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_pendiente to (_c4's fase is "cuenta") and (_c4's pasos >= 4))
+(set:_hay to (_c4's cheshire is "acompana") and (_c4's charlas < 3) and (_c4's lugares's (_c4's lugar) is "con_cheshire") and (_c4's fase is not "persecucion") and (not _pendiente))
+}(if:_pendiente)[(display:"_frag/cap4/indicio")]\
+(if:_hay)[(link:"Hablar con Cheshire")[
+(set:$estado's cap4's charlas to it + 1)\
+(set:$estado's cap4's lugares's (_c4's lugar) to "charlada")\
+(set:$estado's cap4's pasos to (cond:_c4's fase is "cuenta", (min:4, _c4's pasos + 1), _c4's pasos))\
+(set:_delta to 5)\
+(display:"_frag/afinidad/cambiar")\
+(display:"_frag/cap4/charla/" + (str:$estado's cap4's charlas))
+
+(display:"_frag/cap4/indicio")]]
+
+:: _frag/cap4/charla/1 [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Primera charla sobre el dibujo (D4-14). La muestra el enlace de _frag/cap4/charla. Ficha: diseno/cap4/fichas/charla-1.md. -->Samantha camina un rato junto a Cheshire, en silencio. Solo se oyen sus pasos sobre la hierba. Al final se decide.
+
+(text-colour:yellow)[Samantha:] —El dibujo… ¿De verdad eres tú?
+
+Cheshire le lanza una mirada de reojo y una sonrisa torcida.
+
+(text-colour:purple)[Cheshire: ] —¿Quién más va a ser? —Se lleva una mano al pecho, fingiéndose ofendida—. ¿Acaso resulto poco llamativa?
+
+:: _frag/cap4/charla/2 [biblioteca fragmento]
+<!-- lee: $estado's registro's justin_cap3 | escribe: —
+     Segunda charla (D4-14): si vio al chico en el cap. 3 (justin_cap3 distinto de sin_visitar), le pregunta por él; si no,
+     si lo dibujó ella. La muestra el enlace de _frag/cap4/charla. Ficha: diseno/cap4/fichas/charla-2.md. -->(if:$estado's registro's justin_cap3 is not "sin_visitar")[(text-colour:yellow)[Samantha:] —En la cafetería vi a un chico dibujando. ¿Lo conoces?
+
+Cheshire se queda paralizada un instante, con un pie todavía en el aire. Luego sigue andando, más deprisa.
+
+(text-colour:purple)[Cheshire: ] —Mira qué niebla —dice, sin mirarla—. Así no hay quien vea nada, ¿eh?]\
+(else:)[(text-colour:yellow)[Samantha:] —¿Lo dibujaste tú?
+
+Cheshire se detiene. Se queda mirando al frente, a ninguna parte, como si de pronto estuviera muy lejos.
+
+(text-colour:purple)[Cheshire: ] —No… fue otra persona…
+
+Un momento después parpadea y sigue caminando, como si nada.]
+
+:: _frag/cap4/charla/3 [biblioteca fragmento]
+<!-- lee: — | escribe: —
+     Tercera charla (D4-14). La muestra el enlace de _frag/cap4/charla. Ficha: diseno/cap4/fichas/charla-3.md. -->(text-colour:yellow)[Samantha:] —¿Y por qué pareces un gato en el dibujo?
+
+Cheshire se echa a reír. Se planta delante de ella de un salto, con las manos en alto y los dedos curvados como garras, y le bufa.
+
+(text-colour:purple)[Cheshire: ] —No me subestimes —dice, riendo.

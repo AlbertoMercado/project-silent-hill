@@ -1,0 +1,7 @@
+:: Estado inicial [startup]
+<!-- lee: — | escribe: $estado, $codigo_capitulo_anterior
+     Al abrir el capítulo: $estado vacío (lo llenan _frag/codigo/aplicar y _frag/cap4/estado_inicial) y el campo de la
+     clave de Recapitulación vacío (fuera de $estado, como en el cap. 3: T-081). -->{
+(set:$estado to (dm:))
+(set:$codigo_capitulo_anterior to "")
+}

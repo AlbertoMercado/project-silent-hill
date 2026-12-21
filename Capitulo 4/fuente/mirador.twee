@@ -1,0 +1,40 @@
+:: Mirador [escena-sin-titulo]
+<!-- lee: $estado's cap4 (fase, cheshire, mirador, papeles; aviso, pasos y lugares con _frag/cap4/llegada) | escribe: con guarda de primera vez: $estado's cap4's mirador = visitado
+     Ubicación revisitable (D4-03, D4-21). La primera vez (fuera de la persecución): la isla, la mansión en lo alto y la
+     figura que huye y deja caer los papeles (T-184); con Cheshire, se encoge de hombros y llama a los papeles pérdida de
+     tiempo. Después, una línea y, si siguen sin leer, los papeles. Ver la mansión no pone en marcha la cuenta. En la
+     persecución, solo una línea, la llegada y los caminos (D4-27). Ficha: diseno/cap4/fichas/mirador.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_persecucion to _c4's fase is "persecucion")
+(set:_primera to (not _persecucion) and (_c4's mirador is "sin_visitar"))
+(if:_primera)[
+(set:$estado's cap4's mirador to "visitado")
+]
+(set:_acompana to _c4's cheshire is "acompana")
+}(if:_persecucion)[El mirador. Abajo, el agua; arriba, las luces de la mansión.
+
+]\
+(display:"_frag/cap4/llegada")\
+(if:_primera)[El sendero sube hasta un pequeño saliente, algo más alto que el resto del terreno. Samantha llega sin aliento, con el corazón golpeándole en el pecho, y, por primera vez desde que salió, puede verlo todo. Aquí arriba el viento sopla más fuerte y le enfría el sudor de la frente.
+Abajo queda el hospital, gris y enorme, con sus hileras de ventanas. A su alrededor se extienden la hierba, los arbustos y el campo abierto por el que ha pasado. Más allá, la tierra se acaba. Samantha gira despacio sobre sí misma: mire hacia donde mire, el terreno termina en agua, una superficie oscura y quieta que se pierde en la niebla. No se ve ninguna otra orilla. Solo se oye, muy abajo, el agua lamiendo las rocas.
+En lo alto, por encima de ella, se recorta una mansión con las ventanas encendidas. Hay algo en ella que le resulta extraño, aunque no sabría decir qué.
+
+(if:_acompana)[(text-colour:yellow)[Samantha:] —¿Es una isla?
+
+Samantha mira a Cheshire, buscando en su cara alguna respuesta. Cheshire solo se encoge de hombros, sin decir nada.]\
+(else:)[(text-colour:yellow)[Samantha:] —¿Es una isla? —murmura—. ¿Cómo se supone que voy a salir de aquí…?
+
+]
+Un crujido de ramas la hace girarse. Ladera abajo, entre los arbustos, una figura se incorpora de golpe y echa a correr. Al hacerlo se le caen unos papeles, que quedan desperdigados entre la maleza. Antes de que Samantha pueda distinguir quién es, la figura se pierde en la niebla.\
+(if:_acompana)[
+
+(text-colour:purple)[Cheshire: ] —Ni lo pienses —dice, señalando la mansión con la barbilla—. Eso es perder el tiempo.]
+
+]\
+(if:(not _primera) and (not _persecucion))[Desde el mirador se ven el hospital, el agua y la niebla. En lo alto, las luces de la mansión siguen encendidas.\
+(if:_c4's papeles is "sin_leer")[
+Ladera abajo, entre los arbustos, siguen los papeles desperdigados que nadie ha recogido.]
+
+]\
+|opciones>[(display:"_datos/cap4/caminos/mirador")(display:"_frag/cap4/caminos")]\
+(display:"_frag/cap4/charla")

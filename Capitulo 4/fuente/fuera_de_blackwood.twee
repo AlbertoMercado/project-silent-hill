@@ -1,0 +1,20 @@
+:: Fuera de Blackwood [escena-sin-titulo]
+<!-- lee: $estado's cap4 (fase, cheshire; aviso, pasos y lugares con _frag/cap4/llegada) | escribe: — (los caminos y la charla, en sus enlaces)
+     Ubicación revisitable (D4-01): la puerta principal de Blackwood, por fuera, cerrada. Un solo texto para todas las
+     visitas; con Cheshire, una frase más. En la persecución, solo una línea, la llegada y los caminos (D4-27). Las
+     opciones van en el gancho ?opciones, que vacía _frag/cap4/indicio si una interacción agota la cuenta.
+     Ficha: diseno/cap4/fichas/fuera-de-blackwood.md. -->{
+(set:_c4 to $estado's cap4)
+(set:_persecucion to _c4's fase is "persecucion")
+(set:_acompana to _c4's cheshire is "acompana")
+}(if:_persecucion)[La puerta del hospital, cerrada a su espalda.
+
+]\
+(display:"_frag/cap4/llegada")\
+(unless:_persecucion)[Samantha camina sin prestar mucha atención. El anochecer la envuelve mientras se lleva las manos a la boca y suspira sobre ellas para calentarse las palmas; el aliento se le escapa en una nube blanca. Luego se frota los brazos.
+(if:_acompana)[A su lado, Cheshire avanza dando pequeños saltos y tarareando una melodía, como si no notara el frío que siente Samantha.
+]Sus pasos acaban llevándola hasta la entrada del hospital. Allí, la puerta principal sigue cerrada. Samantha mira a su alrededor. Por un momento camina hacia la puerta, pero se detiene. Por las rendijas parece escaparse un olor a desinfectante. No hay nada que la haga volver allí, piensa mientras se da la vuelta. En lo alto de la colina, las luces siguen brillando entre la niebla.
+
+]\
+|opciones>[(display:"_datos/cap4/caminos/fuera")(display:"_frag/cap4/caminos")]\
+(display:"_frag/cap4/charla")

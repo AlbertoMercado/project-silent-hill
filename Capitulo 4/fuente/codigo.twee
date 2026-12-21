@@ -1,0 +1,23 @@
+:: _frag/cap4/codigo/erroneo [biblioteca fragmento]
+<!-- lee: $codigo's erroneos, $codigo's orden | escribe: —
+     Añadido del cap. 4 a la reacción común «erroneo» (D4-31, T-076; docs/CODIGO-ENCADENADO.md §5 bis): lo muestra
+     _frag/codigo/reaccion debajo de la reacción común. Dice qué piezas fallan, en orden, sin tecnicismos; del registro no
+     sabe qué letra (regla del registro 4). $codigo's orden da el nombre de cada posición (palabra, registro, cordura,
+     afinidad). Ficha: diseno/cap4/fichas/codigo-erroneo.md. -->{
+(set:_mal to (a:))
+(for:each _i, ...$codigo's erroneos)[
+(set:_mal to it + (a:$codigo's orden's (_i)))
+]
+}Cheshire ladea la cabeza y repasa la clave con un dedo, en el aire, trozo a trozo.\
+(if:_mal contains "palabra")[
+
+(text-colour:purple)[Cheshire: ] —La primera palabra no es la que te di. Esa no la reconozco.]\
+(if:_mal contains "registro")[
+
+(text-colour:purple)[Cheshire: ] —Ese trozo de letras de en medio… no cuadra. Algo has copiado mal.]\
+(if:_mal contains "cordura")[
+
+(text-colour:purple)[Cheshire: ] —Y ese número no me suena de nada.]\
+(if:_mal contains "afinidad")[
+
+(text-colour:purple)[Cheshire: ] —La última palabra tampoco es la buena.]
