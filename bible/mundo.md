@@ -95,7 +95,7 @@
 
 ## La gente del hospital (T-019, decidido por el autor el 2026-11-09)
 - M-14 [CANON] **La gente sin rostro.** En la cafetería, Samantha no consigue fijarse en el rostro de nadie. Las únicas excepciones son los tres jóvenes (JUS, VAL, DER) y los figurantes que le hablan directamente, como la cajera. *Porqué (autor):* refleja que, aunque todo parezca normal, no lo es. Juega con las NORMAS (M-02): «no todo lo que veas será real, ni todo lo real lo verás». No se explica (M-07).
-  - **Figurantes** (cajera, recepcionista de la biblioteca, lectores, pacientes cabizbajos y enfermeros del patio): forman parte del lugar (HOS-04, HOS-06). No tienen nombre, ni historia, ni papel fuera de su escena.
+  - **Figurantes** (cajera, recepcionista de la biblioteca, lectores, pacientes cabizbajos y enfermeros del patio; en el cap. 4, el enfermero que huye ladera abajo del mirador, EXT-08, al que el texto no identifica): forman parte del lugar (HOS-04, HOS-06). No tienen nombre, ni historia, ni papel fuera de su escena.
   - `[SPOILER-NO-REVELAR]` En la mente de Samantha **todos los «pacientes» quieren salir del hospital** (VAL-02).
 - M-15 [CANON] **Heridas reflejadas** (T-020, decidido por el autor el 2026-11-09): en todo el juego, una herida que Samantha causa a otro se refleja, idéntica y fresca, en su antebrazo derecho (SAM-13). Nunca se explica (M-07). `[SPOILER-NO-REVELAR]` *Sentido:* la mujer de la planta 3 **es** Samantha (MUJ-05), así que herirla es herirse. Los demás son proyecciones suyas (M-06, MAR-07), y para Cheshire el daño es la única defensa que conoce (CHE-13). Defenderse con violencia es dañarse. Paga H-12.
 
