@@ -2,7 +2,7 @@
 
 > Rol: diseno-capitulos (T-168). Parte del esquema literal del autor, `diseno/cap4/esquema-autor.md` (no es una ficha), y de la versión ordenada de `diseno/_borrador-estructura-caps4-7.md` («Cap. 4», ACORDADO por el autor el 2026-12-16). Incluye T-038 (Verdad desde el cap. 4), T-040 (siembra de H-16) y T-076 (reacción `incompleto` y añadido del cap. 4 al código).
 > No hay `.twee` de partida: el capítulo es nuevo. Las tablas «Pasajes» y «Transiciones» y el grafo se comprobarán con `python3 tools/comprobar_grafo.py 4` cuando exista `Capitulo 4/fuente/`.
-> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol). Quedan los comentarios del lago (DUDA-5, texto del autor en preparación) y el canon de DUDA-7 a DUDA-9 (diseno-narrativo, T-178).
+> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol). Los comentarios del lago (DUDA-5) están resueltos (T-179, 2026-12-20). Queda el canon de DUDA-7 a DUDA-9 (diseno-narrativo, T-178).
 
 ## Objetivo del capítulo
 
@@ -100,6 +100,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
   - **Con Cheshire:** se tira contra la mujer bufando (el bufido de la charla 3), la mujer se enfurece con ella («¡Tú!», «¡Fuera!»), trifulca, y Cheshire tira de Samantha: «¡Vamos, corre!». `Huida Cheshire` las muestra cruzando todo hasta la mansión, donde Cheshire grita «¡No queda más remedio, nos refugiaremos allí!». Fin del capítulo, sin persecución.
   - **Sola:** se la quita de encima y huye gritando «¡Déjame en paz!». Empieza la **persecución** (`c4's fase` persecucion).
 - **D4-27 Persecución** (autor; rol en el detalle): desde `Ataque`, y en cada ubicación mientras dure, solo hay caminos (no se bebe, no se lee, no hay charlas). Un camino que **acerca** a la fachada (distancia menor, D4-03) no penaliza (`_frag/cap4/persecucion/huida`); uno que no acerca es un **ataque nuevo, −1** en el enlace (`_frag/cap4/persecucion/ataque`). En la fachada solo queda entrar. `Campo Abierto` → `Lago` **acerca** (autor, 2026-12-17): desde el lago se sube a la fachada sin volver al campo. *Regla del autor:* un camino acerca si desde allí no hace falta volver atrás para llegar a la mansión; si hay que volver, cuenta como ataque.
+  - **Qué muestra cada ubicación en la persecución** (autor, 2026-12-18; precisado el 2026-12-20): solo una línea breve de ubicación, sin la descripción ni lo que haya en ella (Cheshire, los papeles, la huida del mirador), luego `_frag/cap4/llegada` y los caminos. En `Papeles`, la línea dice que no es momento de leer. *Porqué:* la persecución es huida; el texto largo frena al jugador justo cuando cada enlace cuenta. Lo recogen las fichas `fuera-de-blackwood`, `valla-rota`, `campo-abierto`, `mirador`, `papeles` y `lago`.
 
 ### Cordura
 - **Restan (−1):** cada ataque (D4-26, D4-27). Nada más.
@@ -182,7 +183,7 @@ Las decide el autor; el diseño no avanza a fichas `preparada` en las zonas afec
 - ~~**DUDA-2 Soporte del código de salida.**~~ El dibujo del chico (D4-34; autor, 2026-12-17).
 - ~~**DUDA-3 Las 8 palabras.**~~ Las elige el rol (D4-33; autor, 2026-12-17).
 - ~~**DUDA-4 Decisiones (rol).**~~ Aprobadas todas por el autor (2026-12-17), también D4-25 (la fachada nunca dispara el ataque).
-- **DUDA-5 Comentarios del lago por tramo** (D4-16): cuatro frases de Cheshire junto al agua, una por tramo (hostil, recelosa, cómplice, aliada). Las da el autor; sin ellas la ficha `lago-cheshire` se queda en esqueleto.
+- ~~**DUDA-5 Comentarios del lago por tramo** (D4-16): cuatro frases de Cheshire junto al agua, una por tramo (hostil, recelosa, cómplice, aliada).~~ Las propuso la IA a petición del autor y él las aceptó (T-179, 2026-12-20); están en la ficha `lago-cheshire`.
 - ~~**DUDA-6 Campo Abierto → Lago en la persecución.**~~ Acerca (D4-27; autor, 2026-12-17).
 - **DUDA-7 (canon, diseno-narrativo)** M-09: añadir el sentido de la empatía a la afinidad (borrador, «Cheshire como guía»). No bloquea el diseño.
 - **DUDA-8 (canon, diseno-narrativo)** M-08: el paso «muy grave» (−20), que solo usa el dibujo. Hoy M-08 dice que el paso mayor es 10. Bloquea la implementación de `Campo Dibujo Negado`.
