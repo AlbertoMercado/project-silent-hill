@@ -2,7 +2,7 @@
 
 > Rol: diseno-capitulos (T-168). Parte del esquema literal del autor, `diseno/cap4/esquema-autor.md` (no es una ficha), y de la versión ordenada de `diseno/_borrador-estructura-caps4-7.md` («Cap. 4», ACORDADO por el autor el 2026-12-16). Incluye T-038 (Verdad desde el cap. 4), T-040 (siembra de H-16) y T-076 (reacción `incompleto` y añadido del cap. 4 al código).
 > No hay `.twee` de partida: el capítulo es nuevo. Las tablas «Pasajes» y «Transiciones» y el grafo se comprobarán con `python3 tools/comprobar_grafo.py 4` cuando exista `Capitulo 4/fuente/`.
-> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol). No queda ninguna decisión pendiente: los comentarios del lago (DUDA-5) se resolvieron en T-179 (2026-12-20) y el canon de DUDA-7 a DUDA-9 entró en T-178 (M-08, M-09, `bible/lugares/exterior.md`).
+> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol), salvo D4-35 a D4-39, que recogen lo que decidió la implementación (T-190) y esperan su aprobación (DUDA-10; T-188). No queda ninguna decisión pendiente: los comentarios del lago (DUDA-5) se resolvieron en T-179 (2026-12-20) y el canon de DUDA-7 a DUDA-9 entró en T-178 (M-08, M-09, `bible/lugares/exterior.md`).
 
 ## Objetivo del capítulo
 
@@ -133,7 +133,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 | clave | valores | al empezar | la cambian |
 |---|---|---|---|
 | `lugar` | fuera, valla, campo, mirador, papeles, lago, fachada | fuera o valla, según `salida_cap3` | `_frag/cap4/mover` |
-| `lugares` | datamap ubicación → sin_visitar, visitada, con_cheshire, pullita | la de partida, visitada | `_frag/cap4/mover` (y `Inicio`) |
+| `lugares` | datamap ubicación → sin_visitar, visitada, con_cheshire, charlada, pullita | la de partida, visitada | `_frag/cap4/mover` (y `Inicio`); el enlace «Hablar con Cheshire» (charlada, D4-35) |
 | `aviso` | ninguno, pullita, alcanza, huida, ataque | ninguno | `_frag/cap4/mover`; lo lee `_frag/cap4/llegada` |
 | `cheshire` | en_valla, adelante, buscando, acompana, se_fue | en_valla si salió por la puerta y `escalera_cap3` es visitada; si no, adelante | `Valla Rota` (guarda: adelante), `Campo Abierto` (guarda: buscando), enlaces de `Campo Cheshire`; `_frag/cap4/mover` al empezar la cuenta (buscando → se_fue, D4-21) |
 | `valla` | sin_encuentro, inicio, llegada | inicio si salió por el patio; si no, sin_encuentro | `Valla Rota` (guarda: llegada) |
@@ -148,6 +148,14 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 | `sombra` | no_salio, a_tiempo, ataque_cheshire, persecucion | no_salio | inicio de la cuenta (a_tiempo); enlace a `Ataque` (ataque_cheshire o persecucion) |
 
 - **D4-30 (rol) El ataque del paso 4** lo decide `_frag/cap4/mover` (y los enlaces de beber, charla y cerrar la lectura): si `pasos` llega a 4 y el destino no es la fachada, el enlace va a `Ataque` en vez de a su destino. `c4's lugar` pasa antes al destino: el ataque ocurre al llegar, y la persecución sale desde allí.
+
+### Decisiones de la implementación (T-188; pendientes de aprobación, DUDA-10)
+Las tomó la implementación (T-190) donde el diseño no llegaba; el rol las recoge aquí con su porqué. Todas son «(rol)».
+- **D4-35 (rol) Una charla por llegada.** «Hablar con Cheshire» pone la ubicación en `charlada` (valor nuevo de `lugares`, D4-29), y la charla solo sale con `con_cheshire`; `_frag/cap4/mover` trata `charlada` como `con_cheshire` (repetirla es pullita, −5). El lago repetido con Cheshire pasa a `pullita` sin aviso ni coste (D4-16: no tiene pullita). *Porqué:* «Beber» vuelve a mostrar el lago y la vuelta de `Papeles` al `Mirador` no cambia nada (D4-15); sin una marca, las dos volverían a ofrecer la charla en la misma llegada.
+- **D4-36 (rol) Alcance y pullita a la vez.** Si el primer camino que sale de la fachada (D4-21, D4-24) lleva a una ubicación ya repetida con Cheshire, cuentan los dos (−5 y −5), y la llegada muestra el alcance y luego la pullita. *Porqué:* son dos reglas del autor que no se excluyen; se ven las dos para que ningún −5 sea invisible.
+- **D4-37 (rol) La pullita sin azar.** La frase sale del número de visitas al pasaje más las ubicaciones ya repetidas con ella. *Porqué:* `(random:)` haría indeterminista el test de recorridos (docs/TESTS.md).
+- **D4-38 (rol) Agotar la cuenta con una interacción** (D4-22, D4-30). Beber vuelve a mostrar el lago (con la línea de beber y la cordura nueva en el HUD); la charla se muestra en su sitio; cerrar la lectura lleva a `Papeles Cierre`. Las tres muestran después el indicio del paso nuevo (`_frag/cap4/indicio`, también en el cierre de la lectura) o, si era el cuarto, vacían las opciones de la ubicación y dejan solo «Continuar», que aplica el ataque (`_frag/cap4/ataque/empezar`: −1, sombra y fase) y va a `Ataque`. *Porqué:* el −1 tiene que ir en el enlace que lleva a `Ataque` (D-05) y el autor quiere que el cuarto paso termine con un solo enlace.
+- **D4-39 (rol) Textos de enlace que no estaban en las fichas:** «Continuar» (al ataque tras una interacción y de `Mansión` al `Epílogo`), «Correr» (de `Ataque` a `Huida Cheshire`), «Entrar en la mansión» (de `Huida Cheshire`), «Cerrar expediente» y «Detener la grabadora» (cerrar la lectura), y volver a abrir con el mismo texto del soporte («Abrir el expediente», «Inspeccionar la grabadora»).
 
 ### Código de entrada y salida (T-076)
 - **D4-31 Entrada:** como el cap. 3 (D-32): `Recapitulación`, `Comprobación del código` y las reacciones comunes. Desde el cap. 4 pueden salir `incompleto` (ficha común nueva, `diseno/comun/codigo-reaccion-incompleto.md`) y `erroneo` con posición: el añadido del cap. 4 `_frag/cap4/codigo/erroneo` dice qué pieza falla con `$codigo's erroneos` y `orden` (la PALABRA, el registro, la cordura o la afinidad; del registro no sabe qué letra, regla del registro 4).
@@ -190,6 +198,8 @@ Las decide el autor; el diseño no avanza a fichas `preparada` en las zonas afec
 - ~~**DUDA-8 (canon, diseno-narrativo)** M-08: el paso «muy grave» (−20), que solo usa el dibujo.~~ En M-08 (T-178); ya no bloquea `Campo Dibujo Negado`.
 - ~~**DUDA-9 (canon, diseno-narrativo)** El exterior no está en `bible/`: la isla, el anochecer con niebla, el mirador, el lago (+1 de cordura), la mansión, y que la sombra es la mujer de la planta 3 con su ataque (−1). Hace falta un lugar nuevo en `bible/lugares/` y lo que toque en `mundo.md`.~~ En `bible/lugares/exterior.md` (EXT-01 a EXT-07), M-16 y MUJ-08 (T-178).
 
+- **DUDA-10 Decisiones de la implementación** (D4-35 a D4-39). Las decide el autor; mientras, el código ya las sigue (T-190).
+
 ## Piezas comunes
 
 No están en `Capitulo 4/fuente/`; las transiciones hacia ellas sí van en «Transiciones».
@@ -222,6 +232,8 @@ Abreviaturas: `c4` = `$estado's cap4` (D4-29); `reg` = `$estado's registro`; `in
 | _datos/cap4/caminos/fachada | datos | diseno/cap4/fichas/caminos-fachada.md | — | caminos de Fachada | D4-03, D4-07 |
 | _frag/cap4/caminos | fragmento | diseno/cap4/fichas/caminos-menu.md | la tabla que muestra la ubicación; c4 (fase) | en los enlaces, con _frag/cap4/mover | D4-07, D4-09, D4-27 |
 | _frag/cap4/mover | fragmento | diseno/cap4/fichas/mover.md | c4 (lugar, lugares, cheshire, fase, pasos, lago) | c4 (lugar, lugares, aviso, pasos, lago, fase, sombra, cheshire), afinidad −5 (pullita, alcanza), cordura −1 (persecución) | D4-08, D4-15, D4-21, D4-22, D4-24, D4-27, D4-30 |
+| _frag/cap4/ataque/empezar | fragmento | diseno/cap4/fichas/ataque-empezar.md | c4's cheshire | c4 (sombra, fase), cordura −1 | D4-26, D4-30, D4-38 |
+| _frag/cap4/indicio | fragmento | diseno/cap4/fichas/indicio.md | c4 (fase, pasos, lugar) | en el enlace «Continuar»: con _frag/cap4/ataque/empezar | D4-23, D4-30, D4-38 |
 | _frag/cap4/llegada | fragmento | diseno/cap4/fichas/llegada.md | c4 (aviso, pasos, fase, cheshire) | — | D4-08, D4-15, D4-23, D4-24, D4-27 |
 | _datos/cap4/pullitas | datos | diseno/cap4/fichas/pullitas.md | — | frases de las pullitas | D4-15 |
 | _frag/cap4/pullita | fragmento | diseno/cap4/fichas/pullita.md | _datos/cap4/pullitas | — | D4-15 |
@@ -258,164 +270,341 @@ Ficha común nueva (T-076), fuera del capítulo: `diseno/comun/codigo-reaccion-i
 
 ## Grafo
 
+Generado de «Transiciones» (T-188). Flechas punteadas: lo que hacen solas las piezas comunes (empezar el capítulo con un código válido; el desvío al `Game Over` con cordura 0 sale de cualquier pasaje, aquí dibujado desde uno solo).
+
 ```mermaid
 flowchart TD
-  rec["Recapitulación"]
-  ini["Inicio"]
-  fue["Fuera de Blackwood"]
-  val["Valla Rota"]
-  vdi["Valla Dibujo"]
-  cam["Campo Abierto"]
-  cch["Campo Cheshire"]
-  cdd["Campo Dibujo Dado"]
-  cdn["Campo Dibujo Negado"]
-  mir["Mirador"]
-  pap["Papeles"]
-  ple["Papeles Lectura"]
-  pci["Papeles Cierre"]
-  lag["Lago"]
-  fac["Fachada"]
-  ata["Ataque"]
-  hui["Huida Cheshire"]
-  man["Mansión"]
-  epi["Epílogo"]
-  rec --> ini
-  ini --> cam
-  ini --> val
-  ini --> fue
-  fue --> cam
-  fue --> val
-  val --> cam
-  val --> fue
-  val --> vdi
-  vdi --> cam
-  vdi --> fue
-  cam --> fue
-  cam --> val
-  cam --> mir
-  cam --> lag
-  cam --> cch
-  cch --> cdd
-  cch --> cdn
-  cch --> fue
-  cch --> val
-  cch --> mir
-  cch --> lag
-  cdd --> fue
-  cdd --> val
-  cdd --> mir
-  cdd --> lag
-  cdn --> fue
-  cdn --> val
-  cdn --> mir
-  cdn --> lag
-  mir --> cam
-  mir --> fac
-  mir --> pap
-  pap --> mir
-  pap --> ple
-  ple --> pci
-  pci --> mir
-  pci --> ple
-  pci --> ata
-  lag --> cam
-  lag --> fac
-  lag --> ata
-  fac --> man
-  fac --> mir
-  fac --> lag
-  fue --> ata
-  val --> ata
-  vdi --> ata
-  cam --> ata
-  cch --> ata
-  cdd --> ata
-  cdn --> ata
-  mir --> ata
-  pap --> ata
-  fac --> ata
-  ata --> hui
-  ata --> fue
-  ata --> val
-  ata --> cam
-  ata --> mir
-  ata --> pap
-  ata --> lag
-  ata --> fac
-  hui --> man
-  man --> epi
+  n1["Ataque"]
+  n2["Campo Abierto"]
+  n3["Campo Cheshire"]
+  n4["Campo Dibujo Dado"]
+  n5["Campo Dibujo Negado"]
+  n6["Comprobación del código"]
+  n7["Epílogo"]
+  n8["Fachada"]
+  n9["Fuera de Blackwood"]
+  n10["Huida Cheshire"]
+  n11["Inicio"]
+  n12["Lago"]
+  n13["Mansión"]
+  n14["Mirador"]
+  n15["Papeles"]
+  n16["Papeles Cierre"]
+  n17["Papeles Lectura"]
+  n18["Recapitulación"]
+  n19["Valla Dibujo"]
+  n20["Valla Rota"]
+  n21["_datos/cap4/caminos/campo"]
+  n22["_datos/cap4/caminos/fachada"]
+  n23["_datos/cap4/caminos/fuera"]
+  n24["_datos/cap4/caminos/lago"]
+  n25["_datos/cap4/caminos/mirador"]
+  n26["_datos/cap4/caminos/papeles"]
+  n27["_datos/cap4/caminos/valla"]
+  n28["_datos/cap4/pullitas"]
+  n29["_frag/afinidad/cambiar"]
+  n30["_frag/cap4/ataque/empezar"]
+  n31["_frag/cap4/caminos"]
+  n32["_frag/cap4/charla"]
+  n33["_frag/cap4/charla/1"]
+  n34["_frag/cap4/charla/2"]
+  n35["_frag/cap4/charla/3"]
+  n36["_frag/cap4/cuenta/1"]
+  n37["_frag/cap4/cuenta/2"]
+  n38["_frag/cap4/cuenta/3"]
+  n39["_frag/cap4/estado_inicial"]
+  n40["_frag/cap4/indicio"]
+  n41["_frag/cap4/lago/cheshire"]
+  n42["_frag/cap4/lago/reflejo"]
+  n43["_frag/cap4/llegada"]
+  n44["_frag/cap4/mover"]
+  n45["_frag/cap4/persecucion/ataque"]
+  n46["_frag/cap4/persecucion/huida"]
+  n47["_frag/cap4/pullita"]
+  n48["_frag/codigo/comprobar"]
+  n49["_frag/codigo/generar"]
+  n50["_frag/cordura/cambiar"]
+  n51["_frag/verdad/completar"]
+  n52["_frag/verdad/enlace_abrir"]
+  n53["_frag/verdad/navegacion"]
+  n54["_frag/verdad/pagina"]
+  n55["_frag/verdad/reaccion"]
+  go["Game Over"]
+  n1 --> n10
+  n1 --> n21
+  n1 --> n22
+  n1 --> n23
+  n1 --> n24
+  n1 --> n25
+  n1 --> n26
+  n1 --> n27
+  n1 --> n31
+  n2 --> n3
+  n2 --> n9
+  n2 --> n12
+  n2 --> n14
+  n2 --> n20
+  n2 --> n21
+  n2 --> n29
+  n2 --> n31
+  n2 --> n32
+  n2 --> n43
+  n3 --> n4
+  n3 --> n5
+  n3 --> n9
+  n3 --> n12
+  n3 --> n14
+  n3 --> n20
+  n3 --> n21
+  n3 --> n29
+  n3 --> n31
+  n4 --> n9
+  n4 --> n12
+  n4 --> n14
+  n4 --> n20
+  n4 --> n21
+  n4 --> n31
+  n5 --> n9
+  n5 --> n12
+  n5 --> n14
+  n5 --> n20
+  n5 --> n21
+  n5 --> n31
+  n7 --> n49
+  n8 --> n12
+  n8 --> n13
+  n8 --> n14
+  n8 --> n22
+  n8 --> n31
+  n8 --> n32
+  n8 --> n43
+  n9 --> n2
+  n9 --> n20
+  n9 --> n23
+  n9 --> n31
+  n9 --> n32
+  n9 --> n43
+  n10 --> n13
+  n11 --> n2
+  n11 --> n9
+  n11 --> n20
+  n11 --> n23
+  n11 --> n27
+  n11 --> n29
+  n11 --> n31
+  n11 --> n39
+  n12 --> n2
+  n12 --> n8
+  n12 --> n12
+  n12 --> n24
+  n12 --> n31
+  n12 --> n32
+  n12 --> n41
+  n12 --> n43
+  n12 --> n50
+  n13 --> n7
+  n14 --> n2
+  n14 --> n8
+  n14 --> n15
+  n14 --> n25
+  n14 --> n31
+  n14 --> n32
+  n14 --> n43
+  n15 --> n14
+  n15 --> n17
+  n15 --> n26
+  n15 --> n31
+  n15 --> n32
+  n15 --> n43
+  n15 --> n52
+  n16 --> n14
+  n16 --> n17
+  n16 --> n26
+  n16 --> n31
+  n16 --> n40
+  n16 --> n52
+  n16 --> n55
+  n17 --> n16
+  n17 --> n29
+  n17 --> n51
+  n17 --> n53
+  n17 --> n54
+  n18 --> n6
+  n18 --> n48
+  n19 --> n2
+  n19 --> n9
+  n19 --> n27
+  n19 --> n31
+  n20 --> n2
+  n20 --> n9
+  n20 --> n19
+  n20 --> n27
+  n20 --> n29
+  n20 --> n31
+  n20 --> n32
+  n20 --> n43
+  n30 --> n50
+  n31 --> n44
+  n32 --> n29
+  n32 --> n33
+  n32 --> n34
+  n32 --> n35
+  n32 --> n40
+  n40 --> n1
+  n40 --> n30
+  n40 --> n36
+  n40 --> n37
+  n40 --> n38
+  n40 --> n42
+  n43 --> n40
+  n43 --> n45
+  n43 --> n46
+  n43 --> n47
+  n44 --> n29
+  n44 --> n30
+  n44 --> n50
+  n47 --> n28
+  n6 -.-> n11
+  n8 -.->|cordura 0, desde cualquier pasaje| go
 ```
 
 ## Transiciones
 
-«Caminos» = los enlaces de `_frag/cap4/caminos` con la tabla de la ubicación. «Paso 4» = en la cuenta atrás, la interacción que agota los pasos (D4-30): el enlace va a `Ataque` en vez de a su destino.
+Sacada del código (T-188): todas las flechas que ve `comprobar_grafo.py`, también los `(display:)` a fragmentos y tablas (como el cap. 3). «Caminos» = un enlace de `_frag/cap4/caminos` con la tabla `datos` que muestra la ubicación: el grafo cuenta cada destino de la tabla como enlace de la ubicación. El paso al `Ataque` desde un camino no sale aquí: `_frag/cap4/mover` cambia el destino del enlace (`_ir`, D4-30) y el grafo no lo ve; tras una interacción, sí (`_frag/cap4/indicio`). Las piezas comunes que actúan solas (`Comprobación del código` → `Inicio`, el desvío al `Game Over`) van punteadas en el grafo y no en la tabla.
 
 | de | a | condición |
 |---|---|---|
-| Recapitulación | Comprobación del código | enlace de enviar (común) |
-| Comprobación del código | Inicio | código válido (común) |
-| Inicio | Campo Abierto | caminos de la ubicación de partida |
-| Inicio | Valla Rota | caminos, si salió por la puerta |
-| Inicio | Fuera de Blackwood | caminos, si salió por el patio |
-| Fuera de Blackwood | Campo Abierto | caminos |
-| Fuera de Blackwood | Valla Rota | caminos |
-| Fuera de Blackwood | Ataque | paso 4 |
-| Valla Rota | Campo Abierto | caminos |
-| Valla Rota | Fuera de Blackwood | caminos |
-| Valla Rota | Valla Dibujo | «Recoger el papel»: dibujo en_valla, Cheshire no está y (no la vio en la valla o ya la vio buscando) (D4-11) |
-| Valla Rota | Ataque | paso 4 |
-| Valla Dibujo | Campo Abierto | caminos de la valla |
-| Valla Dibujo | Fuera de Blackwood | caminos de la valla |
-| Valla Dibujo | Ataque | paso 4 |
-| Campo Abierto | Fuera de Blackwood | caminos |
-| Campo Abierto | Valla Rota | caminos |
-| Campo Abierto | Mirador | caminos |
-| Campo Abierto | Lago | caminos |
+| Ataque | Huida Cheshire | con Cheshire: «Correr» |
+| Ataque | _datos/cap4/caminos/campo | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _datos/cap4/caminos/fachada | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _datos/cap4/caminos/fuera | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _datos/cap4/caminos/lago | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _datos/cap4/caminos/mirador | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _datos/cap4/caminos/papeles | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _datos/cap4/caminos/valla | sola: la tabla de `c4s lugar` (persecución) |
+| Ataque | _frag/cap4/caminos | sola: caminos de `c4s lugar` en la persecución |
 | Campo Abierto | Campo Cheshire | «Acercarse a Cheshire»: cheshire buscando y (lleva el dibujo o no ha discutido) (D4-12) |
-| Campo Abierto | Ataque | paso 4 |
+| Campo Abierto | Fuera de Blackwood | caminos |
+| Campo Abierto | Lago | caminos |
+| Campo Abierto | Mirador | caminos |
+| Campo Abierto | Valla Rota | caminos |
+| Campo Abierto | _datos/cap4/caminos/campo | siempre: la tabla de caminos |
+| Campo Abierto | _frag/afinidad/cambiar | en el enlace «Acercarse a Cheshire» sin el dibujo: −10 (una vez, D4-12) |
+| Campo Abierto | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Campo Abierto | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Campo Abierto | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
 | Campo Cheshire | Campo Dibujo Dado | «Darle el dibujo» (con el dibujo) |
 | Campo Cheshire | Campo Dibujo Negado | «Negarse» (con el dibujo) |
 | Campo Cheshire | Fuera de Blackwood | caminos del campo (tras la discusión, sin el dibujo) |
-| Campo Cheshire | Valla Rota | caminos del campo (tras la discusión) |
-| Campo Cheshire | Mirador | caminos del campo (tras la discusión) |
 | Campo Cheshire | Lago | caminos del campo (tras la discusión) |
-| Campo Cheshire | Ataque | paso 4 |
+| Campo Cheshire | Mirador | caminos del campo (tras la discusión) |
+| Campo Cheshire | Valla Rota | caminos del campo (tras la discusión) |
+| Campo Cheshire | _datos/cap4/caminos/campo | tras la discusión (sin el dibujo) |
+| Campo Cheshire | _frag/afinidad/cambiar | en «Darle el dibujo» (+10) o «Negarse» (−20) |
+| Campo Cheshire | _frag/cap4/caminos | tras la discusión (sin el dibujo) |
 | Campo Dibujo Dado | Fuera de Blackwood | caminos del campo |
-| Campo Dibujo Dado | Valla Rota | caminos del campo |
-| Campo Dibujo Dado | Mirador | caminos del campo |
 | Campo Dibujo Dado | Lago | caminos del campo |
-| Campo Dibujo Dado | Ataque | paso 4 |
+| Campo Dibujo Dado | Mirador | caminos del campo |
+| Campo Dibujo Dado | Valla Rota | caminos del campo |
+| Campo Dibujo Dado | _datos/cap4/caminos/campo | siempre: la tabla de caminos |
+| Campo Dibujo Dado | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
 | Campo Dibujo Negado | Fuera de Blackwood | caminos del campo |
-| Campo Dibujo Negado | Valla Rota | caminos del campo |
-| Campo Dibujo Negado | Mirador | caminos del campo |
 | Campo Dibujo Negado | Lago | caminos del campo |
-| Campo Dibujo Negado | Ataque | paso 4 |
+| Campo Dibujo Negado | Mirador | caminos del campo |
+| Campo Dibujo Negado | Valla Rota | caminos del campo |
+| Campo Dibujo Negado | _datos/cap4/caminos/campo | siempre: la tabla de caminos |
+| Campo Dibujo Negado | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Epílogo | _frag/codigo/generar | siempre: código de salida (D4-32, D4-33) |
+| Fachada | Lago | caminos (la primera vez empieza la cuenta) |
+| Fachada | Mansión | «Entrar en la mansión» (siempre, también en la cuenta) |
+| Fachada | Mirador | caminos (la primera vez empieza la cuenta, D4-21) |
+| Fachada | _datos/cap4/caminos/fachada | siempre: la tabla de caminos |
+| Fachada | _frag/cap4/caminos | salvo en la persecución (solo queda entrar) |
+| Fachada | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Fachada | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
+| Fuera de Blackwood | Campo Abierto | caminos |
+| Fuera de Blackwood | Valla Rota | caminos |
+| Fuera de Blackwood | _datos/cap4/caminos/fuera | siempre: la tabla de caminos |
+| Fuera de Blackwood | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Fuera de Blackwood | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Fuera de Blackwood | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
+| Huida Cheshire | Mansión | siempre: «Entrar en la mansión» |
+| Inicio | Campo Abierto | caminos de la ubicación de partida |
+| Inicio | Fuera de Blackwood | caminos, si salió por el patio |
+| Inicio | Valla Rota | caminos, si salió por la puerta |
+| Inicio | _datos/cap4/caminos/fuera | salió por la puerta |
+| Inicio | _datos/cap4/caminos/valla | salió por el patio |
+| Inicio | _frag/afinidad/cambiar | primera vez y salió por el patio: +5 (D4-10) |
+| Inicio | _frag/cap4/caminos | siempre: caminos de la ubicación de partida |
+| Inicio | _frag/cap4/estado_inicial | primera vez (guarda) |
+| Lago | Campo Abierto | caminos |
+| Lago | Fachada | caminos |
+| Lago | Lago | «Beber»: lago sin_beber y no en la persecución; vuelve a mostrar el lago (D4-38) |
+| Lago | _datos/cap4/caminos/lago | siempre: la tabla de caminos |
+| Lago | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Lago | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Lago | _frag/cap4/lago/cheshire | Cheshire acompaña (fuera de la persecución) |
+| Lago | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
+| Lago | _frag/cordura/cambiar | en «Beber»: +1 |
+| Mansión | Epílogo | siempre: «Continuar» |
 | Mirador | Campo Abierto | caminos |
 | Mirador | Fachada | caminos |
 | Mirador | Papeles | caminos («algo blanco entre los arbustos») |
-| Mirador | Ataque | paso 4 |
+| Mirador | _datos/cap4/caminos/mirador | siempre: la tabla de caminos |
+| Mirador | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Mirador | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Mirador | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
 | Papeles | Mirador | caminos (no cuenta como repetición, D4-15) |
 | Papeles | Papeles Lectura | abrir el fragmento (enlace_abrir): queda fragmento y papeles sin_leer (D4-18) |
-| Papeles | Ataque | paso 4 |
-| Papeles Lectura | Papeles Cierre | cerrar (siempre; gasta el paso en cuenta, D4-22) |
+| Papeles | _datos/cap4/caminos/papeles | siempre: la tabla de caminos |
+| Papeles | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Papeles | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Papeles | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
+| Papeles | _frag/verdad/enlace_abrir | papeles sin_leer y no en la persecución: «Abrir el expediente» o «Inspeccionar la grabadora» |
 | Papeles Cierre | Mirador | caminos de los papeles |
 | Papeles Cierre | Papeles Lectura | volver a abrir, si la lectura fue a medias |
-| Papeles Cierre | Ataque | el cierre fue el paso 4 (tras la reacción, D4-22) |
-| Lago | Campo Abierto | caminos |
-| Lago | Fachada | caminos |
-| Lago | Ataque | paso 4 (moverse, beber o charlar) |
-| Fachada | Mansión | «Entrar en la mansión» (siempre, también en la cuenta) |
-| Fachada | Mirador | caminos (la primera vez empieza la cuenta, D4-21) |
-| Fachada | Lago | caminos (la primera vez empieza la cuenta) |
-| Fachada | Ataque | paso 4 de una charla en la fachada (llegar nunca dispara el ataque, D4-25) |
-| Ataque | Huida Cheshire | con Cheshire |
-| Ataque | Fuera de Blackwood | sola: caminos de `c4's lugar` en persecución |
-| Ataque | Valla Rota | sola: caminos en persecución |
-| Ataque | Campo Abierto | sola: caminos en persecución |
-| Ataque | Mirador | sola: caminos en persecución |
-| Ataque | Papeles | sola: caminos en persecución |
-| Ataque | Lago | sola: caminos en persecución |
-| Ataque | Fachada | sola: caminos en persecución |
-| Huida Cheshire | Mansión | siempre |
-| Mansión | Epílogo | siempre |
-| (cualquiera) | Game Over | desvío común con cordura 0 |
+| Papeles Cierre | _datos/cap4/caminos/papeles | siempre: la tabla de caminos |
+| Papeles Cierre | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Papeles Cierre | _frag/cap4/indicio | en la cuenta: el indicio del paso, o con pasos 4 solo «Continuar» (D4-38) |
+| Papeles Cierre | _frag/verdad/enlace_abrir | lectura a medias: volver a abrir |
+| Papeles Cierre | _frag/verdad/reaccion | lectura completa (con _brazos y _cheshire, D4-19) |
+| Papeles Lectura | Papeles Cierre | cerrar (siempre; gasta el paso en cuenta, D4-22) |
+| Papeles Lectura | _frag/afinidad/cambiar | en el enlace de cerrar, lectura completa: −5 (D4-20) |
+| Papeles Lectura | _frag/verdad/completar | en el enlace de cerrar |
+| Papeles Lectura | _frag/verdad/navegacion | siempre |
+| Papeles Lectura | _frag/verdad/pagina | siempre |
+| Recapitulación | Comprobación del código | enlace de enviar (común) |
+| Recapitulación | _frag/codigo/comprobar | en el enlace de enviar la clave |
+| Valla Dibujo | Campo Abierto | caminos de la valla |
+| Valla Dibujo | Fuera de Blackwood | caminos de la valla |
+| Valla Dibujo | _datos/cap4/caminos/valla | siempre: la tabla de caminos |
+| Valla Dibujo | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Valla Rota | Campo Abierto | caminos |
+| Valla Rota | Fuera de Blackwood | caminos |
+| Valla Rota | Valla Dibujo | «Recoger el papel»: dibujo en_valla, Cheshire no está y (no la vio en la valla o ya la vio buscando) (D4-11) |
+| Valla Rota | _datos/cap4/caminos/valla | siempre: la tabla de caminos |
+| Valla Rota | _frag/afinidad/cambiar | Cheshire en la valla (guarda: en_valla → adelante): −5 (D4-10) |
+| Valla Rota | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Valla Rota | _frag/cap4/charla | siempre, al final: «Hablar con Cheshire» si toca (D4-14, D4-35) |
+| Valla Rota | _frag/cap4/llegada | siempre, al empezar (en la persecución, tras la línea de ubicación) |
+| _frag/cap4/ataque/empezar | _frag/cordura/cambiar | siempre: −1 (D4-26) |
+| _frag/cap4/caminos | _frag/cap4/mover | en cada enlace de camino; mover redirige el enlace a `Ataque` si se agota la cuenta (D4-30; `_ir`, no lo ve el grafo) |
+| _frag/cap4/charla | _frag/afinidad/cambiar | en «Hablar con Cheshire»: +5 |
+| _frag/cap4/charla | _frag/cap4/charla/1 | en «Hablar con Cheshire», la charla 1 (D4-14) |
+| _frag/cap4/charla | _frag/cap4/charla/2 | en «Hablar con Cheshire», la charla 2 (D4-14) |
+| _frag/cap4/charla | _frag/cap4/charla/3 | en «Hablar con Cheshire», la charla 3 (D4-14) |
+| _frag/cap4/charla | _frag/cap4/indicio | tras el diálogo; o, con la cuenta ya agotada (tras Beber), solo el enlace al ataque |
+| _frag/cap4/indicio | Ataque | «Continuar»: pasos 4 tras una interacción (D4-38) |
+| _frag/cap4/indicio | _frag/cap4/ataque/empezar | en «Continuar» (pasos 4) |
+| _frag/cap4/indicio | _frag/cap4/cuenta/1 | en la cuenta, pasos 1 (D4-23) |
+| _frag/cap4/indicio | _frag/cap4/cuenta/2 | en la cuenta, pasos 2 (D4-23) |
+| _frag/cap4/indicio | _frag/cap4/cuenta/3 | en la cuenta, pasos 3 (D4-23) |
+| _frag/cap4/indicio | _frag/cap4/lago/reflejo | en la cuenta, pasos 1-3, en el lago |
+| _frag/cap4/llegada | _frag/cap4/indicio | pasos menor que 4 |
+| _frag/cap4/llegada | _frag/cap4/persecucion/ataque | aviso ataque |
+| _frag/cap4/llegada | _frag/cap4/persecucion/huida | aviso huida |
+| _frag/cap4/llegada | _frag/cap4/pullita | aviso pullita, o alcanza en una repetición con ella (D4-36) |
+| _frag/cap4/mover | _frag/afinidad/cambiar | pullita o alcance: −5 (D4-15, D4-24, D4-36) |
+| _frag/cap4/mover | _frag/cap4/ataque/empezar | la cuenta llega a 4 y el destino no es la fachada (D4-30) |
+| _frag/cap4/mover | _frag/cordura/cambiar | persecución, camino que no sube: −1 (D4-27) |
+| _frag/cap4/pullita | _datos/cap4/pullitas | siempre |
