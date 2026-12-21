@@ -1,7 +1,7 @@
 ---
 id: cap4/indicio
 capitulo: 4
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -45,9 +45,12 @@ Sin texto propio: muestra `_frag/cap4/cuenta/1`, `/2` o `/3` (y en el lago `_fra
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+Sin texto propio: muestra `_frag/cap4/cuenta/1`, `/2` o `/3` (y en el lago `_frag/cap4/lago/reflejo`), o el enlace «Continuar».
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguno.
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
