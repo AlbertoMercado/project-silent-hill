@@ -75,7 +75,7 @@ def _claves_cap3():
         palabra = palabras[(str(valores["verdad"]), valores["cuchillo"], valores["dibujo"])]
         claves.append(f"{palabra}_{registro}_{c}_{a}")
     mala = "NADA_" + claves[0].split("_", 1)[1]
-    return claves + [mala]
+    return claves + [mala, "KNIFE"]   # KNIFE: una palabra del cap. 2 sola, incompleta (reacción común «incompleto», T-194)
 
 
 def entradas(capitulo):
@@ -84,8 +84,7 @@ def entradas(capitulo):
         # UNKNOWN incluida (D-02). La combinación del candado: la buena (M-13) y una mala (Candado Fallido).
         return {"Entregar la clave": ["", "NADA"] + _palabras("cap2"), "Probar la combinación": ["0812", "1234"]}
     if capitulo == 4:
-        # La clave: un vacío, las válidas de _CLAVES_CAP4 y una con la PALABRA mala (T-187). Falta una incompleta,
-        # cuando exista la reacción común «incompleto» (T-189).
+        # La clave: un vacío, las válidas de _CLAVES_CAP4, una con la PALABRA mala (T-187) y una incompleta (T-194).
         return {"Entregar la clave": [""] + _claves_cap3()}
     return {}
 
