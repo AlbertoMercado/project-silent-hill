@@ -10,6 +10,9 @@ Lee la tabla «Pasajes» de `diseno/capN/diseno.md` (columna `ficha`) y, por cad
   ADAPTAR  mecánicas que los tests no saben conducir:
            - un campo `(input: ...)` cuyo enlace de envío (el primer `(link: "…")` después) no está en
              `entradas(N)` de `tools/test_recorridos.py`: sin él, los recorridos no pasan de esa pantalla;
+           - la pantalla que pide la clave del capítulo anterior (etiqueta `pedir-codigo`) sin «Entregar la clave»
+             en `entradas(N)`: su ficha no lleva el campo en el texto (lo pone el contrato del código,
+             docs/CODIGO-ENCADENADO.md §5), así que la regla anterior no la ve (T-187);
            - macros de tiempo, de ratón o de diálogo (`(live:)`, `(after:)`, `(event:)`, `(click:)`, `(mouseover:)`,
              `(prompt:)`, `(confirm:)`, `(dialog:)`…), que `test_recorridos.py` y `jugar_capitulo.py` no simulan.
 Lo que sale como ADAPTAR es trabajo de arquitectura (tests y herramientas) y va antes de implementar.
@@ -29,6 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTAS = ('aprobada', 'implementada', 'verificada')
 CAMPO = re.compile(r'\(input(?:-box)?:')
 ENVIO = re.compile(r'\(link:\s*"([^"]+)"')
+ENVIO_CLAVE = 'Entregar la clave'   # enlace de envío de la clave (docs/CODIGO-ENCADENADO.md §5)
 NO_SIMULADAS = ('live', 'after', 'event', 'more', 'click', 'click-replace', 'click-append', 'click-prepend',
                 'mouseover', 'mouseout', 'hover-style', 'prompt', 'confirm', 'dialog', 'checkbox', 'dropdown',
                 'meter', 'link-rerun', 'cycling-link', 'seq-link')
@@ -66,6 +70,8 @@ def revisar_ficha(texto, entradas):
             adaptar.append(f'campo sin enlace de envío `(link: "…")` detrás: {linea}')
         elif envio not in entradas:
             adaptar.append(f'campo `{linea}`: el enlace «{envio}» no está en entradas() de tools/test_recorridos.py')
+    if 'pedir-codigo' in texto and ENVIO_CLAVE not in entradas:
+        adaptar.append(f'pide la clave (`pedir-codigo`): el enlace «{ENVIO_CLAVE}» no está en entradas() de tools/test_recorridos.py')
     for nombre in sorted(set(MACRO.findall(enriquecida))):
         adaptar.append(f'`({nombre}:)`: los tests no lo simulan')
     return bloquea, avisos, adaptar

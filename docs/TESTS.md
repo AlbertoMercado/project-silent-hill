@@ -29,9 +29,13 @@ Un capítulo **a medio migrar** (con `Capitulo N/deployment/`, como el 3 hasta T
 - «Entregar la clave» (`Recapitulación`): vacío, una palabra errónea y las 20 palabras de la tabla del cap. 2 (las lee de `shared/logic/codigo_datos.twee`, UNKNOWN incluida).
 - «Probar la combinación» (`Candado`): `0812` (M-13) y una mala.
 
+En el cap. 4 (T-187), «Entregar la clave» prueba el campo vacío, seis claves válidas del cap. 3 y una con la PALABRA mala (Cheshire dice qué pieza falla). Las válidas se generan al vuelo (`_claves_cap3()`, con `codificar()` de `tools/test_codigo.py`), una por rama de entrada del diseño: por la puerta sin nada; por el patio con el dibujo; Cheshire en la valla (escalera visitada) con el encuentro del cap. 2; el dibujo desde el cap. 3 tras ver al chico; Verdad 1 (la grabadora) con los brazos marcados; y una de la versión de 14 posiciones (escalera desconocida). Cordura y afinidad van variadas (las cuatro palabras de tramo). La lista está en `_CLAVES_CAP4`; falta una incompleta hasta que exista la reacción común `incompleto` (T-189).
+
+`tools/preparar_implementacion.py` da ADAPTAR si un capítulo pide la clave (`pedir-codigo`) y «Entregar la clave» no está en `entradas(N)`: la ficha de `Recapitulación` no lleva el campo en el texto, así que la regla del campo no la ve.
+
 Un capítulo sin campos (los caps. 1 y 2) tiene exactamente las mismas opciones que antes, así que sus dorados no cambian. `tools/contar_combinaciones.py` usa la misma tabla.
 
-**El cap. 3 no recorre el grafo entero** (`grafo_completo(N)`): cada clave multiplica el capítulo entero y cada pantalla se vuelve a jugar desde el principio, así que no acabaría. Su dorado es la pantalla inicial más los **paseos con semilla**, elegidos con `--seleccionar` por cobertura de pantallas y de códigos finales. Un paseo dura unos 15 s por proceso. Lo que los paseos no alcanzan (los encuentros con Marta tras leer el expediente, la 207) lo cubre el arnés de `tools/jugar_capitulo.py`, que se usa a mano al implementar.
+**Los caps. 3 y 4 no recorren el grafo entero** (`grafo_completo(N)`): cada clave multiplica el capítulo entero y cada pantalla se vuelve a jugar desde el principio, así que no acabaría. Su dorado es la pantalla inicial más los **paseos con semilla**, elegidos con `--seleccionar` por cobertura de pantallas y de códigos finales. Un paseo dura unos 15 s por proceso. Lo que los paseos no alcanzan (los encuentros con Marta tras leer el expediente, la 207) lo cubre el arnés de `tools/jugar_capitulo.py`, que se usa a mano al implementar.
 
 Un párrafo pegado, una variable que cambia, una opción que desaparece o un código final distinto hacen fallar el test y muestran exactamente dónde.
 

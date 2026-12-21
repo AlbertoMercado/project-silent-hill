@@ -39,11 +39,54 @@ def _palabras(tabla):
     return re.findall(r'^"([A-Z][A-Z-]*)", \(dm:', bloque, re.M)
 
 
+# Claves del cap. 3 con las que se juega el cap. 4 (T-187): una por rama de entrada del diseño (diseno/cap4/diseno.md,
+# D4-04 a D4-06). Cada una: (registro de entrada: solo lo que cambia respecto a la base, cordura, palabra de afinidad,
+# posiciones del registro: None = las del cap. 3 de hoy, 14 = versión antigua sin la escalera, regla del registro 5).
+_BASE_CAP3 = dict(verdad=0, cuchillo="nunca", dibujo="no", encuentro_cap2="no", herida_cap2="no", cuchillo_cap2="sin_ofrecer",
+                  cheshire_cap2="sin_encuentro", salida_cap3="puerta", acertijo_cap3="sin_encontrar",
+                  deportista_cap3="sin_ayudar", justin_cap3="sin_visitar", expedientes_cap3="sin_leer",
+                  cheshire_hall_cap3="no", habitacion_207_cap3="sin_explorar", escalera_cap3="sin_visitar")
+_CLAVES_CAP4 = [
+    (dict(), "3", "FOG", None),                                                     # por la puerta, sin nada
+    (dict(salida_cap3="patio", dibujo="si"), "2", "WIND", None),                    # por el patio con el dibujo (+5)
+    (dict(escalera_cap3="visitada", encuentro_cap2="si", cuchillo="guardado"), "1", "RAIN", None),  # Cheshire en la valla
+    (dict(dibujo="si", justin_cap3="visitada"), "4", "SNOW", None),                 # dibujo desde el cap. 3, vio al chico
+    (dict(verdad=1, cuchillo="usado", dibujo="si", salida_cap3="patio", expedientes_cap3="leidos",
+          cuchillo_cap2="utilizado"), "3", "FOG", None),                            # Verdad 1: la grabadora; brazos marcados
+    (dict(cuchillo="guardado", escalera_cap3="visitada"), "4", "RAIN", 14),         # versión de 14 posiciones: escalera desconocida
+]
+
+
+def _claves_cap3():
+    """Claves válidas del cap. 3 (PALABRA_REGISTRO_C_A, P-003) para entrar en el cap. 4, con el registro y el carácter de
+    control de tools/test_codigo.py (codificar), más una con la PALABRA mala (Cheshire dice qué pieza falla,
+    _frag/cap4/codigo/erroneo). La PALABRA sale de la tabla cap3 de shared/logic/codigo_datos.twee."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import test_codigo as tc
+    posiciones, alfabeto, _ = tc.registro()
+    palabras = {}
+    for palabra, texto in tc.tablas()["cap3"].items():
+        d = tc.decisiones(texto)
+        palabras[(d["fragmentos"], d["cuchillo"], d["dibujo"])] = palabra
+    claves = []
+    for cambios, c, a, hasta in _CLAVES_CAP4:
+        valores = dict(_BASE_CAP3, **cambios)
+        registro = tc.codificar(valores, posiciones, c, a, alfabeto, hasta or tc.n_cap3(posiciones))
+        palabra = palabras[(str(valores["verdad"]), valores["cuchillo"], valores["dibujo"])]
+        claves.append(f"{palabra}_{registro}_{c}_{a}")
+    mala = "NADA_" + claves[0].split("_", 1)[1]
+    return claves + [mala]
+
+
 def entradas(capitulo):
     if capitulo == 3:
         # La clave: un vacío y una errónea (Cheshire reacciona y se reintenta) y todas las palabras del cap. 2,
         # UNKNOWN incluida (D-02). La combinación del candado: la buena (M-13) y una mala (Candado Fallido).
         return {"Entregar la clave": ["", "NADA"] + _palabras("cap2"), "Probar la combinación": ["0812", "1234"]}
+    if capitulo == 4:
+        # La clave: un vacío, las válidas de _CLAVES_CAP4 y una con la PALABRA mala (T-187). Falta una incompleta,
+        # cuando exista la reacción común «incompleto» (T-189).
+        return {"Entregar la clave": [""] + _claves_cap3()}
     return {}
 
 
@@ -51,7 +94,7 @@ ENTRADAS = {}
 
 
 def grafo_completo(capitulo):
-    """Si se recorre el grafo entero de pantallas. En el cap. 3 no (T-126): cada una de las 22 claves multiplica todo
+    """Si se recorre el grafo entero de pantallas. Desde el cap. 3 no (T-126; el 4, T-187): cada una de las 22 claves multiplica todo
     el capítulo y cada pantalla se vuelve a jugar desde el principio, así que el dorado son la pantalla inicial y los
     paseos con semilla (tests/semillas/), que se eligen con --seleccionar por cobertura de pantallas y de códigos."""
     return capitulo < 3

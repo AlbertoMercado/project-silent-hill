@@ -31,6 +31,11 @@ _, _, ad = pi.revisar_ficha(ficha(enriquecida=CAMPO), set())
 comprobar('campo cuyo envío no está en entradas(): ADAPTAR', any('«Entregar»' in x for x in ad), ad)
 _, _, ad = pi.revisar_ficha(ficha(enriquecida=CAMPO), {'Entregar'})
 comprobar('campo con su envío en entradas(): limpio', not ad, ad)
+CLAVE = ficha().replace('## Narración enriquecida', '## Hechos obligatorios\n- Etiquetas `pedir-codigo`.\n\n## Narración enriquecida')
+_, _, ad = pi.revisar_ficha(CLAVE, set())
+comprobar('pide la clave (pedir-codigo) sin «Entregar la clave» en entradas(): ADAPTAR', any('pedir-codigo' in x for x in ad), ad)
+_, _, ad = pi.revisar_ficha(CLAVE, {'Entregar la clave'})
+comprobar('pide la clave con «Entregar la clave» en entradas(): limpio', not ad, ad)
 _, _, ad = pi.revisar_ficha(ficha(enriquecida='(input: bind $x)\n[[Seguir->Otra]]'), set())
 comprobar('campo sin (link:) de envío: ADAPTAR', any('sin enlace de envío' in x for x in ad), ad)
 _, _, ad = pi.revisar_ficha(ficha(enriquecida='Espera.\n(after: 2s)[Llega.]\n(click: ?a)[x]'), set())
@@ -57,6 +62,9 @@ with tempfile.TemporaryDirectory() as d:
 filas, errores = pi.revisar(3)
 comprobar('el cap. 3 real se puede implementar', not errores and not any(f[2] or f[4] for f in filas),
           [f for f in filas if f[2] or f[4]])
+filas, errores = pi.revisar(4)
+comprobar('el cap. 4 real no tiene ADAPTAR (T-187: entradas(4) con claves del cap. 3)', not errores and not any(f[4] for f in filas),
+          [f for f in filas if f[4]])
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')
 sys.exit(1 if fallos else 0)
