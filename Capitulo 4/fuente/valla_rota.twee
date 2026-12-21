@@ -63,10 +63,9 @@ Cheshire coge aire y echa a correr. Samantha levanta el brazo un segundo para de
 <!-- lee: — | escribe: — (los caminos, en sus enlaces)
      Samantha desdobla el papel: el dibujo de Cheshire con rasgos felinos (D4-11, JUS-01). No se explica cómo llegó allí.
      El estado ya cambió en «Recoger el papel». Termina con los caminos de la valla (lugar sigue siendo valla).
-     La descripción del dibujo repite la de Cafetería Mesa del cap. 3 (pendiente de compartirla, como Recapitulación).
+     La descripción del dibujo es común con Cafetería Dibujo del cap. 3 (_frag/comun/dibujo, T-196).
      Ficha: diseno/cap4/fichas/valla-dibujo.md. -->Samantha se agacha y recoge el trozo de papel. Está doblado y algo húmedo por la hierba. Con curiosidad y cuidado, lo desdobla y se encuentra con un dibujo que le llama la atención.
-La figura que la mira desde el papel no podría ser de nadie más: una chica gótica con una camiseta sin mangas, un pantalón vaquero corto, medias de rayas y unos guantes que le cubren los antebrazos. Cheshire.
-Pero no es exactamente ella. Hay algo en el dibujo que la convierte en otra cosa. Entre el pelo le asoman unas orejas puntiagudas, los ojos son rasgados, con las pupilas finas como rendijas, y la sonrisa es un poco demasiado ancha. Es Cheshire, y a la vez es un gato.
+La (display:"_frag/comun/dibujo")
 Samantha mira a su alrededor: la valla, la hierba, la niebla. No hay nadie. Solo se oye la brisa entre los alambres. No sabe cómo ha llegado hasta aquí. Dobla el papel con cuidado y lo guarda.
 
 (display:"_datos/cap4/caminos/valla")(display:"_frag/cap4/caminos")
