@@ -6,9 +6,17 @@ pulsando enlaces y comprueba: el siguiente fragmento sin leer, la paginación, �
 en una misma lectura (V-2), que leer a medias no cuenta, que la Verdad suma una sola vez por lectura, la reacción
 del fragmento (con la temporal _brazos que le pasa el cierre, T-069) y qué pasa cuando no queda fragmento.
 
+Después (T-177) compila el mismo arnés con los fragmentos reales de shared/verdad/ y los lee enteros, en orden:
+cada página sin `tw-error`, las acotaciones entre corchetes de la fuente (//`[clic]`//, docs/HARLOWE-TRAMPAS.md)
+visibles con sus corchetes, y cada reacción con los dos valores de su temporal: _brazos «marcados» y «limpios»
+(fragmento 1) y _cheshire «presente» y «ausente» (fragmento 2). Un fragmento nuevo en shared/verdad/ se lee solo;
+su reacción, si tiene temporal, necesita su caso en REACCIONES.
+
 Uso: python3 tools/test_verdad.py     (código de salida 0 = todo bien)
 """
+import glob
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -96,25 +104,80 @@ def jugar(p):
     comprobar('sin errores de Harlowe', not p.errores(), p.errores()[:3])
 
 
+# --- Fragmentos reales (T-177) ---------------------------------------------------------------
+# Reacción de cada fragmento: (enlace del arnés que cambia la temporal o None, valor, texto que debe salir).
+REACCIONES = {
+    1: [(None, '_brazos «marcados»', 'La piel está marcada'),
+        ('Recargar limpios', '_brazos «limpios»', 'Pero su piel está limpia')],
+    2: [(None, '_cheshire «presente»', '¿Qué ocurre?'),
+        ('Recargar ausente', '_cheshire «ausente»', '¿Un tinte?')],
+}
+PAGINA_RE = re.compile(r'^:: _frag/verdad/(\d+)/pagina/(\d+)\b(.*?)(?=^:: |\Z)', re.M | re.S)
+
+
+def fragmentos_reales():
+    """{fragmento: {página: [acotaciones «[…]»]}} leído de shared/verdad/. Cuenta también las que van sin escapar
+    («//[clic]//»): Harlowe las pinta sin corchetes y la prueba falla, que es lo que se quiere."""
+    frags = {}
+    for f in sorted(glob.glob(os.path.join(RAIZ, 'shared', 'verdad', '*.twee'))):
+        with open(f, encoding='utf-8') as fh:
+            for m in PAGINA_RE.finditer(fh.read()):
+                frags.setdefault(int(m.group(1)), {})[int(m.group(2))] = re.findall(r'//`?(\[[^`\]]*\])`?//', m.group(3))
+    return frags
+
+
+def jugar_reales(p, frags):
+    for n in sorted(frags):
+        paginas = frags[n]
+        p.pulsar('Abrir')
+        for i in sorted(paginas):
+            txt = p.texto()
+            comprobar(f'fragmento {n}, página {i}: sin errores de Harlowe', not p.errores(), p.errores()[:3])
+            faltan = [a for a in paginas[i] if a not in txt]
+            if paginas[i]:
+                comprobar(f'fragmento {n}, página {i}: {len(paginas[i])} acotaciones con sus corchetes',
+                          not faltan, faltan)
+            if i < max(paginas):
+                p.pulsar('Siguiente')
+        p.pulsar('Cerrar')
+        comprobar(f'fragmento {n} leído completo: Verdad {n}', p.estado() == [str(n), 'true'], p.estado())
+        for enlace, valor, frase in REACCIONES.get(n, []):
+            if enlace:
+                p.pulsar(enlace)
+            comprobar(f'fragmento {n}, reacción con {valor}', frase in p.texto() and not p.errores(),
+                      p.errores()[:3] or p.texto()[-300:])
+        p.pulsar('Volver')
+    comprobar('fragmentos reales: sin errores de Harlowe', not p.errores(), p.errores()[:3])
+
+
+def partida(pw, tmp, nombre, fuentes, juego):
+    env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
+    html = os.path.join(tmp, nombre + '.html')
+    r = subprocess.run(['tweego', '-o', html] + fuentes, env=env, capture_output=True, text=True)
+    comprobar(f'Tweego compila el arnés ({nombre})', r.returncode == 0, r.stderr.strip())
+    if r.returncode:
+        return
+    nav = pw.chromium.launch()
+    pag = nav.new_page()
+    pag.goto('file://' + html)
+    pag.wait_for_selector('tw-passage')
+    try:
+        juego(Partida(pag))
+    except Exception as e:  # un enlace que no aparece, por ejemplo
+        comprobar(f'la partida ({nombre}) llega al final', False, repr(e)[:300])
+    nav.close()
+
+
 def main():
     from playwright.sync_api import sync_playwright
-    env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
+    logica, pruebas = os.path.join(RAIZ, 'shared', 'logic'), os.path.join(RAIZ, 'tests', 'verdad')
+    frags = fragmentos_reales()
+    comprobar('hay fragmentos reales en shared/verdad/', bool(frags), frags)
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
-        html = os.path.join(tmp, 'verdad.html')
-        r = subprocess.run(['tweego', '-o', html, os.path.join(RAIZ, 'shared', 'logic'),
-                            os.path.join(RAIZ, 'tests', 'verdad')], env=env, capture_output=True, text=True)
-        comprobar('Tweego compila el arnés', r.returncode == 0, r.stderr.strip())
-        if r.returncode:
-            return
-        nav = pw.chromium.launch()
-        pag = nav.new_page()
-        pag.goto('file://' + html)
-        pag.wait_for_selector('tw-passage')
-        try:
-            jugar(Partida(pag))
-        except Exception as e:  # un enlace que no aparece, por ejemplo
-            comprobar('la partida de prueba llega al final', False, repr(e)[:300])
-        nav.close()
+        partida(pw, tmp, 'prueba', [logica, pruebas], jugar)
+        print('-- fragmentos reales de shared/verdad/ (T-177)')
+        partida(pw, tmp, 'reales', [logica, os.path.join(pruebas, 'arnes.twee'), os.path.join(RAIZ, 'shared', 'verdad')],
+                lambda p: jugar_reales(p, frags))
 
 
 if __name__ == '__main__':

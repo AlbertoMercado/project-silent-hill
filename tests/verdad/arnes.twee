@@ -13,9 +13,11 @@ Pruebas del lector de la Verdad
 
 :: Estado inicial [startup]
 <!-- Arnés de tools/test_verdad.py (T-043). $estado sin «verdad», como en un capítulo que aún no la ha tocado.
-     $brazos solo sirve para que el cierre pruebe los dos valores de _brazos (T-069). -->{
+     $brazos y $cheshire solo sirven para que el cierre pruebe los dos valores de _brazos (T-069) y de _cheshire
+     (T-177). El mismo arnés juega los fragmentos de prueba y los reales de shared/verdad/. -->{
 (set:$estado to (dm:))
 (set:$brazos to "marcados")
+(set:$cheshire to "presente")
 }
 
 
@@ -35,9 +37,10 @@ Pruebas del lector de la Verdad
 
 
 :: Cerrado
-<!-- lee: $lectura, $brazos | escribe: $estado's verdad (con la guarda de _frag/verdad/completar); $brazos (en su enlace) -->(display:"_frag/verdad/completar")
+<!-- lee: $lectura, $brazos, $cheshire | escribe: $estado's verdad (con la guarda de _frag/verdad/completar); $brazos y $cheshire (en sus enlaces) -->(display:"_frag/verdad/completar")
 {
 (set:_brazos to $brazos)
+(set:_cheshire to $cheshire)
 }(display:"_frag/verdad/reaccion")
 {
 (set:_v to "-")
@@ -48,6 +51,10 @@ Pruebas del lector de la Verdad
 (link-goto:"Recargar", "Cerrado")
 (link:"Recargar limpios")[
 (set:$brazos to "limpios")
+(goto:"Cerrado")
+]
+(link:"Recargar ausente")[
+(set:$cheshire to "ausente")
 (goto:"Cerrado")
 ]
 (link-goto:"Volver", "Soporte")

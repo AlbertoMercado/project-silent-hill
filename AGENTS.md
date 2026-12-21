@@ -42,7 +42,7 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 - `tools/build.sh N` compila y `python3 tools/test_recorridos.py N` pasa (ver `docs/TESTS.md`; si el cambio de texto es intencionado, regrabar con `--actualizar` en el mismo commit).
 - `tools/comprobar_flujo.sh` sin fallos (es lo que ejecuta la CI en el trabajo `flujo`).
 - Si tocaste el código entre capítulos (`shared/logic/codigo*.twee`): `python3 tools/test_codigo.py`.
-- Si tocaste el lector de la Verdad (`shared/logic/verdad.twee`): `python3 tools/test_verdad.py`.
+- Si tocaste el lector de la Verdad (`shared/logic/verdad.twee`) o un fragmento (`shared/verdad/`): `python3 tools/test_verdad.py`.
 - Si tocaste `shared/juego/` (HUD, cordura, Game Over, reacciones al código): `python3 tools/test_juego.py` y `python3 tools/test_codigo_reaccion.py`.
 - Si tocaste el aviso de contenido (`shared/logic/aviso.twee`, `shared/aviso/`): `python3 tools/test_aviso.py`.
 - Con rol asignado: `python3 tools/comprobar_rol.py <rol> --contra <rama base>` sin rutas ajenas.

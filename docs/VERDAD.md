@@ -89,6 +89,13 @@ Ejemplo de soporte en un capítulo:
 - la reacción;
 - qué pasa cuando no queda fragmento.
 
+Después compila el mismo arnés con los **fragmentos reales** de `shared/verdad/` (en lugar de los de prueba) y los lee enteros, en orden (T-177):
+- cada página, sin `tw-error`;
+- las acotaciones entre corchetes de la fuente (`//\`[clic]\`//`), visibles con sus corchetes; una sin escapar hace fallar la prueba;
+- cada reacción con los dos valores de su temporal: `_brazos` «marcados» y «limpios» (fragmento 1) y `_cheshire` «presente» y «ausente» (fragmento 2).
+
+Un fragmento nuevo se lee solo; si su reacción usa una temporal, hay que añadir sus casos a `REACCIONES` en `tools/test_verdad.py` y su enlace al arnés (`tests/verdad/arnes.twee`).
+
 Va en el trabajo `codigo` de la CI.
 
 ## 5. Estado y lo que sigue
