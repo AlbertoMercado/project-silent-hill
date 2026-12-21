@@ -2,7 +2,7 @@
 
 > Rol: diseno-capitulos (T-168). Parte del esquema literal del autor, `diseno/cap4/esquema-autor.md` (no es una ficha), y de la versión ordenada de `diseno/_borrador-estructura-caps4-7.md` («Cap. 4», ACORDADO por el autor el 2026-12-16). Incluye T-038 (Verdad desde el cap. 4), T-040 (siembra de H-16) y T-076 (reacción `incompleto` y añadido del cap. 4 al código).
 > No hay `.twee` de partida: el capítulo es nuevo. Las tablas «Pasajes» y «Transiciones» y el grafo se comprobarán con `python3 tools/comprobar_grafo.py 4` cuando exista `Capitulo 4/fuente/`.
-> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol). Los comentarios del lago (DUDA-5) están resueltos (T-179, 2026-12-20). Queda el canon de DUDA-7 a DUDA-9 (diseno-narrativo, T-178).
+> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol). No queda ninguna decisión pendiente: los comentarios del lago (DUDA-5) se resolvieron en T-179 (2026-12-20) y el canon de DUDA-7 a DUDA-9 entró en T-178 (M-08, M-09, `bible/lugares/exterior.md`).
 
 ## Objetivo del capítulo
 
@@ -11,7 +11,7 @@ Samantha sale por fin de Blackwood y descubre que fuera no hay adónde ir: el ho
 ## Información que debe aparecer
 
 - **Cheshire pide la clave**, y reacciona al código, como en el cap. 3 (D-32 del cap. 3): `Recapitulación` y las reacciones comunes. Nuevas desde el cap. 4: `incompleto` (ficha común, T-076) y el añadido del cap. 4 que dice qué pieza falla (`_frag/cap4/codigo/erroneo`, T-076).
-- **El exterior es una isla, al anochecer, con niebla sobre el agua** (borrador, «El exterior es una isla»; DUDA-9: falta en el canon). No se explica por qué el hospital está en una isla (M-07).
+- **El exterior es una isla, al anochecer, con niebla sobre el agua** (borrador, «El exterior es una isla»; EXT-01, EXT-02). No se explica por qué el hospital está en una isla (M-07).
 - **Blackwood se ve** desde los dos puntos de partida (pegados al edificio) y desde el mirador.
 - **No hay adónde ir:** desde el `Mirador` se ven el hospital, el agua y la niebla que oculta la otra orilla, y en lo alto **la mansión**, con las luces encendidas, que a Samantha le resulta extraña.
 - **Cheshire buscando algo, ansiosa,** en el `Campo Abierto` («¿Dónde está? ¿Dónde está?…»), sin decir qué busca (H-16, sin explicarlo).
@@ -107,7 +107,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 - **Suben (+1, hasta 4):** beber en el lago, una vez por visita (autor). El +1 va en el enlace «Beber» (regla 4). No se puede beber en la persecución.
 
 ### Afinidad con Cheshire
-- **D4-28 Qué la mueve en el cap. 4.** Pasos de M-08 y el paso «muy grave» del dibujo (DUDA-8: aún no está en el canon).
+- **D4-28 Qué la mueve en el cap. 4.** Pasos de M-08, también el paso «muy grave» (−20) del dibujo.
 
 | dónde | decisión | valor | porqué |
 |---|---|---|---|
@@ -115,7 +115,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 | Valla Rota (salió por la puerta, con la escalera visitada, antes del campo) | encontrarla en la valla | −5 | decepcionada: no la siguió (autor) |
 | Campo Cheshire | discutir sin el dibujo (una vez) | −10 | autor, mensaje 3 |
 | Campo Cheshire | darle el dibujo | +10 | autor |
-| Campo Cheshire | negarle el dibujo | −20 | autor; DUDA-8 (M-08) |
+| Campo Cheshire | negarle el dibujo | −20 | autor; M-08 |
 | cualquier ubicación nueva con ella | cada charla (tres) | +5 | autor |
 | repetir una ubicación con ella (salvo el lago y la vuelta de los papeles) | pullita, una vez por ubicación | −5 | autor; D4-15 |
 | Fachada, con ella | no entrar | −5 | autor, D4-24 |
@@ -185,9 +185,9 @@ Las decide el autor; el diseño no avanza a fichas `preparada` en las zonas afec
 - ~~**DUDA-4 Decisiones (rol).**~~ Aprobadas todas por el autor (2026-12-17), también D4-25 (la fachada nunca dispara el ataque).
 - ~~**DUDA-5 Comentarios del lago por tramo** (D4-16): cuatro frases de Cheshire junto al agua, una por tramo (hostil, recelosa, cómplice, aliada).~~ Las propuso la IA a petición del autor y él las aceptó (T-179, 2026-12-20); están en la ficha `lago-cheshire`.
 - ~~**DUDA-6 Campo Abierto → Lago en la persecución.**~~ Acerca (D4-27; autor, 2026-12-17).
-- **DUDA-7 (canon, diseno-narrativo)** M-09: añadir el sentido de la empatía a la afinidad (borrador, «Cheshire como guía»). No bloquea el diseño.
-- **DUDA-8 (canon, diseno-narrativo)** M-08: el paso «muy grave» (−20), que solo usa el dibujo. Hoy M-08 dice que el paso mayor es 10. Bloquea la implementación de `Campo Dibujo Negado`.
-- **DUDA-9 (canon, diseno-narrativo)** El exterior no está en `bible/`: la isla, el anochecer con niebla, el mirador, el lago (+1 de cordura), la mansión, y que la sombra es la mujer de la planta 3 con su ataque (−1). Hace falta un lugar nuevo en `bible/lugares/` y lo que toque en `mundo.md`.
+- ~~**DUDA-7 (canon, diseno-narrativo)** M-09: añadir el sentido de la empatía a la afinidad (borrador, «Cheshire como guía»).~~ En M-09 (T-178).
+- ~~**DUDA-8 (canon, diseno-narrativo)** M-08: el paso «muy grave» (−20), que solo usa el dibujo.~~ En M-08 (T-178); ya no bloquea `Campo Dibujo Negado`.
+- ~~**DUDA-9 (canon, diseno-narrativo)** El exterior no está en `bible/`: la isla, el anochecer con niebla, el mirador, el lago (+1 de cordura), la mansión, y que la sombra es la mujer de la planta 3 con su ataque (−1). Hace falta un lugar nuevo en `bible/lugares/` y lo que toque en `mundo.md`.~~ En `bible/lugares/exterior.md` (EXT-01 a EXT-07), M-16 y MUJ-08 (T-178).
 
 ## Piezas comunes
 
