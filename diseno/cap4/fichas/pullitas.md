@@ -47,13 +47,15 @@ Qué emocionante. Igual que hace un rato.
 Si buscas la salida, te aviso: no está aquí.
 
 ## Narración enriquecida
-<!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
-¿Otra vez?
-¿Qué se supone que esperas encontrar?
-¿Vamos a dar vueltas toda la noche?
-Esto ya lo hemos visto, por si no te acuerdas.
-Qué emocionante. Igual que hace un rato.
-Si buscas la salida, te aviso: no está aquí.
+<!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. Mismas frases, en una tabla para que comprobar_pasaje.py las compare (T-193; forma aprobada por el autor el 2026-12-21). -->
+| orden | frase |
+|---|---|
+| 1 | ¿Otra vez? |
+| 2 | ¿Qué se supone que esperas encontrar? |
+| 3 | ¿Vamos a dar vueltas toda la noche? |
+| 4 | Esto ya lo hemos visto, por si no te acuerdas. |
+| 5 | Qué emocionante. Igual que hace un rato. |
+| 6 | Si buscas la salida, te aviso: no está aquí. |
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->

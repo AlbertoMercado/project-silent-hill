@@ -42,8 +42,9 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 (text-colour:purple)[Cheshire: ] —[una frase de la tabla de pullitas]
 
 ## Narración enriquecida
-<!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
-(text-colour:purple)[Cheshire: ] —[una frase de la tabla de pullitas]
+<!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. La línea de relleno «—[una frase de la tabla de pullitas]» pasa a descripción, sin texto nuevo (T-193; forma aprobada por el autor el 2026-12-21). -->
+**Una frase de `_datos/cap4/pullitas`, con el formato de diálogo de Cheshire:**
+`(text-colour:purple)[Cheshire: ] —` y la frase.
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->

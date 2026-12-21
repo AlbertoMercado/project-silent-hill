@@ -1,7 +1,7 @@
 ---
 id: comun/codigo-reaccion-incompleto
 capitulo: comun
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -64,9 +64,30 @@ Se levanta sin apartar la vista.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+(if:$codigo's intentos <= 1)[Cheshire mira el código y frunce el ceño. Lo recorre con un dedo, de principio a fin, y se detiene antes de lo que esperaba, con el dedo en el aire.
+
+(text-colour:purple)[Cheshire: ] —¿Ya está? ¿Eso es todo? —ladea la cabeza—. Se te ha quedado algo por el camino.
+
+Da unos golpecitos en el suelo con la bota, esperando a que le des lo demás. El golpeteo suena hueco en la oscuridad.]\
+(else-if:$codigo's intentos is 2)[Cheshire ni siquiera termina de mirarlo. Resopla, y el sonido se apaga enseguida, como si la oscuridad se lo tragara. Luego se cruza de brazos.
+
+(text-colour:purple)[Cheshire: ] —Otra vez a medias. No me sirven los trozos, ¿sabes? O me lo das entero, o no me lo des.
+
+La oscuridad se estrecha a su alrededor, impaciente, como un público que ya se aburre.]\
+(else:)[Cheshire suspira y se acuclilla, con los codos en las rodillas, para quedar a tu altura. Las botas crujen al doblarse. Habla despacio, como quien se lo explica a un niño.
+
+(text-colour:purple)[Cheshire: ] —Escúchame bien. Al final del camino que acabas de recorrer apareció algo escrito. Entero. No una parte: todo. Eso es lo que quiero. Cópialo tal cual, de principio a fin.
+
+Se levanta sin apartar la vista.
+
+(text-colour:purple)[Cheshire: ] —Te espero. Pero no eternamente.]
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- Nivel 1: «El golpeteo suena hueco en la oscuridad» (sonido; los golpecitos con la bota, ya en la narración).
+- Nivel 2: «y el sonido se apaga enseguida, como si la oscuridad se lo tragara» (sonido; el resoplido, ya en la narración). «Luego» enlaza con «se cruza de brazos», que estaba en la misma frase.
+- Nivel 3: «Las botas crujen al doblarse» (sonido; el gesto de acuclillarse, ya en la narración).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
