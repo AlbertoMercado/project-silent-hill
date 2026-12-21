@@ -322,6 +322,9 @@ flowchart TD
   n46["_frag/cap4/persecucion/huida"]
   n47["_frag/cap4/pullita"]
   n48["_frag/codigo/comprobar"]
+  cm1["_frag/comun/recapitulacion/primera"]
+  cm2["_frag/comun/recapitulacion/reintento"]
+  cm3["_frag/comun/dibujo"]
   n49["_frag/codigo/generar"]
   n50["_frag/cordura/cambiar"]
   n51["_frag/verdad/completar"]
@@ -429,6 +432,9 @@ flowchart TD
   n17 --> n51
   n17 --> n53
   n17 --> n54
+  n18 --> cm1
+  n18 --> cm2
+  n19 --> cm3
   n18 --> n6
   n18 --> n48
   n19 --> n2
@@ -575,10 +581,13 @@ Sacada del código (T-188): todas las flechas que ve `comprobar_grafo.py`, tambi
 | Papeles Lectura | _frag/verdad/pagina | siempre |
 | Recapitulación | Comprobación del código | enlace de enviar (común) |
 | Recapitulación | _frag/codigo/comprobar | en el enlace de enviar la clave |
+| Recapitulación | _frag/comun/recapitulacion/primera | primera petición: el texto, común con el cap. 3 (T-196) |
+| Recapitulación | _frag/comun/recapitulacion/reintento | ya hay un código cargado: el texto, común con el cap. 3 (T-196) |
 | Valla Dibujo | Campo Abierto | caminos de la valla |
 | Valla Dibujo | Fuera de Blackwood | caminos de la valla |
 | Valla Dibujo | _datos/cap4/caminos/valla | siempre: la tabla de caminos |
 | Valla Dibujo | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |
+| Valla Dibujo | _frag/comun/dibujo | siempre: la descripción del dibujo, común con el cap. 3 (T-196) |
 | Valla Rota | Campo Abierto | caminos |
 | Valla Rota | Fuera de Blackwood | caminos |
 | Valla Rota | Valla Dibujo | «Recoger el papel»: dibujo en_valla, Cheshire no está y (no la vio en la valla o ya la vio buscando) (D4-11) |

@@ -668,9 +668,15 @@ flowchart TD
     c11["_frag/verdad/navegacion"]
     c12["_frag/verdad/completar"]
     c13["_frag/verdad/reaccion"]
+    c14["_frag/comun/recapitulacion/primera"]
+    c15["_frag/comun/recapitulacion/reintento"]
+    c16["_frag/comun/dibujo"]
   end
   p1 --> c3
   p1 --> c2
+  p1 --> c14
+  p1 --> c15
+  p18 --> c16
   p2 --> p3
   p2 --> p5
   p6 --> p7
@@ -805,6 +811,8 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 |---|---|---|
 | Recapitulación | _frag/codigo/comprobar | en el enlace de enviar el código |
 | Recapitulación | Comprobación del código | enlace de enviar el código |
+| Recapitulación | _frag/comun/recapitulacion/primera | primera petición: el texto, común con el cap. 4 (T-196) |
+| Recapitulación | _frag/comun/recapitulacion/reintento | ya hay un código cargado: el texto, común con el cap. 4 (T-196) |
 | Inicio | _frag/cap3/estado_inicial | primera vez (aún no existe c3) |
 | Inicio | _frag/cap3/hall/menu | siempre; antes, Cheshire tras la escalera si cheshire_hall es esperando |
 | Hall | _frag/cap3/hall/hartmann | consulta es hartmann_sale (una vez: pasa a abierta) |
@@ -841,6 +849,7 @@ La condición es texto libre. «en el enlace» = el cambio va dentro del `(link:
 | Cafetería Mesa | Cafetería Cola | ir a la barra; cola pendiente |
 | Cafetería Mesa | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Cafetería Dibujo | Cafetería Cola | ir a la barra; cola pendiente |
+| Cafetería Dibujo | _frag/comun/dibujo | siempre: la descripción del dibujo, común con el cap. 4 (T-196) |
 | Cafetería Dibujo | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
 | Cafetería Cola | Cafetería Mesa | acercarse a la mesa; sin el Dibujo |
 | Cafetería Cola | Hall | volver (en el enlace: consulta oculta pasa a hartmann_sale) |
