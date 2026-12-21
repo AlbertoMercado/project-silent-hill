@@ -65,6 +65,8 @@ Ejemplo: `epilogo.twee`; contrato en `docs/CODIGO-ENCADENADO.md` §5.
 ### Variables temporales en `(display:)`
 Un fragmento mostrado con `(display:)` lee las variables temporales (`_x`) del pasaje que lo muestra, incluso con `(display:)` anidados. Si una no está definida, sale un error **en pantalla**, no en consola. Antes de cada `(display:)` hay que poner las que el fragmento lee (las dice su comentario `lee:`).
 
+Al revés no es simétrico (T-191, cap. 4): una temporal **nueva** que el fragmento crea con `(set:)` no llega al pasaje que lo muestra (fuera del `(display:)` «no existe»), pero una que el pasaje **ya tenía** sí se modifica. Así devuelve un fragmento un resultado: el pasaje crea antes la temporal y el fragmento la cambia. Ejemplo: `_ir` en `_frag/cap4/caminos` (la crea con el destino del camino) y `_frag/cap4/mover` (la cambia a `Ataque` si se agota la cuenta). Cuidado con lo contrario: si el fragmento usa de paso un nombre que el pasaje también usa (`_c4`, `_delta`), se lo cambia.
+
 ### Campos de texto
 `(input: bind $variable)` con una variable de historia suelta (`$combinacion`, `$codigo_capitulo_anterior`), creada vacía en `Estado inicial`. No se ha comprobado que `bind` acepte una propiedad de datamap, y el lector de Jorge no lee variables temporales. Lo escrito se pasa a `$estado` dentro del `(link:)` que comprueba. Ejemplos: `Candado` (`recepcion.twee`) y `Recapitulación`.
 
@@ -82,6 +84,15 @@ Harlowe 3.3.9 elige el pasaje de arranque **antes** de ejecutar los scripts. El 
 Harlowe no tiene forma de cambiar el destino de todos los enlaces de un pasaje: `(click: ?Link)[(goto:)]` se probó, y gana el enlace original. Por eso el desvío al Game Over es un script (`docs/JUEGO.md` §3). Para el capítulo esto significa:
 - la cordura y la afinidad solo se cambian con `_frag/cordura/cambiar` y `_frag/afinidad/cambiar`; a mano, el desvío no se entera;
 - con cordura 0, lo que hiciera el enlace (un `(set:)`) no se ejecuta.
+
+### Vaciar las opciones desde un enlace
+Para que, al pulsar un enlace, desaparezcan los demás enlaces del pasaje sin volver a mostrarlo, las opciones van en un gancho con nombre y el enlace lo vacía con `(replace:)`:
+```
+|opciones>[(display:"_datos/cap4/caminos/lago")(display:"_frag/cap4/caminos")]
+…
+(link:"Hablar con Cheshire")[…(replace:?opciones)[](link:"Continuar")[…]]
+```
+`?opciones` toma **todos** los ganchos con ese nombre del pasaje, también los que están en otra línea, y funciona aunque el `(replace:)` esté en un fragmento mostrado con `(display:)`. El `(replace:)` tiene que ejecutarse después de que el gancho esté pintado: dentro de un enlace siempre lo está; al pintar el pasaje, solo si va más abajo que el gancho. Un cambiador delante del nombre lo hace condicional: `(if:_x)|opciones>[…]`. Ejemplo: `_frag/cap4/indicio` (el cuarto paso de la cuenta deja solo el enlace al ataque, D4-38).
 
 ### `(display:)` dentro de un contenedor flex
 `(display:)` mete todo lo que pinta en un `tw-expression` (y, con `{}`, en un `tw-collapsed`), así que un `display:flex` del contenedor solo ve un hijo y `justify-content` no separa nada. Pasó con los enlaces del lector de la Verdad dentro de `.nav-libro`: «← Anterior Siguiente →» salían juntos. Se arregla en el CSS con `display:contents` en esos envoltorios (`shared/style/base.css`).

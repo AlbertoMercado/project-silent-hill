@@ -54,6 +54,9 @@ igual('dentro del papel de varias líneas no se juzga',
 igual('comentario que acaba en texto', '<!-- lee: — -->Uno.\n\nDos.', '<!-- lee: — -->Uno.\nDos.')
 caso('clase: código sin texto', mq.clase('(display:"_frag/x")') == 'X' and mq.clase('}') == 'X')
 caso('clase: narración en un hook', mq.clase('(if: _mujer)[El recuerdo.]\\') == 'N')
+caso('clase: gancho con nombre sin texto (T-191)', mq.clase('|opciones>[(display:"_frag/x")(display:"_frag/y")]\\') == 'X'
+     and mq.clase('(if:_x)|opciones>[(display:"_frag/x")]') == 'X')
+caso('clase: texto dentro de un gancho con nombre', mq.clase('|nota>[El papel cruje.]') == 'N')
 caso('clase: enlace de (link:)', mq.clase('(link: "Volver al hall")[') == 'O')
 
 # Ficheros: pasajes que no se juzgan y fichas

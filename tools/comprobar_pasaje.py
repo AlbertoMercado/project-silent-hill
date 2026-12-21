@@ -15,6 +15,9 @@ Cada una debe tener `pasaje: <nombre exacto del pasaje>`; el pasaje se busca en 
 `shared/verdad/` si la ficha es de un fragmento de la Verdad (`capitulo: verdad`, `diseno/verdad/`, docs/VERDAD.md), o en
 `shared/comun/` si es texto común (`capitulo: comun`, `diseno/comun/`, docs/JUEGO.md), o en `shared/aviso/` si es el
 aviso de contenido (`capitulo: aviso`, ficha en `diseno/comun/`).
+En un capítulo, un `(display: "X")` literal a un pasaje de `shared/comun/` cuenta como si su texto estuviera escrito en
+el pasaje (T-191): así el texto común a varios capítulos (p. ej. Recapitulación) vive una vez y cada capítulo lo compara
+con su ficha.
 Primero se comparan el texto y el markup completos, línea a línea. No cuentan: los comentarios `<!-- ... -->`
 (cabecera «lee/escribe», marca final), los espacios al final de línea ni las líneas vacías del
 principio y del final. Sí cuentan las palabras, las líneas vacías interiores y los saltos de párrafo.
@@ -244,13 +247,34 @@ def carpeta_de(capitulo, raiz=ROOT):
     return os.path.join(raiz, f'Capitulo {capitulo}', 'fuente') if capitulo.isdigit() else None
 
 
+DISPLAY_LITERAL = re.compile(r'\(display:\s*"([^"]+)"\s*\)')
+
+
+def expandir_comunes(pasajes, comunes, profundidad=4):
+    """Sustituye en cada pasaje los `(display: "X")` literales a un pasaje X de `shared/comun/` por el texto de X (sin
+    su comentario de cabecera), para que el texto común a varios capítulos se compare con la ficha de cada capítulo
+    como si estuviera escrito en el pasaje (T-191). Solo nombres literales; hasta `profundidad` niveles."""
+    def expandir(texto, nivel):
+        if nivel == 0:
+            return texto
+        return DISPLAY_LITERAL.sub(
+            lambda m: expandir(re.sub(r'^\s*<!--.*?-->', '', comunes[m.group(1)]['text'], count=1, flags=re.S), nivel - 1)
+            if m.group(1) in comunes else m.group(0), texto)
+    return {n: dict(p, text=expandir(p['text'], profundidad)) for n, p in pasajes.items()}
+
+
 def pasajes_del_capitulo(n, raiz=ROOT):
+    """Pasajes de la carpeta de una ficha; los de un capítulo, con los `(display:)` a `shared/comun/` ya expandidos."""
     carpeta = carpeta_de(str(n), raiz)
     if carpeta is None:
         return None
     if not os.path.isdir(carpeta):
         return None
-    return lt.collect([carpeta])[0]
+    pasajes = lt.collect([carpeta])[0]
+    comun = os.path.join(raiz, 'shared', 'comun')
+    if str(n).isdigit() and os.path.isdir(comun):
+        pasajes = expandir_comunes(pasajes, lt.collect([comun])[0])
+    return pasajes
 
 
 def enriquecida_de(ficha_texto):

@@ -11,7 +11,7 @@ Se mira la fuente línea a línea. Cada línea es:
   N  narración (texto visible que no es diálogo),
   D  diálogo (empieza por la etiqueta de hablante con color, `(text-colour:…)[Nombre:]`, también dentro de un hook),
   O  opción (`[[…]]`, `(link…`, `(click…`, también dentro de un `(if:)[…]`),
-  X  código sin texto visible (`(set:)`, `(display:)`, `{`, `}`, `]`, comentarios…) o un bloque HTML propio
+  X  código sin texto visible (`(set:)`, `(display:)`, `{`, `}`, `]`, un gancho con nombre `|opciones>[…]`, comentarios…) o un bloque HTML propio
      (`<span class="titulo">`, un documento en `<div class="pagina-libro">`), que va con sus líneas vacías.
 Solo se juzgan dos líneas con texto separadas únicamente por líneas vacías: N-N y D-D sin vacía; N-D y D-N con una;
 N u D seguida de la primera opción, con una. Entre medias de una línea X no se juzga nada (el código puede pintar
@@ -36,6 +36,7 @@ import sys
 APERTURA_HOOK = re.compile(r'\((if|else-if|unless|else|when|elseif):')
 OPCION = re.compile(r'(\[\[|\((link|click|cycling-link|dropdown)[\w-]*:|<div class="nav-libro")')
 DIALOGO = re.compile(r'\(text-colou?r:[^)]*\)\[')
+GANCHO_NOMBRE = re.compile(r'\|\w+>\[')   # gancho con nombre de Harlowe, `|opciones>[` (T-191)
 SECCIONES_FICHA = ('## Narración', '## Narración enriquecida')
 
 
@@ -55,17 +56,26 @@ def _fin_macro(s, i):
 
 
 def _sin_aperturas(s):
-    """Quita lo que abre o cierra un hook al principio de la línea: `}`, `{`, `]`, `(if: …)[`, `(else:)[`…"""
+    """Quita lo que abre o cierra un hook al principio de la línea: `}`, `{`, `]`, `(if: …)[`, `(else:)[`, un gancho con
+    nombre `|opciones>[` y `(if: …)|opciones>[` (T-191)…"""
     while True:
         s = s.lstrip()
         if s[:1] in ('{', '}', ']'):
             s = s[1:]
+            continue
+        m = GANCHO_NOMBRE.match(s)
+        if m:
+            s = s[m.end():]
             continue
         m = APERTURA_HOOK.match(s)
         if m:
             j = _fin_macro(s, 0)
             if s[j:j + 1] == '[':
                 s = s[j + 1:]
+                continue
+            m = GANCHO_NOMBRE.match(s, j)
+            if m:
+                s = s[m.end():]
                 continue
         return s
 
@@ -79,7 +89,8 @@ def _texto_visible(s):
             continue
         out.append(s[i])
         i += 1
-    t = re.sub(r'<[^>]+>', '', ''.join(out))
+    t = re.sub(r'\|\w+>|<\w+\|', '', ''.join(out))   # nombres de gancho: |nombre>[…] y […]<nombre|
+    t = re.sub(r'<[^>]+>', '', t)
     t = re.sub(r'[\[\]{}\\]|\$\w+|\b_\w+', '', t)
     return bool(re.search(r'\w', t))
 

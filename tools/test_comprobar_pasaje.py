@@ -104,6 +104,15 @@ for nombre, linea in (('viñeta', '- Si tiene el cuchillo, lo saca.'), ('título
     caso(f'formas: avisa de {nombre}', cp.formas_dudosas('**Bloque A**\nEntra.\n' + linea), False)
 caso('formas: un diálogo que termina en dos puntos no es condición',
      cp.formas_dudosas('**Bloque A**\nCuando vuelve a mirar, la chica ya no está. Dice algo, y lee en voz alta:'), True)
+# T-191: un (display:) literal a un pasaje de shared/comun/ cuenta como su texto
+COMUN = {'_frag/comun/eco': {'text': '<!-- lee: — | escribe: — -->El eco no responde.', 'tags': []}}
+CON_DISPLAY = TEXTO.replace('El eco no responde.', '(display: "_frag/comun/eco")')
+caso('display a shared/comun: se expande y coincide',
+     cp.comparar(ficha(), cp.expandir_comunes(pasajes(CON_DISPLAY), COMUN)), True)
+caso('display a shared/comun sin expandir: no coincide', cp.comparar(ficha(), pasajes(CON_DISPLAY)), False, 'no coincide')
+caso('display a un pasaje que no es común: se deja tal cual',
+     cp.comparar(ficha(), cp.expandir_comunes(pasajes(TEXTO.replace('El eco no responde.', '(display: "Otro")')), COMUN)),
+     False, 'no coincide')
 caso('capitulo desconocido -> sin carpeta', [] if cp.carpeta_de('x', '/r') is None else [cp.carpeta_de('x', '/r')], True)
 
 print(f'\n{"TODO CORRECTO" if not fallos else str(fallos) + " FALLO(S)"}')

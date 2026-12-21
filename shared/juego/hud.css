@@ -24,3 +24,10 @@
 @media (prefers-color-scheme: light){
   #hud{ background: rgba(245,245,245,.7); color:#111; }
 }
+
+/* Hueco para la barra fija en los pasajes que la muestran (sin la etiqueta no-hud; T-005, T-121). --alto-hud la pone el
+   script «HUD JS» con la altura real de la barra; 4.5rem si aún no la ha medido. Antes estaba repetido en el CSS de cada
+   capítulo (T-191). Va después de shared/style/base.css, así que gana al padding-top de escena-sin-titulo. */
+tw-story tw-passage:not([tags~="no-hud"]) {
+  padding-top: calc(var(--alto-hud, 4.5rem) + 1rem) !important;
+}
