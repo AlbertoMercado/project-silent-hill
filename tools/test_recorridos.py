@@ -112,6 +112,9 @@ def opciones(snap, entradas_=None):
     return ops
 
 
+# Único enlace del Game Over (_frag/juego/reiniciar, shared/juego/juego.twee): (restart:) recarga la página y el paseo
+# perdería su contexto. Un paseo termina ahí, como en un final (T-187: en el cap. 4 la persecución lleva a menudo al Game Over).
+ENLACE_REINICIO = "Volver a empezar el capítulo"
 MAX_PANTALLAS = 5000
 PASEOS = 40          # paseos aleatorios con semilla (cubren combinaciones de estado)
 MAX_PASOS = 300
@@ -220,7 +223,7 @@ def _pasear(args):
         _page.evaluate(JS_CAMINO, {'camino': [], 'final': True})
         snap = normalizar(_page.evaluate(JS_SNAP))
         pasos.append(snap)
-        if not snap["enlaces"]:
+        if not snap["enlaces"] or snap["enlaces"] == [ENLACE_REINICIO]:
             break
         ops = opciones(snap)
         _page.evaluate(JS_CAMINO, {'camino': [ops[rng.randrange(len(ops))]], 'final': False})
