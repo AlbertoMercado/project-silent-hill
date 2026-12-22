@@ -6,17 +6,16 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-22, al cerrar la sesión de `arte` sobre el póster y las escenas del cap. 4._
+_Actualizado: 2026-12-22, al terminar T-198 (el dibujo de Justin en los caps. 3 y 4)._
 
-**Abre con:** `Rol: implementacion. Tarea: T-198` (meter el dibujo de Justin en los caps. 3 y 4). Va antes que T-190 para que el autor, al jugar el cap. 4, ya vea el dibujo.
+**Abre con:** el autor juega el cap. 4 y decide DUDA-10 (D4-35 a D4-39 de `diseno/cap4/diseno.md`); con eso, `Rol: implementacion. Tarea: T-190` pasa las 46 fichas a `verificada`.
 
-**Qué es:** el texto que describe el dibujo es común a los dos capítulos (`shared/comun/dibujo.twee`), pero la imagen no sale en ninguno. La buena es `Concept Art/Personajes/Justin/Dibujo de Justin - Cheshire felina v2.0.png`; la v1.0 no se usa (spoiler: brazos sin guantes).
+**Qué es:** el cap. 4 está implementado y con sus imágenes; solo falta que el autor lo dé por bueno.
 
 **Proceso:**
-1. Leer `docs/ROLES.md`, `prompts/roles/implementacion.md`, `docs/HARLOWE-TRAMPAS.md`, `shared/comun/dibujo.twee` y las fichas `diseno/cap3/fichas/cafeteria-dibujo.md` y `diseno/cap4/fichas/valla-dibujo.md`.
-2. El fragmento se muestra a mitad de frase: decidir dónde va la imagen sin partirla. Modelo: las imágenes del cap. 2 (`resources/images/`, clase `espejo-img`).
-3. `tools/build.sh` y `test_recorridos.py` de los caps. 3 y 4, `comprobar_pasaje.py`, `comprobar_flujo.sh`, y ver la imagen en Chromium. Volver a publicar el cap. 3 solo con el sí del autor.
-4. Después: el autor juega el cap. 4 y decide DUDA-10 (D4-35 a D4-39 de `diseno/cap4/diseno.md`); con eso, T-190 pasa las 46 fichas a `verificada`.
+1. Leer `docs/ROLES.md`, `prompts/roles/implementacion.md` y DUDA-10 en `diseno/cap4/diseno.md`.
+2. Aplicar lo que el autor pida al jugarlo, siempre desde su ficha, y pasar las fichas a `verificada` (un paso de ficha por subida).
+3. `tools/build.sh 4`, `test_recorridos.py 4`, `comprobar_pasaje.py diseno` y `comprobar_flujo.sh`.
 
 **Dónde se quedó:**
 - **Arte del cap. 4:** póster (sin título y «El exterior»), `Campo abierto`, `La sombra` y el dibujo de Justin v2.0, aprobados y en `diseno/arte/registro.md`. Idea sin empezar: el lago con el reflejo (`_frag/cap4/lago/reflejo`).
@@ -31,7 +30,7 @@ _Actualizado: 2026-12-22, al cerrar la sesión de `arte` sobre el póster y las 
 |---|---|---|---|---|
 | T-190 | implementacion | Cap. 4 implementado en `Capitulo 4/fuente/` (las 46 fichas en `implementada`). Dorado grabado (`tests/dorado/capitulo-4.json`; regrabado en T-194 con la clave incompleta). Falta que el autor juegue el capítulo (fichas a `verificada`) | — | abierta |
 | T-197 | diseno-narrativo | Aspecto exterior de la mansión (EXT-05, EXT-07 no lo definen): el autor acepta el del póster del cap. 4 (2026-12-22): caserón victoriano oscuro, torre central puntiaguda, tejados a dos aguas con buhardillas y chimeneas, porche con escalones de piedra y ventanas encendidas. Llevarlo a `bible/lugares/exterior.md` con el sí del autor, antes de diseñar el cap. 5. Referencia: `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 v1.0.png` | — | abierta |
-| T-198 | implementacion | Mostrar el dibujo de Justin en los caps. 3 y 4: `Concept Art/Personajes/Justin/Dibujo de Justin - Cheshire felina v2.0.png` (no la v1.0: spoiler), junto a su descripción común en `shared/comun/dibujo.twee`, que muestran `Cafetería Dibujo` y `Valla Dibujo` a mitad de frase. Copia para el juego en `Capitulo N/build/resources/images/`, como las imágenes del cap. 2; texto sin cambios; comprobar los dorados de los dos capítulos. El cap. 3 ya está publicado: hay que volver a publicarlo, con el sí del autor | — | abierta |
+| T-201 | arquitectura | `.gitignore` ignora `Capitulo 3/build/` entero: la imagen de T-198 se añadió con `git add -f`, y una nueva pasaría inadvertida y no se publicaría. Ignorar solo el HTML (`Capitulo 3/build/index.html`) y hacer lo mismo con el del cap. 4, que hoy no se ignora | — | abierta |
 | T-199 | diseno-narrativo | El llavero de peluche de Cheshire (CHE-03) es un regalo **posterior** al dibujo felino de Justin (autor, 2026-12-22); la biblia no lo dice (CHE-14 solo lo relaciona con su estilo). Falta que el autor diga quién se lo regala y cuándo; probable spoiler | — | abierta |
 | T-200 | arquitectura | `tools/imagen_arte.py`: orden `comparar <antes> <despues> <salida.png>` (diferencia de dos imágenes del mismo tamaño, multiplicada ×4, para ver que una edición de Gemini solo cambió lo pedido) y opción `--aclarar N` en `recortar` (destapa lo que se esconde en una silueta). En la sesión de arte del cap. 4 se hizo a mano cuatro veces con PIL (`ImageChops.difference`, `ImageEnhance.Brightness`). Con ellas, una línea en la skill `arte`, paso 3 | — | abierta |
 | T-038 | diseno-capitulos | Verdad en fragmentos desde el cap. 4 (M-11 y su tabla; P-002; P-11 = 6). **Cap. 4 hecho** (D4-17 a D4-20: un solo soporte, excepción del autor). Queda el reparto de los caps. 5-7: cada uno con al menos un soporte más de los fragmentos que reparte, compensar a quien sale del cap. 4 con 0 o 1, y el 6 legible en el cap. 7 para quien llegue con 5; el diseño lo demuestra con una tabla de recorridos. Se hace con el diseño de cada capítulo | — | abierta |

@@ -65,7 +65,7 @@ Cheshire coge aire y echa a correr. Samantha levanta el brazo un segundo para de
      El estado ya cambió en «Recoger el papel». Termina con los caminos de la valla (lugar sigue siendo valla).
      La descripción del dibujo es común con Cafetería Dibujo del cap. 3 (_frag/comun/dibujo, T-196).
      Ficha: diseno/cap4/fichas/valla-dibujo.md. -->Samantha se agacha y recoge el trozo de papel. Está doblado y algo húmedo por la hierba. Con curiosidad y cuidado, lo desdobla y se encuentra con un dibujo que le llama la atención.
-La (display:"_frag/comun/dibujo")
+La (display:"_frag/comun/dibujo")\
 Samantha mira a su alrededor: la valla, la hierba, la niebla. No hay nadie. Solo se oye la brisa entre los alambres. No sabe cómo ha llegado hasta aquí. Dobla el papel con cuidado y lo guarda.
 
 (display:"_datos/cap4/caminos/valla")(display:"_frag/cap4/caminos")
