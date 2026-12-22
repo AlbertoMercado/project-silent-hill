@@ -6,7 +6,7 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-22, al terminar T-200 a T-203 (herramientas de arte, `.gitignore` y `comparar_dorado.py`)._
+_Actualizado: 2026-12-22, al cerrar la sesión de T-199 (el llavero, `diseno-narrativo`) y T-200 a T-203 (herramientas, `arquitectura`)._
 
 **Abre con:** el autor termina de jugar el cap. 4 y lo da por bueno (DUDA-10 ya está resuelta: D4-36, con el alcance no hay pullita); con eso, `Rol: implementacion. Tarea: T-190` pasa las 46 fichas a `verificada`.
 
@@ -21,8 +21,10 @@ _Actualizado: 2026-12-22, al terminar T-200 a T-203 (herramientas de arte, `.git
 - **Arte del cap. 4:** póster (sin título, «El exterior» y el avance «Coming Soon»), `Campo abierto`, `La sombra` y el dibujo de Justin v2.0, aprobados y en `diseno/arte/registro.md`. Idea sin empezar: el lago con el reflejo (`_frag/cap4/lago/reflejo`).
 - **Cap. 4:** implementado, las 46 fichas en `implementada`; falta que el autor termine de jugarlo (T-190). DUDA-10 resuelta: cuando Cheshire alcanza a Samantha no hay pullita ni su −5 (D4-36); D4-35 y D4-37 a D4-39, como estaban.
 - **Otras abiertas:** T-204 (la torre de la mansión, cap. 5), T-038 (reparto de la Verdad en los caps. 5-7).
-- **Ramas:** esta sesión trabajó directamente en `integration`, con aprobación del autor en cada subida (`a6bd1ed`, `833acc1`, `65311df`). `capitulo4-arte` ya está fusionada (2026-12-22). `capitulo-4` ya no existe en GitHub. Antes: `capitulo-4` fusionada en `integration` (avance directo, con aprobación del autor, 2026-12-21); vista previa de `integration` en Netlify: https://6b2983b05a21da0cf181c356--the-samantha-sh-project.netlify.app (producción sin tocar). `capitulo-4-implementacion` era una copia de seguridad: borrarla a mano en GitHub. `master` = `integration` de antes del 2026-12-18. Ramas fusionadas que siguen en GitHub y hay que borrar a mano (el proxy rechaza el borrado): `regla-preparacion`, `borrador-fragmento-2`, `borrador-f2-reaccion`, `cierre-fragmento-2`, `cierre-sesion-f2`, `verdad-f2-canon`, `verdad-f2-fichas`, `verdad-f2-narracion`, `verdad-f2-enriquecida`, `verdad-f2-aprobada`, `verdad-f2-implementacion`, `verdad-f2-temporal`, `web-ch3-prompts` y `web-ch2-marta-cutout`.
-- **CI:** `833acc1` (D4-36, con `recorridos (4)`) y `d956221` en verde. Regla: un paso de ficha por subida.
+- **Ramas:** se trabaja directamente en `integration`, con aprobación del autor en cada subida; `master` = `integration` de antes del 2026-12-18. Casi todas las ramas fusionadas ya no están en GitHub; de las nuestras queda `capitulo4-arte` (fusionada), que se borra a mano si el autor quiere. Las `web-…` son de Jorge. Vista previa de `integration` en Netlify del 2026-12-21, anterior a D4-36: https://6b2983b05a21da0cf181c356--the-samantha-sh-project.netlify.app (producción sin tocar).
+- **Web:** desde el PR 20 (Jorge, 2026-12-22), `web/series.json` lleva el cap. 4 como borrador (`draft`).
+- **Canon del fragmento 4:** el llavero de Cheshire es un regalo de Justin (CHE-16). En qué salida se lo da y qué se dicen se decide al preparar ese fragmento.
+- **CI:** `833acc1` (D4-36, con `recorridos (4)`) y `c102c16` en verde; en `e196847` (T-200 a T-203) faltaba por terminar `codigo`. Regla: un paso de ficha por subida.
 - **PR:** ninguna abierta.
 
 | id | rol responsable | tarea | bloquea a | estado |
