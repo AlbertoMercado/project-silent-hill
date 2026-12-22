@@ -40,7 +40,7 @@ Ver `docs/FLUJO-DE-TRABAJO.md` y `prompts/`. La IA propone y revisa; el autor de
 ## Antes de dar nada por terminado
 - `python3 tools/lint_twee.py "Capitulo N/fuente" shared/logic` sin enlaces rotos ni pasajes vacíos nuevos.
 - `tools/build.sh N` compila y `python3 tools/test_recorridos.py N` pasa (ver `docs/TESTS.md`; si el cambio de texto es intencionado, regrabar con `--actualizar` en el mismo commit).
-- `tools/comprobar_flujo.sh` sin fallos (es lo que ejecuta la CI en el trabajo `flujo`).
+- `tools/comprobar_flujo.sh` sin fallos (es lo que ejecuta la CI en el trabajo `basico`).
 - Si tocaste el código entre capítulos (`shared/logic/codigo*.twee`): `python3 tools/test_codigo.py`.
 - Si tocaste el lector de la Verdad (`shared/logic/verdad.twee`) o un fragmento (`shared/verdad/`): `python3 tools/test_verdad.py`.
 - Si tocaste `shared/juego/` (HUD, cordura, Game Over, reacciones al código): `python3 tools/test_juego.py` y `python3 tools/test_codigo_reaccion.py`.

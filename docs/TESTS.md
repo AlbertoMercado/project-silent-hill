@@ -7,7 +7,7 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 |---|---|---|
 | Estático | Enlaces rotos, variables sin asignar, pasajes vacíos; también los destinos indirectos `_destino` y la clave `"pasaje"` de las tablas `datos` (T-059) | `tools/lint_twee.py` |
 | Compilación | Tweego compila con Harlowe 3.3.9 | `tools/build.sh N` |
-| Flujo por roles | Fichas, pendientes, diseño de capítulo vs. enlaces, pasaje vs. ficha, revisión mecánica de texto (markup roto) | `tools/comprobar_flujo.sh` (trabajo `flujo` de la CI) |
+| Flujo por roles | Fichas, pendientes, diseño de capítulo vs. enlaces, pasaje vs. ficha, revisión mecánica de texto (markup roto) | `tools/comprobar_flujo.sh` (trabajo `basico` de la CI) |
 | **Recorridos** | Se recorre el grafo de pantallas y paseos aleatorios con semilla, y se comparan con un dorado | `tools/test_recorridos.py` |
 | Código entre capítulos | Lógica y tablas de `shared/logic/codigo*.twee`: la palabra del cap. 2 al empezar el cap. 3 (antiguas, normalización, el contador de intentos con su tope de 3, T-080) y, desde el cap. 4, `PALABRA_REGISTRO_C_A` (piezas, longitudes por versión, letras y carácter de control, versiones antiguas con `desconocido`) e ida y vuelta (ver `docs/CODIGO-ENCADENADO.md`; P-003) | `tools/test_codigo.py` (trabajo `codigo` de la CI; `--estatico`, sin navegador, va en `comprobar_flujo.sh`) |
 | Lector de la Verdad | `shared/logic/verdad.twee`: siguiente fragmento, paginación, «completo», la Verdad suma una vez, reacción; y los fragmentos reales de `shared/verdad/` sin errores, con las acotaciones visibles y cada reacción con sus temporales (T-177; ver `docs/VERDAD.md`) | `tools/test_verdad.py` (trabajo `codigo` de la CI) |
@@ -16,7 +16,7 @@ Objetivo: poder dar por bueno un HTML generado sin jugarlo entero a mano.
 | Aviso de contenido | `_frag/aviso/continuar`: cada capítulo empieza en el aviso común y «Continuar» lleva a su pasaje `inicio-capitulo`; error visible si falta; «no volver a mostrar este aviso» (T-074) lo salta en el otro capítulo, en una carga nueva y tras `(restart:)` (ver `docs/JUEGO.md` §6) | `tools/test_aviso.py` (trabajo `codigo` de la CI) |
 | Combinaciones alcanzables | Qué combinaciones de decisiones alcanza un capítulo al terminar y qué palabra escribe para cada una; avisa si aparece una nueva (cota inferior: paseos aleatorios). Guarda la lista en `tests/combinaciones/`, que usa `test_codigo.py --estatico` | `tools/contar_combinaciones.py N [--paseos 3000] [--guardar]` (a mano; lento, fuera de la CI). En el cap. 3, `tools/confirmar_combinaciones.py` juega una ruta por cada una de las 14 (T-041) |
 
-Un capítulo **a medio migrar** (con `Capitulo N/deployment/`, como el 3 hasta T-126) no se publica (`deploy.yml`, `tools/portada.py`), no tiene test de recorridos (`tools/capitulos_afectados.sh`) y `comprobar_flujo.sh` compara su grafo con `comprobar_grafo.py N --parcial` (solo lo ya migrado). Al borrar el `deployment` todo eso pasa a ser lo normal.
+Un capítulo **a medio migrar** (con `Capitulo N/deployment/`, como el 3 hasta T-126) no se publica (`deploy.yml`, `tools/portada.py`), no tiene test de recorridos (`tools/pruebas_ci.py`) y `comprobar_flujo.sh` compara su grafo con `comprobar_grafo.py N --parcial` (solo lo ya migrado). Al borrar el `deployment` todo eso pasa a ser lo normal.
 
 ## Cómo funcionan los recorridos
 1. Un navegador (Chromium con Playwright) abre el HTML y hace clic en cada opción hasta no encontrar pantallas nuevas (**grafo de pantallas**).
@@ -51,8 +51,19 @@ python3 tools/test_recorridos.py 2 --seleccionar 200   # (rara vez) elegir de nu
 ```
 Código de salida 0 = idéntico al dorado; 1 = diferencias.
 
-## Qué capítulos se prueban en la CI
-Solo los que han cambiado (`tools/capitulos_afectados.sh`): un capítulo se prueba si cambia su `fuente/` o sus dorados, y **todos** si cambia algo compartido (`shared/`, `tools/build.sh`, el propio test o el workflow). Cada capítulo corre en un trabajo paralelo. En local, siempre puedes lanzar `python3 tools/test_recorridos.py N`.
+## Qué se prueba en la CI
+`.github/workflows/build.yml` está hecho para gastar pocos minutos: con el repo privado, GitHub da 2.000 al mes y cobra cada trabajo por minutos enteros. En diciembre de 2026 se gastaron unos 4.200, la mayoría en repetir pruebas idénticas (T-205).
+- **`basico`**, en cada subida (alrededor de un minuto): lint y build de los caps. 1 y 2, `comprobar_flujo.sh` y qué pruebas con navegador hacen falta.
+- **`navegador`**, un trabajo por prueba pendiente: `codigo` (las cinco piezas comunes) y `recorridos N`. `tools/pruebas_ci.py` calcula la **huella** de cada una: el resumen de todos los ficheros que pueden cambiar su resultado. Cuando pasa, se guarda un artefacto `prueba-ok-…-<huella>` (90 días), que vale para todas las ramas:
+  - **Lo que ya pasó con el mismo contenido no se repite.** Un capítulo probado en su rama no se vuelve a probar al llegar a `integration`; una subida de `bible/`, `diseno/`, `web/` o `pendientes.md` no prueba nada.
+  - **Una prueba que falla se repite en cada subida** hasta que pase, aunque la subida no toque ese capítulo.
+  - **Una subida nueva para la prueba en marcha** de la misma rama, salvo que esté probando el mismo contenido: entonces espera y, si pasa, no la repite.
+
+`python3 tools/pruebas_ci.py` enseña las huellas en local, y `--ficheros "recorridos 3"`, qué entra en una. **Si un test empieza a leer otro fichero o `tools/build.sh` otra carpeta, tiene que entrar en `prefijos()`**; si no, la CI se saltaría cambios. `tools/test_pruebas_ci.py` lo comprueba para las carpetas de `build.sh` y los módulos importados, no para los demás ficheros.
+
+**Repetirlo todo** (por ejemplo, si se sospecha del entorno): Actions → build → Run workflow → `todo`. La versión de Playwright está fijada en el workflow; cambiarla cambia todas las huellas.
+
+En local, siempre puedes lanzar `python3 tools/test_recorridos.py N`.
 
 ## Cuándo se actualiza el dorado
 Solo cuando el cambio es **intencionado** (texto reescrito, escena nueva). Flujo:

@@ -14,7 +14,7 @@
 ## Comprobaciones
 | script | qué hace |
 |---|---|
-| `comprobar_flujo.sh` | todas las comprobaciones del flujo por roles; es lo que ejecuta la CI (trabajo `flujo`) |
+| `comprobar_flujo.sh` | todas las comprobaciones del flujo por roles; es lo que ejecuta la CI (trabajo `basico`) |
 | `lint_twee.py "Capitulo N/fuente" shared/logic` | enlaces rotos, pasajes vacíos y reglas de Harlowe; ve también `(set:_destino to "X")` y la clave `"pasaje"` de las tablas `datos` (T-059), y los saltos dobles: `<br>` al final de una línea fuera de `{ }` (T-147) |
 | `test_recorridos.py N` | juega el capítulo y compara con el dorado (`--actualizar` para regrabar). Rellena los campos de texto con los valores de `entradas(N)` (la clave y el candado del cap. 3; en el cap. 4, claves del cap. 3 generadas con `test_codigo.py`); desde el cap. 3 el dorado son solo los paseos con semilla, sin el grafo entero; ver `docs/TESTS.md` |
 | `comparar_dorado.py N [--contra <rev>]` | tras regrabar un dorado con `--actualizar`: empareja cada pantalla que cambia con la vieja más parecida y enseña qué líneas de texto, variables y enlaces cambian y en cuántas pantallas, para comprobar antes del commit que solo cambia lo buscado (T-143, T-203) |
@@ -32,7 +32,7 @@
 | `maquetar_texto.py <ficheros o carpetas>` · `--aplicar` | maquetación de `bible/estilo.md` («Maquetación», T-141): líneas vacías entre narración, diálogo y opciones, en pasajes `.twee` y en la «Narración» y «Narración enriquecida» de las fichas; con `--aplicar` las pone y quita sin tocar el texto. No ve las opciones que pinta otro fragmento. Prueba: `test_maquetar_texto.py` (T-142) |
 | `diccionario-proyecto.txt` | palabras propias del proyecto para `--ortografia`; lo decide el autor |
 | `comprobar_contenido.py` | demuestra que mover ficheros de texto no cambió su contenido |
-| `capitulos_afectados.sh [base]` | capítulos cuyo test hay que ejecutar según lo cambiado |
+| `pruebas_ci.py` · `--ficheros "recorridos 3"` | qué pruebas con navegador ejecuta la CI: solo las que no han pasado ya con el mismo contenido (`docs/TESTS.md`, «Qué se prueba en la CI»); en local, enseña la huella de cada una |
 
 ## Pruebas de piezas comunes
 | script | qué prueba |
@@ -42,7 +42,7 @@
 | `test_juego.py` | HUD, cordura y Game Over (`docs/JUEGO.md`) |
 | `test_verdad.py` | lector de la Verdad (`docs/VERDAD.md`) |
 | `test_aviso.py` | aviso de contenido |
-| `test_comprobar_*.py`, `test_pendientes.py`, `test_comparar_dorado.py`, `test_revisar_texto.py`, `test_etiquetar_dialogos.py`, `test_rellenar_ficha.py`, `test_preparar_implementacion.py`, `test_prompt_arte.py` | pruebas de las propias herramientas |
+| `test_comprobar_*.py`, `test_pendientes.py`, `test_comparar_dorado.py`, `test_pruebas_ci.py`, `test_revisar_texto.py`, `test_etiquetar_dialogos.py`, `test_rellenar_ficha.py`, `test_preparar_implementacion.py`, `test_prompt_arte.py` | pruebas de las propias herramientas |
 
 ## Flujo con la IA
 | script | qué hace |
