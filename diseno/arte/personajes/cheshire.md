@@ -31,4 +31,4 @@ Cheshire: a slim teenage girl of about sixteen. Shoulder-length, messy black hai
 - Casi todas: botines de combate, no botas altas de cuero (CHE-02).
 - Varias: sin labios negros (CHE-01).
 - `Cheshire Anime Style v0.1/v0.2`: ojos cian que brillan.
-- `Dibujo de Justin - Cheshire felina v1.0.jpg`: brazos sin guantes y ojos blancos sin pupila; la ficha del cap. 3 dice guantes, ojos rasgados con pupila de rendija y sonrisa ancha. Se queda por el estilo; si se rehace, con lo que dice la ficha.
+- `Dibujo de Justin - Cheshire felina v1.0.jpg`: brazos sin guantes y ojos blancos sin pupila; la ficha del cap. 3 dice guantes, ojos rasgados con pupila de rendija y sonrisa ancha. Rehecho según la ficha en la `v2.0` (2026-12-22); la `v1.0` se queda solo como referencia de técnica.
