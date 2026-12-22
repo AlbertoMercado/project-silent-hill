@@ -59,7 +59,7 @@ Solo cuando el cambio es **intencionado** (texto reescrito, escena nueva). Flujo
 1. Compila y ejecuta el test: falla y lista las diferencias.
 2. Compruebas que son exactamente las que querías.
 3. `--actualizar`, y el cambio del dorado va **en el mismo commit** que el cambio de texto. Así el diff de `tests/dorado/` es el registro de qué ha cambiado en el juego.
-4. `python3 tools/comparar_dorado.py N` enseña qué líneas cambian en cada pantalla regrabada: el diff de git del dorado es ilegible, porque una pantalla que cambia sale como borrada y otra nueva (T-143).
+4. `python3 tools/comparar_dorado.py N` enseña qué líneas de texto, variables y opciones cambian, y en cuántas pantallas (empareja cada una con la vieja más parecida; T-203): el diff de git del dorado es ilegible, porque una pantalla que cambia sale como borrada y otra nueva (T-143).
 
 ## Refactors de estado (sin cambiar el texto)
 Un refactor que solo cambia **cómo se guarda** el estado no regraba el dorado: debe pasar tal cual. Para eso `tools/test_recorridos.py` normaliza el dorado y las pantallas nuevas antes de comparar:

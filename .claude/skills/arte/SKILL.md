@@ -84,9 +84,11 @@ S=<directorio temporal de la sesión>
 python3 tools/imagen_arte.py info "<imagen>"
 python3 tools/imagen_arte.py cuadricula "<imagen>" "$S/cuadricula.png"
 python3 tools/imagen_arte.py recortar "<imagen>" x0 y0 x1 y1 "$S/zona.png" --zoom 3
+python3 tools/imagen_arte.py recortar "<imagen>" x0 y0 x1 y1 "$S/silueta.png" --aclarar 4
+python3 tools/imagen_arte.py comparar "<antes>" "<después>" "$S/diferencia.png"
 ```
 
-Mira la cuadrícula para dar con las coordenadas y amplía lo pequeño: caras lejanas, una ventana, las manos, el pelo, las botas. Usa Read con los PNG para verlos.
+Mira la cuadrícula para dar con las coordenadas y amplía lo pequeño: caras lejanas, una ventana, las manos, el pelo, las botas. Usa Read con los PNG para verlos. En una silueta o una zona muy oscura, `--aclarar` enseña lo que esconde (piel, rasgos, un spoiler). Tras cada edición de Gemini, `comparar` con la versión anterior: lo negro no ha cambiado, y solo debería verse lo que se pidió.
 
 Contesta al autor con:
 1. **Qué funciona**: composición, a quién se reconoce, lo que pide la escena.
@@ -126,6 +128,12 @@ python3 tools/titulo_poster.py "Concept Art/Posters/Capitulo N/Poster Capitulo N
 ```
 
 Misma tipografía en todos los capítulos desde el 3 (Zilla Slab Bold, color hueso). Se guardan las dos versiones: sin título y con título. Revisa el resultado con un recorte de la franja inferior. Los pósters de los caps. 1 y 2 no se retocan (decidido por el autor, 2026-12-16).
+
+**Avance de un capítulo sin publicar:** con `--avance` en lugar de `--titulo`, sobre el póster **sin título**, pone una franja con «COMING SOON» y «CAPÍTULO N». `--centro` es la altura de la franja en píxeles (mírala en la cuadrícula): que tape a los personajes sin que asome un trozo de cabeza por arriba. Se guarda como `Poster Capitulo N - Avance v1.0.png`.
+
+```bash
+python3 tools/titulo_poster.py "Concept Art/Posters/Capitulo 4/Poster Capitulo 4 v1.0.png" "$S/avance.png" --capitulo 4 --avance --centro 602
+```
 
 ## 7. Registro
 
