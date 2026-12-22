@@ -34,7 +34,22 @@
         "shared/verdad",
         "Capitulo 3/fuente"
       ],
+      "resources": "Capitulo 3/build/resources",
       "scenes": "03-scenes.json"
+    },
+    {
+      "id": "04",
+      "source": [
+        "shared/style",
+        "shared/logic",
+        "shared/aviso",
+        "shared/juego",
+        "shared/comun",
+        "shared/verdad",
+        "Capitulo 4/fuente"
+      ],
+      "resources": "Capitulo 4/build/resources",
+      "draft": true
     }
   ],
   "carry": {
