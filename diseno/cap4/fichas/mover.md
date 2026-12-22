@@ -25,7 +25,7 @@ Aplica lo que pasa al moverse de una ubicación a otra.
 - `lugar` pasa al destino. Al salir del lago, `lago` vuelve a sin_beber.
 - **Con Cheshire acompañando:** destino sin_visitar o visitada → con_cheshire (llegada nueva: puede haber charla); destino con_cheshire → pullita, afinidad −5, `aviso` pullita; destino pullita → `aviso` pullita sin restar. Excepciones: el lago (nunca pullita, D4-16) y la vuelta de `Papeles` a `Mirador` (D4-15).
 - **Sin Cheshire:** destino sin_visitar → visitada.
-- **Primer camino que sale de la fachada:** `fase` cuenta, `sombra` a_tiempo; con Cheshire, afinidad −5 y `aviso` alcanza (D4-24); si `cheshire` es buscando, pasa a se_fue, sin coste ni aviso (autor, 2026-12-21; D4-21).
+- **Primer camino que sale de la fachada:** `fase` cuenta, `sombra` a_tiempo; con Cheshire, afinidad −5 y `aviso` alcanza (D4-24), sin pullita ni su −5 aunque el destino sea una repetición con ella (autor, 2026-12-22; D4-36); si `cheshire` es buscando, pasa a se_fue, sin coste ni aviso (autor, 2026-12-21; D4-21).
 - **En la cuenta:** `pasos` +1; si llega a 4 y el destino no es la fachada, el enlace va a `Ataque`, con cordura −1 y `sombra` ataque_cheshire o persecucion; sola, `fase` persecucion (D4-26, D4-30). Con la fachada como destino, `pasos` no pasa de 3 (D4-25).
 - **En la persecución:** camino que no sube → cordura −1 y `aviso` ataque; que sube → `aviso` huida (D4-27).
 

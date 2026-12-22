@@ -6,14 +6,14 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-22, al terminar T-197 (el aspecto de la mansión, EXT-09)._
+_Actualizado: 2026-12-22, tras resolver DUDA-10 del cap. 4 (T-190)._
 
-**Abre con:** el autor juega el cap. 4 y decide DUDA-10 (D4-35 a D4-39 de `diseno/cap4/diseno.md`); con eso, `Rol: implementacion. Tarea: T-190` pasa las 46 fichas a `verificada`.
+**Abre con:** el autor termina de jugar el cap. 4 y lo da por bueno (DUDA-10 ya está resuelta: D4-36, con el alcance no hay pullita); con eso, `Rol: implementacion. Tarea: T-190` pasa las 46 fichas a `verificada`.
 
 **Qué es:** el cap. 4 está implementado y con sus imágenes; solo falta que el autor lo dé por bueno.
 
 **Proceso:**
-1. Leer `docs/ROLES.md`, `prompts/roles/implementacion.md` y DUDA-10 en `diseno/cap4/diseno.md`.
+1. Leer `docs/ROLES.md`, `prompts/roles/implementacion.md` y la ficha de lo que haya que cambiar.
 2. Aplicar lo que el autor pida al jugarlo, siempre desde su ficha, y pasar las fichas a `verificada` (un paso de ficha por subida).
 3. `tools/build.sh 4`, `test_recorridos.py 4`, `comprobar_pasaje.py diseno` y `comprobar_flujo.sh`.
 
@@ -28,7 +28,7 @@ _Actualizado: 2026-12-22, al terminar T-197 (el aspecto de la mansión, EXT-09).
 
 | id | rol responsable | tarea | bloquea a | estado |
 |---|---|---|---|---|
-| T-190 | implementacion | Cap. 4 implementado en `Capitulo 4/fuente/` (las 46 fichas en `implementada`). Dorado grabado (`tests/dorado/capitulo-4.json`; regrabado en T-194 con la clave incompleta). Falta que el autor juegue el capítulo (fichas a `verificada`) | — | abierta |
+| T-190 | implementacion | Cap. 4 implementado en `Capitulo 4/fuente/` (las 46 fichas en `implementada`). Dorado grabado (`tests/dorado/capitulo-4.json`; regrabado en T-194 con la clave incompleta y el 2026-12-22 con D4-36, DUDA-10 resuelta). Falta que el autor juegue el capítulo (fichas a `verificada`) | — | abierta |
 | T-201 | arquitectura | `.gitignore` ignora `Capitulo 3/build/` entero: la imagen de T-198 se añadió con `git add -f`, y una nueva pasaría inadvertida y no se publicaría. Ignorar solo el HTML (`Capitulo 3/build/index.html`) y hacer lo mismo con el del cap. 4, que hoy no se ignora | — | abierta |
 | T-199 | diseno-narrativo | El llavero de peluche de Cheshire (CHE-03) es un regalo **posterior** al dibujo felino de Justin (autor, 2026-12-22); la biblia no lo dice (CHE-14 solo lo relaciona con su estilo). Falta que el autor diga quién se lo regala y cuándo; probable spoiler | — | abierta |
 | T-200 | arquitectura | `tools/imagen_arte.py`: orden `comparar <antes> <despues> <salida.png>` (diferencia de dos imágenes del mismo tamaño, multiplicada ×4, para ver que una edición de Gemini solo cambió lo pedido) y opción `--aclarar N` en `recortar` (destapa lo que se esconde en una silueta). En la sesión de arte del cap. 4 se hizo a mano cuatro veces con PIL (`ImageChops.difference`, `ImageEnhance.Brightness`). Con ellas, una línea en la skill `arte`, paso 3 | — | abierta |

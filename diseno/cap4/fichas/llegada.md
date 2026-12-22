@@ -22,7 +22,7 @@ Cuenta, al llegar a una ubicación, lo que ha dejado el movimiento: la pullita, 
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Lo muestran todas las ubicaciones al empezar su texto. Solo lee estado.
-- `aviso` alcanza: Cheshire la alcanza, le pregunta por qué retrocede y sigue con ella (D4-24).
+- `aviso` alcanza: Cheshire la alcanza, le pregunta por qué retrocede y sigue con ella (D4-24). Sin pullita en esa llegada, aunque la ubicación se repita (autor, 2026-12-22; D4-36).
 - `aviso` pullita: `_frag/cap4/pullita`.
 - En la cuenta, el indicio del paso: `_frag/cap4/cuenta/1`, `/2` o `/3` según `pasos` (con la fachada en el paso 4, el 3: D4-25).
 - En la persecución: `_frag/cap4/persecucion/huida` o `/ataque` según `aviso`.
