@@ -1,13 +1,37 @@
 name: build
+# Pensado para gastar pocos minutos (docs/TESTS.md, «Qué se prueba en la CI»): GitHub cobra cada trabajo por minutos
+# enteros, así que lo corto va junto en «basico», y las pruebas con navegador no se repiten si ya pasaron con el mismo
+# contenido (tools/pruebas_ci.py). Para repetirlas todas: Actions -> build -> Run workflow -> todo = true.
 on:
   push:
     branches: ['**']
   pull_request:
+  workflow_dispatch:
+    inputs:
+      todo:
+        description: 'Repetir todas las pruebas, aunque ya hayan pasado con el mismo contenido'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read     # tools/pruebas_ci.py: qué pruebas han pasado ya y cuáles están en marcha
 jobs:
-  lint-y-build:
+  basico:
+    # Lint y build de los caps. 1 y 2, flujo por roles (docs/ROLES.md) y qué pruebas con navegador hacen falta.
+    # No se cancela nunca: comprobar_flujo.sh compara cada subida con la anterior (un paso de ficha por subida).
     runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.pendientes.outputs.matriz }}
+      hay: ${{ steps.pendientes.outputs.hay }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Qué pruebas con navegador hacen falta
+        id: pendientes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/pruebas_ci.py --matriz ${{ inputs.todo && '--todo' || '' }}
       - name: Instalar Tweego
         run: |
           curl -sSL -o tweego.zip https://github.com/tmedwards/tweego/releases/download/v2.1.1/tweego-2.1.1-linux-x64.zip
@@ -23,80 +47,69 @@ jobs:
         with:
           name: builds
           path: "Capitulo */build/index.html"
-  codigo:
-    # Código encadenado entre capítulos (shared/logic/codigo*.twee): válidos, erróneos, antiguos e ida y vuelta (docs/CODIGO-ENCADENADO.md)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Instalar Tweego
-        run: |
-          curl -sSL -o tweego.zip https://github.com/tmedwards/tweego/releases/download/v2.1.1/tweego-2.1.1-linux-x64.zip
-          unzip -q tweego.zip tweego -d tools && chmod +x tools/tweego
-          echo "$PWD/tools" >> "$GITHUB_PATH"
-      - name: Instalar Playwright
-        run: |
-          pip install playwright
-          playwright install --with-deps chromium
-      - name: Probar el código encadenado
-        run: python3 tools/test_codigo.py
-      - name: Probar el lector de la Verdad
-        run: python3 tools/test_verdad.py
-      - name: Probar el HUD, la cordura y el Game Over
-        run: python3 tools/test_juego.py
-      - name: Probar el aviso de contenido
-        run: python3 tools/test_aviso.py
-      - name: Probar las reacciones al código
-        run: python3 tools/test_codigo_reaccion.py
-  flujo:
-    # Flujo de trabajo por roles (docs/ROLES.md): fichas, pendientes, diseño de capítulos, pasajes y revisión de texto
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+          retention-days: 14
       - name: Instalar Hunspell es_ES y spaCy (ortografía y tiempo verbal de revisar_texto.py, T-056)
+        if: ${{ !cancelled() }}
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q hunspell-es
           pip install "spylls==0.1.7" "spacy>=3.8,<3.9" https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl
       - name: Comprobaciones del flujo
+        if: ${{ !cancelled() }}
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: tools/comprobar_flujo.sh
-  detectar:
-    # Decide qué capítulos hay que probar (solo los modificados, o todos si cambia algo compartido)
-    runs-on: ubuntu-latest
-    outputs:
-      matriz: ${{ steps.calcular.outputs.matriz }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - id: calcular
-        run: |
-          base="${{ github.event.pull_request.base.sha || github.event.before }}"
-          lista=$(tools/capitulos_afectados.sh "$base" | paste -sd, -)
-          echo "Capítulos a probar: ${lista:-ninguno}"
-          echo "matriz=$(python3 -c "import json,sys;print(json.dumps({'cap':[c for c in sys.argv[1].split(',') if c]}))" "$lista")" >> "$GITHUB_OUTPUT"
-  recorridos:
-    # Juega el capítulo con un navegador y compara con tests/dorado/ (ver docs/TESTS.md)
-    needs: detectar
-    if: ${{ fromJSON(needs.detectar.outputs.matriz).cap[0] != null }}
+  navegador:
+    # Una por prueba pendiente: «codigo» (piezas comunes) y «recorridos N» (juega el capítulo y compara con tests/dorado/).
+    # Se ejecutan aunque falle «basico», como antes.
+    name: ${{ matrix.nombre }}
+    needs: basico
+    if: ${{ !cancelled() && needs.basico.outputs.hay == 'true' }}
     strategy:
       fail-fast: false
-      matrix: ${{ fromJSON(needs.detectar.outputs.matriz) }}
+      matrix: ${{ fromJSON(needs.basico.outputs.matriz) }}
+    # Una subida nueva para la prueba en marcha de la misma rama, salvo que esté probando el mismo contenido
+    concurrency:
+      group: ${{ github.ref }}-${{ matrix.prueba }}
+      cancel-in-progress: ${{ matrix.cancelar }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Instalar Tweego
+      - name: ¿Ha pasado mientras esperaba?
+        id: antes
+        if: ${{ !matrix.cancelar && !inputs.todo }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/pruebas_ci.py --paso "${{ matrix.artefacto }}"
+      - name: Instalar Tweego y Playwright
+        if: ${{ steps.antes.outputs.paso != 'true' }}
         run: |
           curl -sSL -o tweego.zip https://github.com/tmedwards/tweego/releases/download/v2.1.1/tweego-2.1.1-linux-x64.zip
           unzip -q tweego.zip tweego -d tools && chmod +x tools/tweego
           echo "$PWD/tools" >> "$GITHUB_PATH"
-      - name: Instalar Playwright
-        run: |
-          pip install playwright
+          pip install playwright==1.66.1
           playwright install --with-deps chromium
-      - name: Compilar y probar el capítulo ${{ matrix.cap }}
+      - name: Compilar y probar el capítulo ${{ matrix.capitulo }}
+        if: ${{ matrix.capitulo != '' && steps.antes.outputs.paso != 'true' }}
         run: |
-          tools/build.sh ${{ matrix.cap }}
-          python3 tools/test_recorridos.py ${{ matrix.cap }}
+          tools/build.sh ${{ matrix.capitulo }}
+          python3 tools/test_recorridos.py ${{ matrix.capitulo }}
+      - name: Probar las piezas comunes (código encadenado, Verdad, HUD y Game Over, aviso, reacciones)
+        if: ${{ matrix.prueba == 'codigo' && steps.antes.outputs.paso != 'true' }}
+        run: |
+          fallos=0
+          for t in codigo verdad juego aviso codigo_reaccion; do
+            echo "::group::test_$t.py"
+            python3 "tools/test_$t.py" || { echo "::error::FALLÓ test_$t.py"; fallos=1; }
+            echo "::endgroup::"
+          done
+          exit $fallos
+      - name: Apuntar que ha pasado
+        if: ${{ steps.antes.outputs.paso != 'true' }}
+        run: echo "${{ matrix.artefacto }} ${{ github.sha }}" > prueba-ok.txt
+      - uses: actions/upload-artifact@v4
+        if: ${{ steps.antes.outputs.paso != 'true' }}
+        with:
+          name: ${{ matrix.artefacto }}
+          path: prueba-ok.txt
+          retention-days: 90
+          overwrite: true
