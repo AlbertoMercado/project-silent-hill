@@ -51,8 +51,10 @@ jobs:
       - name: Instalar Hunspell es_ES y spaCy (ortografía y tiempo verbal de revisar_texto.py, T-056)
         if: ${{ !cancelled() }}
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q hunspell-es
+          # A la vez, para que «basico» no pase del minuto
+          (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends hunspell-es) > apt.log 2>&1 & apt=$!
           pip install "spylls==0.1.7" "spacy>=3.8,<3.9" https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl
+          wait $apt || { cat apt.log; exit 1; }
       - name: Comprobaciones del flujo
         if: ${{ !cancelled() }}
         env:
@@ -68,8 +70,9 @@ jobs:
       fail-fast: false
       matrix: ${{ fromJSON(needs.basico.outputs.matriz) }}
     # Una subida nueva para la prueba en marcha de la misma rama, salvo que esté probando el mismo contenido
+    # (una PR y las subidas de su rama comparten grupo; la rama de una bifurcación, no)
     concurrency:
-      group: ${{ github.ref }}-${{ matrix.prueba }}
+      group: ${{ github.event.pull_request.head.repo.full_name || github.repository }}-${{ github.head_ref || github.ref_name }}-${{ matrix.prueba }}
       cancel-in-progress: ${{ matrix.cancelar }}
     runs-on: ubuntu-latest
     steps:
