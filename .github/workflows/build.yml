@@ -109,7 +109,8 @@ jobs:
       - name: Apuntar que ha pasado
         if: ${{ steps.antes.outputs.paso != 'true' }}
         run: echo "${{ matrix.artefacto }} ${{ github.sha }}" > prueba-ok.txt
-      - uses: actions/upload-artifact@v4
+      - name: Guardar la marca para no repetirla
+        uses: actions/upload-artifact@v4
         if: ${{ steps.antes.outputs.paso != 'true' }}
         with:
           name: ${{ matrix.artefacto }}
