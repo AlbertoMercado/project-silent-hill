@@ -48,13 +48,25 @@ jobs:
           name: builds
           path: "Capitulo */build/index.html"
           retention-days: 14
+      - name: Diccionario de ortografía en caché
+        # Bajarlo tarda entre 10 y 40 s. Para renovarlo, cambiar el número de la clave
+        id: diccionario
+        if: ${{ !cancelled() }}
+        uses: actions/cache@v4
+        with:
+          path: ~/hunspell-es
+          key: hunspell-es-1
       - name: Instalar Hunspell es_ES y spaCy (ortografía y tiempo verbal de revisar_texto.py, T-056)
         if: ${{ !cancelled() }}
         run: |
-          # A la vez, para que «basico» no pase del minuto
-          (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends hunspell-es) > apt.log 2>&1 & apt=$!
+          if [ "${{ steps.diccionario.outputs.cache-hit }}" != true ]; then
+            sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends hunspell-es
+            mkdir -p ~/hunspell-es && cp -L /usr/share/hunspell/es_ES.aff /usr/share/hunspell/es_ES.dic ~/hunspell-es/
+          fi
+          # Sin diccionario, revisar_texto.py se salta la ortografía sin fallar: que falle aquí
+          test -s ~/hunspell-es/es_ES.aff && test -s ~/hunspell-es/es_ES.dic
+          echo "HUNSPELL_ES=$HOME/hunspell-es/es_ES" >> "$GITHUB_ENV"
           pip install "spylls==0.1.7" "spacy>=3.8,<3.9" https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl
-          wait $apt || { cat apt.log; exit 1; }
       - name: Comprobaciones del flujo
         if: ${{ !cancelled() }}
         env:

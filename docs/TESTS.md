@@ -53,7 +53,7 @@ Código de salida 0 = idéntico al dorado; 1 = diferencias.
 
 ## Qué se prueba en la CI
 `.github/workflows/build.yml` está hecho para gastar pocos minutos: con el repo privado, GitHub da 2.000 al mes y cobra cada trabajo por minutos enteros. En diciembre de 2026 se gastaron unos 4.200, la mayoría en repetir pruebas idénticas (T-205).
-- **`basico`**, en cada subida (alrededor de un minuto): lint y build de los caps. 1 y 2, `comprobar_flujo.sh` y qué pruebas con navegador hacen falta.
+- **`basico`**, en cada subida (alrededor de un minuto): lint y build de los caps. 1 y 2, `comprobar_flujo.sh` y qué pruebas con navegador hacen falta. El diccionario de ortografía sale de la caché de GitHub: una rama ve la suya y la de `master`, así que la primera subida de una rama nueva lo descarga si `master` no lo tiene. GitHub la borra tras 7 días sin uso.
 - **`navegador`**, un trabajo por prueba pendiente: `codigo` (las cinco piezas comunes) y `recorridos N`. `tools/pruebas_ci.py` calcula la **huella** de cada una: el resumen de todos los ficheros que pueden cambiar su resultado. Cuando pasa, se guarda un artefacto `prueba-ok-…-<huella>` (90 días), que vale para todas las ramas:
   - **Lo que ya pasó con el mismo contenido no se repite.** Un capítulo probado en su rama no se vuelve a probar al llegar a `integration`; una subida de `bible/`, `diseno/`, `web/` o `pendientes.md` no prueba nada.
   - **Una prueba que falla se repite en cada subida** hasta que pase, aunque la subida no toque ese capítulo.
