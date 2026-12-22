@@ -18,7 +18,7 @@ _Actualizado: 2026-12-22, tras resolver DUDA-10 del cap. 4 (T-190)._
 3. `tools/build.sh 4`, `test_recorridos.py 4`, `comprobar_pasaje.py diseno` y `comprobar_flujo.sh`.
 
 **Dónde se quedó:**
-- **Arte del cap. 4:** póster (sin título y «El exterior»), `Campo abierto`, `La sombra` y el dibujo de Justin v2.0, aprobados y en `diseno/arte/registro.md`. Idea sin empezar: el lago con el reflejo (`_frag/cap4/lago/reflejo`).
+- **Arte del cap. 4:** póster (sin título, «El exterior» y el avance «Coming Soon»), `Campo abierto`, `La sombra` y el dibujo de Justin v2.0, aprobados y en `diseno/arte/registro.md`. Idea sin empezar: el lago con el reflejo (`_frag/cap4/lago/reflejo`).
 - **Pregunta abierta al autor (T-199):** quién le regala el peluche a Cheshire y cuándo.
 - **Cap. 4:** implementado, las 46 fichas en `implementada`; falta jugarlo (T-190).
 - **Otras abiertas:** T-200 (comparar imágenes), T-038 (reparto de la Verdad en los caps. 5-7).
@@ -33,3 +33,4 @@ _Actualizado: 2026-12-22, tras resolver DUDA-10 del cap. 4 (T-190)._
 | T-199 | diseno-narrativo | El llavero de peluche de Cheshire (CHE-03) es un regalo **posterior** al dibujo felino de Justin (autor, 2026-12-22); la biblia no lo dice (CHE-14 solo lo relaciona con su estilo). Falta que el autor diga quién se lo regala y cuándo; probable spoiler | — | abierta |
 | T-200 | arquitectura | `tools/imagen_arte.py`: orden `comparar <antes> <despues> <salida.png>` (diferencia de dos imágenes del mismo tamaño, multiplicada ×4, para ver que una edición de Gemini solo cambió lo pedido) y opción `--aclarar N` en `recortar` (destapa lo que se esconde en una silueta). En la sesión de arte del cap. 4 se hizo a mano cuatro veces con PIL (`ImageChops.difference`, `ImageEnhance.Brightness`). Con ellas, una línea en la skill `arte`, paso 3 | — | abierta |
 | T-038 | diseno-capitulos | Verdad en fragmentos desde el cap. 4 (M-11 y su tabla; P-002; P-11 = 6). **Cap. 4 hecho** (D4-17 a D4-20: un solo soporte, excepción del autor). Queda el reparto de los caps. 5-7: cada uno con al menos un soporte más de los fragmentos que reparte, compensar a quien sale del cap. 4 con 0 o 1, y el 6 legible en el cap. 7 para quien llegue con 5; el diseño lo demuestra con una tabla de recorridos. Se hace con el diseño de cada capítulo | — | abierta |
+| T-202 | arquitectura | `tools/titulo_poster.py`: opción para la franja de avance («COMING SOON» y «CAPÍTULO N» sobre el póster sin título), que en el cap. 4 se hizo con un script suelto de PIL. Medidas en `diseno/arte/registro.md`, «Poster Capitulo 4 - Avance v1.0»; la altura de la franja, como parámetro, porque depende de dónde estén los personajes. Con ella, una línea en la skill `arte`, paso 6 | — | abierta |

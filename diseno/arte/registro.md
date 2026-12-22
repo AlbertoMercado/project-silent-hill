@@ -23,6 +23,7 @@ Las imágenes anteriores a esta guía no tienen el prompt guardado: valen como r
 | `Concept Art/Escenas/Marta & Samantha - Recepcion v1.0.png` | tráiler del cap. 3: Marta acorrala a Samantha en la recepción (`Recepción Marta`) | anime | ver abajo | `Samantha Anime Style.png`, `Enfermera Marta - Anime Style.png` | 2026-12-16 |
 | `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 v1.0.png` | póster del cap. 4, sin título; referencia del aspecto exterior de la mansión | poster | ver abajo | `Samantha Anime Style.png`, `Cheshire Anime Style v0.2.png`, `Cheshire - color v1.0.png` | 2026-12-22 |
 | `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 - El Exterior v1.0.png` | póster del cap. 4 con el título «El exterior» | poster + `tools/titulo_poster.py` | ver abajo | — | 2026-12-22 |
+| `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 - Avance v1.0.png` | avance del cap. 4 («Coming Soon»), sin el título del capítulo | poster + franja compuesta con PIL | ver abajo | — | 2026-12-22 |
 | `Concept Art/Escenas/Cheshire & Samantha - Campo abierto v1.0.png` | escena del cap. 4: Cheshire busca el dibujo y Samantha la encuentra (`Campo Abierto`) | anime | ver abajo | `Samantha Anime Style.png`, `Cheshire Anime Style v0.2.png`, `Cheshire - color v1.0.png` y `Poster Capitulo 4 v1.0.png` (luz y lugar) | 2026-12-22 |
 | `Concept Art/Escenas/Samantha - La sombra v1.0.png` | escena del cap. 4: algo sigue a Samantha entre los arbustos (la cuenta atrás, `_frag/cap4/cuenta/2` y `3`) | anime | ver abajo | `Samantha Anime Style.png` y `Poster Capitulo 4 v1.0.png` (luz y mansión); **ninguna de Cheshire** | 2026-12-22 |
 | `Concept Art/Personajes/Justin/Dibujo de Justin - Cheshire felina v2.0.png` | el dibujo de Justin (`_frag/comun/dibujo`, caps. 3 y 4); sustituye a la v1.0 | dibujo-justin | ver abajo | `Cheshire Anime Style v0.2.png`, `Cheshire - color v1.0.png` y la v1.0 del dibujo (solo por la técnica) | 2026-12-22 |
@@ -163,3 +164,15 @@ El dibujo que Samantha encuentra en `Cafetería Dibujo` (cap. 3) o `Valla Dibujo
 **Edición** (el llavero sale de la descripción de Cheshire; según el autor es un regalo posterior al dibujo): «Change only the small plush cat keychain hanging at her hip, on the right: remove it completely, together with its ring and chain, and fill that area with the same charcoal drawing of her dark shorts, her striped stocking and boot, and the shaded background behind. Keep her tail, her pose, her face, her gloves and everything else exactly the same.» Surtió efecto a la primera.
 
 **Divergencias aceptadas:** está agazapada, sin la espalda arqueada de JUS-04; lleva gargantilla y los shorts algo rasgados, que no están en su ficha.
+
+### Poster Capitulo 4 - Avance v1.0
+Sin Gemini: una franja compuesta con PIL sobre `Poster Capitulo 4 v1.0.png` (el póster sin título), a petición del autor. No lleva el título «El exterior» porque es un avance, no la publicación del capítulo.
+
+Medidas, para 832×1248 (en otro tamaño, en proporción al ancho):
+- **Franja** de lado a lado, centrada en y = 602 y de 264 px de alto (470-734): el propio póster con desenfoque gaussiano de 22 px, mezclado al 80 % con RGB (12, 18, 24), y una sombra exterior de 16 px. Dos líneas finas color hueso a 14 px de sus bordes.
+- **Texto** con `capa()` de `tools/titulo_poster.py` (misma letra, color, sombra y desgaste que los títulos): «COMING SOON», tamaño 112, espaciado 8, centro en y = 578; «CAPÍTULO 4», tamaño 44, espaciado 6, centro en y = 664.
+- La franja está algo por encima del centro exacto (624): centrada, asomaba el pelo de Samantha por arriba.
+
+Descartada: la misma franja, solo con «COMING SOON», sobre el póster con el título. El quinto inferior queda oscuro y vacío.
+
+832×1248, PNG. Aprobada por el autor (2026-12-22).
