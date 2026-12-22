@@ -2,7 +2,7 @@
 
 > Rol: diseno-capitulos (T-168). Parte del esquema literal del autor, `diseno/cap4/esquema-autor.md` (no es una ficha), y de la versión ordenada de `diseno/_borrador-estructura-caps4-7.md` («Cap. 4», ACORDADO por el autor el 2026-12-16). Incluye T-038 (Verdad desde el cap. 4), T-040 (siembra de H-16) y T-076 (reacción `incompleto` y añadido del cap. 4 al código).
 > No hay `.twee` de partida: el capítulo es nuevo. Las tablas «Pasajes» y «Transiciones» y el grafo se comprobarán con `python3 tools/comprobar_grafo.py 4` cuando exista `Capitulo 4/fuente/`.
-> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol), salvo D4-35 a D4-39, que recogen lo que decidió la implementación (T-190) y esperan su aprobación (DUDA-10; T-188). No queda ninguna decisión pendiente: los comentarios del lago (DUDA-5) se resolvieron en T-179 (2026-12-20) y el canon de DUDA-7 a DUDA-9 entró en T-178 (M-08, M-09, `bible/lugares/exterior.md`).
+> **Estado: diseño aprobado por el autor el 2026-12-17** (todas las decisiones, también las del rol) y D4-35 a D4-39 el 2026-12-22, que recogen lo que decidió la implementación (T-190; T-188), con D4-36 cambiada por el autor (DUDA-10). No queda ninguna decisión pendiente: los comentarios del lago (DUDA-5) se resolvieron en T-179 (2026-12-20) y el canon de DUDA-7 a DUDA-9 entró en T-178 (M-08, M-09, `bible/lugares/exterior.md`).
 
 ## Objetivo del capítulo
 
@@ -149,10 +149,10 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 
 - **D4-30 (rol) El ataque del paso 4** lo decide `_frag/cap4/mover` (y los enlaces de beber, charla y cerrar la lectura): si `pasos` llega a 4 y el destino no es la fachada, el enlace va a `Ataque` en vez de a su destino. `c4's lugar` pasa antes al destino: el ataque ocurre al llegar, y la persecución sale desde allí.
 
-### Decisiones de la implementación (T-188; pendientes de aprobación, DUDA-10)
+### Decisiones de la implementación (T-188; aprobadas por el autor el 2026-12-22, DUDA-10)
 Las tomó la implementación (T-190) donde el diseño no llegaba; el rol las recoge aquí con su porqué. Todas son «(rol)».
 - **D4-35 (rol) Una charla por llegada.** «Hablar con Cheshire» pone la ubicación en `charlada` (valor nuevo de `lugares`, D4-29), y la charla solo sale con `con_cheshire`; `_frag/cap4/mover` trata `charlada` como `con_cheshire` (repetirla es pullita, −5). El lago repetido con Cheshire pasa a `pullita` sin aviso ni coste (D4-16: no tiene pullita). *Porqué:* «Beber» vuelve a mostrar el lago y la vuelta de `Papeles` al `Mirador` no cambia nada (D4-15); sin una marca, las dos volverían a ofrecer la charla en la misma llegada.
-- **D4-36 (rol) Alcance y pullita a la vez.** Si el primer camino que sale de la fachada (D4-21, D4-24) lleva a una ubicación ya repetida con Cheshire, cuentan los dos (−5 y −5), y la llegada muestra el alcance y luego la pullita. *Porqué:* son dos reglas del autor que no se excluyen; se ven las dos para que ningún −5 sea invisible.
+- **D4-36 Con el alcance no hay pullita** (autor, 2026-12-22). Si el primer camino que sale de la fachada (D4-21, D4-24) lleva a una ubicación ya repetida con Cheshire, la llegada muestra solo el alcance y lo que toque del pasaje. **(rol)** Tampoco se cobra el −5 de la pullita (solo el −5 de no entrar): ningún −5 es invisible. La ubicación queda `charlada`: esa llegada no ofrece charla y la pullita, con su −5, sigue pendiente para la próxima repetición. *Sustituye a* la primera versión, que mostraba las dos y restaba −10.
 - **D4-37 (rol) La pullita sin azar.** La frase sale del número de visitas al pasaje más las ubicaciones ya repetidas con ella. *Porqué:* `(random:)` haría indeterminista el test de recorridos (docs/TESTS.md).
 - **D4-38 (rol) Agotar la cuenta con una interacción** (D4-22, D4-30). Beber vuelve a mostrar el lago (con la línea de beber y la cordura nueva en el HUD); la charla se muestra en su sitio; cerrar la lectura lleva a `Papeles Cierre`. Las tres muestran después el indicio del paso nuevo (`_frag/cap4/indicio`, también en el cierre de la lectura) o, si era el cuarto, vacían las opciones de la ubicación y dejan solo «Continuar», que aplica el ataque (`_frag/cap4/ataque/empezar`: −1, sombra y fase) y va a `Ataque`. *Porqué:* el −1 tiene que ir en el enlace que lleva a `Ataque` (D-05) y el autor quiere que el cuarto paso termine con un solo enlace.
 - **D4-39 (rol) Textos de enlace que no estaban en las fichas:** «Continuar» (al ataque tras una interacción y de `Mansión` al `Epílogo`), «Correr» (de `Ataque` a `Huida Cheshire`), «Entrar en la mansión» (de `Huida Cheshire`), «Cerrar expediente» y «Detener la grabadora» (cerrar la lectura), y volver a abrir con el mismo texto del soporte («Abrir el expediente», «Inspeccionar la grabadora»).
@@ -198,7 +198,7 @@ Las decide el autor; el diseño no avanza a fichas `preparada` en las zonas afec
 - ~~**DUDA-8 (canon, diseno-narrativo)** M-08: el paso «muy grave» (−20), que solo usa el dibujo.~~ En M-08 (T-178); ya no bloquea `Campo Dibujo Negado`.
 - ~~**DUDA-9 (canon, diseno-narrativo)** El exterior no está en `bible/`: la isla, el anochecer con niebla, el mirador, el lago (+1 de cordura), la mansión, y que la sombra es la mujer de la planta 3 con su ataque (−1). Hace falta un lugar nuevo en `bible/lugares/` y lo que toque en `mundo.md`.~~ En `bible/lugares/exterior.md` (EXT-01 a EXT-07), M-16 y MUJ-08 (T-178).
 
-- **DUDA-10 Decisiones de la implementación** (D4-35 a D4-39). Las decide el autor; mientras, el código ya las sigue (T-190).
+- ~~**DUDA-10 Decisiones de la implementación** (D4-35 a D4-39).~~ Resuelta por el autor el 2026-12-22: valen como están, salvo D4-36 (con el alcance no hay pullita).
 
 ## Piezas comunes
 
@@ -612,8 +612,8 @@ Sacada del código (T-188): todas las flechas que ve `comprobar_grafo.py`, tambi
 | _frag/cap4/llegada | _frag/cap4/indicio | pasos menor que 4 |
 | _frag/cap4/llegada | _frag/cap4/persecucion/ataque | aviso ataque |
 | _frag/cap4/llegada | _frag/cap4/persecucion/huida | aviso huida |
-| _frag/cap4/llegada | _frag/cap4/pullita | aviso pullita, o alcanza en una repetición con ella (D4-36) |
-| _frag/cap4/mover | _frag/afinidad/cambiar | pullita o alcance: −5 (D4-15, D4-24, D4-36) |
+| _frag/cap4/llegada | _frag/cap4/pullita | aviso pullita (D4-15); nunca con alcanza (D4-36) |
+| _frag/cap4/mover | _frag/afinidad/cambiar | pullita o alcance: −5, nunca los dos a la vez (D4-15, D4-24, D4-36) |
 | _frag/cap4/mover | _frag/cap4/ataque/empezar | la cuenta llega a 4 y el destino no es la fachada (D4-30) |
 | _frag/cap4/mover | _frag/cordura/cambiar | persecución, camino que no sube: −1 (D4-27) |
 | _frag/cap4/pullita | _datos/cap4/pullitas | siempre |
