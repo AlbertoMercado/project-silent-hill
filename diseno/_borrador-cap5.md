@@ -47,7 +47,7 @@
 - **La familia también lleva una doble vida:** exige una hija perfecta y, cuando falla, inventa otra que estudia fuera. Valerie aprendió a ocultar en esa casa.
 - **Eco de Cheshire:** «si se supiera la verdad, sería peor» es la lógica con la que Cheshire protege a Samantha (CHE-10). Cheshire puede darle la razón a Valerie, y nadie comenta el parecido (C5).
 - **Cuidado (N8):** el miedo de Valerie es razonable. El capítulo no lo resuelve con un padre que en el fondo comprende.
-- **Idea para la mansión (PROPUESTA):** cartas o una conversación en el baile sobre «lo bien que le va a Valerie en el extranjero», con ella en la casa. El retrato familiar, con su hueco o su cara tapada.
+- **Idea para la mansión (PROPUESTA):** cartas o una conversación en el baile sobre «lo bien que le va a Valerie en el extranjero», con ella en la casa. El retrato familiar está decidido: D5-ay.
 
 ### La ayuda (mensaje 4)
 - **Ensaya el final del juego:** aceptar la parte que se niega es lo que Samantha tendrá que hacer con Cheshire (M-09, integración). Samantha aconseja a Valerie lo que ella aún no sabe hacer. Nadie lo señala (C5).
@@ -266,7 +266,22 @@
   2. tira un libro, harta del acertijo;
   3. se le cae algo al oír que hay alguien en la casa: se siente vigilada (apartado 3).
   - PROPUESTA: ocurre en la biblioteca, y Cheshire ya no está cuando entra Samantha.
-- **D5-ay · El cuadro · PROPUESTA:** el retrato de la familia de Valerie, con ella dentro pero con la cara difícil de ver (Samantha no se fija todavía en quién es). Al decir la palabra, **la escalera de la torre aparece detrás del cuadro**: el secreto estaba a la vista, tapado por la imagen perfecta de la familia.
+- **D5-ay · El cuadro · AUTOR (mensaje 36): la familia de Valerie.** Un retrato solemne:
+  - **el padre,** de unos 45-50 años, con un gesto serio que parece juzgar a cualquiera que cruce la mirada con él. Samantha siente incomodidad;
+  - **la madre,** a su lado: elegante, con el pelo recogido y un vestido perfecto;
+  - **Valerie,** entre los dos y un paso por delante. Si Samantha la vio en la biblioteca, **la reconoce**; si no, se la describe de nuevo: elegante, con un cabello rojo del que casi no puede apartar la mirada;
+  - **en la base:** «Sir Faust, Lady Sophie y su hija Valerie».
+  - *Valoración:*
+    - **la mirada del padre se siembra aquí** y se paga en la fase 4 de la torre: el jugador reconocerá ese gesto. El despacho sigue explicando de dónde viene (D5-w);
+    - **un paso por delante** la enseña como el orgullo de la casa, y es también la primera a la que juzgan;
+    - **«y su hija Valerie»:** ella no tiene título, solo es hija de alguien. No se comenta;
+    - **es la primera vez que se lee su nombre** (VAL-04).
+  - *Sustituye* a la cara difícil de ver y al hueco o la cara tapada (IA, descartados).
+  - **«La vio» · PROPUESTA:** vale la biblioteca del cap. 3 (registro, posición 9: `encontrado` o `preguntado`) y también la de la mansión, si pasó antes por allí. Si la vio en las dos, basta la misma frase.
+  - **D5-bc · Quien no mire el cuadro · PROPUESTA:** mirarlo es opcional, así que el nombre necesita otra vía. Valerie se presenta al hacer el trato; si Samantha ya lo ha leído, puede llamarla ella por su nombre, y a Valerie no le gusta que lo sepa. La etiqueta pasa de `[Chica pelirroja:]` a `[Valerie:]` cuando Samantha lo sabe.
+  - **D5-bd · Al volver a mirarlo · PROPUESTA:** una frase distinta según lo descubierto. Por ejemplo, tras ver el despacho, Samantha se fija en que el padre no mira al frente, sino a su hija.
+  - **D5-be · La escalera detrás del cuadro · PROPUESTA, sin confirmar:** al decir «Medianoche», la escalera de la torre aparece ahí: el secreto, tapado por la imagen perfecta de la familia.
+  - **Canon (T-207):** los nombres y el aspecto de los padres, y VAL-04.
 - **Siembra · PROPUESTA:** un reloj de pie parado a las doce, nombrado de pasada (D5-q).
 - ~~**D5-az · Las puertas.**~~ Resuelto por el autor (mensaje 35): **dos en total**, una puerta doble a la izquierda y otra a la derecha.
 - **D5-ba · Después del golpe · AUTOR (mensaje 35): todo abierto.** Cinco opciones en el hall: prestar atención al cuadro, subir a la primera planta, la puerta izquierda, la puerta derecha y la puerta de la calle.
@@ -385,7 +400,7 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
 - **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
 - **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
-- **Nombre:** «Valerie» no ha salido aún (VAL-04). Hay que decidir cómo se presenta. DUDA.
+- **Nombre:** «Valerie» se lee por primera vez en la base del cuadro del hall (AUTOR, mensaje 36). Falta la vía para quien no lo mire: D5-bc.
 - **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
 
 ## 9. El fragmento 3, diario de Justin · AUTOR (mensaje 20; cambia el canon)
@@ -688,3 +703,8 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > 2 - Si el jugador tendra todas las opciones abiertas, Prestar atencion en el cuadro, subir a la planta 1, iz a la habitacion de la izquierda, ir a la habitacion de la derecha, interaccionar con la puerta del hall
 > 3 - Si no entro con ella, aparecera en alguna habitacion mas tarde, puede ser la de la discusión con justin, la de fastidiando a Valerie o en otra donde con Samantha descubre la foto de Valerie
 > 4 - Es Valerie, pero aun no tengo decidido por qué del golpe
+
+### Mensaje 36 (2026-12-23)
+
+> Si, el cuadro es de la familia de Valerie. La imagen muestra un retrato solemne, se ve a un hombre de unos 45-50 años, con gesto serio que parece judgar a cualquier con cruce la mirada incluso desde el cuadro. Samantha al verlo debe sentir incomodidad. A su lado una mujer elegante con el pelo recogido y un vestido perfecto. Entre medias de los dos, colocada un paso delante, samantha peude reconcer a la chica que vio en la biblioteca (esto solo si la vio alli, si no la vio alli simplemente se vuelve a describir a la chica con su aspecto elegante y su cabello rojo que hace que Samanta casi no pueda desviar la mirada de ella).
+> En la base del cuadro, se puede leer "Sir Faust, Lady Sophie y su hija Valerie"
