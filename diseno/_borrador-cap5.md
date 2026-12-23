@@ -245,7 +245,15 @@
 - **Valoración:** es muy buena. Es la primera vez que se los ve juntos, Cheshire pierde el control y prepara la confrontación final (H-16).
   - **AVISO C5:** «lo mantienes en el olvido», dicho con claridad, gasta la revelación de la confrontación («¿Por qué te empeñabas en que lo olvidara?», M-09). PROPUESTA: frases a medias. «¿Hasta cuándo?» · «Ni siquiera sabe quién soy.» · «No tienes que estar aquí. Solo la confundes más.» · «A ti también te duele.» Nada de muerte, ni el nombre, ni «olvidar».
   - **Cheshire no es fría con él** (CHE-15): un gesto lo dice, como apretar el llavero (CHE-16, sin explicarlo) o no poder mirarlo a la cara.
-- **D5-aa · Qué pasa si entra · PROPUESTA:** los dos callan. Él se cubre con la capucha y sale sin decir nada; Cheshire, a la defensiva: «¿Cuánto has oído?». Se pierde la conversación, pero se gana un momento a solas con Cheshire, que puede mover la afinidad. Las dos opciones dan algo distinto (N6).
+- **Ambigüedad · ACORDADO** (mensaje 16): la conversación no revela nada de forma clara.
+- ~~**D5-aa · Qué pasa si entra.**~~ Resuelto por el autor (mensaje 16): **dentro solo está Cheshire**, siempre.
+  - **Sin haberse asomado:** encuentra a Cheshire sola.
+  - **Tras asomarse:** Samantha le pregunta por el chico con el que discutía, y Cheshire lo niega: «No sé de qué me hablas», «¿Ves a alguien más aquí? Deberías hablar de eso con el doctor…».
+  - *Valoración:* muy en su papel (CHE-06, CHE-10). Que mencione al doctor es una pulla, porque no se fía de él (CHE-15). Premia asomarse: solo quien miró sabe que miente. Adónde ha ido él no se explica (M-07).
+  - **Sin asomarse · PROPUESTA:** Samantha pregunta con quién gritaba: «Conmigo misma». Suena a evasiva y es casi verdad (CHE-09).
+  - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
+  - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
+  - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
 - **D5-ab · Orden:** ¿la discusión solo aparece después de hablar con Justin? PROPUESTA: sí, él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
 - **D5-ad · Canon (diseno-narrativo):** falta decir qué es la figura de Justin en la mente de Samantha, ahora que discute con Cheshire. PROPUESTA: su recuerdo, que intenta volver.
@@ -254,6 +262,7 @@
 
 - **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años). Hacen falta al menos un soporte más de los fragmentos que se repartan, y compensar a quien llega con 0 o 1.
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Habla en el cap. 5 (apartado 7), sin nombre. DUDA: si cambia algo para quien haya leído ya el fragmento 3.
+- **Hartmann, D5-ae · PROPUESTA:** no está en la casa: **llama por teléfono**. Suena un aparato antiguo en el despacho del padre y es su voz, tranquila. Le pregunta a Samantha qué ve y qué piensa de Valerie, sin darle respuestas. Conecta con la pulla de Cheshire y evita tenerlo de invitado.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
 - **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
@@ -342,3 +351,9 @@
 > Como estamos hablando e una mansion, deberiamos poner varias habitaciones, entonces en alguna Samantha podria encontrarse con Justin, teniendo alguna conversacion con él. Samantha sigue sin recordarlo y él piensa "Ni después de ver el dibujo" si en algun punto se recogio independienteente de si se entrego o no.
 >
 > Luego en otra habitacion que Samantha se encontrara la puerta entre abierta y de la que escucha gritos, puede elegir asomarse o entrar. Si elige asomarse a traves de una rendija escuchara una discusión entre Cheshire y Justin. Justin parece reprochar a Cheshire que lo mantenga en el olvido, mientras Cheshire enfadada le dice que no tiene que estar ahi, que solo esta confundiendo mas las cosas.
+
+### Mensaje 16 (2026-12-23)
+
+> Si, habra que tratar de ser ambiguo en la conversacion para no revelarlo.
+>
+> Si Samantha entra sin ojear primero, solo encontrara a Cheshire. Si entra despues de verlo, igual solo encontrara a Cheshire, pero Samantha le preguntaria pro el chico con el que discutia, auqnue cheshire haria "luz de gas", diciendo cosas como "no se de que me hablas" o "¿Ves a alguien mas aqui? Deberias hablar de eso con el doctor..."
