@@ -52,7 +52,7 @@
 ### La ayuda (mensaje 4)
 - **Ensaya el final del juego:** aceptar la parte que se niega es lo que Samantha tendrá que hacer con Cheshire (M-09, integración). Samantha aconseja a Valerie lo que ella aún no sabe hacer. Nadie lo señala (C5).
 - **La vergüenza es aprendida:** la mansión tiene que enseñar de dónde viene (normas, retratos, frases del padre) antes de que Samantha pueda discutirla.
-- **Cuidado (N2, N6):** no se cura con un discurso ni con un clic. PROPUESTA: varias ocasiones pequeñas en las que Samantha la juzga, calla o la escucha, y el resultado sale de la suma. La aceptación es un primer paso, no una curación.
+- **Cuidado (N2, N6):** no se cura con un discurso ni con un clic. Lo decide haberla conocido (D5-as). La aceptación es un primer paso, no una curación.
 - *Descartado (autor, mensaje 5):* dos Valeries, la dama y la del antifaz. Repetiría la fórmula de Samantha.
 
 ### Riesgos
@@ -120,7 +120,7 @@
 - **D5-o · Valerie en la biblioteca del cap. 3.** El canon dice que trabajaba en el acertijo **para salir del hospital** (VAL-02), y el acertijo abre la vitrina (M-13), no la torre. Opciones:
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
-- **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
+- ~~**D5-k · Qué hay arriba y qué se decide.**~~ Las fotos y el antifaz; ver «Los finales del capítulo» (mensaje 26).
 - **D5-l · Qué salida conoce Valerie · ACORDADO** (mensaje 25): la que usaba de adolescente **para escaparse a las fiestas**: un paso secreto que nadie más de la casa conoce. Está sembrado en su historia (apartado 2, punto 2), y es la hija imperfecta quien abre el camino. Al otro lado no está el jardín, sino un pasillo con taquillas: el instituto del cap. 6. No se explica (M-07).
   - **La salida sin Valerie:** la rampa del carbón (D5-r), que da al mismo pasillo.
 - **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
