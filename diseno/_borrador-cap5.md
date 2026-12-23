@@ -49,6 +49,12 @@
 - **Cuidado (N8):** el miedo de Valerie es razonable. El capítulo no lo resuelve con un padre que en el fondo comprende.
 - **Idea para la mansión (PROPUESTA):** cartas o una conversación en el baile sobre «lo bien que le va a Valerie en el extranjero», con ella en la casa. El retrato familiar, con su hueco o su cara tapada.
 
+### La ayuda (mensaje 4)
+- **Ensaya el final del juego:** aceptar la parte que se niega es lo que Samantha tendrá que hacer con Cheshire (M-09, integración). Samantha aconseja a Valerie lo que ella aún no sabe hacer. Nadie lo señala (C5).
+- **La vergüenza es aprendida:** la mansión tiene que enseñar de dónde viene (normas, retratos, frases del padre) antes de que Samantha pueda discutirla.
+- **Cuidado (N2, N6):** no se cura con un discurso ni con un clic. PROPUESTA: varias ocasiones pequeñas en las que Samantha la juzga, calla o la escucha, y el resultado sale de la suma. La aceptación es un primer paso, no una curación.
+- **Las dos Valeries · PROPUESTA, sin confirmar:** arriba, la dama; abajo, la del antifaz, que habla con libertad. Parecen dos personas, y la dama niega conocer a la otra. Ayudarla es que la dama reconozca que es ella. *Riesgo (N7, C5):* se parece a las versiones de Samantha (SAM-10); puede ser una pista valiosa o demasiado evidente. *Alternativa:* una sola Valerie, que cambia de actitud según lleve o no el antifaz.
+
 ### Riesgos
 | Control | Riesgo | Recomendación |
 |---|---|---|
@@ -62,7 +68,7 @@
 - ~~**D5-c · Cómo saltan los rumores.**~~ Ya no hace falta: las fotos no las ve nadie más.
 - ~~**D5-b · Quién manda las fotos y qué pide.**~~ Resuelto por el autor (mensaje 3): **no hay una amenaza concreta**. PROPUESTA sin confirmar: el texto tampoco revela quién fue.
 - ~~**D5-f · ¿Sabe el padre el motivo?**~~ Resuelto por el autor (mensaje 3): **no se entera**.
-- **D5-h · Qué es «ayudar» a Valerie.** Decirle que se lo cuente a su padre no vale: el capítulo le da la razón a ella en que sería peor. PROPUESTA: que deje de mirarse con los ojos de su padre; el secreto puede seguir siendo secreto, pero deja de ser una vergüenza.
+- ~~**D5-h · Qué es «ayudar» a Valerie.**~~ Resuelto por el autor (mensaje 4): **que se acepte, piense lo que piense su familia**. Ella misma se avergüenza de su segunda vida, y por eso la niega; la idea es que deje de avergonzarse solo porque se lo han enseñado. No pasa por contárselo a nadie.
 - **D5-i · Por qué quiere salir del hospital** (VAL-02) si fuera la espera la misma casa. ¿Volver a ser la hija perfecta, o irse a otro sitio? Puede ser lo que cambie según lo que haga Samantha. DUDA.
 - **D5-g · Cómo sabe Hartmann lo de la doble vida,** que está en su expediente (cap. 3). PROPUESTA: Valerie acabó contándoselo a él, ya ingresada, y él no se lo dijo a la familia.
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
@@ -115,3 +121,7 @@
 ### Mensaje 3 (2026-12-23)
 
 > En principio no tenia pensado una amenaza concreta, ni que el padre se enterara. El dilema de Valerie es ver como su familia en cuanto mostro una pequeña "fractura" de la imagen perfecta que sus padres querian para ella, la aislaron, diciendo que ante el entorno que la enviaban  a estudiar fuera para prepararse para el negoco familiar. Por eso Valerie sabe que si su padre descubriera la verdad sobre ella seria peor.
+
+### Mensaje 4 (2026-12-23)
+
+> La ayuda a Valerie seria que se aceptase independientemente de lo que pudiera pensar su familia de ella, ya que ella misma se averguenza de su propia "segunda" vida pro eso la niega. La idea seria que dejara de avergonzarse, solo porque es lo que su familia le ha enseñado
