@@ -1,0 +1,91 @@
+# Borrador: capítulo 5, «Secretos Ocultos»
+
+> **BORRADOR, NO ES CANON.** Brainstorming con el autor (rama `capitulo-5`, desde el 2026-12-23).
+> Es la primera piedra de `diseno/cap5/diseno.md`. Nada pasa a `bible/` ni al diseño hasta que el autor lo acepte.
+> Estados: **AUTOR** (idea suya) · **ACORDADO** (propuesta aceptada por él) · **PROPUESTA** (de la IA, sin confirmar) · **DUDA** (falta decidir).
+> El texto literal del autor está al final; al cerrar el brainstorming pasa a `diseno/cap5/esquema-autor.md`.
+
+## 1. Premisa · AUTOR
+
+- **Lugar:** la mansión en la que termina el cap. 4 (EXT-07, EXT-09). **Título:** «Secretos Ocultos».
+- **Centro:** Valerie. Además avanza la historia de Samantha: fragmentos de la Verdad y conversaciones con Cheshire, o incluso con Hartmann o Justin.
+- **La mansión representa a Valerie** (un lugar de lujo que esconde horrores y secretos). **No se dice en ningún sitio** (coherente con M-07).
+- El capítulo trata temas de sexo: hay que decidir el enfoque (apartado 4).
+
+## 2. Historia de Valerie · AUTOR
+
+1. **Buena familia,** educación estricta: comportarse como una dama y saber estar entre gente «aristócrata».
+2. **Adolescencia:** ante tanto encorsetamiento, se escapa a fiestas con amigas y bebe alcohol sin tener la edad.
+3. **Con 18 años cumplidos,** fiesta universitaria de Halloween. Para pasar desapercibida va de superheroína, con traje ajustado y antifaz. Allí conoce a gente que la invita a fiestas más subidas de tono.
+4. **Las mazmorras sexuales:** allí no es la niña rica encorsetada; puede ser lo que quiera. Entra cada vez más en ese mundo y lleva una doble vida.
+5. **Las fotos:** su padre las recibe de forma anónima. Ella **lo niega todo**, porque no soporta su mirada de decepción.
+6. **Los rumores:** la familia pasa a estar en boca de todos en su entorno. Valerie descubre lo rápido que se derrumba la imagen de una persona, pese a años de decoro.
+
+## 3. Valoración de la IA
+
+### Encaja
+- **Con lo publicado, sin tocar nada.** El expediente del cap. 3 ya dice «porte elegante, conducta envidiable, modelo de perfección», «oculto secreto que genera vergüenza persistente» y «doble vida que amenaza con destruir su autoimagen» (H-09, VAL-03).
+- **Con Samantha: las dos niegan.** Valerie niega ante su padre lo que Samantha se niega a sí misma (M-06). Ver a Valerie negar algo evidente es verse desde fuera, sin que nadie lo explique.
+- **El disfraz que libera.** Valerie solo es ella misma con antifaz; Samantha empezó a expresarse con el tinte y la ropa (SAM-11, CHE-15). La diferencia es la mirada del padre: al de Samantha le gustó el mechón (fragmento 2); el de Valerie la mira con decepción.
+- **La gente sin rostro (M-14)** se convierte aquí, de forma natural, en gente con máscara.
+
+### Riesgos
+| Control | Riesgo | Recomendación |
+|---|---|---|
+| N8, N1 | Si el «horror» de la mansión son las mazmorras, el capítulo dice que su sexualidad es lo monstruoso, y que por eso acabó en un psiquiátrico | El horror es la **vergüenza**: ser observada, las fotos, el juicio, tener que ser perfecta. La mazmorra puede inquietar a Samantha, pero para Valerie fue el único sitio donde respiraba |
+| N2 | «Aquel mundo de perversión» juzga por ella, y puede parecer que se dejó arrastrar | Entró porque quiso y le gustaba. Lo que la rompe es la exposición, que es algo que **le hicieron** |
+| N6, N8 | «Ayudarla a admitirlo» (borrador de los caps. 4-7) puede leerse como obligarla a confesar en público | Admitirlo **ante sí misma**, sin deberle explicaciones a nadie. Es el eco de la última sesión de Samantha (M-09) |
+| C5 | El paralelo con Samantha es muy fuerte | Ningún personaje lo señala |
+
+### Huecos · DUDA
+- **D5-a · De los rumores a Blackwood.** Es una paciente real (VAL-05) y falta el último paso. Opciones:
+  - (1) la familia la ingresa para tapar el escándalo («está enferma» es más presentable que la verdad);
+  - (2) se derrumba y se aísla, y el ingreso es necesario;
+  - (3) las dos: se derrumba, y a la familia le conviene. **Recomendada:** no hay malvado puro y Hartmann queda limpio (HAR-09).
+- **D5-b · Quién mandó las fotos.** Opciones:
+  - (1) no se sabe nunca, y para Valerie eso es lo peor: pudo ser cualquiera. **Recomendada;**
+  - (2) una de las amigas de la adolescencia;
+  - (3) alguien de las fiestas, por chantaje.
+- **D5-c · Cómo saltan los rumores,** si las fotos solo las recibió el padre. ¿Se mandaron a más gente, o alguien de la casa habló?
+- **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
+- **D5-e · Edad.** El mundo sexual empieza con 18 cumplidos. PROPUESTA: subirlo a 19-20, ya en la universidad, para que no haya ninguna ambigüedad; la escena de Halloween funciona igual.
+
+## 4. Cómo tratar el sexo · PROPUESTA
+
+1. **Se sugiere, no se describe.** Ningún acto sexual en escena: espacios, objetos, máscaras, sonidos tras una puerta, frases a medias. Es el mismo principio que con la autolesión: el antes y el después, nunca el cómo (M-11).
+2. **Solo adultos.** De la adolescencia de Valerie se cuentan las escapadas y el alcohol, sin ningún matiz sexual.
+3. **Cheshire y Justin, fuera.** Son adolescentes (CHE-09, JUS-03): no aparecen en las salas de ese mundo, ni con insinuaciones, ni en el mismo pasaje. Cheshire puede plantarse en la puerta y negarse a entrar: es coherente con ella y deja sola a Samantha.
+4. **Consentido no es lo mismo que robado.** Lo que Valerie eligió se cuenta sin condena; las fotos, como una agresión a su intimidad. No se describe lo que se ve en ellas: Samantha las encuentra boca abajo, o aparta la vista.
+5. **El punto de vista es el de Samantha** (EST-01): incomodidad, pudor, curiosidad. Ni morbo ni sermón.
+6. **Aviso de contenido:** hoy solo nombra la autolesión, la muerte y la salud mental (`diseno/comun/aviso-contenido.md`). Habrá que añadir el contenido sexual, y es común a todos los capítulos. Conviene decidir también si se recomienda una edad.
+7. **Arte:** la ficha de Valerie prohíbe «nada que deje ver su secreto». El póster no debe adelantarlo.
+
+## 5. Ideas para la mansión · PROPUESTA
+
+- **La casa en vertical:** arriba, lo que se enseña; abajo, lo que se esconde.
+  - **Planta noble:** salón de baile, comedor con la mesa puesta, retratos de familia que miran.
+  - **Torre (T-204):** su habitación de niña, perfecta y cerrada por fuera. Responde a «quien vea la torre querrá subir».
+  - **Sótano:** la puerta que no debería estar ahí.
+- **El baile de máscaras** como escena central: la alta sociedad y las fiestas secretas llevan máscara las dos, y Samantha no sabe en cuál está.
+- **La casa se estropea** a medida que se descubre el secreto: primero impecable, luego grietas y cuadros girados.
+- **Las fotos como hilo de exploración:** van apareciendo por la casa. Decidir qué se hace con ellas (dárselas, esconderlas, quemarlas, enseñárselas al padre) puede ser la forma de «ayudarla» o no.
+
+## 6. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
+
+- **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años). Hacen falta al menos un soporte más de los fragmentos que se repartan, y compensar a quien llega con 0 o 1.
+- **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Que hable en el cap. 5 depende de si se ha leído. DUDA.
+- **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
+- **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
+- **La sombra (M-16):** el cap. 5 necesita su propia variación. DUDA.
+- **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
+- **Nombre:** «Valerie» no ha salido aún (VAL-04). Hay que decidir cómo se presenta. DUDA.
+- **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
+
+## Texto literal del autor
+
+### Mensaje 1 (2026-12-23)
+
+> El capitulo 5 sera en la mansión en la que acaba el capitulo 4 y se llamara "Secretos Ocultos". En este capitulo ademas de hacer avances en la historia de Samantha, con algunos fragmentos de verdad y conversaciones con Cheshire o incluso Hartmann o Justin. Nos enfocaremos principalmente en el personaje de Valerie.
+> Aunque no se va a decir en ningun lado, la mansión representa a este personaje, un lugar de lujo que esconde horrores y secretos.
+>
+> Basicamente el personaje de Valerie es el de una chica de buena familia, que desde joven ha sido educada en un entorno estricto, para comportarse como una dama y saber estar en situaciones "aristocratas". Ya desde adolescente, ante tanto encorsetamiento, se escapaba de casa para asistir a fiestas con amigas, donde bebia alcohol incluso aunque aun no fuera mayor de edad. Cuando cumplio los 18 acudio a una fiesta universitaria de halloween, a la que para pasar desapercibida acudio disfrazada con un traje ajustado de superheroina y antifaz que le cubria la cara. En esa fiesta conocio a algunas personas que al verla en ese tipo de disfraces tan ajustados y ocultando el rostro la invitaron a fiestas mas subidas de tono. ASi descubrio las mazmorras sexuales, alli no era la niña de una familia rica encorsetada, alli podia ser ser cualquier cosa que quisiera. Asi fue introduciendose cada vez mas en aquel mundo de perversión y comenzo a llevar una doble vida. Hasta que un dia su padre recibio unas fotos de forma anonima. VAlerie lo nego todo, ya que no podia resistir la mirada de decepción de su padre. La familia de su padre pronto se convirtio en foco de rumores dentro de los entornos tan encorsetados que en los que vivia y Valerie se dio cuenta de lo pronto que se podria derrumbar la imagen de una persona pese a años de decoro y educación.
