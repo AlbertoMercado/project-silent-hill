@@ -16,7 +16,7 @@
 
 1. **Buena familia,** educación estricta: comportarse como una dama y saber estar entre gente «aristócrata».
 2. **Adolescencia:** ante tanto encorsetamiento, se escapa a fiestas con amigas y bebe alcohol sin tener la edad.
-3. **Con 18 años cumplidos,** fiesta universitaria de Halloween. Para pasar desapercibida va de superheroína, con traje ajustado y antifaz. Allí conoce a gente que la invita a fiestas más subidas de tono.
+3. **Con 19-20 años** (cambiado por el autor, mensaje 15; antes, 18), fiesta universitaria de Halloween. Para pasar desapercibida va de superheroína, con traje ajustado y antifaz. Allí conoce a gente que la invita a fiestas más subidas de tono.
 4. **Las mazmorras sexuales:** allí no es la niña rica encorsetada; puede ser lo que quiera. Entra cada vez más en ese mundo y lleva una doble vida.
 5. **Las fotos le llegan a ella,** con una especie de chantaje o amenaza (mensaje 2; antes las recibía el padre).
 6. **Lo niega todo y quiere ocultar esa parte de sí misma,** por temor a afrontar la vergüenza ante su padre.
@@ -72,7 +72,7 @@
 - **D5-i · Por qué quiere salir del hospital** (VAL-02) si fuera la espera la misma casa. En la mansión ya tiene un objetivo propio: la torre (apartado 5). Qué hace después puede depender de la ayuda. DUDA.
 - **D5-g · Cómo sabe Hartmann lo de la doble vida,** que está en su expediente (cap. 3). PROPUESTA: Valerie acabó contándoselo a él, ya ingresada, y él no se lo dijo a la familia.
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
-- **D5-e · Edad.** El mundo sexual empieza con 18 cumplidos. PROPUESTA: subirlo a 19-20, ya en la universidad, para que no haya ninguna ambigüedad; la escena de Halloween funciona igual.
+- ~~**D5-e · Edad.**~~ Resuelto por el autor (mensaje 15): 19-20 años, ya en la universidad.
 
 ## 4. Cómo tratar el sexo · PROPUESTA
 
@@ -197,7 +197,7 @@
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
 
-### Mapa de la mansión · PROPUESTA
+### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
 ```
                         [Torre]
@@ -226,10 +226,34 @@
 - **La casa se estropea** a medida que se descubre el secreto: primero impecable, luego grietas y cuadros girados.
 - **Las fotos como hilo de exploración:** la amenaza va por la casa con ellas (sobres sin remite); van apareciendo por la casa. Decidir qué se hace con ellas (dárselas, esconderlas, quemarlas) puede ser la forma de «ayudarla» o no.
 
-## 7. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
+## 7. Justin y Cheshire en la mansión · AUTOR (mensaje 15)
+
+- **Más habitaciones:** al ser una mansión, debe haber varias. El croquis del autor dirá cuáles. PROPUESTA: que cada una tenga una función (pista, encuentro, Verdad o descanso), para que explorar no sea abrir puertas vacías.
+
+### El encuentro con Justin
+- En alguna habitación, Samantha se encuentra con Justin y puede hablar con él. **Sigue sin recordarlo.**
+- Si en algún momento recogió el dibujo, lo entregara o no, él piensa: «Ni después de ver el dibujo».
+- **Valoración:** encaja con JUS-01 (ya se entristeció con el «¿quién eres?») y el dato existe: registro, posición 3, cualquier valor distinto de `no`.
+  - **Ajuste (EST-01):** el narrador no puede contar lo que él piensa. Que lo **murmure**, casi para sí, y Samantha lo oiga sin entenderlo.
+  - **Sin nombre** (JUS-02): etiqueta `[Chico:]`.
+  - **No repetir el cap. 3 (N7):** allí preguntaba ella. Aquí puede preguntar él.
+  - **Dónde · PROPUESTA:** una galería de retratos, dibujando. Nunca cerca del sótano (apartado 4).
+
+### La puerta entreabierta
+- Samantha encuentra una puerta entreabierta y oye gritos. Puede **asomarse** o **entrar**.
+- **Si se asoma,** por la rendija oye discutir a Cheshire y a Justin: él le reprocha que lo mantenga en el olvido; ella, enfadada, le dice que no tiene que estar ahí, que solo está confundiendo más las cosas.
+- **Valoración:** es muy buena. Es la primera vez que se los ve juntos, Cheshire pierde el control y prepara la confrontación final (H-16).
+  - **AVISO C5:** «lo mantienes en el olvido», dicho con claridad, gasta la revelación de la confrontación («¿Por qué te empeñabas en que lo olvidara?», M-09). PROPUESTA: frases a medias. «¿Hasta cuándo?» · «Ni siquiera sabe quién soy.» · «No tienes que estar aquí. Solo la confundes más.» · «A ti también te duele.» Nada de muerte, ni el nombre, ni «olvidar».
+  - **Cheshire no es fría con él** (CHE-15): un gesto lo dice, como apretar el llavero (CHE-16, sin explicarlo) o no poder mirarlo a la cara.
+- **D5-aa · Qué pasa si entra · PROPUESTA:** los dos callan. Él se cubre con la capucha y sale sin decir nada; Cheshire, a la defensiva: «¿Cuánto has oído?». Se pierde la conversación, pero se gana un momento a solas con Cheshire, que puede mover la afinidad. Las dos opciones dan algo distinto (N6).
+- **D5-ab · Orden:** ¿la discusión solo aparece después de hablar con Justin? PROPUESTA: sí, él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
+- **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
+- **D5-ad · Canon (diseno-narrativo):** falta decir qué es la figura de Justin en la mente de Samantha, ahora que discute con Cheshire. PROPUESTA: su recuerdo, que intenta volver.
+
+## 8. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
 
 - **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años). Hacen falta al menos un soporte más de los fragmentos que se repartan, y compensar a quien llega con 0 o 1.
-- **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Que hable en el cap. 5 depende de si se ha leído. DUDA.
+- **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Habla en el cap. 5 (apartado 7), sin nombre. DUDA: si cambia algo para quien haya leído ya el fragmento 3.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
 - **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
@@ -308,3 +332,13 @@
 ### Mensaje 14 (2026-12-23)
 
 > Pasillo del servicio
+
+### Mensaje 15 (2026-12-23)
+
+> El mapa puede que lo cambie, tratare de hacer un croquis y te lo pasare para trabajar sobre él.
+>
+> Me vale la fiesta a lso 19-20
+>
+> Como estamos hablando e una mansion, deberiamos poner varias habitaciones, entonces en alguna Samantha podria encontrarse con Justin, teniendo alguna conversacion con él. Samantha sigue sin recordarlo y él piensa "Ni después de ver el dibujo" si en algun punto se recogio independienteente de si se entrego o no.
+>
+> Luego en otra habitacion que Samantha se encontrara la puerta entre abierta y de la que escucha gritos, puede elegir asomarse o entrar. Si elige asomarse a traves de una rendija escuchara una discusión entre Cheshire y Justin. Justin parece reprochar a Cheshire que lo mantenga en el olvido, mientras Cheshire enfadada le dice que no tiene que estar ahi, que solo esta confundiendo mas las cosas.
