@@ -213,13 +213,15 @@
     | con ataque | el lamento contra la puerta, en la escena de inicio | la mujer entra y ataca: −1 | — |
 
     - PROPUESTA: tras el aviso, el enlace cambia («Volver a abrir la puerta»), para que insistir sea una decisión consciente (N6).
-  - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
+  - **Señal antes de cada ataque:** los ruidos se oyen desde las salas que dan al hall (AUTOR, mensaje 46; D5-bi).
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
 
 - **D5-bi · El ataque en el hall · ACORDADO** (mensaje 45):
   - la puerta se abre de golpe y la mujer se le echa encima; −1 de cordura. Samantha se suelta y **elige por dónde huir**: izquierda, derecha o escaleras arriba;
   - la mujer **no la sigue:** se queda en el hall, yendo de un lado a otro ante la puerta. No se explica (MUJ-04);
-  - al volver, se la oye antes de entrar, y se puede dar media vuelta. Si entra, otro ataque: −1;
+  - **el aviso va en la sala de al lado · AUTOR (mensaje 46):** con la mujer en el hall, todo pasaje que tenga el hall como destino muestra un párrafo: se oyen ruidos extraños que vienen del hall, como lamentos y arañazos contra el suelo. **Al pulsar «volver» no hay ninguna descripción intermedia:** entrar es otro ataque, −1;
+    - *Valoración:* el jugador lo sabe antes de decidir y no hace falta un paso extra. Cuando la mujer se va, el párrafo desaparece, y ese silencio dice que el hall está libre;
+    - *para la implementación:* un solo fragmento común, que cada sala junto al hall muestra según el dato de la mujer (reglas 2 y 7 de Harlowe);
   - el cuchillo tampoco sirve aquí, igual que en el cap. 4 (M-16).
   - **Lo que exige al mapa:** se puede huir a los tres sitios, así que los tres tienen que dar al pasillo del servicio. La primera planta necesita una **escalera de servicio**, o quien huya hacia arriba solo podría volver por el hall.
 
@@ -787,3 +789,7 @@ Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se no
 ### Mensaje 45 (2026-12-23)
 
 > Sí, me vale el ataque
+
+### Mensaje 46 (2026-12-23)
+
+> Un ajuste sobre una vez que la mujer esta ya en el hall, no debe salir descripcion al darle a volver, sino en el pasaje que se este si tiene destino el hall, debe aparecer un parrafo que diga que se escuchan extraños ruidos venir del hall, como lamentos y arañazos contra el suelo
