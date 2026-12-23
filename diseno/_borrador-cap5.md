@@ -74,7 +74,7 @@
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
 - ~~**D5-e · Edad.**~~ Resuelto por el autor (mensaje 15): 19-20 años, ya en la universidad.
 
-## 4. Cómo tratar el sexo · PROPUESTA
+## 4. Cómo tratar el sexo · ACORDADO (mensaje 30)
 
 1. **Se sugiere, no se describe.** Ningún acto sexual en escena: espacios, objetos, máscaras, sonidos tras una puerta, frases a medias. Es el mismo principio que con la autolesión: el antes y el después, nunca el cómo (M-11).
 2. **Solo adultos.** De la adolescencia de Valerie se cuentan las escapadas y el alcohol, sin ningún matiz sexual.
@@ -83,6 +83,7 @@
 5. **El punto de vista es el de Samantha** (EST-01): incomodidad, pudor, curiosidad. Ni morbo ni sermón.
 6. **Aviso de contenido:** hoy solo nombra la autolesión, la muerte y la salud mental (`diseno/comun/aviso-contenido.md`). Habrá que añadir el contenido sexual, y es común a todos los capítulos. Conviene decidir también si se recomienda una edad.
 7. **Arte:** la ficha de Valerie prohíbe «nada que deje ver su secreto». El póster no debe adelantarlo.
+8. **La torre, sobria:** Valerie está vestida, sentada en una silla y atada con cosas de la casa.
 
 ## 5. La trama: llegar a la torre · AUTOR (mensaje 5)
 
@@ -113,7 +114,9 @@
   - **El objeto · PROPUESTA:** en lugar de una revista, una tarjeta con las normas de la sala. Arriba, en la casa, hay otras normas: las de una señorita (postura, silencio, sonrisa). Las de abajo terminan en «Una palabra lo detiene todo»; las de arriba no tienen ninguna que detenga nada. Eco de las NORMAS DEL JUEGO (M-02).
   - **La conversación · PROPUESTA:** Valerie niega primero («¿Qué hacías ahí abajo?»). Según cómo pregunte Samantha (la juzga, la presiona o la escucha), se cierra o cede. Si se cierra, tiene que haber otra forma de seguir, con más coste, para no bloquear el capítulo.
   - ~~**D5-p · Cómo hace aparecer la escalera.**~~ Resuelto por el autor (mensaje 8): **Valerie la dice en voz alta**. Se oye un sonido, hay un pequeño temblor y Valerie sale corriendo sin decir nada. La narración da a entender lo que significa, sin explicarlo.
-  - **D5-q · Qué palabra es.** La elige el autor. PROPUESTA: algo sencillo y suyo, sin nada sexual, sembrado antes en la casa. DUDA.
+  - **D5-q · Qué palabra es.** La elige el autor. PROPUESTA: **«Medianoche»**. Es la hora en que a Cenicienta se le acaba el baile, el disfraz y la fuga: la historia de Valerie. Y a medianoche todo se detiene.
+    - *Siembra:* los relojes de la casa están parados a las doce, y en su habitación hay un cuento de Cenicienta de cuando era niña.
+    - *Pago:* al decirla, los relojes dan la hora a la vez. Es el sonido y el temblor del mensaje 8.
 - **D5-o · Valerie en la biblioteca del cap. 3.** El canon dice que trabajaba en el acertijo **para salir del hospital** (VAL-02), y el acertijo abre la vitrina (M-13), no la torre. Opciones:
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
@@ -584,3 +587,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 29 (2026-12-23)
 
 > Sí, la rampa
+
+### Mensaje 30 (2026-12-23)
+
+> Apruebo las reglas
