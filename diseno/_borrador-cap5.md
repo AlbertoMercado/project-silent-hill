@@ -284,7 +284,7 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 
 ### Recompensar la ayuda · AUTOR (mensaje 18)
 - Enfrentarse a Cheshire por ayudar debería bajar la afinidad, pero **el autor quiere recompensar que se ayude a Valerie** (y a Derek en el cap. 6). La empatía nace de Samantha. Cheshire es reacia a ayudar por lo que pasó con Sara, y el enfrentamiento final consiste en parte en hacerle entender que **la empatía no las hacía débiles**.
-- **D5-ag · Cómo · PROPUESTA, en dos tiempos:**
+- **D5-ag · Cómo · ACORDADO, en dos tiempos** (mensaje 19):
   1. **Al momento, resta poco** (−5): Cheshire se enfada, como siempre que se le lleva la contraria (M-08).
   2. **Si la ayuda llega hasta el final, suma más** (+10, tras la torre): Cheshire esperaba que acabara como con Sara, y no es así. No lo admite. Un comentario a regañadientes o un silencio bastan.
   - Balance: ayudar del todo es positivo; discutir y dejarlo a medias, no.
@@ -296,7 +296,9 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 
 ## 8. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
 
-- **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años). Hacen falta al menos un soporte más de los fragmentos que se repartan, y compensar a quien llega con 0 o 1.
+- **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años).
+  - **D5-ah · Cuántos · PROPUESTA: dos soportes.** Quien llega con 2 puede salir con 4, y quien llega con 0, con 2. Con tres soportes en el cap. 6, incluso quien empieza de cero llega al 7 con 5 y puede leer allí el último.
+  - **D5-ai · Dónde · PROPUESTA:** uno en la biblioteca, entre los libros; otro en la galería, donde estaba dibujando Justin, después de que se vaya. Ninguno en el sótano ni con las fotos: la historia adolescente de Samantha no se mezcla con ese mundo (apartado 4).
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Habla en el cap. 5 (apartado 7), sin nombre. DUDA: si cambia algo para quien haya leído ya el fragmento 3.
 - **Hartmann, D5-ae:** el autor lo deja para más adelante (mensaje 18). Idea guardada: una llamada al teléfono del despacho.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
@@ -417,3 +419,7 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 > Samantha puede reprocharla la actitud.
 >
 > Lo que no se, es que esto por coherencia seria "enfrentarse" a Cheshire y debeira bajar, ademas Cheshire ya recrimina ayudar a los demas, por lo que le paso a Samantha de joven cunado intento ayudar a la chica del balon prisionero y solo recibio burlas. Por eso, Cheshire es reaccia a ayudar. Pero como dice esa misma sesión Samantha es empatica, de ella nace ayudar. Es parte precisamente lo que lleva a su enfrentamiento final para entenderse, hacer entender a Cheshire que la empatia no las hacia debiles. Por eso me gustaria recompensar que se ayude a Valerie (a derek mas adelante), aunque en el texto lleve a "enfrentamientos" con Cheshire.
+
+### Mensaje 19 (2026-12-23)
+
+> Sí, en dos tiempos
