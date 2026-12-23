@@ -87,7 +87,9 @@
 ## 5. La trama: llegar a la torre · AUTOR (mensaje 5)
 
 - **Valerie pasea por la mansión porque quiere subir a la torre.** Cree que allí están todos los secretos de su segunda vida y que, si se deshace de ellos, todo se solucionará.
-- **No hay forma de alcanzarla.**
+- **No hay forma de alcanzarla porque no hay escalera** (mensaje 6). Hay que resolver algo para que aparezca y se pueda subir.
+- **El puzle no está donde se sube, sino en el sótano** (mensaje 6). Allí puede haber una mazmorra sexual, y por eso **Valerie no baja**. Es Samantha quien acaba bajando.
+- **Los puzles son una mecánica propia de Samantha** (mensaje 6): le gustan desde niña (SAM-07), así que se repite a propósito la mecánica del cap. 3.
 - **El trato:** Samantha solo busca la salida. Valerie acepta ayudarla si antes Samantha la ayuda a llegar a la torre.
 - **La torre se visita:** es la respuesta a T-204 (se cierra al hacer el diseño).
 
@@ -98,11 +100,18 @@
 - **Cuidado (N2):** Valerie no puede contar de entrada qué hay arriba, porque lo niega. Empieza con una excusa («algo mío») y la verdad va saliendo.
 - **Cuidado (N6):** el trato no puede ser obligatorio sin más. PROPUESTA: se puede rechazar y buscar la salida sola o con Cheshire, con más coste.
 
+- **La casa sin escalera (mensaje 6):** la torre se ve desde fuera, y por dentro no hay por dónde subir. Es otra incoherencia del espacio que no se explica (M-07).
+- **Para subir hay que bajar:** para llegar a los secretos hay que pasar por el sitio que Valerie evita. Que se niegue a bajar es su primera confesión.
+- **Repetir puzles es aceptable:** es un rasgo de Samantha, no un recurso suelto (N7). **Cuidado (C5):** su afición sale en el fragmento 1, que el jugador puede no haber leído. El texto puede mostrar que disfruta, pero no decir que le gustan desde niña ni citar el expediente (SAM-07, M-11).
+- **La mazmorra:** vacía, sin nadie y sin escenas. Samantha ve objetos y entiende. Cheshire no entra (apartado 4). Si está limpia y cuidada, y no es siniestra, dice por sí sola que el horror no era eso.
+
 ### Por decidir
-- **D5-j · Por qué no se puede llegar.** Opciones:
-  - (1) la casa no la deja: las escaleras devuelven al mismo sitio, y solo avanzan cuando Valerie reconoce algo que negaba. **Recomendada:** el obstáculo es ella, y encaja con las tres «207» (H-03), sin explicarlo;
-  - (2) una cerradura con piezas repartidas por la casa. Más juego, pero repite la vitrina del cap. 3;
-  - (3) para subir hay que bajar: el acceso está en el sótano, donde no quiere volver. Combina bien con (1).
+- ~~**D5-j · Por qué no se puede llegar.**~~ Resuelto por el autor (mensaje 6): no hay escalera. *Descartado:* que las escaleras devuelvan al mismo sitio.
+- **D5-n · Qué puzle es.** Requisitos (PROPUESTA): distinto de la combinación de 4 cifras del cap. 3, que se resuelva con lo que se ve en la casa, y con ayuda (Valerie o Cheshire) para no dejar a nadie atascado.
+  - **La palabra de seguridad · PROPUESTA:** en la mazmorra, el mecanismo pide una palabra: la que allí lo detiene todo. Samantha encuentra el puzle abajo, pero la palabra la sabe Valerie. Para dársela, tiene que reconocer que ha estado allí. También puede deducirse con pistas de la casa, sin su ayuda: se llega a la torre, pero Valerie no ha reconocido nada. *Porqué:* une el puzle con la aceptación, trata el consentimiento sin mostrar nada, y contrasta con su casa, donde ninguna palabra detenía nada.
+- **D5-o · Valerie en la biblioteca del cap. 3.** El canon dice que trabajaba en el acertijo **para salir del hospital** (VAL-02), y el acertijo abre la vitrina (M-13), no la torre. Opciones:
+  - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
+  - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
 - **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
 - **D5-l · Qué salida conoce Valerie** y cómo lleva al cap. 6.
 - **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
@@ -111,7 +120,7 @@
 
 - **La casa en vertical:** arriba, lo que se enseña; abajo, lo que se esconde.
   - **Planta noble:** salón de baile, comedor con la mesa puesta, retratos de familia que miran.
-  - **Sótano:** la puerta que no debería estar ahí.
+  - **Sótano:** la mazmorra, con el puzle (apartado 5).
 - **El baile de máscaras** como escena central: la alta sociedad y las fiestas secretas llevan máscara las dos, y Samantha no sabe en cuál está.
 - **La casa se estropea** a medida que se descubre el secreto: primero impecable, luego grietas y cuadros girados.
 - **Las fotos como hilo de exploración:** la amenaza va por la casa con ellas (sobres sin remite); van apareciendo por la casa. Decidir qué se hace con ellas (dárselas, esconderlas, quemarlas) puede ser la forma de «ayudarla» o no.
@@ -153,3 +162,10 @@
 > Dos Valeries seria repetir la formula que llevamos con Samantha. 
 >
 > Lo que se me ocurre, ademas asi utilizando la torre que salia en la imagen d ela mansion y habiamos dejado pendiente de revisar si lo incluiamos, es que Valerie pasea por la mansión porque quiere llegar hasta ahi arriba, porque piensa que es donde estan todos los secretos de su "segunda vida", entonces piensa que si puede deshacerse de ellos todo se solucionaria. PEro no de alguna forma no hay formma de alcanzar el lugar. Entonces Samantha que solo busca la forma de salir, Valerie acaba aceptando ayudar a Samantha si primero ella la ayuda a llegar a la torre.
+
+### Mensaje 6 (2026-12-23)
+
+> La idea era que no puede subir porque no hay escalera, por eso ella estaba en la biblioteca lidiando con "acertijos", porque habria que resolver algo de alguna forma para que la escalera aparezca y se pueda subir.
+> Es repetir la mecanica del capitulo 3 si, pero ya sembramos en el expediente de samantha que le gustan los puzzles, asi que creo que seria una mecanica propia de su historia que tenga que resolver diferentes puzzles.
+>
+> Me gusta la idea de que el puzzle no este en la propia zona donde subir, sino en el sotano. En el sotano puede haber una mazmorra sexual, por eso VAlerie no baja ahi. Samantha es quien acaba bajando
