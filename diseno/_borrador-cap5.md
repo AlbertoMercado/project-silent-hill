@@ -205,7 +205,7 @@
     - cierra, sin aliento, y apoya la espalda en la puerta para controlarse. Oye **un lamento** que la hace apartarse enseguida, y se queda mirándola.
     - *Valoración:* el destello azul es la señal de la mujer desde el cap. 2 (planta 3, puerta principal, patio, ataque del cap. 4), así que quien la conozca sabrá qué es. Quien no, tiene la hierba y el lamento.
     - *Sustituye* a los arañazos (IA).
-  - **D5-bh · Aviso o ataque directo · DUDA del autor** (mensaje 43). PROPUESTA: **solo aviso**, sin quitar cordura, y el ataque si vuelve a abrir. Todos reciben un aviso antes del ataque:
+  - **D5-bh · Primero aviso y luego ataque · ACORDADO** (mensaje 44). La primera vez no quita cordura; la mujer ataca si vuelve a abrir. Todos reciben un aviso antes del ataque:
 
     | En el cap. 4 | Aviso | Al abrir la 1.ª vez | Al abrir la 2.ª vez |
     |---|---|---|---|
@@ -215,6 +215,12 @@
     - PROPUESTA: tras el aviso, el enlace cambia («Volver a abrir la puerta»), para que insistir sea una decisión consciente (N6).
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
+
+- **D5-bi · El ataque en el hall · PROPUESTA** (falta la versión del autor):
+  - la puerta se abre de golpe y la mujer se le echa encima; −1 de cordura. Samantha se suelta y **elige por dónde huir**: izquierda, derecha o escaleras arriba;
+  - la mujer **no la sigue:** se queda en el hall, yendo de un lado a otro ante la puerta. No se explica (MUJ-04);
+  - al volver, se la oye antes de entrar, y se puede dar media vuelta. Si entra, otro ataque: −1;
+  - el cuchillo tampoco sirve aquí, igual que en el cap. 4 (M-16).
 
 ### Los finales del capítulo · AUTOR (mensaje 26)
 
@@ -772,3 +778,7 @@ Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se no
 > Si no hubo ataque en el capitulo 4, Samantha abre la puerta y mira hacia fuera, el atardecer ya mas cerca de la noche qeu cuadno salio, un frio que caasi le hiela los huesos, y entre la hierba y los matojos entonces ve algo moverse. Tiene que fijarse mas, pero por un momento cree ver un reflejo azul que se mueve de un laod a otro entre la hierba alta. Samantha cierra la puerta con la respiracin en un puño apoyando la espalda en ella mientras trata de controlarse. Escucha un lamento que la hace apartarse enseguida de la puerta y se queda mirandola.
 >
 > (para que sirva como un aviso previo y no dar un ataque gratuito, aunque no se si asi o hacer el ataque aun asi)
+
+### Mensaje 44 (2026-12-23)
+
+> Sí, aviso y luego ataque
