@@ -296,9 +296,9 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 
 ## 8. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
 
-- **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años).
-  - **D5-ah · Cuántos · PROPUESTA: dos soportes.** Quien llega con 2 puede salir con 4, y quien llega con 0, con 2. Con tres soportes en el cap. 6, incluso quien empieza de cero llega al 7 con 5 y puede leer allí el último.
-  - **D5-ai · Dónde · PROPUESTA:** uno en la biblioteca, entre los libros; otro en la galería, donde estaba dibujando Justin, después de que se vaya. Ninguno en el sótano ni con las fotos: la historia adolescente de Samantha no se mezcla con ese mundo (apartado 4).
+- **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3, que **pasa a ser el diario de Justin** (apartado 9).
+  - **D5-ah · Cuántos · ACORDADO: dos soportes** (mensaje 20). Quien llega con 2 puede salir con 4, y quien llega con 0, con 2. Con tres soportes en el cap. 6, incluso quien empieza de cero llega al 7 con 5 y puede leer allí el último.
+  - **D5-ai · Dónde · ACORDADO** (mensaje 20): uno en la biblioteca, entre los libros; otro en la galería, donde estaba dibujando Justin, después de que se vaya. Ninguno en el sótano ni con las fotos: la historia adolescente de Samantha no se mezcla con ese mundo (apartado 4).
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Habla en el cap. 5 (apartado 7), sin nombre. DUDA: si cambia algo para quien haya leído ya el fragmento 3.
 - **Hartmann, D5-ae:** el autor lo deja para más adelante (mensaje 18). Idea guardada: una llamada al teléfono del despacho.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
@@ -307,6 +307,31 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 - **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
 - **Nombre:** «Valerie» no ha salido aún (VAL-04). Hay que decidir cómo se presenta. DUDA.
 - **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
+
+## 9. El fragmento 3, diario de Justin · AUTOR (mensaje 20; cambia el canon)
+
+Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está escrito, así que no hay nada que rehacer.
+- **Punto de vista:** Justin. Cuenta cómo dibujaba, las burlas de los otros chicos y cómo un día una chica gótica se puso delante para defenderlo.
+- **En ningún momento se dice que es Samantha:** solo se describe su aspecto. Es un juego ambiguo a propósito.
+- Desde entonces él la observa cada vez más, pero la rehúye cuando ella intenta acercarse.
+- **La cafetería:** está distraído dibujando y el golpe de una bandeja le hace levantar la vista. Es ella: «¿Puedo sentarme aquí?». Él asiente. Ella se fija en el dibujo; él trata de ocultarlo un momento, ella insiste y al final se lo enseña. Le pregunta si así es como la ve, y él, avergonzado, solo dice que es la sensación que le transmitió al defenderlo. Ella acaba riéndose: «Así que por eso me mirabas tanto».
+
+### Valoración
+- **Muy buen cambio.** El lector verá a **Cheshire** en esa chica, y tendrá una pista falsa y verdadera a la vez (CHE-09). También explica por qué discuten en la mansión, sin aclararlo.
+- **Coincide con JUS-04** (los abusones, rehuirla, la cafetería, el dibujo felino, la risa) y rima con el cap. 3, donde ella lo encuentra en una cafetería.
+- **Da voz a Justin** antes de su tragedia: hasta ahora solo se le veía a través de otros.
+- **Cuidado:**
+  - describir a la chica con lo que ya se sabe de Cheshire (CHE-01, CHE-02), **sin el llavero**, que aún no existía (CHE-16);
+  - la reacción de Samantha al leerlo tiene que quedarse en Cheshire («¿Es… ella?»), nunca en sí misma (C5);
+  - es una escena tierna entre adolescentes, sin nada más.
+
+### Lo que arrastra
+- **D5-aj · El fragmento 4 lo resuelve · PROPUESTA:** ya es el diario de Samantha. Si recuerda la bandeja o el «por eso me mirabas tanto» desde su lado, el lector ata cabos sin que nadie lo diga.
+- **D5-ak · El nombre · PROPUESTA:** el diario no va firmado. Se reconoce por los dibujos, y «Justin» aparece por primera vez en el fragmento 4.
+- **D5-al · Por qué existe ese diario en la mente de Samantha · PROPUESTA:** porque lo leyó. Puede ser lo que Justin quería enseñarle en la azotea («quiero enseñarte algo», SAM-16, sin decidir hasta hoy). No se dice en este capítulo.
+- **Lo que contaba el fragmento 3 y hay que recolocar en el 4:** los años sin hacerse heridas, el par de amigas y que empieza a escribir un diario, como le propuso Hartmann (SAM-15).
+- **Los soportes no eligen fragmento (M-11):** cada uno muestra el siguiente sin leer. El diario de Justin puede salir en la biblioteca o en la galería, según lo que traiga el jugador.
+- **Canon (T-207):** M-11 (tabla), SAM-15, CHE-09, JUS-04, H-13, H-15 y P-002.
 
 ## Texto literal del autor
 
@@ -423,3 +448,9 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 ### Mensaje 19 (2026-12-23)
 
 > Sí, en dos tiempos
+
+### Mensaje 20 (2026-12-23)
+
+> Si me vale, aunque si que vamos a meter un cambio.
+>
+> Por que el tercer fragmento de verdad va a ser desde la perspectiva de un diario de Justin. Lo cambio asi porque me gustaria hacer un "juego" ambiguo. Es decir desde el punto de vista de Justin relatariamos como el dibujaba, las burlas de los otros chiccos y como un dia una chica gotica se puso delante pare defenderlo. no se pone en nigun momento que es Samantha, solo se describe su aspecto. Pero desde ese momento, relatamos que Justin la observaba cada vez mas, pero cunado la chcia se trataba de acercar él rehuia hasta qu eun dia en la cafeteria mientras estaba distraido dibujando, un golpe de una bandeja le llama la atencion y ve a la chica alli en la mesa que dice "?puedo sentarme aqui?" Justin asiente, la chica se sienta, se fija en el dibujo aunque Justin por un momento trata de ocultarlo, pero ella insiste, al final lo muestra, la chica le pregunta si asi es como la ve, a lo que Justin solo dice con verguenza que es lo que la sensacion que le transmitio al defenderlo. La chica acaba riendo diciendo "asi que por eso me mirabas tanto"
