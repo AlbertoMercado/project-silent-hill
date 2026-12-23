@@ -157,7 +157,7 @@
   - **Pistas:** la frase buena se apoya en lo que se vio por la casa (las normas, la sala, el sobre, el baile). Quien exploró lo tiene más fácil.
   - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). Por decidir: el cuchillo y cuánto ayuda la confianza de Valerie.
 - **Las pistas de las fases · AUTOR (mensaje 11):** la mansión tiene **al menos 4 pasajes, uno por fase**, que representan esa fase del monstruo y de los que se puede sacar la frase acertada. El lector avispado que los haya visto sabrá elegir, sin confundirse con otras que parezcan sonar mejor.
-  - **D5-w · Los cuatro lugares · PROPUESTA:**
+  - **D5-w · Los cuatro lugares · ACORDADO** (mensaje 12; el detalle de cada pista, orientativo):
 
     | Fase | Lugar | Qué se ve | Qué enseña |
     |---|---|---|---|
@@ -171,7 +171,10 @@
     - cada frase falsa choca con lo que se vio en su lugar, así que se puede descartar;
     - las opciones salen **siempre las mismas**, se haya visto la pista o no, y la buena no ocupa siempre el mismo puesto;
     - el sótano se ve siempre (hace falta para la palabra); los otros tres se pueden pasar por alto.
-  - **Cordura (M-05):** quien llega con 1 pierde al primer fallo. La mansión necesita un sitio para recuperarla, como el lago del cap. 4. Lo comprueba el diseño con una tabla de recorridos.
+- **La habitación segura · AUTOR (mensaje 12):** una habitación que sirve de respiro, donde Samantha puede relajarse de alguna forma y recupera cordura.
+  - *Porqué:* la cordura llega del cap. 4 entre 1 y 4, y quien entre con 1 perdería la partida al primer fallo en la torre (M-05, M-10). El diseño lo comprueba con una tabla de recorridos.
+  - **D5-x · Cuál es · PROPUESTA:** la **biblioteca de la mansión**. Leer reconforta a Samantha (SAM-12, ya dicho en el cap. 3), así que no hay que explicar por qué se calma. También es donde encuentra a Valerie con sus acertijos (D5-o). La sombra no entra.
+  - **D5-y · Cuánto da · PROPUESTA:** +1 por libro, **dos libros** en todo el capítulo, hasta 4. *Porqué el límite:* sin él se puede volver tras cada susto, y la cordura deja de importar. En el lago lo frenaba la cuenta atrás. Quien entra con 1 puede llegar a la torre con 3. No se puede volver durante el enfrentamiento.
 - **D5-v · El final de la fase 4 · PROPUESTA:** el padre **no cambia de cara**: sigue decepcionado. Es Valerie quien deja de bajar la vista y dice la palabra; él se calla y desaparece. En el suelo quedan el traje y el antifaz, y ella decide qué hace con ellos (D5-k). No hay perdón ni reconciliación (mensaje 3).
 - **D5-u · La sombra y el monstruo.** Dos perseguidores a la vez se restan fuerza. PROPUESTA: la sombra ronda la casa, pero no la torre. DUDA.
 
@@ -190,7 +193,7 @@
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Que hable en el cap. 5 depende de si se ha leído. DUDA.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
-- **La sombra (M-16):** el cap. 5 necesita su propia variación. DUDA.
+- **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z · PROPUESTA:** ha entrado en la casa, y cada cierto número de habitaciones visitadas se la oye más cerca. Se la evita entrando en la biblioteca o saliendo del pasillo a tiempo. En la torre no aparece (D5-u). *Alternativa:* no aparece en todo el capítulo, y solo se la oye fuera, rascando la puerta; el monstruo de la torre ocupa su lugar. DUDA.
 - **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
 - **Nombre:** «Valerie» no ha salido aún (VAL-04). Hay que decidir cómo se presenta. DUDA.
 - **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
@@ -250,3 +253,9 @@
 ### Mensaje 11 (2026-12-23)
 
 > Me gusta la idea, tendremos que asegurar que haya almenos 4 pasajes donde se representen las 4 fases del "monstruo", y en esos pasajes de una forma u otra se puede conocer la frase acertada del final. El lector avispado que las haya visto sabra darle, sin caer en confunsión con otras frases que parezcan sonar mejor
+
+### Mensaje 12 (2026-12-23)
+
+> Me valen los lugares.
+>
+> Si claro, debe haber alguna habitación que sirva como respiro "habitación segura", donde de alguna forma Samantha pueda relajarse, lo que le daria cordura.
