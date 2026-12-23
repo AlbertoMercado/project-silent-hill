@@ -247,7 +247,7 @@
 |---|---|---|
 | 1. El hall | siempre | Samantha lo mira, intranquila sin saber por qué. Busca una salida y ve que tendrá que seguir buscando |
 | 2. «¡Vaya casoplón!» | si entró con Cheshire | oye una risa detrás. Cheshire gira sobre sí misma, mirándolo todo. Samantha, con el ceño fruncido: «¿Qué estás haciendo?». Ella se lleva la mano a la nuca: «Perdón, no pude evitarlo, me salió de dentro» |
-| 3. La puerta | si la mujer la atacó en el cap. 4 | mira la puerta cerrada. Juraría haber oído un lamento que acaba en un golpe contra ella. Traga saliva y vuelve a mirar hacia delante |
+| 3. La puerta | si la mujer la atacó en el cap. 4 (va antes del 2: D5-av) | mira la puerta cerrada. Juraría haber oído un lamento que acaba en un golpe contra ella. Traga saliva y vuelve a mirar hacia delante |
 | 4. El golpe | siempre | suena un golpe en una habitación contigua, a la **izquierda**. Mira hacia la puerta de esa ala |
 | 5. «¡Vamos, lentorra!» | si entró con Cheshire | «¿Has oído eso?». Sonríe y echa a correr por esa puerta antes de que Samantha pueda detenerla. Samantha suspira |
 
@@ -258,7 +258,7 @@
 - **El dato existe en el código del cap. 4:** entró con Cheshire → registro, posición 3 (`dado`); hubo ataque → posición 20 (`ataque_cheshire` o `persecucion`). Las dos condiciones son independientes, así que hay cuatro versiones.
 
 **Por ajustar:**
-- **D5-av · Con Cheshire y con ataque a la vez · PROPUESTA:** en el cap. 4 acaban de caer dentro, sin aliento, y ella estaba asustada. Para que el «casoplón» no choque, poner el bloque 3 **antes** del 2: primero el golpe en la puerta y después la risa, que alivia la tensión.
+- **D5-av · Con Cheshire y con ataque a la vez · ACORDADO** (mensaje 42): el bloque 3 va **antes** del 2. Orden: el hall, el golpe en la puerta, el «casoplón», el golpe de la izquierda y la carrera de Cheshire. *Porqué:* acaban de entrar huyendo, y la broma alivia la tensión en lugar de chocar con ella.
 - **D5-aw · «Detrás de ella» · PROPUESTA:** si no hubo ataque, en el cap. 4 Cheshire entra **primero** y Samantha la sigue. Basta con que Samantha se adelante unos pasos al mirar el techo.
 - **El silencio de fuera:** el cap. 4 termina con los gritos apagados de golpe. El lamento no lo contradice si llega después, como algo que Samantha no está segura de haber oído (así lo cuenta el autor).
 - **D5-ax · Qué es el golpe · ACORDADO** (mensajes 35 y 41): **Valerie golpea la pared,** buscando un hueco por donde subir a la torre. Sabe que está ahí y no encuentra la escalera.
@@ -749,3 +749,7 @@ Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se no
 ### Mensaje 41 (2026-12-23)
 
 > Sí, golpea la pared
+
+### Mensaje 42 (2026-12-23)
+
+> Sí, antes de la broma
