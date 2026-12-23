@@ -237,6 +237,36 @@
   - *Precedente:* los epílogos de los caps. 3 y 4 ya muestran a otro personaje sin Samantha.
   - PROPUESTA: en el final 1, el antifaz a la vista. No se explica dónde está ni cómo salió de la torre (M-07). Se oyen las doce campanadas.
 
+### La escena de inicio: el hall · AUTOR (mensaje 34)
+
+**El lugar:** un hall amplio, antiguo y todavía lujoso. En el centro, una gran escalera sube a una entreplanta con un **cuadro enorme** en la pared del fondo; de ahí salen dos escaleras, a izquierda y derecha, hacia la primera planta. En la planta baja, a los lados, puertas dobles que dan a las alas de la mansión.
+
+**La escena, por bloques:**
+
+| Bloque | Cuándo | Qué pasa |
+|---|---|---|
+| 1. El hall | siempre | Samantha lo mira, intranquila sin saber por qué. Busca una salida y ve que tendrá que seguir buscando |
+| 2. «¡Vaya casoplón!» | si entró con Cheshire | oye una risa detrás. Cheshire gira sobre sí misma, mirándolo todo. Samantha, con el ceño fruncido: «¿Qué estás haciendo?». Ella se lleva la mano a la nuca: «Perdón, no pude evitarlo, me salió de dentro» |
+| 3. La puerta | si la mujer la atacó en el cap. 4 | mira la puerta cerrada. Juraría haber oído un lamento que acaba en un golpe contra ella. Traga saliva y vuelve a mirar hacia delante |
+| 4. El golpe | siempre | suena un golpe en una habitación contigua, a la **izquierda**. Mira hacia la puerta de esa ala |
+| 5. «¡Vamos, lentorra!» | si entró con Cheshire | «¿Has oído eso?». Sonríe y echa a correr por esa puerta antes de que Samantha pueda detenerla. Samantha suspira |
+
+**Valoración:**
+- **Cheshire se separa sola** y en su papel: por curiosidad, no por un motivo forzado. Resuelve D5-ac para quien entró con ella.
+- **El golpe guía sin obligar:** da una primera dirección a quien no sabe por dónde empezar.
+- **La puerta avisa** de lo que hay fuera antes de que el jugador decida tocarla. Prepara el ataque de la mujer en el hall (más abajo) y se entiende aunque no se explique.
+- **El dato existe en el código del cap. 4:** entró con Cheshire → registro, posición 3 (`dado`); hubo ataque → posición 20 (`ataque_cheshire` o `persecucion`). Las dos condiciones son independientes, así que hay cuatro versiones.
+
+**Por ajustar:**
+- **D5-av · Con Cheshire y con ataque a la vez · PROPUESTA:** en el cap. 4 acaban de caer dentro, sin aliento, y ella estaba asustada. Para que el «casoplón» no choque, poner el bloque 3 **antes** del 2: primero el golpe en la puerta y después la risa, que alivia la tensión.
+- **D5-aw · «Detrás de ella» · PROPUESTA:** si no hubo ataque, en el cap. 4 Cheshire entra **primero** y Samantha la sigue. Basta con que Samantha se adelante unos pasos al mirar el techo.
+- **El silencio de fuera:** el cap. 4 termina con los gritos apagados de golpe. El lamento no lo contradice si llega después, como algo que Samantha no está segura de haber oído (así lo cuenta el autor).
+- **D5-ax · Qué es el golpe · PROPUESTA:** libros que caen en la **biblioteca**, en el ala izquierda. Es Valerie, que se pelea con su acertijo (mensaje 6), y así el golpe lleva a conocerla. Cuando Samantha entra, Cheshire ya no está: no se cruza con Valerie hasta la escena de la foto (apartado 7).
+- **D5-ay · El cuadro · PROPUESTA:** el retrato de la familia de Valerie, con ella dentro pero con la cara difícil de ver (Samantha no se fija todavía en quién es). Al decir la palabra, **la escalera de la torre aparece detrás del cuadro**: el secreto estaba a la vista, tapado por la imagen perfecta de la familia.
+- **Siembra · PROPUESTA:** un reloj de pie parado a las doce, nombrado de pasada (D5-q).
+- **D5-az · Las puertas · DUDA:** «a cada lado se ven dos puertas dobles» puede ser **una** puerta doble por lado (dos en total) o **dos** por lado (cuatro). Afecta al mapa.
+- **D5-ba · Después del golpe · DUDA:** si el jugador puede ir a otro sitio (ala derecha, primera planta, la puerta de la calle) o la primera vez solo a la izquierda. PROPUESTA: libre; el golpe es una invitación.
+
 ### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
 ```
@@ -256,6 +286,7 @@
 - **Con el hall bloqueado** se sigue llegando a la biblioteca, la habitación, el salón y el sótano. **Solo se pierde el despacho** (la pista del padre), hasta que la mujer se vaya. Abrir la puerta tiene un coste real, pero nadie se queda atascado.
 - **La escalera aparece en el hall,** en el sitio más visible de la casa. El temblor espanta a la mujer y deja el paso libre.
 - **La habitación de Valerie** tiene acceso por los dos lados, para que el descanso esté siempre disponible.
+- **Lo que fija el mensaje 34 (el esquema de arriba aún no lo recoge):** el hall tiene un ala izquierda y un ala derecha en la planta baja, y una primera planta a la que se sube por la gran escalera. PROPUESTA hasta que llegue el croquis: biblioteca y despacho, a la izquierda; salón de baile, a la derecha; habitación de Valerie y galería, arriba.
 
 ## 6. Otras ideas para la mansión · PROPUESTA
 
@@ -307,6 +338,8 @@
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
 - **D5-ab · Orden:** ¿la discusión solo aparece después de hablar con Justin? PROPUESTA: sí, él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
+  - **Si entraron juntas, resuelto por el autor** (mensaje 34): Cheshire echa a correr hacia el ala izquierda al oír el golpe. Sustituye a «va a buscar otra salida»; que la encuentre después (D5-r) sigue valiendo.
+  - **Si no entraron juntas · DUDA:** cuándo aparece por primera vez y cómo ha entrado. PROPUESTA: en la puerta entreabierta o en la escena de la foto, lo que llegue antes, sin explicar cómo entró (M-07).
 - **D5-ad · Canon (diseno-narrativo):** falta decir qué es la figura de Justin en la mente de Samantha, ahora que discute con Cheshire. PROPUESTA: su recuerdo, que intenta volver.
 
 ### Cheshire, Valerie y la foto · AUTOR (mensaje 18)
@@ -617,3 +650,27 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > Si el sobre, pero en la escena sale valerie no uba mano invisible, y que en funcion del final haga una reaccion, si acabo bien simplemente mira el sobre y lo tira al suelo mientras dice "Esto ya no me afecta". Si fue el segundo final, lo arruga con rabia y lo tira. La tercera opcion de abandonada, lo ve, su gesto cambia a terror y lo deja caer.
 >
 > En cualquei rcaso el final es que el sobre cae al suelo (si estaba arrugado, aun asi marcar que se puede ver perfectamente algo escrito) y deja ver una pequeña nota
+
+### Mensaje 34 (2026-12-23)
+
+> la escena de inicio
+> Samantha entra a un amplio hall, con un diseño antiguo pero que aun conserva un estilo lujoso. Una gran escalera decora la mitad del habitáculo que sube a una entreplanta que tiene un cuadro enorme decorando la paredl del fondo. A los lados, tanto izquierda y derecha se abren dos escaleras que llevan a la primera planta. En la planta baja a cada lado se ven dos puertas dobles que dan lugar a las diferentes alas de la mansión. De alguna forma, Samantha no puede evitar sentir cierta intranquilidad alli, ella busca una salida pero parece que por el momento va a tener que seguir buscando al menos una forma de salir de ahi.
+>
+> (Si entro con Cheshire en la mansion)
+> Mientras Samantha se pierde mirando cada detalle del techo y el decordado, escucha detras de ella una pequeña risa
+> Cheshire: Guauuu! Vaya casoplón!!
+> Samantha se gira con el ceño fruncido. Cheshire esta alli girando sobre si misma observando tambien cada lugar del hall.
+> Samantha: ¿Que estas haciendo?
+> Cheshire se percata de la mirada de Samantha, entonces con una risita se lelva una mano a la nuca como si se rascara el pelo
+> Cheshire: Perdon, no pude evitarlo, me salio de dentro - rie
+>
+> (Si la mujer ataco a Samantha en el capitulo 4)
+> Samantha echa por ultimo un vistazo a la puerta que se ha cerrado tras ella. No puede asegurarlo con certeza, pero juraria que ha oido como un lamento acaba en un golpe contra la puerta. Samantha traga saliva mirando de nuevo hacia delante.
+>
+> (Indepediente de todo lo demas el final es el mismo)
+> Mientras aun se plantea por donde empezar, un golpe se escucha desde una habitación contigua a la izquierda. Su mirada se desvia hacia la puerta que da al ala izquierda de la mansión.
+> (Si cheshire entro con ella)
+> Cheshire: ¿Has oido eso?
+> Cheshire se acerca unos pasos hacia la izquierda y mira hacia la puerta. Luego se gira hacia Samantha. Una sonrisa invade su rostro. Antes de Samantha pueda detenerla, la joven ha echado a correr perdiendose tras la puerta
+> Cheshire: ¡Vamos lentorra no te quedes atras! - se escucha entre risas
+> Samantha suspira
