@@ -118,8 +118,8 @@
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
 - **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
-- **D5-l · Qué salida conoce Valerie · PROPUESTA:** la que usaba de adolescente **para escaparse a las fiestas**: un paso secreto que nadie más de la casa conoce. Está sembrado en su historia (apartado 2, punto 2), y es la hija imperfecta quien abre el camino. Al otro lado no está el jardín, sino un pasillo con taquillas: el instituto del cap. 6. No se explica (M-07).
-  - **La salida sin Valerie (D5-r):** otra, más incómoda, que encuentra Cheshire o Samantha sola, y que da al mismo pasillo.
+- **D5-l · Qué salida conoce Valerie · ACORDADO** (mensaje 25): la que usaba de adolescente **para escaparse a las fiestas**: un paso secreto que nadie más de la casa conoce. Está sembrado en su historia (apartado 2, punto 2), y es la hija imperfecta quien abre el camino. Al otro lado no está el jardín, sino un pasillo con taquillas: el instituto del cap. 6. No se explica (M-07).
+  - **La salida sin Valerie (D5-r) · PROPUESTA:** otra, más incómoda, que encuentra Cheshire o Samantha sola, y que da al mismo pasillo.
 - **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
 
 ### Tras la palabra: la torre o irse · AUTOR (mensaje 8)
@@ -197,6 +197,17 @@
   - **Aviso previo.** Buscar la salida por la puerta es lo natural, y con cordura 1 el ataque es Game Over. PROPUESTA: la primera vez, Samantha oye arañazos al otro lado; solo entra si insiste.
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
+
+### Los finales del capítulo · PROPUESTA
+| Resultado | Qué hace Valerie | Cómo sale Samantha |
+|---|---|---|
+| **Se acepta** (cuatro fases superadas) | rompe las fotos, se guarda el antifaz y le tiende la mano. Se va por el paso secreto, esta vez para no volver | con ella, por el paso secreto |
+| **A medias** (llegan a la torre, pero no se acepta) | huyen. Lo quema todo y vuelve a sonreír como en los retratos. Cumple el trato, sin mirarla | por el paso secreto, sola |
+| **Abandonada** (no va a la torre) | se la oye arriba | por la otra salida |
+
+- Responde a D5-i (por qué quiere salir) y a D5-k (qué hace con el traje y el antifaz).
+- El resultado va al registro, para el cap. 6 y la confrontación (D5-ag).
+- **D5-ar · El código de salida (M-04):** en el epílogo, dentro de la ficción, y cada vez con un soporte distinto (papel, arañazos, dibujo). PROPUESTA: la tarjeta de un sobre sin remite, como el que recibió Valerie. DUDA.
 
 ### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
@@ -534,3 +545,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 
 > Si lo quito.
 > Si el último fragmento es desde el punto de vista de Hartmann, que puede contar como despues de haber conseguido calmar a Sam en el hospital, tras el incidente donde ella se acerca a un bisturi, al final consiguio que la chica le contara lo que habia pasado. Sam puede contarle que se habia peleado, que cuando vio el mensaje penso que era para hacer las paces y que lo encontro herido, con miedo pidiendola ayuda y que ella no supo como reaccionar
+
+### Mensaje 25 (2026-12-23)
+
+> Sí, el paso secreto
