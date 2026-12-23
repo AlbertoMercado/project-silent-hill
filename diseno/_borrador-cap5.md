@@ -23,6 +23,8 @@
 7. **Se vuelve ansiosa, errática, casi paranoica,** y empieza a ser «inadecuada» para su familia.
 8. **La familia la obliga a ir a un psicólogo.** Valerie no mejora: cada vez está más ansiosa.
 9. **Les recomiendan ingresarla,** y la familia no lo duda: el comportamiento de su hija ya les avergonzaba.
+10. **La mentira de la familia** (mensaje 3): ante su entorno dicen que la envían a estudiar fuera, para prepararse para el negocio familiar.
+11. **El dilema de Valerie** (mensaje 3): bastó una pequeña «fractura» en la imagen perfecta para que la aislaran. Por eso sabe que, si su padre descubriera la verdad, sería peor.
 
 *Versión anterior (mensaje 1):* el padre recibía las fotos de forma anónima, Valerie lo negaba ante él y la familia era foco de rumores. Los rumores pueden quedar, pero sobre su comportamiento, no sobre las fotos (PROPUESTA).
 
@@ -41,6 +43,12 @@
 - **Su miedo tiene motivo:** alguien la vigila de verdad. Los demás ven paranoia, y el lector descubre que no lo era.
 - **Cuidado (N1, N2, HAR-09):** el psicólogo no es cómplice de la familia. Recomienda el ingreso de buena fe, porque Valerie no le cuenta la causa. El texto no usa etiquetas clínicas («paranoia»): muestra conductas (M-07).
 
+### El dilema del mensaje 3
+- **La familia también lleva una doble vida:** exige una hija perfecta y, cuando falla, inventa otra que estudia fuera. Valerie aprendió a ocultar en esa casa.
+- **Eco de Cheshire:** «si se supiera la verdad, sería peor» es la lógica con la que Cheshire protege a Samantha (CHE-10). Cheshire puede darle la razón a Valerie, y nadie comenta el parecido (C5).
+- **Cuidado (N8):** el miedo de Valerie es razonable. El capítulo no lo resuelve con un padre que en el fondo comprende.
+- **Idea para la mansión (PROPUESTA):** cartas o una conversación en el baile sobre «lo bien que le va a Valerie en el extranjero», con ella en la casa. El retrato familiar, con su hueco o su cara tapada.
+
 ### Riesgos
 | Control | Riesgo | Recomendación |
 |---|---|---|
@@ -52,8 +60,10 @@
 ### Huecos · DUDA
 - ~~**D5-a · De los rumores a Blackwood.**~~ Resuelto por el autor (mensaje 2; apartado 2, puntos 7-9).
 - ~~**D5-c · Cómo saltan los rumores.**~~ Ya no hace falta: las fotos no las ve nadie más.
-- **D5-b · Quién manda las fotos y qué pide.** PROPUESTA: no se sabe nunca, y **no pide nada**: una foto y una frase («Sé quién eres»). Valerie espera un segundo mensaje que quizá no llegue. Un chantaje con precio se podría pagar; este no se acaba.
-- **D5-f · ¿Sabe el padre el motivo?** PROPUESTA: no. La familia ve los síntomas, nunca la causa, y nadie de la casa conoce las fotos. La mirada de decepción que ella teme acaba llegando, pero por otra cosa.
+- ~~**D5-b · Quién manda las fotos y qué pide.**~~ Resuelto por el autor (mensaje 3): **no hay una amenaza concreta**. PROPUESTA sin confirmar: el texto tampoco revela quién fue.
+- ~~**D5-f · ¿Sabe el padre el motivo?**~~ Resuelto por el autor (mensaje 3): **no se entera**.
+- **D5-h · Qué es «ayudar» a Valerie.** Decirle que se lo cuente a su padre no vale: el capítulo le da la razón a ella en que sería peor. PROPUESTA: que deje de mirarse con los ojos de su padre; el secreto puede seguir siendo secreto, pero deja de ser una vergüenza.
+- **D5-i · Por qué quiere salir del hospital** (VAL-02) si fuera la espera la misma casa. ¿Volver a ser la hija perfecta, o irse a otro sitio? Puede ser lo que cambie según lo que haga Samantha. DUDA.
 - **D5-g · Cómo sabe Hartmann lo de la doble vida,** que está en su expediente (cap. 3). PROPUESTA: Valerie acabó contándoselo a él, ya ingresada, y él no se lo dijo a la familia.
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
 - **D5-e · Edad.** El mundo sexual empieza con 18 cumplidos. PROPUESTA: subirlo a 19-20, ya en la universidad, para que no haya ninguna ambigüedad; la escena de Halloween funciona igual.
@@ -101,3 +111,7 @@
 ### Mensaje 2 (2026-12-23)
 
 > Igual entonces para que sea la verguenza, las fotos las recibe ella junto a una especie de chantaje o amenaza, pro eso el "temor" a enfrentar la verguenza ante su padre la lleve a. negarlo todo y querer ocultar esa parte de ella. Sus actitudes ansiones, erraticas, que pudieran rozar la paranoia la empezaban a hacer inadecuada para su familia, que primero la obligo a ir a un psicologo, al ver que VAlerie no cambiaba, sino que se mostraba cada vez ams ansiosa, les recomendaron que la ingresaran, a lo que la familia no dudo porque ya también les suponia verguienza el comportamiento de su hija?
+
+### Mensaje 3 (2026-12-23)
+
+> En principio no tenia pensado una amenaza concreta, ni que el padre se enterara. El dilema de Valerie es ver como su familia en cuanto mostro una pequeña "fractura" de la imagen perfecta que sus padres querian para ella, la aislaron, diciendo que ante el entorno que la enviaban  a estudiar fuera para prepararse para el negoco familiar. Por eso Valerie sabe que si su padre descubriera la verdad sobre ella seria peor.
