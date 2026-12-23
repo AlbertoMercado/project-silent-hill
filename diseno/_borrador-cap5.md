@@ -124,10 +124,11 @@
 
 ### Tras la palabra: la torre o irse · AUTOR (mensaje 8)
 - **El lector elige:** ir a la torre o seguir buscando otra forma de salir.
-- **D5-r · La otra salida.** Hay que pensarla. PROPUESTA:
-  - la enseña Cheshire: es su camino rápido, y deja a Valerie atrás. Mientras se alejan, se oye algo arriba;
-  - sin Cheshire (enfadada o ausente), la encuentra Samantha sola, con más coste (cordura o la sombra, M-16);
-  - en los dos casos, Valerie no recibe ayuda, y eso se guarda en el registro para los capítulos siguientes.
+- **D5-r · La otra salida · PROPUESTA:** la **rampa del carbón**, en una carbonera al fondo del pasillo del servicio. Estrecha, sucia y sin secretos: por ahí se sale sin haber conocido a nadie. Da al mismo pasillo del cap. 6.
+  - **Con Cheshire** (cómplice o aliada): ella la ha encontrado («buscando un modo de salir de aquí») y la tiene abierta. Es el camino rápido, y no cuesta nada.
+  - **Sin su ayuda** (recelosa u hostil): Samantha tiene que encontrarla y apartar lo que la tapa. El ruido atrae a la mujer: −1 de cordura (M-16).
+  - **Antes de salir,** el texto recuerda la torre una vez, sin reproche: una luz bajo una puerta, un silencio. Después no hay ninguna escena con Valerie (mensaje 26).
+  - Se puede usar en cualquier momento, también sin haber hecho el trato.
 
 ### La torre: el enfrentamiento · AUTOR (mensaje 8)
 - **Valerie está atada,** y con ella hay un **monstruo**. Idea inicial del autor: una figura humana grande y obesa, con máscara de cuero.
@@ -212,7 +213,7 @@
 - **La ironía de «aunque lo niegues»** funciona, y más si Cheshire lo oye desde la puerta. Matiz: en ese punto Valerie ya ha dejado de negarlo. PROPUESTA: «Es una parte de ti. Aunque la niegues, sigue ahí».
 - **Afinidad en el final 2 · PROPUESTA:** sin el +10 (D5-ag). Para Cheshire ha vuelto a pasar lo de Sara.
 - **D5-as · Qué decide entre 1 y 2.** *Descartado (autor, mensaje 27):* un contador de confianza de Valerie; repetiría la mecánica de Cheshire.
-  - **PROPUESTA: conocerla.** Con Cheshire cuenta **hacerle caso**; con Valerie, **haberla entendido**. Decide lo que Samantha ha descubierto de ella en los cuatro lugares (D5-w), que ya se guarda para el descanso (D5-y): no hace falta ningún dato nuevo.
+  - **Conocerla · ACORDADO** (mensaje 28; el umbral de 3 de 4 se ajusta en el diseño). Con Cheshire cuenta **hacerle caso**; con Valerie, **haberla entendido**. Decide lo que Samantha ha descubierto de ella en los cuatro lugares (D5-w), que ya se guarda para el descanso (D5-y): no hace falta ningún dato nuevo.
   - **En la torre se nota.** Si acierta una fase habiendo visto su lugar, Samantha habla de lo que vio, y Valerie hace suya la frase. Si acierta sin haberlo visto, el monstruo cambia igual, pero suena a frase hecha: «¿Y tú qué sabes?».
   - **Final 1:** al menos 3 de las 4 fases acertadas sabiendo por qué. **Final 2:** menos. El sótano se ve siempre, así que faltan dos de los otros tres.
   - *Porqué:* premia al lector avispado (mensaje 11), y quien acierte por eliminación libera a Valerie, pero no la ayuda a aceptarse. «¿Y tú qué sabes?» avisa de que faltaba algo, sin explicar la regla.
@@ -575,3 +576,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 27 (2026-12-23)
 
 > Si, es la parte que me quedaba por afinar, me gusta lo de la confianza ganada a lo largo del capitulo, pero me pasa lo mismo que antes es "repetir" la mecanica que con Cheshire
+
+### Mensaje 28 (2026-12-23)
+
+> Sí, de conocerla
