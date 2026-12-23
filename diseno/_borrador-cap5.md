@@ -112,7 +112,7 @@
   - *Valoración:* es más natural que un mecanismo que pide una palabra, la mazmorra no necesita artilugios y Samantha llega a la idea sola (N2, N3).
   - **El objeto · PROPUESTA:** en lugar de una revista, una tarjeta con las normas de la sala. Arriba, en la casa, hay otras normas: las de una señorita (postura, silencio, sonrisa). Las de abajo terminan en «Una palabra lo detiene todo»; las de arriba no tienen ninguna que detenga nada. Eco de las NORMAS DEL JUEGO (M-02).
   - **La conversación · PROPUESTA:** Valerie niega primero («¿Qué hacías ahí abajo?»). Según cómo pregunte Samantha (la juzga, la presiona o la escucha), se cierra o cede. Si se cierra, tiene que haber otra forma de seguir, con más coste, para no bloquear el capítulo.
-  - **D5-p · Cómo hace aparecer la escalera.** PROPUESTA: Valerie dice la palabra **en voz alta**, donde debería estar la escalera. Decirla es reconocer su segunda vida, y es ella quien abre el camino, no Samantha. *Alternativa:* el jugador la escribe. DUDA.
+  - ~~**D5-p · Cómo hace aparecer la escalera.**~~ Resuelto por el autor (mensaje 8): **Valerie la dice en voz alta**. Se oye un sonido, hay un pequeño temblor y Valerie sale corriendo sin decir nada. La narración da a entender lo que significa, sin explicarlo.
   - **D5-q · Qué palabra es.** La elige el autor. PROPUESTA: algo sencillo y suyo, sin nada sexual, sembrado antes en la casa. DUDA.
 - **D5-o · Valerie en la biblioteca del cap. 3.** El canon dice que trabajaba en el acertijo **para salir del hospital** (VAL-02), y el acertijo abre la vitrina (M-13), no la torre. Opciones:
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
@@ -120,6 +120,29 @@
 - **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
 - **D5-l · Qué salida conoce Valerie** y cómo lleva al cap. 6.
 - **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
+
+### Tras la palabra: la torre o irse · AUTOR (mensaje 8)
+- **El lector elige:** ir a la torre o seguir buscando otra forma de salir.
+- **D5-r · La otra salida.** Hay que pensarla. PROPUESTA:
+  - la enseña Cheshire: es su camino rápido, y deja a Valerie atrás. Mientras se alejan, se oye algo arriba;
+  - sin Cheshire (enfadada o ausente), la encuentra Samantha sola, con más coste (cordura o la sombra, M-16);
+  - en los dos casos, Valerie no recibe ayuda, y eso se guarda en el registro para los capítulos siguientes.
+
+### La torre: el enfrentamiento · AUTOR (mensaje 8)
+- **Valerie está atada,** y con ella hay un **monstruo**. Idea inicial del autor: una figura humana grande y obesa, con máscara de cuero.
+- **Samantha tiene que liberarla** desatando sus cuatro extremidades: dos muñecas y dos tobillos. La mecánica está por definir.
+
+**Valoración:**
+- **Encaja:** Valerie corre a destruir su secreto y es la vergüenza la que la atrapa. Cuatro ataduras dan una estructura clara, con tensión creciente.
+- **BLOQUEA si se queda tal cual (N8, N1):** la máscara de cuero convierte la mazmorra en el monstruo, justo lo contrario de lo acordado (mensajes 2 y 4), y el cuerpo obeso como señal de lo monstruoso es un tópico que apunta a personas reales. Además, una mujer atada ante esa figura se lee como violencia sexual.
+- **D5-s · Qué aspecto tiene el monstruo.** PROPUESTA: enorme, sí, pero **de arriba y no de abajo**: traje de etiqueta a punto de reventar, y por cara, una máscara de porcelana con la expresión del padre en los retratos. Es la mirada que ella teme. *Alternativa:* conservar el cuero en un solo detalle, para que se mezclen los dos mundos, como los mezcla la vergüenza.
+- **Las ataduras · PROPUESTA:** no son de la mazmorra, sino de la casa: cinta de corsé, collar de perlas, lazo de seda, guante largo. Cada una lleva una norma de las de arriba. Valerie está **sentada en una silla** y vestida; la escena no tiene ninguna lectura sexual.
+- **D5-t · Mecánica · PROPUESTA:** cuatro turnos, uno por atadura.
+  - En cada uno, el monstruo hace algo (se acerca, mira, habla) y Samantha elige: desatar, esperar quieta o distraerlo. Acertar depende de leer su gesto. Fallar cuesta −1 de cordura (M-05, M-10).
+  - **Confianza de Valerie:** si es alta, ella ayuda y hay más margen.
+  - **Cuchillo:** si lo lleva, puede cortar una atadura sin perder el turno. Si lo usa contra el monstruo, la herida se refleja en ella (M-15).
+  - **Final:** no lo vence Samantha. Libre, Valerie repite la palabra, esta vez mirándolo, y **todo se detiene**: «Una palabra lo detiene todo». Si no se ha aceptado, no le sale la voz, y solo pueden huir.
+- **D5-u · La sombra y el monstruo.** Dos perseguidores a la vez se restan fuerza. PROPUESTA: la sombra ronda la casa, pero no la torre. DUDA.
 
 ## 6. Otras ideas para la mansión · PROPUESTA
 
@@ -178,3 +201,9 @@
 ### Mensaje 7 (2026-12-23)
 
 > Igual el "puzzle" en si es descubrir un objeto en esa sala, una revista o algo, que sin hacer un especial descripción si que hable por encima de esas practicas y acabe diciendo algo como "Una palabra lo detiene todo". Eso haga pensar a Samantha "¿Una palabra?". Entonce eso desbloquea una conversación con Valerie.
+
+### Mensaje 8 (2026-12-23)
+
+> Valerie la dice en voz alta directamente, eso hara que se escuche un sonido y un pequeño temblor, entonces Valerie sale corriendo sin decir nada. La narración deberá dar a entender lo que significa. El lector puede seguir eligiendo si ir alli o seguir buscando otra forma de salir (que habra que pensar entonces como hacerla)
+>
+> Porque la idea es que si se llega a la torre, habria una especie de "boss". Valerie se encontraria atada, mientras un "monstruo" que en un principio habia pensado que fuera una figura humana grande y obesa con una mascara de cuero. La mecanica de enfrentamiento no la tengo muy calra, peor Samantha tendria que buscar la forma de liberar a Valerie, desatando cada una de sus extremidades (dos muñecas y dos tobillos).
