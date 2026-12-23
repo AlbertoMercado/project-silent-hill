@@ -326,12 +326,35 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
   - es una escena tierna entre adolescentes, sin nada más.
 
 ### Lo que arrastra
-- **D5-aj · El fragmento 4 lo resuelve · PROPUESTA:** ya es el diario de Samantha. Si recuerda la bandeja o el «por eso me mirabas tanto» desde su lado, el lector ata cabos sin que nadie lo diga.
-- **D5-ak · El nombre · PROPUESTA:** el diario no va firmado. Se reconoce por los dibujos, y «Justin» aparece por primera vez en el fragmento 4.
+- ~~**D5-ak · El nombre.**~~ Resuelto por el autor (mensaje 21): el diario **va firmado por Justin**. Es la primera vez que se lee su nombre (JUS-02).
+  - **D5-am · Si lo ha leído antes de hablar con él · PROPUESTA:** Samantha le pregunta: «¿Justin?». Él levanta la vista, con esperanza. «Lo leí en un diario…». Y la esperanza se apaga. Sustituye al «Ni después de ver el dibujo» para ese jugador, o se suma a él.
 - **D5-al · Por qué existe ese diario en la mente de Samantha · PROPUESTA:** porque lo leyó. Puede ser lo que Justin quería enseñarle en la azotea («quiero enseñarte algo», SAM-16, sin decidir hasta hoy). No se dice en este capítulo.
-- **Lo que contaba el fragmento 3 y hay que recolocar en el 4:** los años sin hacerse heridas, el par de amigas y que empieza a escribir un diario, como le propuso Hartmann (SAM-15).
 - **Los soportes no eligen fragmento (M-11):** cada uno muestra el siguiente sin leer. El diario de Justin puede salir en la biblioteca o en la galería, según lo que traiga el jugador.
-- **Canon (T-207):** M-11 (tabla), SAM-15, CHE-09, JUS-04, H-13, H-15 y P-002.
+- **Canon (T-207):** M-11 (tabla), SAM-15, CHE-09, CHE-16, JUS-02, JUS-04, H-11, H-13, H-15 y P-002.
+
+## 10. El fragmento 4, un diario sin firma · AUTOR (mensaje 21; cambia el canon)
+
+Es el de Samantha, pero **no va firmado y su nombre no aparece**.
+- Ya no se hace daño, pero le ha quedado alguna cicatriz pequeña: mantiene los guantes largos en lugar de la sudadera.
+- Ha conseguido hacer amigas.
+- Habla de **Justin**, con quien ha creado un vínculo.
+- **Termina en la azotea:** Justin le regala el peluche del gato. Ella lo coge al principio con nervios y confusión; al ver que él se avergüenza, sonríe, cierra los ojos y lo aprieta contra su pecho. «¡Gracias!».
+
+### Valoración
+- **La mejor pista del juego.** En el cap. 4, Samantha vio a Cheshire abrazar el dibujo con los ojos cerrados (H-16), y el llavero lo lleva Cheshire desde el cap. 1 (CHE-03). El lector, y también Samantha, creerán que **el diario es de Cheshire**. Es verdad, y nadie dice lo demás (CHE-09).
+- **El «¡Gracias!» en la azotea:** la última palabra de Justin, en esa misma azotea, será «gracias…» (SAM-16). Quien llegue al final oirá las dos. No se señala nunca.
+- **Continúa los fragmentos 2 y 3:** la sudadera y los guantes (fragmento 2) y la cafetería (fragmento 3).
+- **Decide lo que faltaba de CHE-16:** el regalo ocurre en la azotea, y qué se dicen.
+- **Es el único fragmento feliz,** y eso hace más duro el siguiente.
+
+### Lo que arrastra
+- **D5-an · Adónde va la recaída.** El fragmento 4 contaba también el mechón rosa, el espejo y el cubículo del baño («soy un fraude»), que ocurren **después** del regalo (CHE-16). Opciones:
+  - (1) pasa al principio del **fragmento 5**, en una página propia. **Recomendada:** el 4 queda luminoso y el 5 cae desde ahí hasta la última entrada. Habrá que vigilar su longitud;
+  - (2) se cuenta en el fragmento 6, por boca de Hartmann: más corto, pero se pierde la voz de ella;
+  - (3) se quita la recaída: no se recomienda, porque sostiene SAM-11 y la confrontación («soy un fraude»).
+- **El fragmento 5 tampoco va firmado · PROPUESTA:** es el mismo diario. Que era de Samantha se entiende con el 6, el expediente de Hartmann.
+- **Cicatrices:** en el canon son varias (CHE-12, SAM-14). «Alguna pequeña» vale como la forma en que ella le quita importancia. Se mencionan con sobriedad (N8).
+- **Canon (T-207):** M-11, SAM-11, SAM-15, CHE-16 y P-002.
 
 ## Texto literal del autor
 
@@ -454,3 +477,9 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
 > Si me vale, aunque si que vamos a meter un cambio.
 >
 > Por que el tercer fragmento de verdad va a ser desde la perspectiva de un diario de Justin. Lo cambio asi porque me gustaria hacer un "juego" ambiguo. Es decir desde el punto de vista de Justin relatariamos como el dibujaba, las burlas de los otros chiccos y como un dia una chica gotica se puso delante pare defenderlo. no se pone en nigun momento que es Samantha, solo se describe su aspecto. Pero desde ese momento, relatamos que Justin la observaba cada vez mas, pero cunado la chcia se trataba de acercar él rehuia hasta qu eun dia en la cafeteria mientras estaba distraido dibujando, un golpe de una bandeja le llama la atencion y ve a la chica alli en la mesa que dice "?puedo sentarme aqui?" Justin asiente, la chica se sienta, se fija en el dibujo aunque Justin por un momento trata de ocultarlo, pero ella insiste, al final lo muestra, la chica le pregunta si asi es como la ve, a lo que Justin solo dice con verguenza que es lo que la sensacion que le transmitio al defenderlo. La chica acaba riendo diciendo "asi que por eso me mirabas tanto"
+
+### Mensaje 21 (2026-12-23)
+
+> Diario con el nombre.
+>
+> El primero si tendria firma, la de Justin. El segundo diario seria de Samantha, este seria sin firma y no se pronunciaria su nombre como tal. Aunque en ese diario se menciona que aunque ya no se hace daño, como le ha quedado alguna cicatriz pequeña, mantiene el uso de guantes largos en lugar de sudadera. Tambien se menciona que ha conseguido hacer amigas, y se menciona a Justin, con quien ha desarrollado un vinculo. Ese diario acabaria cuando Justin en la azotea le entrega el regalo con el peluche de gato. Donde en el diario se describiria una escena similar a la del dibujo, es decir el diario describiria como al verlo, lo agarro al principio con algo de nervios y confusion, luego al mirar a Justin avergonzarse, sonrie y cenrrando los ojos lo apreto contra su pecho mientras termina diciendo "Gracias!"
