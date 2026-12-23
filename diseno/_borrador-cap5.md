@@ -198,14 +198,21 @@
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
 
-### Los finales del capítulo · PROPUESTA
-| Resultado | Qué hace Valerie | Cómo sale Samantha |
-|---|---|---|
-| **Se acepta** (cuatro fases superadas) | rompe las fotos, se guarda el antifaz y le tiende la mano. Se va por el paso secreto, esta vez para no volver | con ella, por el paso secreto |
-| **A medias** (llegan a la torre, pero no se acepta) | huyen. Lo quema todo y vuelve a sonreír como en los retratos. Cumple el trato, sin mirarla | por el paso secreto, sola |
-| **Abandonada** (no va a la torre) | se la oye arriba | por la otra salida |
+### Los finales del capítulo · AUTOR (mensaje 26)
 
-- Responde a D5-i (por qué quiere salir) y a D5-k (qué hace con el traje y el antifaz).
+1. **Se acepta.** Tras el enfrentamiento, Valerie jadea de rodillas en el suelo. Samantha se acerca y le tiende la mano. Valerie la mira sin rastro del desprecio de la biblioteca, la acepta, se levanta con su ayuda y se lo agradece. Rompe las fotos. Mira el antifaz un momento, dudando; Samantha: «Es una parte de ti, aunque lo niegues». Valerie asiente y se lo guarda. Le indica por dónde salir: así solía escaparse ella.
+2. **A medias.** Valerie no acepta la mano y la sigue mirando con algo de desprecio. Rompe las fotos. Se queda mirando el antifaz y trata de romperlo; Samantha: «¿Estás segura de eso?». Lo termina de romper: «Métete en tus asuntos». Le indica el pasadizo igualmente, pero recalca que lo hace porque lo acordaron, no por gratitud.
+3. **Abandonada** (no va a la torre). No hay ninguna escena final con ella.
+
+- **El capítulo acaba con Samantha metiéndose por el pasadizo.** El cap. 6 empieza cuando sale a un pasillo de instituto.
+- *Sustituye* a la propuesta anterior de la IA (quemarlo todo, irse juntas, oírla arriba).
+
+**Valoración:**
+- **La mano lo dice todo:** en el primero, Valerie la acepta; en el segundo la rechaza, como Sara en el fragmento 2. Nadie lo comenta.
+- **La ironía de «aunque lo niegues»** funciona, y más si Cheshire lo oye desde la puerta. Matiz: en ese punto Valerie ya ha dejado de negarlo. PROPUESTA: «Es una parte de ti. Aunque la niegues, sigue ahí».
+- **Afinidad en el final 2 · PROPUESTA:** sin el +10 (D5-ag). Para Cheshire ha vuelto a pasar lo de Sara.
+- **D5-as · Qué decide entre 1 y 2 · PROPUESTA:** la **confianza de Valerie**, que sale del trato durante todo el capítulo: el reproche a Cheshire por la foto, la conversación de la palabra y los fallos en la torre. En los dos casos se superan las cuatro fases. Así, acertar todo en la torre no borra haberla tratado mal antes.
+- **D5-at · El final 3** termina en la otra salida, que da al mismo pasillo del cap. 6.
 - El resultado va al registro, para el cap. 6 y la confrontación (D5-ag).
 - **D5-ar · El código de salida (M-04):** en el epílogo, dentro de la ficción, y cada vez con un soporte distinto (papel, arañazos, dibujo). PROPUESTA: la tarjeta de un sobre sin remite, como el que recibió Valerie. DUDA.
 
@@ -549,3 +556,13 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 25 (2026-12-23)
 
 > Sí, el paso secreto
+
+### Mensaje 26 (2026-12-23)
+
+> Me valen los tres
+>
+> En el primero tras el enfrentamiento Valerie estaria jadeando de rodillas en el suelo. Samantha se acercaria a ella y le tenderia la mano. Valerie la miraria sin rastro de ese desprecio mostrado en la biblioteca, acepta la mano y se incorpora con la ayuda de Samantha agradeciendola. Luego tras romper las fotos, mira el antifaz unos momentos como dudando. Samantha puede decir algo como "Es una parte de ti aunque lo nieuges" (lo que parece un poco ironico). Valerie asiente y se guarda el antifaz, luego le indica a Samantha desde donde puede salir diciendo que es como ella solai escaparse. El capitulo acabaria con Samantha metiendose por el pasadizo. Y seria al comienzo del 6 donde se relata que samantha sale del pasadizo y aparece en un pasillo de instituto.
+>
+> en la segunda, Valerie no acepta la ayuda de Samantha apra incoporarse, la sigue mirando con alfo de desprecio, rompe las fotos y el antifaz se queda mirando, luego trata de romperlo mientras Samantha dice algo como "¿Estas segura de eso?", al final Valerie lo termian de romper mientras dice "Metete en tus asuntos". Pero de igual forma le acabara dando la indicación del pasadizo, aunque recalcara que solo lo hace porque lo acordaron no por gratitud.
+>
+> En la ultima directamente no hay ninguna escena final con ella
