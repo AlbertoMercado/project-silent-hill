@@ -58,7 +58,7 @@ Las decisiones del autor vienen del esquema (mensajes 1 a 9) y del borrador (ACO
 - **D4-10 Valla Rota** (autor, mensajes 1, 2 y 3):
   - **Empezar aquí** (`salida_cap3` patio): Cheshire junto a Samantha, respira hondo, sonríe, «ahora solo hay que seguir adelante», y se va corriendo entre risas. Afinidad **+5** (en `Inicio`, guarda de primera vez).
   - **Llegar desde fuera** con `salida_cap3` puerta y `escalera_cap3` visitada, **antes de haber pasado por el campo abierto:** Cheshire se sorprende («¿por dónde has salido?»), con fastidio dice que lo importante es que esté fuera y se va corriendo, «hay que seguir adelante». Afinidad **−5** (guarda de primera vez: `c4's cheshire` pasa de en_valla a adelante). Si la escalera no se visitó, o ya pasó por el campo, en la valla no hay nadie.
-- **D4-11 El dibujo está en la valla** para quien no lo lleva (autor, mensaje 2, respuesta 4): se encuentra si en esa visita Cheshire no está en la valla **y**, si Samantha la vio en la valla (al empezar o al llegar), ya la ha visto buscando en el campo abierto. Se recoge con un enlace («Recoger el papel»), que lleva a `Valla Dibujo`: Samantha lo reconoce. **(rol, riesgo 4 del borrador)** No se dice cómo llegó allí ni por qué lo tenía Cheshire si Samantha no lo cogió en el cap. 3 (M-07, CHE-10).
+- **D4-11 El dibujo está en la valla** para quien no lo lleva (autor, mensaje 2, respuesta 4): se encuentra solo si Samantha ya ha visto a Cheshire buscando en el campo abierto, salga por donde salga y la haya visto o no en la valla (autor, 2026-12-23; antes, quien no la había visto en la valla lo encontraba desde el principio). *Porqué:* encontrar el dibujo antes de saber que alguien lo busca quita la intriga del campo. Nadie se queda sin él: el campo es paso obligado y desde allí se vuelve a la valla. Se recoge con un enlace («Recoger el papel»), que lleva a `Valla Dibujo`: Samantha lo reconoce. **(rol, riesgo 4 del borrador)** No se dice cómo llegó allí ni por qué lo tenía Cheshire si Samantha no lo cogió en el cap. 3 (M-07, CHE-10).
 - **D4-12 Campo Abierto** (autor): al llegar, Cheshire busca, ansiosa, si no acompaña ni se fue. «Acercarse a Cheshire» es opcional (`Campo Cheshire`):
   - **sin el dibujo:** pequeña discusión, Samantha le dice que no pierda el tiempo. Afinidad **−10**. **(rol)** Solo una vez: después, sin el dibujo, la opción ya no sale (Cheshire no le hace caso). *Porqué:* repetir la discusión restaría −10 cada vez por pulsar el mismo enlace.
   - **con el dibujo:** Cheshire lo ve sobresalir del bolsillo y prácticamente exige que se lo dé. Dos opciones:
@@ -247,7 +247,7 @@ Abreviaturas: `c4` = `$estado's cap4` (D4-29); `reg` = `$estado's registro`; `in
 | _frag/cap4/persecucion/huida | fragmento | diseno/cap4/fichas/persecucion-huida.md | — | — | D4-27 |
 | _frag/cap4/persecucion/ataque | fragmento | diseno/cap4/fichas/persecucion-ataque.md | — | — | D4-27 |
 | Fuera de Blackwood | escena | diseno/cap4/fichas/fuera-de-blackwood.md | c4 (lugares, fase) | — | D4-01, D4-03 |
-| Valla Rota | escena | diseno/cap4/fichas/valla-rota.md | c4 (cheshire, valla, dibujo, lugares, fase), inv | c4's cheshire, c4's valla, afinidad −5 (guarda); inv y c4's dibujo (en el enlace) | D4-10, D4-11 |
+| Valla Rota | escena | diseno/cap4/fichas/valla-rota.md | c4 (cheshire, dibujo, lugares, fase), inv | c4's cheshire, c4's valla, afinidad −5 (guarda); inv y c4's dibujo (en el enlace) | D4-10, D4-11 |
 | Valla Dibujo | escena | diseno/cap4/fichas/valla-dibujo.md | — | — | D4-11 |
 | Campo Abierto | escena | diseno/cap4/fichas/campo-abierto.md | c4 (cheshire, discusion, dibujo, lugares, fase), inv | c4's cheshire = buscando (guarda) | D4-12, D4-13 |
 | Campo Cheshire | escena | diseno/cap4/fichas/campo-cheshire.md | inv (Dibujo), c4's discusion | en los enlaces: c4 (discusion, dibujo, cheshire), inv, afinidad | D4-12, D4-28 |
@@ -590,7 +590,7 @@ Sacada del código (T-188): todas las flechas que ve `comprobar_grafo.py`, tambi
 | Valla Dibujo | _frag/comun/dibujo | siempre: la descripción del dibujo, común con el cap. 3 (T-196) |
 | Valla Rota | Campo Abierto | caminos |
 | Valla Rota | Fuera de Blackwood | caminos |
-| Valla Rota | Valla Dibujo | «Recoger el papel»: dibujo en_valla, Cheshire no está y (no la vio en la valla o ya la vio buscando) (D4-11) |
+| Valla Rota | Valla Dibujo | «Recoger el papel»: dibujo en_valla, ya vio a Cheshire buscando en el campo (D4-11) |
 | Valla Rota | _datos/cap4/caminos/valla | siempre: la tabla de caminos |
 | Valla Rota | _frag/afinidad/cambiar | Cheshire en la valla (guarda: en_valla → adelante): −5 (D4-10) |
 | Valla Rota | _frag/cap4/caminos | siempre (nada con la cuenta agotada) |

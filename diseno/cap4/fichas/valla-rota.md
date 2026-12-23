@@ -7,7 +7,7 @@ aprobacion: 2026-12-21
 tipo: escena
 personajes: [samantha, cheshire]
 lugares: [exterior]
-lee_estado: [c4 (cheshire, valla, dibujo, lugares, fase), inventario]
+lee_estado: [c4 (cheshire, dibujo, lugares, fase), inventario]
 escribe_estado: [c4's cheshire, c4's valla, afinidad −5 (guarda); en el enlace: inventario y c4's dibujo]
 salidas: [Campo Abierto, Fuera de Blackwood, Valla Dibujo, Ataque]
 longitud: media
@@ -23,7 +23,7 @@ La valla rota por la que se sale del patio; puede estar Cheshire, o el dibujo ca
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Empieza con `_frag/cap4/llegada` (lo que dejó el movimiento).
 - **Cheshire en la valla** (`cheshire` en_valla, guarda de primera vez): se sorprende, pregunta por dónde ha salido, con cara de fastidio dice que lo importante es que esté fuera y se va corriendo, «hay que seguir adelante». Afinidad **−5**; `cheshire` adelante, `valla` llegada.
-- **El dibujo:** si `dibujo` es en_valla, Cheshire no está y (`valla` es sin_encuentro o ya la vio buscando en el campo), Samantha ve un papel en la hierba, junto al hueco: enlace «Recoger el papel» → `Valla Dibujo` (inventario «Dibujo», `dibujo` encontrado, en el enlace).
+- **El dibujo:** si `dibujo` es en_valla y Samantha ya ha visto a Cheshire buscando en el campo (`cheshire` buscando, acompana o se_fue), ve un papel en la hierba, junto al hueco: enlace «Recoger el papel» → `Valla Dibujo` (inventario «Dibujo», `dibujo` encontrado, en el enlace).
 - No se explica cómo llegó el dibujo (D4-11).
 - Las pistas del camino (D4-09): dónde quedan las luces de la mansión; los enlaces que acercan «suben».
 - Termina con los caminos de la ubicación (su tabla de `_datos/cap4/caminos/` y `_frag/cap4/caminos`), y con la charla (`_frag/cap4/charla`) si toca.

@@ -1,8 +1,8 @@
 :: Valla Rota [escena-sin-titulo]
-<!-- lee: $estado's cap4 (fase, cheshire, valla, dibujo; aviso, pasos y lugares con _frag/cap4/llegada) | escribe: con guarda de primera vez (cheshire en_valla): $estado's cap4 (cheshire adelante, valla llegada), afinidad −5; en el enlace «Recoger el papel»: inventario (Dibujo), $estado's cap4's dibujo (encontrado)
+<!-- lee: $estado's cap4 (fase, cheshire, dibujo; aviso, pasos y lugares con _frag/cap4/llegada) | escribe: con guarda de primera vez (cheshire en_valla): $estado's cap4 (cheshire adelante, valla llegada), afinidad −5; en el enlace «Recoger el papel»: inventario (Dibujo), $estado's cap4's dibujo (encontrado)
      Ubicación revisitable (D4-10, D4-11). Tres casos: Cheshire espera en la valla (una vez: se va y queda adelante),
-     el dibujo caído (si dibujo es en_valla, Cheshire no está y Samantha no la vio en la valla o ya la vio buscando en el
-     campo: cheshire buscando, acompana o se_fue) o nada. En la persecución, solo una línea, la llegada y los caminos
+     el dibujo caído (si dibujo es en_valla y Samantha ya vio a Cheshire buscando en el campo: cheshire buscando,
+     acompana o se_fue) o nada. En la persecución, solo una línea, la llegada y los caminos
      (D4-27). «Recoger el papel» va fuera de ?opciones: con el dibujo en la valla Cheshire no acompaña, así que no hay
      charla que agote la cuenta aquí. Ficha: diseno/cap4/fichas/valla-rota.md. -->{
 (set:_c4 to $estado's cap4)
@@ -11,7 +11,7 @@
 (set:_caso to (cond:
 _persecucion, "persecucion",
 _c4's cheshire is "en_valla", "cheshire",
-(_c4's dibujo is "en_valla") and ((_c4's valla is "sin_encuentro") or _vista), "dibujo",
+(_c4's dibujo is "en_valla") and _vista, "dibujo",
 true, "nada"))
 (if:_caso is "cheshire")[
 (set:$estado's cap4's cheshire to "adelante")
