@@ -349,9 +349,39 @@ Es el de Samantha, pero **no va firmado y su nombre no aparece**.
 
 ### Lo que arrastra
 - ~~**D5-an · Adónde va la recaída.**~~ El autor la saca del fragmento 4 y la contará de otra forma en el cap. 6 (mensaje 22): ver `_borrador-estructura-caps4-7.md`, «Cap. 6: la nota del vestuario».
-- **El fragmento 5 tampoco va firmado · PROPUESTA:** es el mismo diario. Que era de Samantha se entiende con el 6, el expediente de Hartmann.
 - **Cicatrices:** en el canon son varias (CHE-12, SAM-14). «Alguna pequeña» vale como la forma en que ella le quita importancia. Se mencionan con sobriedad (N8).
 - **Canon (T-207):** M-11, SAM-11, SAM-15, CHE-16 y P-002.
+
+## 11. Los fragmentos 5 y 6 · AUTOR (mensaje 23; cambia el canon)
+
+La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragmento. *Lectura de la IA:* el autor habla del «6º» y de «el último»; sin contar la nota son el 5 y el 6, y **siguen siendo 6 fragmentos** (no cambian ni el código ni los finales). El autor lo tiene que confirmar.
+
+| # | Forma | Firma | Contenido |
+|---|---|---|---|
+| 1 | expediente de Hartmann | — | la infancia (ya escrito) |
+| 2 | cinta de Hartmann | — | los 11 años (ya escrito) |
+| 3 | diario | Justin | la chica gótica lo defiende; la cafetería |
+| 4 | diario | sin firma | las amigas, Justin, el regalo en la azotea |
+| — | nota del vestuario (cap. 6, fuera de la cuenta) | sin firma | las camisetas y el mechón rosa |
+| 5 | diario | Justin | ella se aleja; el baño; las cicatrices; la discusión |
+| 6 | por decidir (D5-ap) | — | la tragedia |
+
+**Fragmento 5, el diario de Justin:**
+- La chica gótica, otra vez sin nombre, lo esquiva. Un día las amigas lo abordan y le recriminan si le ha hecho algo.
+- **Desde fuera del baño,** Justin solo oye los gritos de ella, pidiendo que la dejen en paz, unos sollozos y, más bajo, «soy un fraude…».
+- **Otra página, en la azotea:** él ve sus cicatrices y reacciona fascinado. Trata de decirle que es fuerte; ella responde que eso no es fuerza. Discuten, y ahí termina.
+
+### Valoración
+- **Mejora lo que había:** nadie abre la puerta del baño y no se ve sangre; solo se oye. Más sobrio (N8) y más triste. El «soy un fraude» conserva su sitio para la confrontación (M-09).
+- **Dos voces que se alternan** (Justin, ella, ella, Justin), y ninguna tiene la historia entera.
+- **La fascinación (N8) · PROPUESTA:** que Justin escriba esa página **después** de discutir, arrepentido: «No supe qué decir y dije lo peor». Así el propio texto le quita la razón. Las cicatrices no se describen, y ella tiene la última palabra.
+- **D5-ao · Cómo la llama sin decir su nombre · PROPUESTA:** con un apodo, **«Cheshire»**, que le puso él por el dibujo y el gato. Es natural con un vínculo real, y el lector creerá que confirma que la chica es Cheshire. Encaja con CHE-05 («apropiado dadas las circunstancias») y CHE-14. *Alternativa:* solo «ella».
+
+### Por decidir
+- **D5-ap · La forma del fragmento 6 · PROPUESTA:** se mantiene el **expediente de Hartmann**, que ya contaba el ingreso, y se le suma la tragedia con lo que consta en el atestado: el mensaje de reconciliación de Justin («quiero enseñarte algo»), la azotea y la llamada a urgencias. Es donde se lee por fin el nombre de Samantha. Sin el «gracias…» (SAM-16). *Pierde:* la última entrada esperanzada del diario de ella.
+  - **El cuaderno de Justin** puede aparecer entre lo que se recogió en la azotea: era lo que quería enseñarle (D5-al), y llega hasta la discusión del día anterior.
+- **D5-aq · El corte que ella le hace a Justin** (canon: él se lo suplica y ella cede una vez; SAM-15, SAM-16). La versión nueva no lo nombra. PROPUESTA: **quitarlo**. La culpa de Samantha es más injusta y más trágica si no hizo nada: solo dejó que viera sus cicatrices. Y se evita la parte más delicada de todo el juego (N8). El dolor de Justin sigue siendo suyo y anterior (JUS-04).
+- **Canon (T-207):** M-11, SAM-15, SAM-16, JUS-05 y P-002.
 
 ## Texto literal del autor
 
@@ -484,3 +514,13 @@ Es el de Samantha, pero **no va firmado y su nombre no aparece**.
 ### Mensaje 22 (2026-12-23)
 
 > ese "fragmento" lo dejo como separado, y lo quier contar de otra forma en el capitulo 6. Pequeño apunte para el futuro, aunque tambien va en la verdad. En algun momento entrando en algun vestuario o algo (ya que el capitulo 6 seria en el instituto). Samantha se encuentra con las dos camisetas y una nota que relata la parte donde se probo las camisetas e incluso se tiño un mechon de pelo rosa, buscando expresar lo que sentia por Justin, ese fragmento acabaria como con "rabia" con frases del estilo "No... nada de esto funciona...." Tampoco iria firmado.
+
+### Mensaje 23 (2026-12-23)
+
+> Propuesta
+> Dejar esto como escena aparte
+>
+> Mostrando en el 6º fragmento un diario de Justin, donde se relata que la chica gotica, de la que de nuevo no se pone el nombre habria que ver como hacerlo porque a estas alturas el vinculo entre ambos es real. Como decia, la chica se muestra esquiva con él, un dia las amigas le asaltan y le recriminan si le ha hecho algo a ella. Entonces Justin solo escucha desde fuera del baño los gritos de la chcia pidiendo que la dejen en paz y unos sollozos mientras se escucha mas bajo un "soy un fraude...".
+> Otra pagina en la azotea, donde esta con ella, ve las cicatrices de ella. El reacciona fascinado, habra que tener cuidado de como lo describimos, pero eso desemboca en una discusión. Justin trata de decir que Samantha es fuerte, pero ella reacciona diciendo que eso no es fuerza. Asi este fragmeno acaba cuando ambos han discutido.
+>
+> Y el ultimo fragmento es el de la tragedia

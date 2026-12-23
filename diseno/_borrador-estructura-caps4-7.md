@@ -358,11 +358,7 @@ Desde el 2026-12-23, el cap. 5 se trabaja en `_borrador-cap5.md`, que manda sobr
 - En un vestuario del instituto o un sitio parecido, Samantha encuentra **dos camisetas y una nota sin firma**. La nota cuenta que se las probó y que incluso se tiñó un mechón de rosa, buscando expresar lo que sentía por Justin. Termina con rabia: «No… nada de esto funciona…».
 - Sale del antiguo fragmento 4 (P-002, Parte 4; allí eran un vestido y una camiseta con un corazón) y **también forma parte de la Verdad**.
 - *Valoración:* encontrar la ropa y no solo leerla es más fuerte, y acabar en la rabia deja la caída a la imaginación (N8).
-- **DUDA · ¿Cuenta como fragmento?** Opciones:
-  - (1) **no cuenta:** es una escena fija del cap. 6, como el diario del cap. 2 (L207-05). **Recomendada:** las camisetas necesitan un sitio fijo, y los soportes enseñan el siguiente fragmento en cualquier lugar (M-11). No toca el código;
-  - (2) cuenta, y son **7 fragmentos**: hay que cambiar el registro (posición 1, 0-6), los finales (hoy exigen 6), y el lector y las pruebas ya hechos;
-  - (3) cuenta como el 5, y la tragedia y el ingreso se juntan en el 6: siguen siendo 6, pero el último queda muy cargado.
-- **DUDA · Lo que falta por colocar:** el espejo que se rompe, que se aleja de todos y el baño donde la encuentran («soy un fraude»). La confrontación final lo necesita (M-09, CHE-15). Con la opción 1, el fragmento 5 tiene que recordarlo en unas líneas, porque la nota se puede pasar por alto.
+- **No cuenta como fragmento · ACORDADO (autor, 2026-12-23):** es una escena aparte del cap. 6. Lo que faltaba por colocar (se aleja de todos, el baño, «soy un fraude») va en el fragmento 5, el diario de Justin: `_borrador-cap5.md`, apartado 11.
 
 ## La sombra (caps. 4-7)
 
