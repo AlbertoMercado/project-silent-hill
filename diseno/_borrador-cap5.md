@@ -134,14 +134,18 @@
 
 **Valoración:**
 - **Encaja:** Valerie corre a destruir su secreto y es la vergüenza la que la atrapa. Cuatro ataduras dan una estructura clara, con tensión creciente.
-- **BLOQUEA si se queda tal cual (N8, N1):** la máscara de cuero convierte la mazmorra en el monstruo, justo lo contrario de lo acordado (mensajes 2 y 4), y el cuerpo obeso como señal de lo monstruoso es un tópico que apunta a personas reales. Además, una mujer atada ante esa figura se lee como violencia sexual.
-- **D5-s · Qué aspecto tiene el monstruo.** PROPUESTA: enorme, sí, pero **de arriba y no de abajo**: traje de etiqueta a punto de reventar, y por cara, una máscara de porcelana con la expresión del padre en los retratos. Es la mirada que ella teme. *Alternativa:* conservar el cuero en un solo detalle, para que se mezclen los dos mundos, como los mezcla la vergüenza.
+- **La máscara de cuero se queda** (autor, mensaje 9): el monstruo pone a Valerie **frente a lo que niega**, y se le derrota **con la aceptación**. La IA había propuesto cambiarla por una figura de etiqueta con máscara de porcelana: *descartado*.
+- **Condición para que se entienda (N8) · PROPUESTA:** el monstruo no es su segunda vida, sino **cómo la ve ella a través de la vergüenza**. Si se le «vence» como a un enemigo, el mensaje es que había que acabar con esa parte de ella; si se le acepta, deja de ser un monstruo. Dos señales, sin explicarlo:
+  - la mazmorra real estaba limpia y en calma, y no se parece en nada a él;
+  - **habla con las frases de la casa** (las normas, la voz del padre). La máscara es de abajo; las palabras, de arriba.
+- **D5-s · El desenlace · PROPUESTA:** Valerie dice la palabra mirándolo, el monstruo se detiene y ella le quita la máscara. **Debajo no hay nadie:** la figura se deshace y en el suelo quedan el traje y el antifaz de Halloween. Lo que la aterraba era suyo. No debe tener su cara: sería repetir la fórmula de Samantha (mensaje 5).
+- **Aviso que se mantiene (N1, N8):** «grande», no «obesa». Lo que asusta es el tamaño, no un tipo de cuerpo.
 - **Las ataduras · PROPUESTA:** no son de la mazmorra, sino de la casa: cinta de corsé, collar de perlas, lazo de seda, guante largo. Cada una lleva una norma de las de arriba. Valerie está **sentada en una silla** y vestida; la escena no tiene ninguna lectura sexual.
 - **D5-t · Mecánica · PROPUESTA:** cuatro turnos, uno por atadura.
   - En cada uno, el monstruo hace algo (se acerca, mira, habla) y Samantha elige: desatar, esperar quieta o distraerlo. Acertar depende de leer su gesto. Fallar cuesta −1 de cordura (M-05, M-10).
   - **Confianza de Valerie:** si es alta, ella ayuda y hay más margen.
   - **Cuchillo:** si lo lleva, puede cortar una atadura sin perder el turno. Si lo usa contra el monstruo, la herida se refleja en ella (M-15).
-  - **Final:** no lo vence Samantha. Libre, Valerie repite la palabra, esta vez mirándolo, y **todo se detiene**: «Una palabra lo detiene todo». Si no se ha aceptado, no le sale la voz, y solo pueden huir.
+  - **Final:** no lo vence Samantha. Libre, Valerie repite la palabra, esta vez mirándolo, y **todo se detiene**: «Una palabra lo detiene todo» (desenlace, D5-s). Si no se ha aceptado, no le sale la voz, y solo pueden huir.
 - **D5-u · La sombra y el monstruo.** Dos perseguidores a la vez se restan fuerza. PROPUESTA: la sombra ronda la casa, pero no la torre. DUDA.
 
 ## 6. Otras ideas para la mansión · PROPUESTA
@@ -207,3 +211,7 @@
 > Valerie la dice en voz alta directamente, eso hara que se escuche un sonido y un pequeño temblor, entonces Valerie sale corriendo sin decir nada. La narración deberá dar a entender lo que significa. El lector puede seguir eligiendo si ir alli o seguir buscando otra forma de salir (que habra que pensar entonces como hacerla)
 >
 > Porque la idea es que si se llega a la torre, habria una especie de "boss". Valerie se encontraria atada, mientras un "monstruo" que en un principio habia pensado que fuera una figura humana grande y obesa con una mascara de cuero. La mecanica de enfrentamiento no la tengo muy calra, peor Samantha tendria que buscar la forma de liberar a Valerie, desatando cada una de sus extremidades (dos muñecas y dos tobillos).
+
+### Mensaje 9 (2026-12-23)
+
+> La idea de que fuera le monstruo con mascara de cuero, era para ponerla de frente a lo que niega, enfrentarse a ello y derrotandolo con la aceptación
