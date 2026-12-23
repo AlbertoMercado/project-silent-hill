@@ -261,11 +261,17 @@
 - **D5-av · Con Cheshire y con ataque a la vez · PROPUESTA:** en el cap. 4 acaban de caer dentro, sin aliento, y ella estaba asustada. Para que el «casoplón» no choque, poner el bloque 3 **antes** del 2: primero el golpe en la puerta y después la risa, que alivia la tensión.
 - **D5-aw · «Detrás de ella» · PROPUESTA:** si no hubo ataque, en el cap. 4 Cheshire entra **primero** y Samantha la sigue. Basta con que Samantha se adelante unos pasos al mirar el techo.
 - **El silencio de fuera:** el cap. 4 termina con los gritos apagados de golpe. El lamento no lo contradice si llega después, como algo que Samantha no está segura de haber oído (así lo cuenta el autor).
-- **D5-ax · Qué es el golpe · PROPUESTA:** libros que caen en la **biblioteca**, en el ala izquierda. Es Valerie, que se pelea con su acertijo (mensaje 6), y así el golpe lleva a conocerla. Cuando Samantha entra, Cheshire ya no está: no se cruza con Valerie hasta la escena de la foto (apartado 7).
+- **D5-ax · Qué es el golpe · AUTOR (mensaje 35): es Valerie.** El motivo está sin decidir. PROPUESTA de la IA, por orden de preferencia:
+  1. **golpea la pared** buscando un hueco: sabe que la torre está ahí y no hay escalera. Presenta su objetivo antes de que lo cuente, y cuando Samantha entra, disimula;
+  2. tira un libro, harta del acertijo;
+  3. se le cae algo al oír que hay alguien en la casa: se siente vigilada (apartado 3).
+  - PROPUESTA: ocurre en la biblioteca, y Cheshire ya no está cuando entra Samantha.
 - **D5-ay · El cuadro · PROPUESTA:** el retrato de la familia de Valerie, con ella dentro pero con la cara difícil de ver (Samantha no se fija todavía en quién es). Al decir la palabra, **la escalera de la torre aparece detrás del cuadro**: el secreto estaba a la vista, tapado por la imagen perfecta de la familia.
 - **Siembra · PROPUESTA:** un reloj de pie parado a las doce, nombrado de pasada (D5-q).
-- **D5-az · Las puertas · DUDA:** «a cada lado se ven dos puertas dobles» puede ser **una** puerta doble por lado (dos en total) o **dos** por lado (cuatro). Afecta al mapa.
-- **D5-ba · Después del golpe · DUDA:** si el jugador puede ir a otro sitio (ala derecha, primera planta, la puerta de la calle) o la primera vez solo a la izquierda. PROPUESTA: libre; el golpe es una invitación.
+- ~~**D5-az · Las puertas.**~~ Resuelto por el autor (mensaje 35): **dos en total**, una puerta doble a la izquierda y otra a la derecha.
+- **D5-ba · Después del golpe · AUTOR (mensaje 35): todo abierto.** Cinco opciones en el hall: prestar atención al cuadro, subir a la primera planta, la puerta izquierda, la puerta derecha y la puerta de la calle.
+  - *Valoración:* el cuadro pasa a ser una interacción propia, así que puede sembrar la familia de Valerie (D5-ay) y cambiar al volver, según lo que se sepa de ella.
+  - **D5-bb · Si Cheshire corrió a la izquierda y Samantha va a otro sitio · DUDA:** si tiene consecuencia. PROPUESTA: ninguna en la afinidad; como mucho, una pulla cuando se reencuentren.
 
 ### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
@@ -339,7 +345,8 @@
 - **D5-ab · Orden:** ¿la discusión solo aparece después de hablar con Justin? PROPUESTA: sí, él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
   - **Si entraron juntas, resuelto por el autor** (mensaje 34): Cheshire echa a correr hacia el ala izquierda al oír el golpe. Sustituye a «va a buscar otra salida»; que la encuentre después (D5-r) sigue valiendo.
-  - **Si no entraron juntas · DUDA:** cuándo aparece por primera vez y cómo ha entrado. PROPUESTA: en la puerta entreabierta o en la escena de la foto, lo que llegue antes, sin explicar cómo entró (M-07).
+  - **Si no entraron juntas · AUTOR (mensaje 35):** aparece más tarde, en una de estas tres escenas: la discusión con Justin, la burla a Valerie (B) o el momento en que Samantha descubre la foto (A). PROPUESTA: la que llegue antes, sin explicar cómo entró (M-07).
+    - **Comprobar en el diseño:** quien se vaya pronto por la rampa del carbón puede no haberla visto. La rampa con su ayuda (D5-r) exige haberse encontrado antes con ella.
 - **D5-ad · Canon (diseno-narrativo):** falta decir qué es la figura de Justin en la mente de Samantha, ahora que discute con Cheshire. PROPUESTA: su recuerdo, que intenta volver.
 
 ### Cheshire, Valerie y la foto · AUTOR (mensaje 18)
@@ -674,3 +681,10 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > Cheshire se acerca unos pasos hacia la izquierda y mira hacia la puerta. Luego se gira hacia Samantha. Una sonrisa invade su rostro. Antes de Samantha pueda detenerla, la joven ha echado a correr perdiendose tras la puerta
 > Cheshire: ¡Vamos lentorra no te quedes atras! - se escucha entre risas
 > Samantha suspira
+
+### Mensaje 35 (2026-12-23)
+
+> 1 - Dos en total, dos puertas dobles una a cada lado. Es decir una en la izquierda y otra en la derecha.
+> 2 - Si el jugador tendra todas las opciones abiertas, Prestar atencion en el cuadro, subir a la planta 1, iz a la habitacion de la izquierda, ir a la habitacion de la derecha, interaccionar con la puerta del hall
+> 3 - Si no entro con ella, aparecera en alguna habitacion mas tarde, puede ser la de la discusión con justin, la de fastidiando a Valerie o en otra donde con Samantha descubre la foto de Valerie
+> 4 - Es Valerie, pero aun no tengo decidido por qué del golpe
