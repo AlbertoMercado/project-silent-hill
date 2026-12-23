@@ -295,6 +295,9 @@
     - **Pista previa · PROPUESTA:** al mirar el cuadro, una corriente de aire frío o el marco algo separado de la pared, de pasada.
   - **Canon (T-207):** los nombres y el aspecto de los padres, y VAL-04.
 - **Siembra · PROPUESTA:** un reloj de pie parado a las doce, nombrado de pasada (D5-q).
+- **D5-bg · El «¡Vaya casoplón!» es un homenaje intencionado · ACORDADO** (mensaje 40): a la llegada a la mansión del primer *Resident Evil*. **No se quita ni se carga más** al enriquecer el texto.
+  - Tiene que funcionar para quien no lo pille: es Cheshire, impresionada y burlona. Nadie lo señala en el texto.
+  - PROPUESTA: ninguna otra referencia en esta escena; la disculpa, breve; y el golpe del ala izquierda, sordo, que no suene a disparo.
 - ~~**D5-az · Las puertas.**~~ Resuelto por el autor (mensaje 35): **dos en total**, una puerta doble a la izquierda y otra a la derecha.
 - **D5-ba · Después del golpe · AUTOR (mensaje 35): todo abierto.** Cinco opciones en el hall: prestar atención al cuadro, subir a la primera planta, la puerta izquierda, la puerta derecha y la puerta de la calle.
   - *Valoración:* el cuadro pasa a ser una interacción propia, así que puede sembrar la familia de Valerie (D5-ay) y cambiar al volver, según lo que se sepa de ella.
@@ -736,3 +739,9 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 39 (2026-12-23)
 
 > Sí, detrás del cuadro
+
+### Mensaje 40 (2026-12-23)
+
+Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se nota y funciona, o si habría que quitarla por copia; la IA recomienda dejarla como homenaje):
+
+> Sí, apúntalo como homenaje intencionado
