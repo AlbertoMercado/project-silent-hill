@@ -139,9 +139,9 @@
   - la mazmorra real estaba limpia y en calma, y no se parece en nada a él;
   - **habla con las frases de la casa** (las normas, la voz del padre). La máscara es de abajo; las palabras, de arriba.
 - ~~**Aviso por el cuerpo «obeso»**~~: el autor lo cambia por un hombre alto (mensaje 10).
-- **El monstruo cambia en 4 fases** (AUTOR, mensaje 10). Samantha tiene que convencer a Valerie para detenerlo; cada acierto lo transforma. Empieza como un hombre alto con máscara de cuero y ropa de ese ambiente, y la última fase es una representación de **su padre, que la mira con desaprobación y decepción**. Las dos centrales están por decidir.
+- **El monstruo cambia en 4 fases** (AUTOR, mensaje 10). Samantha tiene que convencer a Valerie para detenerlo; cada acierto lo transforma. Empieza como un hombre alto con máscara de cuero y ropa de ese ambiente, y la última fase es una representación de **su padre, que la mira con desaprobación y decepción**. Las dos centrales, en D5-s: al autor le gusta la idea (mensaje 11).
   - *Valoración:* resuelve el riesgo N8 sin explicaciones. Debajo de la máscara de cuero estaba la mirada del padre: el miedo nunca fue la mazmorra. Cuatro fases y cuatro ataduras encajan una a una. **Sustituye** a la mecánica de turnos y al final «nadie debajo de la máscara», propuestos antes por la IA.
-- **D5-s · Las fases · PROPUESTA para la 2 y la 3** (de fuera hacia dentro, de lo desconocido a lo más íntimo):
+- **D5-s · Las fases · ACORDADO** (mensaje 11; las frases son orientativas) (de fuera hacia dentro, de lo desconocido a lo más íntimo):
 
   | Fase | Aspecto | De qué se avergüenza | Lo que Valerie llega a decir (orientativo) |
   |---|---|---|---|
@@ -150,12 +150,28 @@
   | 3 | los invitados del baile: muchas máscaras que murmuran a la vez en un solo cuerpo | el qué dirán | «Que hablen» |
   | 4 (autor) | su padre, con desaprobación y decepción | no ser la hija que él quería | «No necesito que lo apruebes» |
 
-- **D5-t · Cómo la convence Samantha · PROPUESTA:** en cada fase el monstruo suelta un reproche, y Samantha elige qué le dice a Valerie entre tres tipos de frase:
+- **D5-t · Cómo la convence Samantha · ACORDADO** en la idea (mensaje 11): en cada fase el monstruo suelta un reproche, y Samantha elige qué le dice a Valerie entre tres tipos de frase:
   - **negar** («no tiene por qué saberlo nadie»): suena amable y es la trampa, porque es seguir escondiéndose. Es la lógica de Cheshire (CHE-10), sin decirlo;
   - **juzgar** («todos cometemos errores»): da la razón al monstruo;
   - **aceptar:** Valerie lo repite con sus palabras, se suelta una atadura y el monstruo cambia.
   - **Pistas:** la frase buena se apoya en lo que se vio por la casa (las normas, la sala, el sobre, el baile). Quien exploró lo tiene más fácil.
   - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). Por decidir: el cuchillo y cuánto ayuda la confianza de Valerie.
+- **Las pistas de las fases · AUTOR (mensaje 11):** la mansión tiene **al menos 4 pasajes, uno por fase**, que representan esa fase del monstruo y de los que se puede sacar la frase acertada. El lector avispado que los haya visto sabrá elegir, sin confundirse con otras que parezcan sonar mejor.
+  - **D5-w · Los cuatro lugares · PROPUESTA:**
+
+    | Fase | Lugar | Qué se ve | Qué enseña |
+    |---|---|---|---|
+    | 1, el cuero | sótano | la tarjeta de normas: «Aquí nadie entra si no quiere», y al final «Una palabra lo detiene todo» | fue decisión suya |
+    | 2, la cámara | habitación de Valerie | el sobre con las fotos, escondido; al lado, una norma de la casa bordada: «Mirar por la cerradura es de mala educación» | la falta es de quien mira |
+    | 3, los invitados | salón de baile | murmuran con saña sobre alguien y, al momento, ya hablan de otra persona | los rumores no son sobre ella, y pasan |
+    | 4, el padre | despacho | su retrato, bajo el de su propio padre: la misma mirada de decepción | esa aprobación no la consigue nadie |
+
+  - **Reglas para que sea justo · PROPUESTA:**
+    - la pista da **la idea, no la frase literal**: se acierta por entender, no por memoria;
+    - cada frase falsa choca con lo que se vio en su lugar, así que se puede descartar;
+    - las opciones salen **siempre las mismas**, se haya visto la pista o no, y la buena no ocupa siempre el mismo puesto;
+    - el sótano se ve siempre (hace falta para la palabra); los otros tres se pueden pasar por alto.
+  - **Cordura (M-05):** quien llega con 1 pierde al primer fallo. La mansión necesita un sitio para recuperarla, como el lago del cap. 4. Lo comprueba el diseño con una tabla de recorridos.
 - **D5-v · El final de la fase 4 · PROPUESTA:** el padre **no cambia de cara**: sigue decepcionado. Es Valerie quien deja de bajar la vista y dice la palabra; él se calla y desaparece. En el suelo quedan el traje y el antifaz, y ella decide qué hace con ellos (D5-k). No hay perdón ni reconciliación (mensaje 3).
 - **D5-u · La sombra y el monstruo.** Dos perseguidores a la vez se restan fuerza. PROPUESTA: la sombra ronda la casa, pero no la torre. DUDA.
 
@@ -230,3 +246,7 @@
 ### Mensaje 10 (2026-12-23)
 
 > O un monstruo que vaya cambiando, 4 fases, samantha tiene que convencer a Valerie (no se como) para detenerle. Cada vez que se "acertara", el monstruo cambiaria. Puede empezar con esa imagen de un hombre alto con mascara de cuero y atuendo de ese tipo provocativo, que de ahi cambiara (habria que mirar 2 fases mas) y el ultimo fuera una representación de su padre que la mira con desaprobación y decepcion.
+
+### Mensaje 11 (2026-12-23)
+
+> Me gusta la idea, tendremos que asegurar que haya almenos 4 pasajes donde se representen las 4 fases del "monstruo", y en esos pasajes de una forma u otra se puede conocer la frase acertada del final. El lector avispado que las haya visto sabra darle, sin caer en confunsión con otras frases que parezcan sonar mejor
