@@ -15,7 +15,7 @@ _Actualizado: 2026-12-23, al cerrar el brainstorming del cap. 5 con el autor (ra
 **Proceso:**
 1. Leer `docs/ROLES.md`, `prompts/roles/diseno-capitulos.md`, `diseno/_borrador-cap5.md` entero, `diseno/_borrador-estructura-caps4-7.md` y `diseno/cap4/diseno.md` como modelo.
 2. Pedir al autor el croquis y rehacer con él «Mapa de la mansión» (apartado 5). El borrador marca qué salas tienen ya función.
-3. Repasar con él los puntos en PROPUESTA o DUDA. Los que más pesan: cómo se presenta Valerie a quien no mire el cuadro (D5-bc) y si el cuadro cuenta como descubrimiento (D5-bf); por qué da el golpe Valerie (D5-ax) y los ajustes de la escena de inicio (D5-av, D5-aw, D5-bb, D5-bd, D5-be); si la discusión exige haber hablado con Justin (D5-ab); si la mujer se va del hall con «Medianoche»; si Justin llama «Cheshire» a la chica (D5-ao); si Samantha le dice «¿Justin?» (D5-am).
+3. Repasar con él los puntos en PROPUESTA o DUDA. Los que más pesan: por qué da el golpe Valerie (D5-ax) y los ajustes de la escena de inicio (D5-av, D5-aw, D5-bb, D5-bd, D5-be); si la discusión exige haber hablado con Justin (D5-ab); si la mujer se va del hall con «Medianoche»; si Justin llama «Cheshire» a la chica (D5-ao); si Samantha le dice «¿Justin?» (D5-am).
 4. Antes del diseño, T-207: el canon tiene que recoger lo aceptado. Después, `diseno/cap5/esquema-autor.md` (los mensajes literales del borrador), `diseno/cap5/diseno.md` y los esqueletos de ficha.
 5. Comprobaciones: `tools/comprobar_flujo.sh`; en el diseño, tabla de recorridos de la cordura, la Verdad y la afinidad aliada (T-038).
 

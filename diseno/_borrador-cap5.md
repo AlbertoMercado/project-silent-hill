@@ -183,7 +183,7 @@
   - **D5-y · El límite · AUTOR (mensaje 13):** lo que ha descubierto de Valerie. Si entre dos visitas no ha descubierto nada nuevo, no hay efecto: se tumba un momento, mira al techo y se levanta pensando «no tengo tiempo que perder».
   - *Valoración:* mejor que un tope fijo, porque descansar premia explorar. La reflexión puede cambiar con cada descubrimiento, y así se ve cómo Samantha va entendiendo a Valerie.
   - **Detalles · PROPUESTA:**
-    - cuentan como descubrimiento los cuatro lugares de las pistas y la conversación de la palabra; +1 por descanso, hasta 4, aunque se hayan descubierto varias cosas a la vez;
+    - cuentan como descubrimiento los cuatro lugares de las pistas, la conversación de la palabra y el cuadro del hall (este, AUTOR, mensaje 38); +1 por descanso, hasta 4, aunque se hayan descubierto varias cosas a la vez;
     - el sobre con las fotos está en esa misma habitación (fase 2). Descansar y encontrarlo son dos acciones distintas, y conviene que el sobre esté bien escondido, para que la primera visita sea tranquila;
     - la reflexión no adelanta la frase acertada de ninguna fase;
     - estado: cuántas cosas ha descubierto y cuántas llevaba en el último descanso. Sencillo de implementar.
@@ -281,10 +281,13 @@
   - **D5-bc · Haber visto el cuadro antes de encontrarla cuenta · AUTOR (mensaje 37).** Cambia el primer encuentro en la mansión:
     - **Si Samantha ha leído el nombre:** «¿Te llamas Valerie, verdad?». Valerie frunce el ceño: «Así que eres una metomentodo… Puede que sea útil…». Y le propone el trato.
     - *Valoración:* mirar el cuadro tiene recompensa, y Valerie propone el trato por interés, no por bondad. «Metomentodo» rima con el «Métete en tus asuntos» del final 2. Precisa el mensaje 5: el trato lo propone ella.
-    - **Si no lo ha leído · PROPUESTA:** Samantha pregunta por la salida. Valerie la mide con la mirada, ve que puede servirle, le propone el mismo trato y dice su nombre al cerrarlo. El trato no depende del cuadro.
+    - **Si no lo ha leído · AUTOR (mensaje 38):** Valerie le dice lo que necesita de ella, sin presentarse. Cuando se va a marchar, Samantha la detiene: «Espera, aún no sé tu nombre». Ella se gira, la mira con cierto desprecio, suspira: «Valerie». Y se marcha.
+      - *Valoración:* es Samantha quien se interesa por ella; Valerie solo le había pedido un favor. Las dos versiones terminan igual: con el trato propuesto y el nombre sabido.
+      - **Cómo empieza · PROPUESTA:** Samantha pregunta por la salida, y Valerie ve que puede servirle.
+      - **Aceptar o rechazar · PROPUESTA:** como Valerie se marcha sin esperar respuesta, el trato no se acepta con un botón: se acepta bajando al sótano, o se ignora (N6).
     - **Si la vio en el cap. 3 · PROPUESTA:** Valerie también la reconoce, con el mismo desprecio («Tú otra vez»), antes de lo anterior.
     - **La etiqueta** pasa de `[Chica pelirroja:]` a `[Valerie:]` cuando Samantha sabe el nombre.
-  - **D5-bf · Hasta dónde cuenta · DUDA:** la IA entiende que cambia el encuentro. Falta saber si cuenta además como descubrimiento sobre Valerie. PROPUESTA: sí para el descanso en su cama (D5-y); no para decidir entre los finales 1 y 2, que dependen de los cuatro lugares (D5-as).
+  - **D5-bf · Hasta dónde cuenta · AUTOR (mensaje 38): para el encuentro y para el descanso** en la cama de Valerie (D5-y). No decide entre los finales 1 y 2, que dependen de los cuatro lugares (D5-as).
   - **D5-bd · Al volver a mirarlo · PROPUESTA:** una frase distinta según lo descubierto. Por ejemplo, tras ver el despacho, Samantha se fija en que el padre no mira al frente, sino a su hija.
   - **D5-be · La escalera detrás del cuadro · PROPUESTA, sin confirmar:** al decir «Medianoche», la escalera de la torre aparece ahí: el secreto, tapado por la imagen perfecta de la familia.
   - **Canon (T-207):** los nombres y el aspecto de los padres, y VAL-04.
@@ -406,7 +409,7 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
 - **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
 - **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
-- **Nombre:** «Valerie» se lee por primera vez en la base del cuadro del hall (AUTOR, mensaje 36). Para quien no lo mire, propuesta en D5-bc.
+- **Nombre:** «Valerie» se lee por primera vez en la base del cuadro del hall (AUTOR, mensaje 36). A quien no lo mire se lo dice ella: D5-bc.
 - **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
 
 ## 9. El fragmento 3, diario de Justin · AUTOR (mensaje 20; cambia el canon)
@@ -720,3 +723,9 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > REconocerla y haber visto el cuadro antes de que se encuentren debe contar
 >
 > Si Samantha ha visto el nombre del cuadro, cuando se la encuentre por la mansion, le pregunte "¿Te llamas Valerie, verdad?". VAlerie fruncira el ceño. "ASi que eres una metomentodo... puede que sea util..." y entonces le proponga el trato.
+
+### Mensaje 38 (2026-12-23)
+
+> Encuentro y descanso
+>
+> y un ajuste sobre si cuando se encuentre no ha aparecido el nombre. Valerie no se lo dice, pero cuando se va a marchar despues de decirle a Samantha lo que necesita de ella, esta. le detiene "Espera, aun no se tu nombre". Ella se gira, la mira con cierto desprecio, despues supira "Valerie" y se marcha
