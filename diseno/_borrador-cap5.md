@@ -18,16 +18,28 @@
 2. **Adolescencia:** ante tanto encorsetamiento, se escapa a fiestas con amigas y bebe alcohol sin tener la edad.
 3. **Con 18 años cumplidos,** fiesta universitaria de Halloween. Para pasar desapercibida va de superheroína, con traje ajustado y antifaz. Allí conoce a gente que la invita a fiestas más subidas de tono.
 4. **Las mazmorras sexuales:** allí no es la niña rica encorsetada; puede ser lo que quiera. Entra cada vez más en ese mundo y lleva una doble vida.
-5. **Las fotos:** su padre las recibe de forma anónima. Ella **lo niega todo**, porque no soporta su mirada de decepción.
-6. **Los rumores:** la familia pasa a estar en boca de todos en su entorno. Valerie descubre lo rápido que se derrumba la imagen de una persona, pese a años de decoro.
+5. **Las fotos le llegan a ella,** con una especie de chantaje o amenaza (mensaje 2; antes las recibía el padre).
+6. **Lo niega todo y quiere ocultar esa parte de sí misma,** por temor a afrontar la vergüenza ante su padre.
+7. **Se vuelve ansiosa, errática, casi paranoica,** y empieza a ser «inadecuada» para su familia.
+8. **La familia la obliga a ir a un psicólogo.** Valerie no mejora: cada vez está más ansiosa.
+9. **Les recomiendan ingresarla,** y la familia no lo duda: el comportamiento de su hija ya les avergonzaba.
+
+*Versión anterior (mensaje 1):* el padre recibía las fotos de forma anónima, Valerie lo negaba ante él y la familia era foco de rumores. Los rumores pueden quedar, pero sobre su comportamiento, no sobre las fotos (PROPUESTA).
 
 ## 3. Valoración de la IA
 
 ### Encaja
 - **Con lo publicado, sin tocar nada.** El expediente del cap. 3 ya dice «porte elegante, conducta envidiable, modelo de perfección», «oculto secreto que genera vergüenza persistente» y «doble vida que amenaza con destruir su autoimagen» (H-09, VAL-03).
-- **Con Samantha: las dos niegan.** Valerie niega ante su padre lo que Samantha se niega a sí misma (M-06). Ver a Valerie negar algo evidente es verse desde fuera, sin que nadie lo explique.
-- **El disfraz que libera.** Valerie solo es ella misma con antifaz; Samantha empezó a expresarse con el tinte y la ropa (SAM-11, CHE-15). La diferencia es la mirada del padre: al de Samantha le gustó el mechón (fragmento 2); el de Valerie la mira con decepción.
+- **Con Samantha: las dos niegan.** Valerie niega ante los demás lo que Samantha se niega a sí misma (M-06). Ver a Valerie negar algo evidente es verse desde fuera, sin que nadie lo explique.
+- **El disfraz que libera.** Valerie solo es ella misma con antifaz; Samantha empezó a expresarse con el tinte y la ropa (SAM-11, CHE-15). La diferencia es la mirada del padre: al de Samantha le gustó el mechón (fragmento 2); Valerie teme la decepción del suyo.
 - **La gente sin rostro (M-14)** se convierte aquí, de forma natural, en gente con máscara.
+
+### El cambio del mensaje 2 mejora la historia
+- **La ironía trágica:** oculta el secreto para no avergonzar a su familia, y es ocultarlo lo que la avergüenza.
+- **El horror ya es la vergüenza,** no el sexo (riesgo N8 de abajo, resuelto en la historia; falta cuidarlo en el texto).
+- **Explica el cap. 3 sin tocarlo:** «¿Tengo monos en la cara o algo?» es la reacción de alguien que se siente vigilada (VAL-01).
+- **Su miedo tiene motivo:** alguien la vigila de verdad. Los demás ven paranoia, y el lector descubre que no lo era.
+- **Cuidado (N1, N2, HAR-09):** el psicólogo no es cómplice de la familia. Recomienda el ingreso de buena fe, porque Valerie no le cuenta la causa. El texto no usa etiquetas clínicas («paranoia»): muestra conductas (M-07).
 
 ### Riesgos
 | Control | Riesgo | Recomendación |
@@ -38,15 +50,11 @@
 | C5 | El paralelo con Samantha es muy fuerte | Ningún personaje lo señala |
 
 ### Huecos · DUDA
-- **D5-a · De los rumores a Blackwood.** Es una paciente real (VAL-05) y falta el último paso. Opciones:
-  - (1) la familia la ingresa para tapar el escándalo («está enferma» es más presentable que la verdad);
-  - (2) se derrumba y se aísla, y el ingreso es necesario;
-  - (3) las dos: se derrumba, y a la familia le conviene. **Recomendada:** no hay malvado puro y Hartmann queda limpio (HAR-09).
-- **D5-b · Quién mandó las fotos.** Opciones:
-  - (1) no se sabe nunca, y para Valerie eso es lo peor: pudo ser cualquiera. **Recomendada;**
-  - (2) una de las amigas de la adolescencia;
-  - (3) alguien de las fiestas, por chantaje.
-- **D5-c · Cómo saltan los rumores,** si las fotos solo las recibió el padre. ¿Se mandaron a más gente, o alguien de la casa habló?
+- ~~**D5-a · De los rumores a Blackwood.**~~ Resuelto por el autor (mensaje 2; apartado 2, puntos 7-9).
+- ~~**D5-c · Cómo saltan los rumores.**~~ Ya no hace falta: las fotos no las ve nadie más.
+- **D5-b · Quién manda las fotos y qué pide.** PROPUESTA: no se sabe nunca, y **no pide nada**: una foto y una frase («Sé quién eres»). Valerie espera un segundo mensaje que quizá no llegue. Un chantaje con precio se podría pagar; este no se acaba.
+- **D5-f · ¿Sabe el padre el motivo?** PROPUESTA: no. La familia ve los síntomas, nunca la causa, y nadie de la casa conoce las fotos. La mirada de decepción que ella teme acaba llegando, pero por otra cosa.
+- **D5-g · Cómo sabe Hartmann lo de la doble vida,** que está en su expediente (cap. 3). PROPUESTA: Valerie acabó contándoselo a él, ya ingresada, y él no se lo dijo a la familia.
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
 - **D5-e · Edad.** El mundo sexual empieza con 18 cumplidos. PROPUESTA: subirlo a 19-20, ya en la universidad, para que no haya ninguna ambigüedad; la escena de Halloween funciona igual.
 
@@ -55,7 +63,7 @@
 1. **Se sugiere, no se describe.** Ningún acto sexual en escena: espacios, objetos, máscaras, sonidos tras una puerta, frases a medias. Es el mismo principio que con la autolesión: el antes y el después, nunca el cómo (M-11).
 2. **Solo adultos.** De la adolescencia de Valerie se cuentan las escapadas y el alcohol, sin ningún matiz sexual.
 3. **Cheshire y Justin, fuera.** Son adolescentes (CHE-09, JUS-03): no aparecen en las salas de ese mundo, ni con insinuaciones, ni en el mismo pasaje. Cheshire puede plantarse en la puerta y negarse a entrar: es coherente con ella y deja sola a Samantha.
-4. **Consentido no es lo mismo que robado.** Lo que Valerie eligió se cuenta sin condena; las fotos, como una agresión a su intimidad. No se describe lo que se ve en ellas: Samantha las encuentra boca abajo, o aparta la vista.
+4. **Consentido no es lo mismo que robado.** Lo que Valerie eligió se cuenta sin condena; las fotos y la amenaza, como una agresión a su intimidad. No se describe lo que se ve en ellas: Samantha las encuentra boca abajo, o aparta la vista.
 5. **El punto de vista es el de Samantha** (EST-01): incomodidad, pudor, curiosidad. Ni morbo ni sermón.
 6. **Aviso de contenido:** hoy solo nombra la autolesión, la muerte y la salud mental (`diseno/comun/aviso-contenido.md`). Habrá que añadir el contenido sexual, y es común a todos los capítulos. Conviene decidir también si se recomienda una edad.
 7. **Arte:** la ficha de Valerie prohíbe «nada que deje ver su secreto». El póster no debe adelantarlo.
@@ -68,7 +76,7 @@
   - **Sótano:** la puerta que no debería estar ahí.
 - **El baile de máscaras** como escena central: la alta sociedad y las fiestas secretas llevan máscara las dos, y Samantha no sabe en cuál está.
 - **La casa se estropea** a medida que se descubre el secreto: primero impecable, luego grietas y cuadros girados.
-- **Las fotos como hilo de exploración:** van apareciendo por la casa. Decidir qué se hace con ellas (dárselas, esconderlas, quemarlas, enseñárselas al padre) puede ser la forma de «ayudarla» o no.
+- **Las fotos como hilo de exploración:** la amenaza va por la casa con ellas (sobres sin remite); van apareciendo por la casa. Decidir qué se hace con ellas (dárselas, esconderlas, quemarlas) puede ser la forma de «ayudarla» o no.
 
 ## 6. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
 
@@ -89,3 +97,7 @@
 > Aunque no se va a decir en ningun lado, la mansión representa a este personaje, un lugar de lujo que esconde horrores y secretos.
 >
 > Basicamente el personaje de Valerie es el de una chica de buena familia, que desde joven ha sido educada en un entorno estricto, para comportarse como una dama y saber estar en situaciones "aristocratas". Ya desde adolescente, ante tanto encorsetamiento, se escapaba de casa para asistir a fiestas con amigas, donde bebia alcohol incluso aunque aun no fuera mayor de edad. Cuando cumplio los 18 acudio a una fiesta universitaria de halloween, a la que para pasar desapercibida acudio disfrazada con un traje ajustado de superheroina y antifaz que le cubria la cara. En esa fiesta conocio a algunas personas que al verla en ese tipo de disfraces tan ajustados y ocultando el rostro la invitaron a fiestas mas subidas de tono. ASi descubrio las mazmorras sexuales, alli no era la niña de una familia rica encorsetada, alli podia ser ser cualquier cosa que quisiera. Asi fue introduciendose cada vez mas en aquel mundo de perversión y comenzo a llevar una doble vida. Hasta que un dia su padre recibio unas fotos de forma anonima. VAlerie lo nego todo, ya que no podia resistir la mirada de decepción de su padre. La familia de su padre pronto se convirtio en foco de rumores dentro de los entornos tan encorsetados que en los que vivia y Valerie se dio cuenta de lo pronto que se podria derrumbar la imagen de una persona pese a años de decoro y educación.
+
+### Mensaje 2 (2026-12-23)
+
+> Igual entonces para que sea la verguenza, las fotos las recibe ella junto a una especie de chantaje o amenaza, pro eso el "temor" a enfrentar la verguenza ante su padre la lleve a. negarlo todo y querer ocultar esa parte de ella. Sus actitudes ansiones, erraticas, que pudieran rozar la paranoia la empezaban a hacer inadecuada para su familia, que primero la obligo a ir a un psicologo, al ver que VAlerie no cambiaba, sino que se mostraba cada vez ams ansiosa, les recomendaron que la ingresaran, a lo que la familia no dudo porque ya también les suponia verguienza el comportamiento de su hija?
