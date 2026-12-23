@@ -118,7 +118,8 @@
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
 - **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
-- **D5-l · Qué salida conoce Valerie** y cómo lleva al cap. 6.
+- **D5-l · Qué salida conoce Valerie · PROPUESTA:** la que usaba de adolescente **para escaparse a las fiestas**: un paso secreto que nadie más de la casa conoce. Está sembrado en su historia (apartado 2, punto 2), y es la hija imperfecta quien abre el camino. Al otro lado no está el jardín, sino un pasillo con taquillas: el instituto del cap. 6. No se explica (M-07).
+  - **La salida sin Valerie (D5-r):** otra, más incómoda, que encuentra Cheshire o Samantha sola, y que da al mismo pasillo.
 - **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
 
 ### Tras la palabra: la torre o irse · AUTOR (mensaje 8)
@@ -364,7 +365,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 | 4 | diario | sin firma | las amigas, Justin, el regalo en la azotea |
 | — | nota del vestuario (cap. 6, fuera de la cuenta) | sin firma | las camisetas y el mechón rosa |
 | 5 | diario | Justin | ella se aleja; el baño; las cicatrices; la discusión |
-| 6 | por decidir (D5-ap) | — | la tragedia |
+| 6 | expediente de Hartmann | — | la tragedia, contada por Sam en el hospital; el ingreso |
 
 **Fragmento 5, el diario de Justin:**
 - La chica gótica, otra vez sin nombre, lo esquiva. Un día las amigas lo abordan y le recriminan si le ha hecho algo.
@@ -378,9 +379,13 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 - **D5-ao · Cómo la llama sin decir su nombre · PROPUESTA:** con un apodo, **«Cheshire»**, que le puso él por el dibujo y el gato. Es natural con un vínculo real, y el lector creerá que confirma que la chica es Cheshire. Encaja con CHE-05 («apropiado dadas las circunstancias») y CHE-14. *Alternativa:* solo «ella».
 
 ### Por decidir
-- **D5-ap · La forma del fragmento 6 · PROPUESTA:** se mantiene el **expediente de Hartmann**, que ya contaba el ingreso, y se le suma la tragedia con lo que consta en el atestado: el mensaje de reconciliación de Justin («quiero enseñarte algo»), la azotea y la llamada a urgencias. Es donde se lee por fin el nombre de Samantha. Sin el «gracias…» (SAM-16). *Pierde:* la última entrada esperanzada del diario de ella.
-  - **El cuaderno de Justin** puede aparecer entre lo que se recogió en la azotea: era lo que quería enseñarle (D5-al), y llega hasta la discusión del día anterior.
-- **D5-aq · El corte que ella le hace a Justin** (canon: él se lo suplica y ella cede una vez; SAM-15, SAM-16). La versión nueva no lo nombra. PROPUESTA: **quitarlo**. La culpa de Samantha es más injusta y más trágica si no hizo nada: solo dejó que viera sus cicatrices. Y se evita la parte más delicada de todo el juego (N8). El dolor de Justin sigue siendo suyo y anterior (JUS-04).
+- **D5-ap · El fragmento 6 · AUTOR (mensaje 24):** lo cuenta **Hartmann**. En el hospital, tras el incidente del bisturí, consigue calmar a Sam y ella le cuenta lo que pasó: que se habían peleado, que al ver el mensaje pensó que era para hacer las paces, y que lo encontró herido, con miedo, pidiéndole ayuda, y no supo cómo reaccionar.
+  - *Valoración:* sigue la regla de M-11 (Hartmann solo escribe lo que vio y oyó) y une la tragedia con el ingreso sin cambiar de voz. Que Justin tenga miedo y pida ayuda deja claro que quería vivir (JUS-05).
+  - **Lo que ella cree y lo que pasó · PROPUESTA:** en el canon sí reaccionó: le tapó la herida con su camiseta y llamó a urgencias (SAM-16). Ella dice «no supe qué hacer», y Hartmann anota al lado que la llamada salió de su teléfono. La culpa queda desmentida sin que nadie la discuta.
+  - **El hueco del «gracias…» · PROPUESTA:** Hartmann le pregunta qué fue lo último que le dijo Justin, y ella no contesta. Lo guarda Cheshire hasta la confrontación (H-16).
+  - **El cuaderno de Justin · PROPUESTA:** entre lo recogido en la azotea; era lo que quería enseñarle (D5-al).
+  - PROPUESTA: dos páginas, la noche en el hospital y los años en Blackwood. Aquí se lee por fin el nombre de Samantha.
+- ~~**D5-aq · El corte que ella le hace a Justin.**~~ **Se quita** (autor, mensaje 24): Samantha nunca le hizo daño. Su culpa nace de la discusión y de haberle dejado ver las cicatrices.
 - **Canon (T-207):** M-11, SAM-15, SAM-16, JUS-05 y P-002.
 
 ## Texto literal del autor
@@ -524,3 +529,8 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > Otra pagina en la azotea, donde esta con ella, ve las cicatrices de ella. El reacciona fascinado, habra que tener cuidado de como lo describimos, pero eso desemboca en una discusión. Justin trata de decir que Samantha es fuerte, pero ella reacciona diciendo que eso no es fuerza. Asi este fragmeno acaba cuando ambos han discutido.
 >
 > Y el ultimo fragmento es el de la tragedia
+
+### Mensaje 24 (2026-12-23)
+
+> Si lo quito.
+> Si el último fragmento es desde el punto de vista de Hartmann, que puede contar como despues de haber conseguido calmar a Sam en el hospital, tras el incidente donde ella se acerca a un bisturi, al final consiguio que la chica le contara lo que habia pasado. Sam puede contarle que se habia peleado, que cuando vio el mensaje penso que era para hacer las paces y que lo encontro herido, con miedo pidiendola ayuda y que ella no supo como reaccionar
