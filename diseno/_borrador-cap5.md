@@ -199,7 +199,20 @@
 - **Tiene lógica:** se quedó fuera al final del cap. 4, y es Samantha quien le abre. La consecuencia sale de un acto del jugador (N6).
 - **Lo que exige:**
   - **Otro camino.** El hall es el centro de la casa; si se bloquea, no puede dejar al jugador encerrado. **ACORDADO (mensaje 14):** un **pasillo del servicio**, estrecho y feo, que une las mismas salas por detrás. Encaja con Valerie: la casa que se enseña y la que no.
-  - **Aviso previo.** Buscar la salida por la puerta es lo natural, y con cordura 1 el ataque es Game Over. PROPUESTA: la primera vez, Samantha oye arañazos al otro lado; solo entra si insiste.
+  - **Aviso previo · AUTOR (mensaje 43), si no hubo ataque en el cap. 4.** Con cordura 1 el ataque es Game Over, así que no puede llegar sin avisar. La primera vez que abre la puerta:
+    - Samantha mira fuera: el atardecer está más cerca de la noche que cuando salió, y hace un frío que casi le hiela los huesos;
+    - algo se mueve entre la hierba y los matojos. Se fija más y, por un momento, cree ver un **reflejo azul** que va de un lado a otro entre la hierba alta;
+    - cierra, sin aliento, y apoya la espalda en la puerta para controlarse. Oye **un lamento** que la hace apartarse enseguida, y se queda mirándola.
+    - *Valoración:* el destello azul es la señal de la mujer desde el cap. 2 (planta 3, puerta principal, patio, ataque del cap. 4), así que quien la conozca sabrá qué es. Quien no, tiene la hierba y el lamento.
+    - *Sustituye* a los arañazos (IA).
+  - **D5-bh · Aviso o ataque directo · DUDA del autor** (mensaje 43). PROPUESTA: **solo aviso**, sin quitar cordura, y el ataque si vuelve a abrir. Todos reciben un aviso antes del ataque:
+
+    | En el cap. 4 | Aviso | Al abrir la 1.ª vez | Al abrir la 2.ª vez |
+    |---|---|---|---|
+    | sin ataque | la escena de arriba | el aviso | la mujer entra y ataca: −1 |
+    | con ataque | el lamento contra la puerta, en la escena de inicio | la mujer entra y ataca: −1 | — |
+
+    - PROPUESTA: tras el aviso, el enlace cambia («Volver a abrir la puerta»), para que insistir sea una decisión consciente (N6).
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
 
@@ -753,3 +766,9 @@ Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se no
 ### Mensaje 42 (2026-12-23)
 
 > Sí, antes de la broma
+
+### Mensaje 43 (2026-12-23)
+
+> Si no hubo ataque en el capitulo 4, Samantha abre la puerta y mira hacia fuera, el atardecer ya mas cerca de la noche qeu cuadno salio, un frio que caasi le hiela los huesos, y entre la hierba y los matojos entonces ve algo moverse. Tiene que fijarse mas, pero por un momento cree ver un reflejo azul que se mueve de un laod a otro entre la hierba alta. Samantha cierra la puerta con la respiracin en un puño apoyando la espalda en ella mientras trata de controlarse. Escucha un lamento que la hace apartarse enseguida de la puerta y se queda mirandola.
+>
+> (para que sirva como un aviso previo y no dar un ataque gratuito, aunque no se si asi o hacer el ataque aun asi)
