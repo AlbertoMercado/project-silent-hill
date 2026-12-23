@@ -119,12 +119,12 @@
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
 - **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
 - **D5-l · Qué salida conoce Valerie · ACORDADO** (mensaje 25): la que usaba de adolescente **para escaparse a las fiestas**: un paso secreto que nadie más de la casa conoce. Está sembrado en su historia (apartado 2, punto 2), y es la hija imperfecta quien abre el camino. Al otro lado no está el jardín, sino un pasillo con taquillas: el instituto del cap. 6. No se explica (M-07).
-  - **La salida sin Valerie (D5-r) · PROPUESTA:** otra, más incómoda, que encuentra Cheshire o Samantha sola, y que da al mismo pasillo.
+  - **La salida sin Valerie:** la rampa del carbón (D5-r), que da al mismo pasillo.
 - **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
 
 ### Tras la palabra: la torre o irse · AUTOR (mensaje 8)
 - **El lector elige:** ir a la torre o seguir buscando otra forma de salir.
-- **D5-r · La otra salida · PROPUESTA:** la **rampa del carbón**, en una carbonera al fondo del pasillo del servicio. Estrecha, sucia y sin secretos: por ahí se sale sin haber conocido a nadie. Da al mismo pasillo del cap. 6.
+- **D5-r · La otra salida · ACORDADO** (mensaje 29): la **rampa del carbón**, en una carbonera al fondo del pasillo del servicio. Estrecha, sucia y sin secretos: por ahí se sale sin haber conocido a nadie. Da al mismo pasillo del cap. 6.
   - **Con Cheshire** (cómplice o aliada): ella la ha encontrado («buscando un modo de salir de aquí») y la tiene abierta. Es el camino rápido, y no cuesta nada.
   - **Sin su ayuda** (recelosa u hostil): Samantha tiene que encontrarla y apartar lo que la tapa. El ruido atrae a la mujer: −1 de cordura (M-16).
   - **Antes de salir,** el texto recuerda la torre una vez, sin reproche: una luz bajo una puerta, un silencio. Después no hay ninguna escena con Valerie (mensaje 26).
@@ -580,3 +580,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 28 (2026-12-23)
 
 > Sí, de conocerla
+
+### Mensaje 29 (2026-12-23)
+
+> Sí, la rampa
