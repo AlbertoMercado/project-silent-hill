@@ -79,7 +79,7 @@
 1. **Se sugiere, no se describe.** Ningún acto sexual en escena: espacios, objetos, máscaras, sonidos tras una puerta, frases a medias. Es el mismo principio que con la autolesión: el antes y el después, nunca el cómo (M-11).
 2. **Solo adultos.** De la adolescencia de Valerie se cuentan las escapadas y el alcohol, sin ningún matiz sexual.
 3. **Cheshire y Justin, fuera.** Son adolescentes (CHE-09, JUS-03): no aparecen en las salas de ese mundo, ni con insinuaciones, ni en el mismo pasaje. Cheshire puede plantarse en la puerta y negarse a entrar: es coherente con ella y deja sola a Samantha.
-4. **Consentido no es lo mismo que robado.** Lo que Valerie eligió se cuenta sin condena; las fotos y la amenaza, como una agresión a su intimidad. No se describe lo que se ve en ellas: Samantha las encuentra boca abajo, o aparta la vista.
+4. **Consentido no es lo mismo que robado.** Lo que Valerie eligió se cuenta sin condena; las fotos y la amenaza, como una agresión a su intimidad. No se describe lo que se ve en ellas: Samantha las encuentra boca abajo, o aparta la vista. **Excepción:** la foto que ve Cheshire (apartado 7) solo enseña a Valerie en la fiesta de Halloween, vestida con el traje y el antifaz, reconocible por el pelo; nada sexual ni insinuado. Es la única que ve.
 5. **El punto de vista es el de Samantha** (EST-01): incomodidad, pudor, curiosidad. Ni morbo ni sermón.
 6. **Aviso de contenido:** hoy solo nombra la autolesión, la muerte y la salud mental (`diseno/comun/aviso-contenido.md`). Habrá que añadir el contenido sexual, y es común a todos los capítulos. Conviene decidir también si se recomienda una edad.
 7. **Arte:** la ficha de Valerie prohíbe «nada que deje ver su secreto». El póster no debe adelantarlo.
@@ -269,11 +269,36 @@
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
 - **D5-ad · Canon (diseno-narrativo):** falta decir qué es la figura de Justin en la mente de Samantha, ahora que discute con Cheshire. PROPUESTA: su recuerdo, que intenta volver.
 
+### Cheshire, Valerie y la foto · AUTOR (mensaje 18)
+
+Dos escenas; salta una u otra según cómo haya avanzado el jugador.
+- **A · Samantha encuentra la foto.** Cheshire se asoma por encima de su hombro: «Whoaa, parece que la señorita perfecta no es tan perfecta», riendo. Samantha le aparta la foto.
+- **B · Cheshire la encontró antes.** Samantha llega a una habitación donde Cheshire sostiene una foto delante de Valerie y se burla: «¿Qué ha sido de la señorita perfecta?». Valerie, casi al borde del llanto, niega. Samantha puede reprochárselo.
+
+**Valoración:**
+- **Encaja con el fragmento 2.** Allí Samantha tendió la mano a Sara, que lloraba tras un balonazo, y Victoria, una de las populares, hizo que Sara la rechazara. Para Cheshire, Valerie es otra Victoria: la chica perfecta. Para Samantha, es otra Sara. Así su burla tiene motivo y no es maldad (N2, N8).
+- **La ironía:** al burlarse, Cheshire hace lo que Victoria les hizo a ellas. No se comenta.
+- **La burla va contra la fachada** («señorita perfecta»), nunca contra su sexualidad.
+- **D5-af · Cuándo salta cada una · PROPUESTA:** A, si Samantha encuentra el sobre en la habitación. B, si llega a la conversación de la palabra sin haberlo encontrado. En B también se saca la pista de la fase 2, o se pierde: por decidir.
+- **Reprochárselo · PROPUESTA:** −5 de afinidad y más confianza de Valerie. Callar: 0, y Valerie se cierra.
+
+### Recompensar la ayuda · AUTOR (mensaje 18)
+- Enfrentarse a Cheshire por ayudar debería bajar la afinidad, pero **el autor quiere recompensar que se ayude a Valerie** (y a Derek en el cap. 6). La empatía nace de Samantha. Cheshire es reacia a ayudar por lo que pasó con Sara, y el enfrentamiento final consiste en parte en hacerle entender que **la empatía no las hacía débiles**.
+- **D5-ag · Cómo · PROPUESTA, en dos tiempos:**
+  1. **Al momento, resta poco** (−5): Cheshire se enfada, como siempre que se le lleva la contraria (M-08).
+  2. **Si la ayuda llega hasta el final, suma más** (+10, tras la torre): Cheshire esperaba que acabara como con Sara, y no es así. No lo admite. Un comentario a regañadientes o un silencio bastan.
+  - Balance: ayudar del todo es positivo; discutir y dejarlo a medias, no.
+  - **La mano · PROPUESTA:** al soltar la última atadura, Samantha le tiende la mano a Valerie, **y ella no la aparta**. Es la respuesta a Sara. Cheshire puede verlo desde la puerta de la torre. Quien haya leído el fragmento 2 lo entenderá; nadie lo explica.
+  - **En el final:** el registro guarda si se ayudó a Valerie y a Derek, y en la confrontación Samantha puede usarlo como argumento. Cambia el texto, no el desenlace, que lo fija el tramo (M-09).
+  - *Descartado:* un marcador nuevo de empatía. Sería otro número que mantener, y los hechos del registro ya lo dicen.
+- **Canon (diseno-narrativo):** M-08 dice que la afinidad sube cuando Samantha hace caso a Cheshire. Haría falta añadir que también sube cuando le demuestra que ayudar no la hace débil. Completa M-09 (la confianza y la empatía). También por qué Cheshire es reacia a ayudar.
+- **Comprobar en el diseño:** se puede ayudar a Valerie y a Derek, leer los 6 fragmentos y llegar a *aliada* (T-038).
+
 ## 8. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
 
 - **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años). Hacen falta al menos un soporte más de los fragmentos que se repartan, y compensar a quien llega con 0 o 1.
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Habla en el cap. 5 (apartado 7), sin nombre. DUDA: si cambia algo para quien haya leído ya el fragmento 3.
-- **Hartmann, D5-ae · PROPUESTA:** no está en la casa: **llama por teléfono**. Suena un aparato antiguo en el despacho del padre y es su voz, tranquila. Le pregunta a Samantha qué ve y qué piensa de Valerie, sin darle respuestas. Conecta con la pulla de Cheshire y evita tenerlo de invitado.
+- **Hartmann, D5-ae:** el autor lo deja para más adelante (mensaje 18). Idea guardada: una llamada al teléfono del despacho.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
 - **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
@@ -378,3 +403,17 @@
 > recelosa -> "No se de que me hablas"
 > complice -> "Solo... estaba pensando en voz alta..."
 > aliada -> "Estaba reflexionando... buscando un modo de salir de aqui... ¿es lo que quieres no?"
+
+### Mensaje 18 (2026-12-23)
+
+> Hartmann lo dejamos por ahora para mas adelante.
+>
+> Con Cheshire me gustaria otras dos escenas ,que saltaria una u otra en funcion de como haya avanzado el jugador.
+>
+> Una seria cuando samantha encuentra una de las fotos. Cheshire se asoma por el hombro de Samantha y al ver la foto reacciona "whoaa, parece que la señorita perfecta no es tan perfecta" riendo. Samantha la aparta de la foto.
+>
+> Otra seria Samantha llegando a una habitacion donde Cheshire esta frente a Valerie sostienendo una foto delante de ella como si se la mostrara mientras se burla "¿Que ha sido de la señorita perfecta?", mientras VAlerie esta casi al borde del llanto mientras niega.
+>
+> Samantha puede reprocharla la actitud.
+>
+> Lo que no se, es que esto por coherencia seria "enfrentarse" a Cheshire y debeira bajar, ademas Cheshire ya recrimina ayudar a los demas, por lo que le paso a Samantha de joven cunado intento ayudar a la chica del balon prisionero y solo recibio burlas. Por eso, Cheshire es reaccia a ayudar. Pero como dice esa misma sesión Samantha es empatica, de ella nace ayudar. Es parte precisamente lo que lleva a su enfrentamiento final para entenderse, hacer entender a Cheshire que la empatia no las hacia debiles. Por eso me gustaria recompensar que se ayude a Valerie (a derek mas adelante), aunque en el texto lleve a "enfrentamientos" con Cheshire.
