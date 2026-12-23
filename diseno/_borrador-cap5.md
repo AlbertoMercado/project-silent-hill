@@ -348,10 +348,7 @@ Es el de Samantha, pero **no va firmado y su nombre no aparece**.
 - **Es el único fragmento feliz,** y eso hace más duro el siguiente.
 
 ### Lo que arrastra
-- **D5-an · Adónde va la recaída.** El fragmento 4 contaba también el mechón rosa, el espejo y el cubículo del baño («soy un fraude»), que ocurren **después** del regalo (CHE-16). Opciones:
-  - (1) pasa al principio del **fragmento 5**, en una página propia. **Recomendada:** el 4 queda luminoso y el 5 cae desde ahí hasta la última entrada. Habrá que vigilar su longitud;
-  - (2) se cuenta en el fragmento 6, por boca de Hartmann: más corto, pero se pierde la voz de ella;
-  - (3) se quita la recaída: no se recomienda, porque sostiene SAM-11 y la confrontación («soy un fraude»).
+- ~~**D5-an · Adónde va la recaída.**~~ El autor la saca del fragmento 4 y la contará de otra forma en el cap. 6 (mensaje 22): ver `_borrador-estructura-caps4-7.md`, «Cap. 6: la nota del vestuario».
 - **El fragmento 5 tampoco va firmado · PROPUESTA:** es el mismo diario. Que era de Samantha se entiende con el 6, el expediente de Hartmann.
 - **Cicatrices:** en el canon son varias (CHE-12, SAM-14). «Alguna pequeña» vale como la forma en que ella le quita importancia. Se mencionan con sobriedad (N8).
 - **Canon (T-207):** M-11, SAM-11, SAM-15, CHE-16 y P-002.
@@ -483,3 +480,7 @@ Es el de Samantha, pero **no va firmado y su nombre no aparece**.
 > Diario con el nombre.
 >
 > El primero si tendria firma, la de Justin. El segundo diario seria de Samantha, este seria sin firma y no se pronunciaria su nombre como tal. Aunque en ese diario se menciona que aunque ya no se hace daño, como le ha quedado alguna cicatriz pequeña, mantiene el uso de guantes largos en lugar de sudadera. Tambien se menciona que ha conseguido hacer amigas, y se menciona a Justin, con quien ha desarrollado un vinculo. Ese diario acabaria cuando Justin en la azotea le entrega el regalo con el peluche de gato. Donde en el diario se describiria una escena similar a la del dibujo, es decir el diario describiria como al verlo, lo agarro al principio con algo de nervios y confusion, luego al mirar a Justin avergonzarse, sonrie y cenrrando los ojos lo apreto contra su pecho mientras termina diciendo "Gracias!"
+
+### Mensaje 22 (2026-12-23)
+
+> ese "fragmento" lo dejo como separado, y lo quier contar de otra forma en el capitulo 6. Pequeño apunte para el futuro, aunque tambien va en la verdad. En algun momento entrando en algun vestuario o algo (ya que el capitulo 6 seria en el instituto). Samantha se encuentra con las dos camisetas y una nota que relata la parte donde se probo las camisetas e incluso se tiño un mechon de pelo rosa, buscando expresar lo que sentia por Justin, ese fragmento acabaria como con "rabia" con frases del estilo "No... nada de esto funciona...." Tampoco iria firmado.
