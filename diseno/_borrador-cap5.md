@@ -107,8 +107,13 @@
 
 ### Por decidir
 - ~~**D5-j · Por qué no se puede llegar.**~~ Resuelto por el autor (mensaje 6): no hay escalera. *Descartado:* que las escaleras devuelvan al mismo sitio.
-- **D5-n · Qué puzle es.** Requisitos (PROPUESTA): distinto de la combinación de 4 cifras del cap. 3, que se resuelva con lo que se ve en la casa, y con ayuda (Valerie o Cheshire) para no dejar a nadie atascado.
-  - **La palabra de seguridad · PROPUESTA:** en la mazmorra, el mecanismo pide una palabra: la que allí lo detiene todo. Samantha encuentra el puzle abajo, pero la palabra la sabe Valerie. Para dársela, tiene que reconocer que ha estado allí. También puede deducirse con pistas de la casa, sin su ayuda: se llega a la torre, pero Valerie no ha reconocido nada. *Porqué:* une el puzle con la aceptación, trata el consentimiento sin mostrar nada, y contrasta con su casa, donde ninguna palabra detenía nada.
+- **D5-n · El puzle del sótano: la palabra** (mensaje 7; aceptada la idea de la palabra de seguridad).
+  - **AUTOR:** en la mazmorra, Samantha descubre un objeto (una revista o algo parecido) que habla por encima de esas prácticas, sin describirlas, y termina con algo como «Una palabra lo detiene todo». Samantha piensa: «¿Una palabra?». Eso **desbloquea una conversación con Valerie**.
+  - *Valoración:* es más natural que un mecanismo que pide una palabra, la mazmorra no necesita artilugios y Samantha llega a la idea sola (N2, N3).
+  - **El objeto · PROPUESTA:** en lugar de una revista, una tarjeta con las normas de la sala. Arriba, en la casa, hay otras normas: las de una señorita (postura, silencio, sonrisa). Las de abajo terminan en «Una palabra lo detiene todo»; las de arriba no tienen ninguna que detenga nada. Eco de las NORMAS DEL JUEGO (M-02).
+  - **La conversación · PROPUESTA:** Valerie niega primero («¿Qué hacías ahí abajo?»). Según cómo pregunte Samantha (la juzga, la presiona o la escucha), se cierra o cede. Si se cierra, tiene que haber otra forma de seguir, con más coste, para no bloquear el capítulo.
+  - **D5-p · Cómo hace aparecer la escalera.** PROPUESTA: Valerie dice la palabra **en voz alta**, donde debería estar la escalera. Decirla es reconocer su segunda vida, y es ella quien abre el camino, no Samantha. *Alternativa:* el jugador la escribe. DUDA.
+  - **D5-q · Qué palabra es.** La elige el autor. PROPUESTA: algo sencillo y suyo, sin nada sexual, sembrado antes en la casa. DUDA.
 - **D5-o · Valerie en la biblioteca del cap. 3.** El canon dice que trabajaba en el acertijo **para salir del hospital** (VAL-02), y el acertijo abre la vitrina (M-13), no la torre. Opciones:
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
@@ -169,3 +174,7 @@
 > Es repetir la mecanica del capitulo 3 si, pero ya sembramos en el expediente de samantha que le gustan los puzzles, asi que creo que seria una mecanica propia de su historia que tenga que resolver diferentes puzzles.
 >
 > Me gusta la idea de que el puzzle no este en la propia zona donde subir, sino en el sotano. En el sotano puede haber una mazmorra sexual, por eso VAlerie no baja ahi. Samantha es quien acaba bajando
+
+### Mensaje 7 (2026-12-23)
+
+> Igual el "puzzle" en si es descubrir un objeto en esa sala, una revista o algo, que sin hacer un especial descripción si que hable por encima de esas practicas y acabe diciendo algo como "Una palabra lo detiene todo". Eso haga pensar a Samantha "¿Una palabra?". Entonce eso desbloquea una conversación con Valerie.
