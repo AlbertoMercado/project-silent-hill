@@ -278,7 +278,13 @@
     - **es la primera vez que se lee su nombre** (VAL-04).
   - *Sustituye* a la cara difícil de ver y al hueco o la cara tapada (IA, descartados).
   - **«La vio» · PROPUESTA:** vale la biblioteca del cap. 3 (registro, posición 9: `encontrado` o `preguntado`) y también la de la mansión, si pasó antes por allí. Si la vio en las dos, basta la misma frase.
-  - **D5-bc · Quien no mire el cuadro · PROPUESTA:** mirarlo es opcional, así que el nombre necesita otra vía. Valerie se presenta al hacer el trato; si Samantha ya lo ha leído, puede llamarla ella por su nombre, y a Valerie no le gusta que lo sepa. La etiqueta pasa de `[Chica pelirroja:]` a `[Valerie:]` cuando Samantha lo sabe.
+  - **D5-bc · Haber visto el cuadro antes de encontrarla cuenta · AUTOR (mensaje 37).** Cambia el primer encuentro en la mansión:
+    - **Si Samantha ha leído el nombre:** «¿Te llamas Valerie, verdad?». Valerie frunce el ceño: «Así que eres una metomentodo… Puede que sea útil…». Y le propone el trato.
+    - *Valoración:* mirar el cuadro tiene recompensa, y Valerie propone el trato por interés, no por bondad. «Metomentodo» rima con el «Métete en tus asuntos» del final 2. Precisa el mensaje 5: el trato lo propone ella.
+    - **Si no lo ha leído · PROPUESTA:** Samantha pregunta por la salida. Valerie la mide con la mirada, ve que puede servirle, le propone el mismo trato y dice su nombre al cerrarlo. El trato no depende del cuadro.
+    - **Si la vio en el cap. 3 · PROPUESTA:** Valerie también la reconoce, con el mismo desprecio («Tú otra vez»), antes de lo anterior.
+    - **La etiqueta** pasa de `[Chica pelirroja:]` a `[Valerie:]` cuando Samantha sabe el nombre.
+  - **D5-bf · Hasta dónde cuenta · DUDA:** la IA entiende que cambia el encuentro. Falta saber si cuenta además como descubrimiento sobre Valerie. PROPUESTA: sí para el descanso en su cama (D5-y); no para decidir entre los finales 1 y 2, que dependen de los cuatro lugares (D5-as).
   - **D5-bd · Al volver a mirarlo · PROPUESTA:** una frase distinta según lo descubierto. Por ejemplo, tras ver el despacho, Samantha se fija en que el padre no mira al frente, sino a su hija.
   - **D5-be · La escalera detrás del cuadro · PROPUESTA, sin confirmar:** al decir «Medianoche», la escalera de la torre aparece ahí: el secreto, tapado por la imagen perfecta de la familia.
   - **Canon (T-207):** los nombres y el aspecto de los padres, y VAL-04.
@@ -400,7 +406,7 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
 - **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
 - **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
-- **Nombre:** «Valerie» se lee por primera vez en la base del cuadro del hall (AUTOR, mensaje 36). Falta la vía para quien no lo mire: D5-bc.
+- **Nombre:** «Valerie» se lee por primera vez en la base del cuadro del hall (AUTOR, mensaje 36). Para quien no lo mire, propuesta en D5-bc.
 - **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
 
 ## 9. El fragmento 3, diario de Justin · AUTOR (mensaje 20; cambia el canon)
@@ -708,3 +714,9 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 
 > Si, el cuadro es de la familia de Valerie. La imagen muestra un retrato solemne, se ve a un hombre de unos 45-50 años, con gesto serio que parece judgar a cualquier con cruce la mirada incluso desde el cuadro. Samantha al verlo debe sentir incomodidad. A su lado una mujer elegante con el pelo recogido y un vestido perfecto. Entre medias de los dos, colocada un paso delante, samantha peude reconcer a la chica que vio en la biblioteca (esto solo si la vio alli, si no la vio alli simplemente se vuelve a describir a la chica con su aspecto elegante y su cabello rojo que hace que Samanta casi no pueda desviar la mirada de ella).
 > En la base del cuadro, se puede leer "Sir Faust, Lady Sophie y su hija Valerie"
+
+### Mensaje 37 (2026-12-23)
+
+> REconocerla y haber visto el cuadro antes de que se encuentren debe contar
+>
+> Si Samantha ha visto el nombre del cuadro, cuando se la encuentre por la mansion, le pregunte "¿Te llamas Valerie, verdad?". VAlerie fruncira el ceño. "ASi que eres una metomentodo... puede que sea util..." y entonces le proponga el trato.
