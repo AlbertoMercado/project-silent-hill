@@ -289,7 +289,10 @@
     - **La etiqueta** pasa de `[Chica pelirroja:]` a `[Valerie:]` cuando Samantha sabe el nombre.
   - **D5-bf · Hasta dónde cuenta · AUTOR (mensaje 38): para el encuentro y para el descanso** en la cama de Valerie (D5-y). No decide entre los finales 1 y 2, que dependen de los cuatro lugares (D5-as).
   - **D5-bd · Al volver a mirarlo · PROPUESTA:** una frase distinta según lo descubierto. Por ejemplo, tras ver el despacho, Samantha se fija en que el padre no mira al frente, sino a su hija.
-  - **D5-be · La escalera detrás del cuadro · PROPUESTA, sin confirmar:** al decir «Medianoche», la escalera de la torre aparece ahí: el secreto, tapado por la imagen perfecta de la familia.
+  - **D5-be · La escalera detrás del cuadro · ACORDADO** (mensaje 39): al decir Valerie «Medianoche», la escalera de la torre aparece ahí. El secreto estaba tapado por la imagen perfecta de la familia.
+    - *Valoración:* encaja con la torre **central** del exterior (EXT-09) y con la entreplanta, a la vista de todos desde que se entra.
+    - **Cómo se abre · PROPUESTA:** no se ve abrirse. Se oyen las campanadas y el temblor; al llegar al hall, el retrato está desplazado y detrás hay un hueco con escalones. Valerie ya ha subido.
+    - **Pista previa · PROPUESTA:** al mirar el cuadro, una corriente de aire frío o el marco algo separado de la pared, de pasada.
   - **Canon (T-207):** los nombres y el aspecto de los padres, y VAL-04.
 - **Siembra · PROPUESTA:** un reloj de pie parado a las doce, nombrado de pasada (D5-q).
 - ~~**D5-az · Las puertas.**~~ Resuelto por el autor (mensaje 35): **dos en total**, una puerta doble a la izquierda y otra a la derecha.
@@ -314,7 +317,7 @@
 
 - **Con el hall libre** se llega a todo menos al sótano, que solo tiene entrada por el pasillo del servicio: hay que descubrir la parte de atrás de la casa.
 - **Con el hall bloqueado** se sigue llegando a la biblioteca, la habitación, el salón y el sótano. **Solo se pierde el despacho** (la pista del padre), hasta que la mujer se vaya. Abrir la puerta tiene un coste real, pero nadie se queda atascado.
-- **La escalera aparece en el hall,** en el sitio más visible de la casa. El temblor espanta a la mujer y deja el paso libre.
+- **La escalera aparece en el hall,** detrás del cuadro de la entreplanta (D5-be), en el sitio más visible de la casa. El temblor espanta a la mujer y deja el paso libre.
 - **La habitación de Valerie** tiene acceso por los dos lados, para que el descanso esté siempre disponible.
 - **Lo que fija el mensaje 34 (el esquema de arriba aún no lo recoge):** el hall tiene un ala izquierda y un ala derecha en la planta baja, y una primera planta a la que se sube por la gran escalera. PROPUESTA hasta que llegue el croquis: biblioteca y despacho, a la izquierda; salón de baile, a la derecha; habitación de Valerie y galería, arriba.
 
@@ -729,3 +732,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > Encuentro y descanso
 >
 > y un ajuste sobre si cuando se encuentre no ha aparecido el nombre. Valerie no se lo dice, pero cuando se va a marchar despues de decirle a Samantha lo que necesita de ella, esta. le detiene "Espera, aun no se tu nombre". Ella se gira, la mira con cierto desprecio, despues supira "Valerie" y se marcha
+
+### Mensaje 39 (2026-12-23)
+
+> Sí, detrás del cuadro
