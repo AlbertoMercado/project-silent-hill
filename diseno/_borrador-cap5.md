@@ -114,9 +114,9 @@
   - **El objeto · PROPUESTA:** en lugar de una revista, una tarjeta con las normas de la sala. Arriba, en la casa, hay otras normas: las de una señorita (postura, silencio, sonrisa). Las de abajo terminan en «Una palabra lo detiene todo»; las de arriba no tienen ninguna que detenga nada. Eco de las NORMAS DEL JUEGO (M-02).
   - **La conversación · PROPUESTA:** Valerie niega primero («¿Qué hacías ahí abajo?»). Según cómo pregunte Samantha (la juzga, la presiona o la escucha), se cierra o cede. Si se cierra, tiene que haber otra forma de seguir, con más coste, para no bloquear el capítulo.
   - ~~**D5-p · Cómo hace aparecer la escalera.**~~ Resuelto por el autor (mensaje 8): **Valerie la dice en voz alta**. Se oye un sonido, hay un pequeño temblor y Valerie sale corriendo sin decir nada. La narración da a entender lo que significa, sin explicarlo.
-  - **D5-q · Qué palabra es.** La elige el autor. PROPUESTA: **«Medianoche»**. Es la hora en que a Cenicienta se le acaba el baile, el disfraz y la fuga: la historia de Valerie. Y a medianoche todo se detiene.
+  - **D5-q · Qué palabra es.** **«Medianoche» · ACORDADO** (mensaje 31). Es la hora en que a Cenicienta se le acaba el baile, el disfraz y la fuga: la historia de Valerie. Y a medianoche todo se detiene.
     - *Siembra:* los relojes de la casa están parados a las doce, y en su habitación hay un cuento de Cenicienta de cuando era niña.
-    - *Pago:* al decirla, los relojes dan la hora a la vez. Es el sonido y el temblor del mensaje 8.
+    - *Pago:* al decirla, los relojes dan la hora a la vez. Es el sonido y el temblor del mensaje 8. En la torre, al decirla de nuevo, las campanadas se paran y vuelve el silencio.
 - **D5-o · Valerie en la biblioteca del cap. 3.** El canon dice que trabajaba en el acertijo **para salir del hospital** (VAL-02), y el acertijo abre la vitrina (M-13), no la torre. Opciones:
   - (1) dejar VAL-02 como está: es alguien que se pelea con acertijos, y en la mansión vuelve a estar en una biblioteca, con otro. **Recomendada:** no toca lo publicado;
   - (2) cambiar VAL-02: ya buscaba la torre. Habría que explicar por qué su papel abre la vitrina.
@@ -160,7 +160,8 @@
   - **juzgar** («todos cometemos errores»): da la razón al monstruo;
   - **aceptar:** Valerie lo repite con sus palabras, se suelta una atadura y el monstruo cambia.
   - **Pistas:** la frase buena se apoya en lo que se vio por la casa (las normas, la sala, el sobre, el baile). Quien exploró lo tiene más fácil.
-  - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). Por decidir: el cuchillo.
+  - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). 
+  - **D5-au · El cuchillo en la torre · PROPUESTA:** si lo lleva (registro, posición 2: guardado o usado), aparece una vez la opción de usarlo contra el monstruo, y **no sirve**: la herida sale en el antebrazo de Samantha (M-15), −1 de cordura, y el monstruo sigue igual. Afinidad +5, porque para Cheshire es defenderse (CHE-13, D-26). *Porqué:* a la vergüenza no se la vence a la fuerza. Cortar las ataduras tampoco: se vuelven a cerrar.
 - **Las pistas de las fases · AUTOR (mensaje 11):** la mansión tiene **al menos 4 pasajes, uno por fase**, que representan esa fase del monstruo y de los que se puede sacar la frase acertada. El lector avispado que los haya visto sabrá elegir, sin confundirse con otras que parezcan sonar mejor.
   - **D5-w · Los cuatro lugares · ACORDADO** (mensaje 12; el detalle de cada pista, orientativo):
 
@@ -591,3 +592,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 30 (2026-12-23)
 
 > Apruebo las reglas
+
+### Mensaje 31 (2026-12-23)
+
+> Sí, Medianoche
