@@ -250,7 +250,18 @@
   - **Sin haberse asomado:** encuentra a Cheshire sola.
   - **Tras asomarse:** Samantha le pregunta por el chico con el que discutía, y Cheshire lo niega: «No sé de qué me hablas», «¿Ves a alguien más aquí? Deberías hablar de eso con el doctor…».
   - *Valoración:* muy en su papel (CHE-06, CHE-10). Que mencione al doctor es una pulla, porque no se fía de él (CHE-15). Premia asomarse: solo quien miró sabe que miente. Adónde ha ido él no se explica (M-07).
-  - **Sin asomarse · PROPUESTA:** Samantha pregunta con quién gritaba: «Conmigo misma». Suena a evasiva y es casi verdad (CHE-09).
+  - **La respuesta depende de la afinidad · AUTOR (mensaje 17):** cuanto más hostil, más cruel.
+
+    | Tramo | Cheshire |
+    |---|---|
+    | hostil | «¿Ves a alguien más aquí? Deberías hablar de esas cosas con el doctor…» |
+    | recelosa | «No sé de qué me hablas.» |
+    | cómplice | «Solo… estaba pensando en voz alta…» |
+    | aliada | «Estaba reflexionando… buscando un modo de salir de aquí… Es lo que quieres, ¿no?» |
+
+    - *Valoración:* cumple CHE-11 (el tramo se nota en el tono) y no enseña la afinidad (D-27). Miente en los cuatro casos, y la mentira más amable es la que más cuesta ver.
+    - La de *aliada* prepara que luego enseñe la otra salida (D5-r).
+    - PROPUESTA: las cuatro sirven igual si Samantha entra sin asomarse («¿Con quién gritabas?»), así que no hacen falta otras. *Retirado:* «Conmigo misma» (IA). El tramo se lee antes de sumar o restar en esta escena.
   - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
   - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
@@ -357,3 +368,13 @@
 > Si, habra que tratar de ser ambiguo en la conversacion para no revelarlo.
 >
 > Si Samantha entra sin ojear primero, solo encontrara a Cheshire. Si entra despues de verlo, igual solo encontrara a Cheshire, pero Samantha le preguntaria pro el chico con el que discutia, auqnue cheshire haria "luz de gas", diciendo cosas como "no se de que me hablas" o "¿Ves a alguien mas aqui? Deberias hablar de eso con el doctor..."
+
+### Mensaje 17 (2026-12-23)
+
+> Aqui de nuevo el intercambio puede ir en funcion de la afinidad.
+>
+> Es decir Cheshire sera mas cruel cuanto mas hostil sea.
+> Si es hostil -> "¿Ves a alguien mas aqui? Deberias hablar de esas cosas con el doctor..."
+> recelosa -> "No se de que me hablas"
+> complice -> "Solo... estaba pensando en voz alta..."
+> aliada -> "Estaba reflexionando... buscando un modo de salir de aqui... ¿es lo que quieres no?"
