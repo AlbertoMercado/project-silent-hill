@@ -173,10 +173,29 @@
     - el sótano se ve siempre (hace falta para la palabra); los otros tres se pueden pasar por alto.
 - **La habitación segura · AUTOR (mensaje 12):** una habitación que sirve de respiro, donde Samantha puede relajarse de alguna forma y recupera cordura.
   - *Porqué:* la cordura llega del cap. 4 entre 1 y 4, y quien entre con 1 perdería la partida al primer fallo en la torre (M-05, M-10). El diseño lo comprueba con una tabla de recorridos.
-  - **D5-x · Cuál es · PROPUESTA:** la **biblioteca de la mansión**. Leer reconforta a Samantha (SAM-12, ya dicho en el cap. 3), así que no hay que explicar por qué se calma. También es donde encuentra a Valerie con sus acertijos (D5-o). La sombra no entra.
-  - **D5-y · Cuánto da · PROPUESTA:** +1 por libro, **dos libros** en todo el capítulo, hasta 4. *Porqué el límite:* sin él se puede volver tras cada susto, y la cordura deja de importar. En el lago lo frenaba la cuenta atrás. Quien entra con 1 puede llegar a la torre con 3. No se puede volver durante el enfrentamiento.
+  - **D5-x · Cuál es · AUTOR (mensaje 13):** la **habitación de Valerie**. Al sentarse o tumbarse en su cama, Samantha hace una pequeña reflexión y recupera cordura. *Descartado:* la biblioteca con dos libros (IA).
+  - **D5-y · El límite · AUTOR (mensaje 13):** lo que ha descubierto de Valerie. Si entre dos visitas no ha descubierto nada nuevo, no hay efecto: se tumba un momento, mira al techo y se levanta pensando «no tengo tiempo que perder».
+  - *Valoración:* mejor que un tope fijo, porque descansar premia explorar. La reflexión puede cambiar con cada descubrimiento, y así se ve cómo Samantha va entendiendo a Valerie.
+  - **Detalles · PROPUESTA:**
+    - cuentan como descubrimiento los cuatro lugares de las pistas y la conversación de la palabra; +1 por descanso, hasta 4, aunque se hayan descubierto varias cosas a la vez;
+    - el sobre con las fotos está en esa misma habitación (fase 2). Descansar y encontrarlo son dos acciones distintas, y conviene que el sobre esté bien escondido, para que la primera visita sea tranquila;
+    - la reflexión no adelanta la frase acertada de ninguna fase;
+    - estado: cuántas cosas ha descubierto y cuántas llevaba en el último descanso. Sencillo de implementar.
 - **D5-v · El final de la fase 4 · PROPUESTA:** el padre **no cambia de cara**: sigue decepcionado. Es Valerie quien deja de bajar la vista y dice la palabra; él se calla y desaparece. En el suelo quedan el traje y el antifaz, y ella decide qué hace con ellos (D5-k). No hay perdón ni reconciliación (mensaje 3).
-- **D5-u · La sombra y el monstruo.** Dos perseguidores a la vez se restan fuerza. PROPUESTA: la sombra ronda la casa, pero no la torre. DUDA.
+- ~~**D5-u · La sombra y el monstruo.**~~ La mujer se queda en el hall (abajo): no sube a la torre.
+
+### La mujer en el hall · AUTOR (mensaje 13; idea por confirmar)
+- Si Samantha interactúa con la **puerta del hall principal**, la mujer entra y la ataca. Desde entonces **el hall queda bloqueado**: entrar con ella allí es otro ataque.
+- Dura hasta que se abra la torre, o hasta que Samantha baje al sótano.
+
+**Valoración:**
+- **Es buena y no es complicada:** un solo dato con tres valores (fuera, en el hall, se ha ido). Es la variación que pide M-16: en el cap. 4 persigue; aquí ocupa un sitio.
+- **Tiene lógica:** se quedó fuera al final del cap. 4, y es Samantha quien le abre. La consecuencia sale de un acto del jugador (N6).
+- **Lo que exige:**
+  - **Otro camino.** El hall es el centro de la casa; si se bloquea, no puede dejar al jugador encerrado. PROPUESTA: un **pasillo del servicio**, estrecho y feo, que une las mismas salas por detrás. Encaja con Valerie: la casa que se enseña y la que no.
+  - **Aviso previo.** Buscar la salida por la puerta es lo natural, y con cordura 1 el ataque es Game Over. PROPUESTA: la primera vez, Samantha oye arañazos al otro lado; solo entra si insiste.
+  - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
+- **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
 
 ## 6. Otras ideas para la mansión · PROPUESTA
 
@@ -193,7 +212,7 @@
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Que hable en el cap. 5 depende de si se ha leído. DUDA.
 - **Hartmann:** si aparece, es ayuda ambigua, no el doctor malvado (HAR-08, N1). Trata también a Valerie, así que tiene motivo para estar.
 - **Cheshire:** su camino es el rápido; detenerse con Valerie es el lento. Depende del dibujo (dado, negado) y del tramo de afinidad.
-- **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z · PROPUESTA:** ha entrado en la casa, y cada cierto número de habitaciones visitadas se la oye más cerca. Se la evita entrando en la biblioteca o saliendo del pasillo a tiempo. En la torre no aparece (D5-u). *Alternativa:* no aparece en todo el capítulo, y solo se la oye fuera, rascando la puerta; el monstruo de la torre ocupa su lugar. DUDA.
+- **La sombra (M-16):** el cap. 5 necesita su propia variación. **D5-z:** la mujer en el hall (apartado 5).
 - **Datos del cap. 3 que se pueden leer:** si vio a Valerie y el acertijo (registro, posición 9) y si leyó los expedientes (posición 12).
 - **Nombre:** «Valerie» no ha salido aún (VAL-04). Hay que decidir cómo se presenta. DUDA.
 - **Paso al cap. 6** (el instituto): sin decidir (`_borrador-estructura-caps4-7.md`).
@@ -259,3 +278,9 @@
 > Me valen los lugares.
 >
 > Si claro, debe haber alguna habitación que sirva como respiro "habitación segura", donde de alguna forma Samantha pueda relajarse, lo que le daria cordura.
+
+### Mensaje 13 (2026-12-23)
+
+> Habia pensado mas en la "habitacion de Valerie". Sentarse/tumbarse en la cama de Valerie hace que Samantha haga una pequeña reflexión. El límite podria ser la cantidad de cosas que Samantha ha descubierto de ella. Si entre visitas no ah descubierto nada nuevo, no habria efecto, siemplemente Samantha se tumba un momento mira al techo y se levanta mientras piensa "no tengo tiempo que perder".
+>
+> Con respecto a la mujer, en principio no habia pensado meterla, ahora se me ocurre una idea pero no se si sera muy complicada. Por ejemplo, si en algun momento en el que Samantha esta en el hall principal de la mansion, interactua con la puerta, la mujer entra atacandola y entonces desde ese momento el hall queda "bloqueado", porque esta la mujer alli hasta que se habra la torre por ejemplo o hasta que Samanhta baje al sotano. Si Samantha entrara en el hall con la mujer alli recibiria un ataque
