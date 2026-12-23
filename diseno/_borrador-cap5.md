@@ -190,7 +190,7 @@
 - **D5-v · El final de la fase 4 · PROPUESTA:** el padre **no cambia de cara**: sigue decepcionado. Es Valerie quien deja de bajar la vista y dice la palabra; él se calla y desaparece. En el suelo quedan el traje y el antifaz, y ella decide qué hace con ellos (D5-k). No hay perdón ni reconciliación (mensaje 3).
 - ~~**D5-u · La sombra y el monstruo.**~~ La mujer se queda en el hall (abajo): no sube a la torre.
 
-### La mujer en el hall · AUTOR (mensaje 13; idea por confirmar)
+### La mujer en el hall · AUTOR (mensajes 13, 43 a 45)
 - Si Samantha interactúa con la **puerta del hall principal**, la mujer entra y la ataca. Desde entonces **el hall queda bloqueado**: entrar con ella allí es otro ataque.
 - Dura hasta que se abra la torre, o hasta que Samantha baje al sótano.
 
@@ -216,11 +216,12 @@
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
 
-- **D5-bi · El ataque en el hall · PROPUESTA** (falta la versión del autor):
+- **D5-bi · El ataque en el hall · ACORDADO** (mensaje 45):
   - la puerta se abre de golpe y la mujer se le echa encima; −1 de cordura. Samantha se suelta y **elige por dónde huir**: izquierda, derecha o escaleras arriba;
   - la mujer **no la sigue:** se queda en el hall, yendo de un lado a otro ante la puerta. No se explica (MUJ-04);
   - al volver, se la oye antes de entrar, y se puede dar media vuelta. Si entra, otro ataque: −1;
   - el cuchillo tampoco sirve aquí, igual que en el cap. 4 (M-16).
+  - **Lo que exige al mapa:** se puede huir a los tres sitios, así que los tres tienen que dar al pasillo del servicio. La primera planta necesita una **escalera de servicio**, o quien huya hacia arriba solo podría volver por el hall.
 
 ### Los finales del capítulo · AUTOR (mensaje 26)
 
@@ -782,3 +783,7 @@ Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se no
 ### Mensaje 44 (2026-12-23)
 
 > Sí, aviso y luego ataque
+
+### Mensaje 45 (2026-12-23)
+
+> Sí, me vale el ataque
