@@ -156,7 +156,7 @@
   - **juzgar** («todos cometemos errores»): da la razón al monstruo;
   - **aceptar:** Valerie lo repite con sus palabras, se suelta una atadura y el monstruo cambia.
   - **Pistas:** la frase buena se apoya en lo que se vio por la casa (las normas, la sala, el sobre, el baile). Quien exploró lo tiene más fácil.
-  - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). Por decidir: el cuchillo y cuánto ayuda la confianza de Valerie.
+  - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). Por decidir: el cuchillo.
 - **Las pistas de las fases · AUTOR (mensaje 11):** la mansión tiene **al menos 4 pasajes, uno por fase**, que representan esa fase del monstruo y de los que se puede sacar la frase acertada. El lector avispado que los haya visto sabrá elegir, sin confundirse con otras que parezcan sonar mejor.
   - **D5-w · Los cuatro lugares · ACORDADO** (mensaje 12; el detalle de cada pista, orientativo):
 
@@ -211,7 +211,12 @@
 - **La mano lo dice todo:** en el primero, Valerie la acepta; en el segundo la rechaza, como Sara en el fragmento 2. Nadie lo comenta.
 - **La ironía de «aunque lo niegues»** funciona, y más si Cheshire lo oye desde la puerta. Matiz: en ese punto Valerie ya ha dejado de negarlo. PROPUESTA: «Es una parte de ti. Aunque la niegues, sigue ahí».
 - **Afinidad en el final 2 · PROPUESTA:** sin el +10 (D5-ag). Para Cheshire ha vuelto a pasar lo de Sara.
-- **D5-as · Qué decide entre 1 y 2 · PROPUESTA:** la **confianza de Valerie**, que sale del trato durante todo el capítulo: el reproche a Cheshire por la foto, la conversación de la palabra y los fallos en la torre. En los dos casos se superan las cuatro fases. Así, acertar todo en la torre no borra haberla tratado mal antes.
+- **D5-as · Qué decide entre 1 y 2.** *Descartado (autor, mensaje 27):* un contador de confianza de Valerie; repetiría la mecánica de Cheshire.
+  - **PROPUESTA: conocerla.** Con Cheshire cuenta **hacerle caso**; con Valerie, **haberla entendido**. Decide lo que Samantha ha descubierto de ella en los cuatro lugares (D5-w), que ya se guarda para el descanso (D5-y): no hace falta ningún dato nuevo.
+  - **En la torre se nota.** Si acierta una fase habiendo visto su lugar, Samantha habla de lo que vio, y Valerie hace suya la frase. Si acierta sin haberlo visto, el monstruo cambia igual, pero suena a frase hecha: «¿Y tú qué sabes?».
+  - **Final 1:** al menos 3 de las 4 fases acertadas sabiendo por qué. **Final 2:** menos. El sótano se ve siempre, así que faltan dos de los otros tres.
+  - *Porqué:* premia al lector avispado (mensaje 11), y quien acierte por eliminación libera a Valerie, pero no la ayuda a aceptarse. «¿Y tú qué sabes?» avisa de que faltaba algo, sin explicar la regla.
+  - Defenderla ante Cheshire sigue contando en la afinidad (D5-ag) y puede cambiar alguna frase, no el final.
 - **D5-at · El final 3** termina en la otra salida, que da al mismo pasillo del cap. 6.
 - El resultado va al registro, para el cap. 6 y la confrontación (D5-ag).
 - **D5-ar · El código de salida (M-04):** en el epílogo, dentro de la ficción, y cada vez con un soporte distinto (papel, arañazos, dibujo). PROPUESTA: la tarjeta de un sobre sin remite, como el que recibió Valerie. DUDA.
@@ -299,7 +304,7 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 - **La ironía:** al burlarse, Cheshire hace lo que Victoria les hizo a ellas. No se comenta.
 - **La burla va contra la fachada** («señorita perfecta»), nunca contra su sexualidad.
 - **D5-af · Cuándo salta cada una · PROPUESTA:** A, si Samantha encuentra el sobre en la habitación. B, si llega a la conversación de la palabra sin haberlo encontrado. En B también se saca la pista de la fase 2, o se pierde: por decidir.
-- **Reprochárselo · PROPUESTA:** −5 de afinidad y más confianza de Valerie. Callar: 0, y Valerie se cierra.
+- **Reprochárselo · PROPUESTA:** −5 de afinidad (D5-ag). Callar: 0. Cambia cómo responde Valerie en ese momento.
 
 ### Recompensar la ayuda · AUTOR (mensaje 18)
 - Enfrentarse a Cheshire por ayudar debería bajar la afinidad, pero **el autor quiere recompensar que se ayude a Valerie** (y a Derek en el cap. 6). La empatía nace de Samantha. Cheshire es reacia a ayudar por lo que pasó con Sara, y el enfrentamiento final consiste en parte en hacerle entender que **la empatía no las hacía débiles**.
@@ -566,3 +571,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 > en la segunda, Valerie no acepta la ayuda de Samantha apra incoporarse, la sigue mirando con alfo de desprecio, rompe las fotos y el antifaz se queda mirando, luego trata de romperlo mientras Samantha dice algo como "¿Estas segura de eso?", al final Valerie lo termian de romper mientras dice "Metete en tus asuntos". Pero de igual forma le acabara dando la indicación del pasadizo, aunque recalcara que solo lo hace porque lo acordaron no por gratitud.
 >
 > En la ultima directamente no hay ninguna escena final con ella
+
+### Mensaje 27 (2026-12-23)
+
+> Si, es la parte que me quedaba por afinar, me gusta lo de la confianza ganada a lo largo del capitulo, pero me pasa lo mismo que antes es "repetir" la mecanica que con Cheshire
