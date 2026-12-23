@@ -192,10 +192,30 @@
 - **Es buena y no es complicada:** un solo dato con tres valores (fuera, en el hall, se ha ido). Es la variación que pide M-16: en el cap. 4 persigue; aquí ocupa un sitio.
 - **Tiene lógica:** se quedó fuera al final del cap. 4, y es Samantha quien le abre. La consecuencia sale de un acto del jugador (N6).
 - **Lo que exige:**
-  - **Otro camino.** El hall es el centro de la casa; si se bloquea, no puede dejar al jugador encerrado. PROPUESTA: un **pasillo del servicio**, estrecho y feo, que une las mismas salas por detrás. Encaja con Valerie: la casa que se enseña y la que no.
+  - **Otro camino.** El hall es el centro de la casa; si se bloquea, no puede dejar al jugador encerrado. **ACORDADO (mensaje 14):** un **pasillo del servicio**, estrecho y feo, que une las mismas salas por detrás. Encaja con Valerie: la casa que se enseña y la que no.
   - **Aviso previo.** Buscar la salida por la puerta es lo natural, y con cordura 1 el ataque es Game Over. PROPUESTA: la primera vez, Samantha oye arañazos al otro lado; solo entra si insiste.
   - **Señal antes de cada ataque:** al volver al hall se la oye tras la puerta, y se puede dar media vuelta.
 - **Cuándo se va · PROPUESTA:** al decir Valerie la palabra. El temblor la espanta: un solo suceso cierra las dos cosas. Bajar al sótano llegaría demasiado pronto. Quien no ayude a Valerie la tendrá en el hall hasta el final, y su salida será más difícil.
+
+### Mapa de la mansión · PROPUESTA
+
+```
+                        [Torre]
+                           :  (la escalera aparece en el hall)
+ [Despacho] ———————————— [HALL] ———————————— [Salón de baile]
+                        /      \                    |
+              [Biblioteca]   [Habitación            |
+                    |          de Valerie]          |
+                    |             |                 |
+                    +——[Pasillo del servicio]———————+
+                                  |
+                              [Sótano]
+```
+
+- **Con el hall libre** se llega a todo menos al sótano, que solo tiene entrada por el pasillo del servicio: hay que descubrir la parte de atrás de la casa.
+- **Con el hall bloqueado** se sigue llegando a la biblioteca, la habitación, el salón y el sótano. **Solo se pierde el despacho** (la pista del padre), hasta que la mujer se vaya. Abrir la puerta tiene un coste real, pero nadie se queda atascado.
+- **La escalera aparece en el hall,** en el sitio más visible de la casa. El temblor espanta a la mujer y deja el paso libre.
+- **La habitación de Valerie** tiene acceso por los dos lados, para que el descanso esté siempre disponible.
 
 ## 6. Otras ideas para la mansión · PROPUESTA
 
@@ -284,3 +304,7 @@
 > Habia pensado mas en la "habitacion de Valerie". Sentarse/tumbarse en la cama de Valerie hace que Samantha haga una pequeña reflexión. El límite podria ser la cantidad de cosas que Samantha ha descubierto de ella. Si entre visitas no ah descubierto nada nuevo, no habria efecto, siemplemente Samantha se tumba un momento mira al techo y se levanta mientras piensa "no tengo tiempo que perder".
 >
 > Con respecto a la mujer, en principio no habia pensado meterla, ahora se me ocurre una idea pero no se si sera muy complicada. Por ejemplo, si en algun momento en el que Samantha esta en el hall principal de la mansion, interactua con la puerta, la mujer entra atacandola y entonces desde ese momento el hall queda "bloqueado", porque esta la mujer alli hasta que se habra la torre por ejemplo o hasta que Samanhta baje al sotano. Si Samantha entrara en el hall con la mujer alli recibiria un ataque
+
+### Mensaje 14 (2026-12-23)
+
+> Pasillo del servicio
