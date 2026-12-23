@@ -261,11 +261,11 @@
 - **D5-av · Con Cheshire y con ataque a la vez · PROPUESTA:** en el cap. 4 acaban de caer dentro, sin aliento, y ella estaba asustada. Para que el «casoplón» no choque, poner el bloque 3 **antes** del 2: primero el golpe en la puerta y después la risa, que alivia la tensión.
 - **D5-aw · «Detrás de ella» · PROPUESTA:** si no hubo ataque, en el cap. 4 Cheshire entra **primero** y Samantha la sigue. Basta con que Samantha se adelante unos pasos al mirar el techo.
 - **El silencio de fuera:** el cap. 4 termina con los gritos apagados de golpe. El lamento no lo contradice si llega después, como algo que Samantha no está segura de haber oído (así lo cuenta el autor).
-- **D5-ax · Qué es el golpe · AUTOR (mensaje 35): es Valerie.** El motivo está sin decidir. PROPUESTA de la IA, por orden de preferencia:
-  1. **golpea la pared** buscando un hueco: sabe que la torre está ahí y no hay escalera. Presenta su objetivo antes de que lo cuente, y cuando Samantha entra, disimula;
-  2. tira un libro, harta del acertijo;
-  3. se le cae algo al oír que hay alguien en la casa: se siente vigilada (apartado 3).
-  - PROPUESTA: ocurre en la biblioteca, y Cheshire ya no está cuando entra Samantha.
+- **D5-ax · Qué es el golpe · ACORDADO** (mensajes 35 y 41): **Valerie golpea la pared,** buscando un hueco por donde subir a la torre. Sabe que está ahí y no encuentra la escalera.
+  - *Valoración:* enseña lo que busca antes de que lo cuente. Y busca en el sitio equivocado: la entrada está detrás del retrato de su familia (D5-be). No se comenta.
+  - **Al entrar Samantha · PROPUESTA:** Valerie aparta la mano de la pared y disimula, con los nudillos enrojecidos. Después sigue el encuentro (D5-bc).
+  - **Dónde · PROPUESTA:** en la biblioteca, en el ala izquierda. Cheshire ya no está cuando entra Samantha.
+  - *Descartado:* que tire un libro o que se le caiga algo (IA).
 - **D5-ay · El cuadro · AUTOR (mensaje 36): la familia de Valerie.** Un retrato solemne:
   - **el padre,** de unos 45-50 años, con un gesto serio que parece juzgar a cualquiera que cruce la mirada con él. Samantha siente incomodidad;
   - **la madre,** a su lado: elegante, con el pelo recogido y un vestido perfecto;
@@ -745,3 +745,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se nota y funciona, o si habría que quitarla por copia; la IA recomienda dejarla como homenaje):
 
 > Sí, apúntalo como homenaje intencionado
+
+### Mensaje 41 (2026-12-23)
+
+> Sí, golpea la pared
