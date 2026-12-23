@@ -1,7 +1,7 @@
 ---
 id: cap4/codigo/erroneo
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: _frag/cap4/codigo/erroneo
 aprobacion: 2026-12-21
 tipo: fragmento

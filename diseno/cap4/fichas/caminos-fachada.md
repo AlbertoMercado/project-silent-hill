@@ -1,7 +1,7 @@
 ---
 id: cap4/caminos/fachada
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: _datos/cap4/caminos/fachada
 aprobacion: 2026-12-21
 tipo: datos

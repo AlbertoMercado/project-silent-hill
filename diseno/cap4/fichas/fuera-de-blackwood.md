@@ -1,7 +1,7 @@
 ---
 id: cap4/fuera-de-blackwood
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Fuera de Blackwood
 aprobacion: 2026-12-21
 tipo: escena

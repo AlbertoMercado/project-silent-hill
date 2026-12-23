@@ -1,7 +1,7 @@
 ---
 id: cap4/epilogo
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Epílogo
 aprobacion: 2026-12-21
 tipo: escena

@@ -1,7 +1,7 @@
 ---
 id: cap4/mirador
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Mirador
 aprobacion: 2026-12-21
 tipo: escena

@@ -1,7 +1,7 @@
 ---
 id: cap4/valla-dibujo
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Valla Dibujo
 aprobacion: 2026-12-21
 tipo: escena

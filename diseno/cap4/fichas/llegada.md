@@ -1,7 +1,7 @@
 ---
 id: cap4/llegada
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: _frag/cap4/llegada
 aprobacion: 2026-12-21
 tipo: fragmento

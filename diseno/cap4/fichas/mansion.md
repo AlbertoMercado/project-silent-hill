@@ -1,7 +1,7 @@
 ---
 id: cap4/mansion
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Mansión
 aprobacion: 2026-12-21
 tipo: escena

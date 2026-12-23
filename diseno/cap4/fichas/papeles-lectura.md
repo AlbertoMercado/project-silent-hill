@@ -1,7 +1,7 @@
 ---
 id: cap4/papeles-lectura
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Papeles Lectura
 aprobacion: 2026-12-21
 tipo: escena

@@ -1,7 +1,7 @@
 ---
 id: cap4/campo-cheshire
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Campo Cheshire
 aprobacion: 2026-12-21
 tipo: escena

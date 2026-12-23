@@ -1,7 +1,7 @@
 ---
 id: cap4/ataque-empezar
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: _frag/cap4/ataque/empezar
 aprobacion: 2026-12-21
 tipo: fragmento

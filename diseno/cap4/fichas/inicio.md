@@ -1,7 +1,7 @@
 ---
 id: cap4/inicio
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: Inicio
 aprobacion: 2026-12-21
 tipo: escena

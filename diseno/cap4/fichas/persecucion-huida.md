@@ -1,7 +1,7 @@
 ---
 id: cap4/persecucion/huida
 capitulo: 4
-estado: implementada
+estado: verificada
 pasaje: _frag/cap4/persecucion/huida
 aprobacion: 2026-12-21
 tipo: fragmento
