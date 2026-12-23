@@ -53,7 +53,7 @@
 - **Ensaya el final del juego:** aceptar la parte que se niega es lo que Samantha tendrá que hacer con Cheshire (M-09, integración). Samantha aconseja a Valerie lo que ella aún no sabe hacer. Nadie lo señala (C5).
 - **La vergüenza es aprendida:** la mansión tiene que enseñar de dónde viene (normas, retratos, frases del padre) antes de que Samantha pueda discutirla.
 - **Cuidado (N2, N6):** no se cura con un discurso ni con un clic. PROPUESTA: varias ocasiones pequeñas en las que Samantha la juzga, calla o la escucha, y el resultado sale de la suma. La aceptación es un primer paso, no una curación.
-- **Las dos Valeries · PROPUESTA, sin confirmar:** arriba, la dama; abajo, la del antifaz, que habla con libertad. Parecen dos personas, y la dama niega conocer a la otra. Ayudarla es que la dama reconozca que es ella. *Riesgo (N7, C5):* se parece a las versiones de Samantha (SAM-10); puede ser una pista valiosa o demasiado evidente. *Alternativa:* una sola Valerie, que cambia de actitud según lleve o no el antifaz.
+- *Descartado (autor, mensaje 5):* dos Valeries, la dama y la del antifaz. Repetiría la fórmula de Samantha.
 
 ### Riesgos
 | Control | Riesgo | Recomendación |
@@ -69,7 +69,7 @@
 - ~~**D5-b · Quién manda las fotos y qué pide.**~~ Resuelto por el autor (mensaje 3): **no hay una amenaza concreta**. PROPUESTA sin confirmar: el texto tampoco revela quién fue.
 - ~~**D5-f · ¿Sabe el padre el motivo?**~~ Resuelto por el autor (mensaje 3): **no se entera**.
 - ~~**D5-h · Qué es «ayudar» a Valerie.**~~ Resuelto por el autor (mensaje 4): **que se acepte, piense lo que piense su familia**. Ella misma se avergüenza de su segunda vida, y por eso la niega; la idea es que deje de avergonzarse solo porque se lo han enseñado. No pasa por contárselo a nadie.
-- **D5-i · Por qué quiere salir del hospital** (VAL-02) si fuera la espera la misma casa. ¿Volver a ser la hija perfecta, o irse a otro sitio? Puede ser lo que cambie según lo que haga Samantha. DUDA.
+- **D5-i · Por qué quiere salir del hospital** (VAL-02) si fuera la espera la misma casa. En la mansión ya tiene un objetivo propio: la torre (apartado 5). Qué hace después puede depender de la ayuda. DUDA.
 - **D5-g · Cómo sabe Hartmann lo de la doble vida,** que está en su expediente (cap. 3). PROPUESTA: Valerie acabó contándoselo a él, ya ingresada, y él no se lo dijo a la familia.
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
 - **D5-e · Edad.** El mundo sexual empieza con 18 cumplidos. PROPUESTA: subirlo a 19-20, ya en la universidad, para que no haya ninguna ambigüedad; la escena de Halloween funciona igual.
@@ -84,17 +84,39 @@
 6. **Aviso de contenido:** hoy solo nombra la autolesión, la muerte y la salud mental (`diseno/comun/aviso-contenido.md`). Habrá que añadir el contenido sexual, y es común a todos los capítulos. Conviene decidir también si se recomienda una edad.
 7. **Arte:** la ficha de Valerie prohíbe «nada que deje ver su secreto». El póster no debe adelantarlo.
 
-## 5. Ideas para la mansión · PROPUESTA
+## 5. La trama: llegar a la torre · AUTOR (mensaje 5)
+
+- **Valerie pasea por la mansión porque quiere subir a la torre.** Cree que allí están todos los secretos de su segunda vida y que, si se deshace de ellos, todo se solucionará.
+- **No hay forma de alcanzarla.**
+- **El trato:** Samantha solo busca la salida. Valerie acepta ayudarla si antes Samantha la ayuda a llegar a la torre.
+- **La torre se visita:** es la respuesta a T-204 (se cierra al hacer el diseño).
+
+### Valoración
+- **Encaja:** cada una tiene su motivo y ninguna ayuda por bondad, así que el trato es creíble (N2). La torre se ve desde el cap. 4 y en el póster (N4).
+- **El error de Valerie es el centro del capítulo:** cree que el problema son las pruebas, y es la vergüenza. Destruirlas no la libera; es otra forma de negar.
+- **El secreto está en lo más alto y más visible de la casa,** iluminado, y nadie de la casa habla de él.
+- **Cuidado (N2):** Valerie no puede contar de entrada qué hay arriba, porque lo niega. Empieza con una excusa («algo mío») y la verdad va saliendo.
+- **Cuidado (N6):** el trato no puede ser obligatorio sin más. PROPUESTA: se puede rechazar y buscar la salida sola o con Cheshire, con más coste.
+
+### Por decidir
+- **D5-j · Por qué no se puede llegar.** Opciones:
+  - (1) la casa no la deja: las escaleras devuelven al mismo sitio, y solo avanzan cuando Valerie reconoce algo que negaba. **Recomendada:** el obstáculo es ella, y encaja con las tres «207» (H-03), sin explicarlo;
+  - (2) una cerradura con piezas repartidas por la casa. Más juego, pero repite la vitrina del cap. 3;
+  - (3) para subir hay que bajar: el acceso está en el sótano, donde no quiere volver. Combina bien con (1).
+- **D5-k · Qué hay arriba y qué se decide.** PROPUESTA: están las fotos, el antifaz y el traje. Destruirlo todo (vuelve a ser la hija perfecta) o conservar algo (se acepta). Que haya aceptado depende de cómo la trató Samantha en el camino, no solo del último clic. Las fotos sí puede romperlas aunque se acepte: son lo que le hicieron, no lo que ella es.
+- **D5-l · Qué salida conoce Valerie** y cómo lleva al cap. 6.
+- **D5-m · Qué opina Cheshire.** PROPUESTA: la torre le parece una pérdida de tiempo, pero entiende muy bien que Valerie quiera hacer desaparecer el secreto.
+
+## 6. Otras ideas para la mansión · PROPUESTA
 
 - **La casa en vertical:** arriba, lo que se enseña; abajo, lo que se esconde.
   - **Planta noble:** salón de baile, comedor con la mesa puesta, retratos de familia que miran.
-  - **Torre (T-204):** su habitación de niña, perfecta y cerrada por fuera. Responde a «quien vea la torre querrá subir».
   - **Sótano:** la puerta que no debería estar ahí.
 - **El baile de máscaras** como escena central: la alta sociedad y las fiestas secretas llevan máscara las dos, y Samantha no sabe en cuál está.
 - **La casa se estropea** a medida que se descubre el secreto: primero impecable, luego grietas y cuadros girados.
 - **Las fotos como hilo de exploración:** la amenaza va por la casa con ellas (sobres sin remite); van apareciendo por la casa. Decidir qué se hace con ellas (dárselas, esconderlas, quemarlas) puede ser la forma de «ayudarla» o no.
 
-## 6. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
+## 7. Lo que el capítulo tiene que cumplir (ya decidido fuera de aquí)
 
 - **La Verdad (T-038, M-11):** se llega con 0-2 fragmentos. El natural es el 3 (diario de Samantha, 16 años). Hacen falta al menos un soporte más de los fragmentos que se repartan, y compensar a quien llega con 0 o 1.
 - **Justin:** hasta ahora no se le nombra (JUS-02), y el fragmento 3 es el que lo presenta. Que hable en el cap. 5 depende de si se ha leído. DUDA.
@@ -125,3 +147,9 @@
 ### Mensaje 4 (2026-12-23)
 
 > La ayuda a Valerie seria que se aceptase independientemente de lo que pudiera pensar su familia de ella, ya que ella misma se averguenza de su propia "segunda" vida pro eso la niega. La idea seria que dejara de avergonzarse, solo porque es lo que su familia le ha enseñado
+
+### Mensaje 5 (2026-12-23)
+
+> Dos Valeries seria repetir la formula que llevamos con Samantha. 
+>
+> Lo que se me ocurre, ademas asi utilizando la torre que salia en la imagen d ela mansion y habiamos dejado pendiente de revisar si lo incluiamos, es que Valerie pasea por la mansión porque quiere llegar hasta ahi arriba, porque piensa que es donde estan todos los secretos de su "segunda vida", entonces piensa que si puede deshacerse de ellos todo se solucionaria. PEro no de alguna forma no hay formma de alcanzar el lugar. Entonces Samantha que solo busca la forma de salir, Valerie acaba aceptando ayudar a Samantha si primero ella la ayuda a llegar a la torre.
