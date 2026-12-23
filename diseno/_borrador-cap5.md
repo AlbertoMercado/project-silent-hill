@@ -138,14 +138,25 @@
 - **Condición para que se entienda (N8) · PROPUESTA:** el monstruo no es su segunda vida, sino **cómo la ve ella a través de la vergüenza**. Si se le «vence» como a un enemigo, el mensaje es que había que acabar con esa parte de ella; si se le acepta, deja de ser un monstruo. Dos señales, sin explicarlo:
   - la mazmorra real estaba limpia y en calma, y no se parece en nada a él;
   - **habla con las frases de la casa** (las normas, la voz del padre). La máscara es de abajo; las palabras, de arriba.
-- **D5-s · El desenlace · PROPUESTA:** Valerie dice la palabra mirándolo, el monstruo se detiene y ella le quita la máscara. **Debajo no hay nadie:** la figura se deshace y en el suelo quedan el traje y el antifaz de Halloween. Lo que la aterraba era suyo. No debe tener su cara: sería repetir la fórmula de Samantha (mensaje 5).
-- **Aviso que se mantiene (N1, N8):** «grande», no «obesa». Lo que asusta es el tamaño, no un tipo de cuerpo.
-- **Las ataduras · PROPUESTA:** no son de la mazmorra, sino de la casa: cinta de corsé, collar de perlas, lazo de seda, guante largo. Cada una lleva una norma de las de arriba. Valerie está **sentada en una silla** y vestida; la escena no tiene ninguna lectura sexual.
-- **D5-t · Mecánica · PROPUESTA:** cuatro turnos, uno por atadura.
-  - En cada uno, el monstruo hace algo (se acerca, mira, habla) y Samantha elige: desatar, esperar quieta o distraerlo. Acertar depende de leer su gesto. Fallar cuesta −1 de cordura (M-05, M-10).
-  - **Confianza de Valerie:** si es alta, ella ayuda y hay más margen.
-  - **Cuchillo:** si lo lleva, puede cortar una atadura sin perder el turno. Si lo usa contra el monstruo, la herida se refleja en ella (M-15).
-  - **Final:** no lo vence Samantha. Libre, Valerie repite la palabra, esta vez mirándolo, y **todo se detiene**: «Una palabra lo detiene todo» (desenlace, D5-s). Si no se ha aceptado, no le sale la voz, y solo pueden huir.
+- ~~**Aviso por el cuerpo «obeso»**~~: el autor lo cambia por un hombre alto (mensaje 10).
+- **El monstruo cambia en 4 fases** (AUTOR, mensaje 10). Samantha tiene que convencer a Valerie para detenerlo; cada acierto lo transforma. Empieza como un hombre alto con máscara de cuero y ropa de ese ambiente, y la última fase es una representación de **su padre, que la mira con desaprobación y decepción**. Las dos centrales están por decidir.
+  - *Valoración:* resuelve el riesgo N8 sin explicaciones. Debajo de la máscara de cuero estaba la mirada del padre: el miedo nunca fue la mazmorra. Cuatro fases y cuatro ataduras encajan una a una. **Sustituye** a la mecánica de turnos y al final «nadie debajo de la máscara», propuestos antes por la IA.
+- **D5-s · Las fases · PROPUESTA para la 2 y la 3** (de fuera hacia dentro, de lo desconocido a lo más íntimo):
+
+  | Fase | Aspecto | De qué se avergüenza | Lo que Valerie llega a decir (orientativo) |
+  |---|---|---|---|
+  | 1 (autor) | hombre alto, máscara de cuero | lo que hizo | «Yo quise estar allí» |
+  | 2 | alguien sin rostro tras un destello, como el de una cámara | que la hayan visto | «Eso me lo hicieron a mí» |
+  | 3 | los invitados del baile: muchas máscaras que murmuran a la vez en un solo cuerpo | el qué dirán | «Que hablen» |
+  | 4 (autor) | su padre, con desaprobación y decepción | no ser la hija que él quería | «No necesito que lo apruebes» |
+
+- **D5-t · Cómo la convence Samantha · PROPUESTA:** en cada fase el monstruo suelta un reproche, y Samantha elige qué le dice a Valerie entre tres tipos de frase:
+  - **negar** («no tiene por qué saberlo nadie»): suena amable y es la trampa, porque es seguir escondiéndose. Es la lógica de Cheshire (CHE-10), sin decirlo;
+  - **juzgar** («todos cometemos errores»): da la razón al monstruo;
+  - **aceptar:** Valerie lo repite con sus palabras, se suelta una atadura y el monstruo cambia.
+  - **Pistas:** la frase buena se apoya en lo que se vio por la casa (las normas, la sala, el sobre, el baile). Quien exploró lo tiene más fácil.
+  - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). Por decidir: el cuchillo y cuánto ayuda la confianza de Valerie.
+- **D5-v · El final de la fase 4 · PROPUESTA:** el padre **no cambia de cara**: sigue decepcionado. Es Valerie quien deja de bajar la vista y dice la palabra; él se calla y desaparece. En el suelo quedan el traje y el antifaz, y ella decide qué hace con ellos (D5-k). No hay perdón ni reconciliación (mensaje 3).
 - **D5-u · La sombra y el monstruo.** Dos perseguidores a la vez se restan fuerza. PROPUESTA: la sombra ronda la casa, pero no la torre. DUDA.
 
 ## 6. Otras ideas para la mansión · PROPUESTA
@@ -215,3 +226,7 @@
 ### Mensaje 9 (2026-12-23)
 
 > La idea de que fuera le monstruo con mascara de cuero, era para ponerla de frente a lo que niega, enfrentarse a ello y derrotandolo con la aceptación
+
+### Mensaje 10 (2026-12-23)
+
+> O un monstruo que vaya cambiando, 4 fases, samantha tiene que convencer a Valerie (no se como) para detenerle. Cada vez que se "acertara", el monstruo cambiaria. Puede empezar con esa imagen de un hombre alto con mascara de cuero y atuendo de ese tipo provocativo, que de ahi cambiara (habria que mirar 2 fases mas) y el ultimo fuera una representación de su padre que la mira con desaprobación y decepcion.
