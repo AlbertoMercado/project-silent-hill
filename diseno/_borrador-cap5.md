@@ -224,7 +224,18 @@
   - Defenderla ante Cheshire sigue contando en la afinidad (D5-ag) y puede cambiar alguna frase, no el final.
 - **D5-at · El final 3** termina en la otra salida, que da al mismo pasillo del cap. 6.
 - El resultado va al registro, para el cap. 6 y la confrontación (D5-ag).
-- **D5-ar · El código de salida (M-04) · PROPUESTA:** en el epílogo, tras el pasadizo o la rampa. Oscuridad y, a lo lejos, doce campanadas. En el suelo de un salón vacío, un sobre sin remite. Lo recoge una mano enguantada, que no se sabe de quién es; dentro no hay foto, sino una tarjeta con el código. Soporte nuevo (antes: papel, arañazos, dibujo), y el mismo para los tres finales. *Cuidado:* que el guante no se confunda con los de Cheshire (CHE-02); es blanco, de etiqueta.
+- **D5-ar · El código de salida (M-04) · AUTOR (mensaje 33):** en el epílogo, Valerie encuentra el sobre sin remite. Su reacción depende del final:
+
+  | Final | Reacción |
+  |---|---|
+  | 1, se acepta | mira el sobre y lo tira al suelo: «Esto ya no me afecta» |
+  | 2, a medias | lo arruga con rabia y lo tira |
+  | 3, abandonada | al verlo, su gesto cambia a terror y lo deja caer |
+
+  **Siempre termina igual:** el sobre cae al suelo y deja ver una pequeña nota con el código. Si está arrugado, el texto marca que lo escrito se lee perfectamente.
+  - *Valoración:* mejor que la mano anónima (IA, descartada). El mismo sobre mide cuánto ha cambiado Valerie, y la amenaza sigue existiendo en los tres casos: lo que cambia es ella. En el final 3 es la única imagen suya tras la torre, y basta (precisa el mensaje 26).
+  - *Precedente:* los epílogos de los caps. 3 y 4 ya muestran a otro personaje sin Samantha.
+  - PROPUESTA: en el final 1, el antifaz a la vista. No se explica dónde está ni cómo salió de la torre (M-07). Se oyen las doce campanadas.
 
 ### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
@@ -600,3 +611,9 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 32 (2026-12-23)
 
 > Sí, que no sirva
+
+### Mensaje 33 (2026-12-23)
+
+> Si el sobre, pero en la escena sale valerie no uba mano invisible, y que en funcion del final haga una reaccion, si acabo bien simplemente mira el sobre y lo tira al suelo mientras dice "Esto ya no me afecta". Si fue el segundo final, lo arruga con rabia y lo tira. La tercera opcion de abandonada, lo ve, su gesto cambia a terror y lo deja caer.
+>
+> En cualquei rcaso el final es que el sobre cae al suelo (si estaba arrugado, aun asi marcar que se puede ver perfectamente algo escrito) y deja ver una pequeña nota
