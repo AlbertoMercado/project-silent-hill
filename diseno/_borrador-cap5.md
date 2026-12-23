@@ -161,7 +161,7 @@
   - **aceptar:** Valerie lo repite con sus palabras, se suelta una atadura y el monstruo cambia.
   - **Pistas:** la frase buena se apoya en lo que se vio por la casa (las normas, la sala, el sobre, el baile). Quien exploró lo tiene más fácil.
   - **Fallar:** la atadura se aprieta, el monstruo se acerca y −1 de cordura (M-05). Por debajo de 1, Game Over (M-10). 
-  - **D5-au · El cuchillo en la torre · PROPUESTA:** si lo lleva (registro, posición 2: guardado o usado), aparece una vez la opción de usarlo contra el monstruo, y **no sirve**: la herida sale en el antebrazo de Samantha (M-15), −1 de cordura, y el monstruo sigue igual. Afinidad +5, porque para Cheshire es defenderse (CHE-13, D-26). *Porqué:* a la vergüenza no se la vence a la fuerza. Cortar las ataduras tampoco: se vuelven a cerrar.
+  - **D5-au · El cuchillo en la torre · ACORDADO** (mensaje 32): si lo lleva (registro, posición 2: guardado o usado), aparece una vez la opción de usarlo contra el monstruo, y **no sirve**: la herida sale en el antebrazo de Samantha (M-15), −1 de cordura, y el monstruo sigue igual. Afinidad +5, porque para Cheshire es defenderse (CHE-13, D-26). *Porqué:* a la vergüenza no se la vence a la fuerza. Cortar las ataduras tampoco: se vuelven a cerrar.
 - **Las pistas de las fases · AUTOR (mensaje 11):** la mansión tiene **al menos 4 pasajes, uno por fase**, que representan esa fase del monstruo y de los que se puede sacar la frase acertada. El lector avispado que los haya visto sabrá elegir, sin confundirse con otras que parezcan sonar mejor.
   - **D5-w · Los cuatro lugares · ACORDADO** (mensaje 12; el detalle de cada pista, orientativo):
 
@@ -224,7 +224,7 @@
   - Defenderla ante Cheshire sigue contando en la afinidad (D5-ag) y puede cambiar alguna frase, no el final.
 - **D5-at · El final 3** termina en la otra salida, que da al mismo pasillo del cap. 6.
 - El resultado va al registro, para el cap. 6 y la confrontación (D5-ag).
-- **D5-ar · El código de salida (M-04):** en el epílogo, dentro de la ficción, y cada vez con un soporte distinto (papel, arañazos, dibujo). PROPUESTA: la tarjeta de un sobre sin remite, como el que recibió Valerie. DUDA.
+- **D5-ar · El código de salida (M-04) · PROPUESTA:** en el epílogo, tras el pasadizo o la rampa. Oscuridad y, a lo lejos, doce campanadas. En el suelo de un salón vacío, un sobre sin remite. Lo recoge una mano enguantada, que no se sabe de quién es; dentro no hay foto, sino una tarjeta con el código. Soporte nuevo (antes: papel, arañazos, dibujo), y el mismo para los tres finales. *Cuidado:* que el guante no se confunda con los de Cheshire (CHE-02); es blanco, de etiqueta.
 
 ### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
@@ -596,3 +596,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
 ### Mensaje 31 (2026-12-23)
 
 > Sí, Medianoche
+
+### Mensaje 32 (2026-12-23)
+
+> Sí, que no sirva
