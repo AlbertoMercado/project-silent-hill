@@ -14,7 +14,7 @@ _Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el 
 
 **Proceso de T-214:**
 1. Leer `docs/ROLES.md`, `prompts/roles/diseno-capitulos.md`, `diseno/verdad/_borrador-fragmento-3.md` entero y, como modelo, `diseno/verdad/_borrador-fragmento-2.md` y las fichas del fragmento 2. Canon: M-11, SAM-15, JUS-02, JUS-04, CHE-01, CHE-02 y P-002 Parte 3.
-2. Las **tres hojas** ya tienen el texto del autor (2026-12-24). Los retoques F3-5 a F3-12 están aceptados. **Falta la reacción al terminar (F3-4)**, con su texto; F3-2 y F3-3 quedan resueltas con lo hablado. Se guarda literal en el borrador.
+2. Las **tres hojas** ya tienen el texto del autor (2026-12-24). Los retoques F3-5 a F3-12 están aceptados. La reacción (F3-4) ya tiene el texto del autor; **falta su visto bueno al cierre y a la versión sin Cheshire**. F3-2 y F3-3 quedan resueltas con lo hablado. Después, los esqueletos de las fichas. Se guarda literal en el borrador.
 3. Esqueletos de ficha (`fragmento-3-pagina-P.md`, `fragmento-3-reaccion.md`) y tareas para preparacion-pasaje, generacion-pasaje, el autor e implementacion, como T-170 a T-175. Si la reacción usa `_cheshire`, fila nueva en la tabla de `docs/VERDAD.md` (arquitectura).
 4. Comprobaciones: `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py diseno-capitulos --contra <rama base>`.
 
