@@ -801,3 +801,10 @@ Respuesta a P-15 (¿Justin ya se hacía heridas en secreto antes de conocer a Sa
 > 1 - no
 > 2 - si, un recuerdo por eso en la discusión con Cheshire uno de los diálogos puede ser "Solo estás complicando las cosas"
 > 3 - Valeria en algún momento de más vulnerabilidad, pensando que el doctor podría decirle cómo ocultarlo, pero cuando Hartman le recomienda soltarlo vuelve a su negación para que no le pueda decir nada a sus padres
+
+### Mensaje 48 (2026-12-24)
+
+Sobre cuándo empezó Justin a hacerse heridas (P-15; canon en JUS-05) y quién dice «Solo estás complicando las cosas»:
+
+> 1 - no empieza "nunca" es solo la vez que queda con Samantha no es por intencion, quiere hacer las paces con ella, pero en lo que ella tarda en llegar le acaban pudiendo los pensamientos intrusivos
+> 2 - si, la dice Cheshire

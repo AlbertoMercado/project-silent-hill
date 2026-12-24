@@ -1,13 +1,11 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-- P-15 **¿Cuándo empezó Justin a hacerse heridas?** (T-207). **Decidido (autor, 2026-12-24): no se las hacía antes de conocer a Samantha.** Falta saber cuál de estas dos:
-  - **A (recomendada):** el día de su muerte fue **la primera vez**. Explica que se le fuera de las manos, y el atestado no menciona heridas antiguas.
-  - **B:** empezó tras la discusión de la azotea, en los días en que no se hablaban. El atestado las recoge.
-  - *Aviso N8, en las dos:* el corte llega después de ver las cicatrices de ella y puede leerse como un contagio. Lo compensan el acoso y su propio dolor (JUS-04, JUS-06), y que Samantha le dijera que eso no es fuerza. Además, «quiero enseñarte algo» no puede sonar a que era la herida: conviene decidir qué quería enseñarle (propuesta: su cuaderno).
 - P-17 **Valerie, lo que falta** (no bloquea el diseño): cómo sabe Samantha su historia (VAL-05) y por qué quiere salir si fuera la espera la misma casa. Lo de Hartmann, resuelto (VAL-06).
+- P-18 **Qué quería enseñarle Justin** con su mensaje («quiero enseñarte algo», SAM-16). No puede quedar la duda de que fuera la herida (N8). Propuesta: su cuaderno de dibujos o su diario (`diseno/_borrador-cap5.md`, D5-al). Hace falta para el fragmento 6.
 
 ## Resueltos
+- P-15 **¿Cuándo empezó Justin a hacerse heridas?** → **resuelto** (2026-12-24, autor): nunca empezó. Solo ocurrió la vez que esperaba a Samantha, y sin intención (JUS-05).
 - P-16 **Qué es la figura de Justin en la mente de Samantha** → **resuelto** (2026-12-24, autor): su recuerdo (JUS-07).
 - P-14 **La Verdad completa** → **resuelto** (2026-11-10 y 2026-11-16, autor; P-002, integrada): la historia real de Samantha en 6 partes, una por fragmento (SAM-15); la recaída a los 16-17 años por lo que sentía por Justin (SAM-11); Justin murió por un corte que se le fue de las manos, no por suicidio, y Samantha se culpa de haberle «enseñado» ese camino (JUS-05, SAM-16); ingresó en Blackwood a los 17 y lleva 4 años (HAR-08). Cheshire: etapa y figura, y guarda el recuerdo de Justin (CHE-15, H-16). M-01 pasa a ser regla del narrador; M-09 gana la última sesión y la confrontación por tramos.
 - P-11 **Verdad mínima para el final «con la Verdad»** → **resuelto** (2026-11-10, autor; P-002): hacen falta los **6** fragmentos, y además admitirlos en la última sesión (M-09, M-11, `decisiones.md`).
