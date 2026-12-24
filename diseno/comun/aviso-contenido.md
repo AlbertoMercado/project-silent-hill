@@ -1,7 +1,7 @@
 ---
 id: comun/aviso-contenido
 capitulo: aviso
-estado: esqueleto
+estado: preparada
 pasaje: Aviso de contenido
 tipo: escena
 personajes: []
@@ -20,8 +20,8 @@ De diseno/cap3/diseno.md, «Piezas comunes»: en el cap. 3, «Continuar» va a R
 Canon que limita el texto: C5 y N8 (bible/control-calidad.md); M-06, M-07, M-11; JUS-05, SAM-15; bible/estilo.md (anglicismos, moraleja).
 Formato: shared/style/base.css (.titulo y el margen del texto solo con escena-sin-titulo o escena-principal; T-073).
 REABIERTA por diseno-capitulos (T-208, 2026-12-24): el cap. 5 trata temas sexuales, y el aviso, común a todos los capítulos, tiene que nombrarlos
-(diseno/_borrador-cap5.md, apartado 4, punto 6, acordado con el autor). Vuelve a esqueleto: «Narración» y «Narración enriquecida» son todavía
-el texto anterior (aprobado el 2026-12-13), el que hoy está en shared/aviso/aviso.twee; sirve de base y se cambia en T-211.
+(diseno/_borrador-cap5.md, apartado 4, punto 6, acordado con el autor). «Narración» lleva ya el segundo párrafo nuevo, del autor
+(2026-12-24, T-211; solo tildes y puntuación corregidas). «Narración enriquecida» es todavía el texto anterior, el de shared/aviso/aviso.twee.
 No hay texto base del autor (T-052): ningún deployment tiene aviso.
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor; T-072). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
@@ -33,7 +33,7 @@ Antes de empezar cada capítulo, avisar al jugador, fuera de la ficción, de los
 - Dice que es una obra de ficción, sin ninguna relación con situaciones o personas reales, como en los avisos habituales de este tipo (decidido por el autor, T-052, DUDA-6 b). Es una frase del mundo real, fuera de la ficción: no dice ni da a entender nada sobre lo que es real dentro del juego (M-06, M-07).
 - Nombra los temas de la historia: la autolesión, la muerte y la salud mental (T-039). «La muerte», sin más: no «de un adolescente» ni «de una persona joven», para no apuntar a JUS-05 (decidido por el autor, T-052, DUDA-7 c). Son temas de la obra; no se atribuyen a ningún personaje.
 - Nombra también el **contenido sexual** (T-208; acordado con el autor, `diseno/_borrador-cap5.md`, apartado 4). Como tema de la historia, igual que los otros: sin decir en qué capítulo sale ni a quién afecta. **No se dice si se muestra o solo se sugiere** (decidido por el autor, 2026-12-24, DUDA-9).
-- Dice que la historia pide **madurez** y que cada jugador sea **responsable** al decidir si juega, **sin recomendar ninguna edad** (decidido por el autor, 2026-12-24, DUDA-8). Una frase, como información: ni regaño ni sermón.
+- Dice que los temas piden **madurez** a la hora de afrontarlos, **sin recomendar ninguna edad** (decidido por el autor, 2026-12-24, DUDA-8). Como información: ni regaño ni sermón.
 - Da un recurso de ayuda **genérico**, sin números de teléfono ni organizaciones: por ejemplo, hablar con alguien de confianza o llamar a los servicios de emergencia de su país (T-039). Va en un párrafo aparte, al final, justo antes de «Continuar» (decidido por el autor, T-052, DUDA-3 b).
 - Tutea al jugador, como las «Normas del juego» del cap. 1 (decidido por el autor, T-052, DUDA-5 a). Habla fuera de la ficción: EST-01 (presente, tercera persona focalizada en Samantha) no se aplica.
 - Es el mismo texto para todos los capítulos y sale al empezar cada uno: no lee estado, no tiene variantes y no da por hecho cuál es el capítulo ni si el jugador ya lo vio (docs/JUEGO.md §6).
@@ -69,7 +69,7 @@ Ninguna: es el mismo texto en todos los capítulos (docs/JUEGO.md §6).
 <span class="titulo">Aviso</span>
 Esta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.
 
-La historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.
+La historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz las pausas necesarias siempre que lo necesites.
 
 Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.
 
@@ -91,6 +91,6 @@ Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no ti
 Ninguno: el aviso habla fuera de la ficción y su ficha no admite detalles sensoriales, de ambientación ni de lugar.
 
 ## DUDAS
-Ninguna abierta. DUDA-8 (sin edad: madurez y responsabilidad) y DUDA-9 (los temas, sin decir si se muestran) las decidió el autor el 2026-12-24 (T-208) y están en «Hechos obligatorios».
+Ninguna abierta. DUDA-8 (sin edad: madurez) y DUDA-9 (los temas, sin decir si se muestran) las decidió el autor el 2026-12-24 (T-208) y están en «Hechos obligatorios».
 
 Resueltas: el autor decidió DUDA-1 (título «Aviso»), DUDA-2 (etiquetas), DUDA-3 (recurso aparte), DUDA-5 (tuteo), DUDA-6 (aviso de ficción) y DUDA-7 («la muerte», sin más) en T-052, y están en «Hechos obligatorios». DUDA-4 (opción de no volver a mostrar el aviso) es de arquitectura: T-074.
