@@ -14,7 +14,7 @@ _Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el 
 
 **Proceso de T-216:**
 1. Leer `docs/ROLES.md`, `prompts/roles/preparacion-pasaje.md`, `diseno/verdad/_borrador-fragmento-3.md` entero y las cuatro fichas `diseno/verdad/fragmento-3-*.md`. De modelo, las del fragmento 2.
-2. Aplicar al texto literal los retoques aceptados (F3-5 a F3-12). Las notas de editor son PROPUESTA: enseñar al autor cada hoja pulida y preguntarle la cabecera antes de fijar `narración`.
+2. Aplicar al texto literal los retoques aceptados (F3-5 a F3-12). Las notas de editor son PROPUESTA: las tres hojas ya están pulidas en el borrador («Hojas pulidas»), **a la espera del visto bueno del autor**; entonces pasan a `narración`. Sin cabecera (autor). La reacción ya está en `preparada`.
 3. Fichas en `preparada` y tarea para generacion-pasaje. Un solo estado por subida.
 4. Comprobaciones: `BASE=origin/capitulo-5 tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py preparacion-pasaje --contra HEAD`.
 

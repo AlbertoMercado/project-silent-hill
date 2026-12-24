@@ -1,7 +1,7 @@
 ---
 id: verdad/3/reaccion
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -47,7 +47,26 @@ Silencio y extrañeza. Cheshire, sin burla: por una vez tarda en contestar.
 - `_cheshire` es `"ausente"`: Samantha sola; las charlas no cambian nada.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Preparado en T-216 (2026-12-24) con el texto montado que aceptó el autor (`diseno/verdad/_borrador-fragmento-3.md`).
+Del autor: repasar el nombre con los dedos, la pregunta por el dibujo, las dos preguntas sin las charlas, el parpadeo, las miradas y «¿Eso importa?».
+De la IA, aceptado por él: «No le dice nada y, sin embargo, le cuesta apartar la mano», el gesto de levantar el diario, las dos frases del cierre y la versión sin Cheshire.
+Texto plano: la implementación lo traduce a Harlowe. -->
+**Texto común (todos los casos)**
+Samantha se queda mirando la firma. Justin. Repasa el nombre con la yema de los dedos, despacio, letra a letra. No le dice nada y, sin embargo, le cuesta apartar la mano.
+**Caso 1. Con Cheshire y las tres charlas (`_cheshire` es `"presente"`, `_charlas_dibujo` es `"completas"`)**
+(text-colour:yellow)[Samantha:] —Él es quien hizo el dibujo, entonces, ¿verdad?
+**Caso 2. Con Cheshire, sin las tres charlas (`_cheshire` es `"presente"`, `_charlas_dibujo` es `"incompletas"`)**
+(text-colour:yellow)[Samantha:] —¿Habla de ti? —Levanta el diario—. ¿Quién es este chico?
+**Casos 1 y 2. La respuesta**
+Cheshire la mira y parpadea un par de veces. Luego mira el diario, y de nuevo a Samantha.
+
+(text-colour:purple)[Cheshire: ] —¿Eso importa?
+
+Samantha no sabe qué contestar. Cheshire ya está mirando hacia otro lado.
+**Caso 3. Sin Cheshire (`_cheshire` es `"ausente"`)**
+Vuelve atrás, a la chica de las puntas descoloridas y los guantes hasta el codo.
+
+(text-colour:yellow)[Samantha:] —¿Es… ella?
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

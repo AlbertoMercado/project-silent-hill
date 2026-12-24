@@ -25,7 +25,7 @@ Justin cuenta en su diario cómo dibujaba, cómo empezaron las burlas y el día 
 
 ## Hechos obligatorios (lista; la IA no puede quitar ni cambiar ninguno)
 - Es una página del **diario de Justin**: primera persona y en pasado (EST-01: documento). Contenedor `<div class="pagina-libro">`, como en los fragmentos 1 y 2.
-- **DUDA (para el autor, en T-216):** la cabecera de las hojas: a) ninguna; b) una fecha o un día en cada una; c) «Diario» en la primera. Si lleva algo, nunca el nombre.
+- **Sin cabecera** en ninguna de las tres hojas (autor, 2026-12-24).
 - Siempre fue escuálido, pálido y poco dado a los deportes; eso lo distanció de los niños de su edad. Siempre ha llevado encima un cuaderno de dibujo: dibuja paisajes, animales o personas, y lo despeja.
 - En el colegio, un grupo de chicos le escondía el cuaderno y la mochila. Habría sido soportable. En el **instituto** se volvió una pesadilla: empujones, zancadillas y las risas del resto. Los primeros años fueron los peores de su vida, hasta que llegó ella.
 - Un día, en el pasillo, tropieza con el pie de uno de los chicos y cae de bruces. El cuaderno sale disparado hasta sus pies: **uno lo pisa y otro lo coge y rompe los dibujos** (F3-7, JUS-04). Él les suplica que paren y se ríen más.

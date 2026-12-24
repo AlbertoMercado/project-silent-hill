@@ -147,3 +147,71 @@ Samantha no sabe qué contestar. Cheshire ya está mirando hacia otro lado.
 **Sin Cheshire**
 Vuelve atrás, a la chica de las puntas descoloridas y los guantes hasta el codo.
 Samantha: —¿Es… ella?
+
+## Hojas pulidas · PROPUESTA (T-216, preparacion-pasaje, 2026-12-24)
+
+El texto literal del autor con los retoques aceptados (F3-5 a F3-12) y las notas de editor aplicadas. Pasa a `narración` cuando él lo acepte. **Sin cabecera** (ACORDADO, autor, 2026-12-24).
+
+### Hoja 1, pulida
+
+No sé cómo empezó. Supongo que, como siempre fui alguien escuálido, poco dado a los deportes y más pálido de lo normal, acabé distanciándome de los demás niños de mi edad.
+Siempre me gustaron más las artes. Desde que puedo hacer memoria he tenido un cuaderno de dibujo en las manos. Dibujar me ayuda a despejarme. Cualquier cosa me vale: un paisaje, un animal, una persona.
+De alguna manera, eso parecía molestar aún más que el hecho de no practicar deportes o no salir con las bicis por la ciudad. Un día, de repente, un grupo de chicos decidió quitarme el cuaderno. Lo escondían por el colegio. O la mochila. Cualquier cosa les valía… Si solo hubiera sido eso, habría sido soportable. Pero entonces comenzó el instituto.
+Se volvió una pesadilla. Ya no eran solo mis cosas: ahora también iban a por mí. Me empujaban al pasar por mi lado, me ponían la zancadilla. El resto se reía, y entonces ellos ponían más empeño.
+Así pasaron los primeros años de instituto. Los peores años de mi vida… Y así habrían seguido de no ser por ella.
+Un día, mientras caminaba por el pasillo, tropecé con el pie de uno de aquellos chicos, que solo buscaba impresionar a las chicas. Caí de bruces contra el suelo. Mi cuaderno salió disparado hasta sus pies. Uno lo pisó. Otro lo cogió y empezó a romper mis dibujos. Me levanté y les supliqué que pararan, pero eso solo les hacía más gracia. Entonces escuché su voz. Cualquiera la habría escuchado. Una figura se colocó delante de mí.
+
+Chica: —¡Ya está bien! ¿Qué demonios creéis que estáis haciendo?
+
+Los chicos comenzaron a reírse. Uno de ellos incluso intentó empujarla, pero, lejos de achantarse, ella respondió al empujón. El chico chocó contra las taquillas. Ella era más pequeña que cualquiera de ellos. El pelo oscuro, una camiseta negra con una gran sonrisa, guantes hasta el codo, un pantalón vaquero corto y medias a rayas. Desde donde yo estaba, parecía un gato enfurecido, con la espalda arqueada. Los que estaban al lado dieron un paso atrás. Ella dio un paso hacia ellos y les arrebató el cuaderno de las manos.
+
+Chica: —¡Y más os vale no volver a molestar a los demás!
+
+Luego se volvió hacia mí y se agachó para ofrecerme el cuaderno.
+
+Chica: —Toma. Siento que te hayan roto algunas hojas…
+
+No me salían las palabras. Ni siquiera le di las gracias. Ella se incorporó cuando otras dos chicas se acercaron. Les sonrió, haciendo gestos de que no había sido nada, y se fueron las tres por el pasillo.
+
+### Hoja 2, pulida
+
+Los días siguientes no pude dejar de pensar en ella. Cada vez que tenía una hoja delante, mis manos se movían solas, dibujando aquella figura felina. Pero había algo que no conseguía plasmar. Así que me fijé cada vez más en ella. En clase, en los pasillos, en cualquier lugar donde nos cruzáramos.
+No era ni siquiera consciente de que la observaba, hasta que un día sus amigas me pillaron mirando. Me di cuenta cuando las vi señalarme mientras murmuraban. Ella se giró hacia mí. No supe reaccionar; solo aparté la mirada. Escuché las risas entre murmullos, pero también cómo ella regañaba a sus amigas.
+Cuando sonó el timbre que marcaba el final de la clase, ella se levantó y se acercó hacia mí. Me entró el pánico. Nunca había sabido cómo relacionarme con los demás. Solo me ajusté la sudadera, cogí mis cuadernos y salí andando sin mirar.
+No fue la única vez.
+
+### Hoja 3, pulida
+
+El día había sido normal. Estaba en la cafetería, en la mesa más apartada, como siempre. Nadie se mete contigo si no saben que estás ahí. Estaba totalmente inmerso en mi cuaderno cuando el golpe de una bandeja contra la mesa me sobresaltó.
+
+Chica: —¿Puedo sentarme aquí?
+
+Alcé la vista y allí estaba. Era ella. El pelo negro le terminaba en unas puntas descoloridas sobre los hombros. Llevaba los mismos guantes hasta los codos y una camiseta sin mangas con un gato que sonreía.
+
+Chica: —Perdón… pero es que está todo lleno… ¿Te importa?
+
+Miré alrededor. Estaba en lo cierto: la cafetería estaba a rebosar. Negué con la cabeza. Ella me sonrió mientras se sentaba. No nos dijimos nada. Se puso a comer, aunque pude notar que me miraba. Yo trataba de evitar su mirada y seguía con mi dibujo. Entonces, de nuevo, escuché su voz.
+
+Chica: —¿Puedo ver alguno de tus dibujos?
+
+Estaba un poco más cerca, y me miraba con unos ojos azules que parecían más grandes debido al maquillaje oscuro. Eso era lo que le faltaba al dibujo. Me pudo el nerviosismo y me incliné sobre la hoja, pero aquello solo despertó más su curiosidad. Se acercó hasta que nuestros brazos se tocaron.
+
+Chica: —Por favor, déjame verlos.
+
+Me aparté y la dejé. Ella cogió la hoja y la observó. Frunció el ceño por un momento.
+
+Chica: —¿Se supone que soy yo? Parezco… ¿un gato? ¡Incluso has dibujado una cola! ¡Y las orejas!
+
+Quise disculparme, pero entonces vi su cara muy cerca de la mía.
+
+Chica: —¿Así es como me ves?
+
+Su voz no parecía enfadada.
+
+Yo: —Es… es lo que… lo que transmitías aquella vez… cuando te enfrentaste a aquellos abusones…
+
+Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
+
+Chica: —Así que por eso me mirabas tanto.
+
+Justin
