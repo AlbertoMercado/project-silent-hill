@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Ejecuta todas las comprobaciones del flujo de trabajo por roles (docs/ROLES.md). Lo usa la CI y se puede usar en local.
 # Uso: tools/comprobar_flujo.sh                 (todo, sin comparar contra git)
-#      BASE=origin/master tools/comprobar_flujo.sh   (además: ninguna ficha avanza más de un paso respecto a BASE)
+#      BASE=origin/<rama de trabajo> tools/comprobar_flujo.sh   (además: ninguna ficha avanza más de un paso respecto a BASE.
+#      La CI lo hace en cada subida a una rama de trabajo, no en master, integration ni las PR: T-215)
 # No incluye el test de recorridos (tools/test_recorridos.py), que tiene su propio trabajo en la CI.
 set -uo pipefail
 cd "$(dirname "$0")/.."

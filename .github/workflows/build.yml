@@ -18,7 +18,7 @@ permissions:
 jobs:
   basico:
     # Lint y build de los caps. 1 y 2, flujo por roles (docs/ROLES.md) y qué pruebas con navegador hacen falta.
-    # No se cancela nunca: comprobar_flujo.sh compara cada subida con la anterior (un paso de ficha por subida).
+    # No se cancela nunca: en las ramas de trabajo, comprobar_flujo.sh compara cada subida con la anterior (un paso de ficha por subida).
     runs-on: ubuntu-latest
     outputs:
       matriz: ${{ steps.pendientes.outputs.matriz }}
@@ -70,7 +70,9 @@ jobs:
       - name: Comprobaciones del flujo
         if: ${{ !cancelled() }}
         env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          # Un paso de ficha por subida: solo en las ramas de trabajo. A integration y master (y a una PR) llegan muchas
+          # subidas juntas, ya comprobadas una a una en su rama: compararlas de golpe da un falso error (T-215)
+          BASE: ${{ (github.event_name == 'push' && github.ref_name != 'master' && github.ref_name != 'integration') && github.event.before || '' }}
         run: tools/comprobar_flujo.sh
   navegador:
     # Una por prueba pendiente: «codigo» (piezas comunes) y «recorridos N» (juega el capítulo y compara con tests/dorado/).
