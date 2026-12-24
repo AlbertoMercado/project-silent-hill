@@ -90,7 +90,7 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 
 ### La muerte de Justin (17 años) · `[SPOILER-NO-REVELAR]`
 *Ajustada el 2026-12-23 (T-207). La cuenta el fragmento 6, por lo que Sam le dice a Hartmann.*
-- Tras la discusión, Justin le manda un mensaje **para reconciliarse**: que vaya a su sitio de siempre, que quiere enseñarle algo (qué, sin decidir). Mientras la espera en la azotea se corta, y se le va de las manos. Si se había hecho heridas antes, sin decidir (P-15).
+- Tras la discusión, Justin le manda un mensaje **para reconciliarse**: que vaya a su sitio de siempre, que quiere enseñarle algo (qué, sin decidir). Mientras la espera en la azotea se corta, y se le va de las manos. No se hacía heridas antes de conocerla (autor, 2026-12-24); si fue la primera vez, sin decidir (P-15).
 - Ella llega. Él está herido, tiene miedo y **pide ayuda**. Ella tapa la herida con su camiseta y **llama a urgencias**. Lo último que dice Justin es **«gracias…»**: no lo cuenta ningún documento y Samantha lo recupera en la confrontación (P4).
 - **No es suicidio.** **Samantha nunca le hizo daño:** se quita el corte que antes ella le hacía. Su culpa viene de la discusión, de haberle dejado ver las cicatrices y de creer que no supo reaccionar.
 - El «gracias…» es ambiguo a propósito. El canon no dice que Justin la culpe.

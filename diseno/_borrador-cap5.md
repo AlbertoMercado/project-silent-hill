@@ -70,7 +70,7 @@
 - ~~**D5-f · ¿Sabe el padre el motivo?**~~ Resuelto por el autor (mensaje 3): **no se entera**.
 - ~~**D5-h · Qué es «ayudar» a Valerie.**~~ Resuelto por el autor (mensaje 4): **que se acepte, piense lo que piense su familia**. Ella misma se avergüenza de su segunda vida, y por eso la niega; la idea es que deje de avergonzarse solo porque se lo han enseñado. No pasa por contárselo a nadie.
 - **D5-i · Por qué quiere salir del hospital** (VAL-02) si fuera la espera la misma casa. En la mansión ya tiene un objetivo propio: la torre (apartado 5). Qué hace después puede depender de la ayuda. DUDA.
-- **D5-g · Cómo sabe Hartmann lo de la doble vida,** que está en su expediente (cap. 3). PROPUESTA: Valerie acabó contándoselo a él, ya ingresada, y él no se lo dijo a la familia.
+- ~~**D5-g · Cómo sabe Hartmann lo de la doble vida.**~~ Resuelto por el autor (mensaje 47): se lo contó Valerie, esperando que le dijera cómo ocultarlo; él le recomendó soltarlo y ella volvió a negarlo (VAL-06).
 - **D5-d · Cómo sabe Samantha todo esto.** Coincidieron en el hospital (VAL-05). ¿Se lo contó Valerie, lo oyó en una sesión, o es lo que imagina? No hace falta decirlo en el texto, pero sí saberlo.
 - ~~**D5-e · Edad.**~~ Resuelto por el autor (mensaje 15): 19-20 años, ya en la universidad.
 
@@ -399,7 +399,7 @@
   - **Si entraron juntas, resuelto por el autor** (mensaje 34): Cheshire echa a correr hacia el ala izquierda al oír el golpe. Sustituye a «va a buscar otra salida»; que la encuentre después (D5-r) sigue valiendo.
   - **Si no entraron juntas · AUTOR (mensaje 35):** aparece más tarde, en una de estas tres escenas: la discusión con Justin, la burla a Valerie (B) o el momento en que Samantha descubre la foto (A). PROPUESTA: la que llegue antes, sin explicar cómo entró (M-07).
     - **Comprobar en el diseño:** quien se vaya pronto por la rampa del carbón puede no haberla visto. La rampa con su ayuda (D5-r) exige haberse encontrado antes con ella.
-- **D5-ad · Canon (diseno-narrativo):** falta decir qué es la figura de Justin en la mente de Samantha, ahora que discute con Cheshire. PROPUESTA: su recuerdo, que intenta volver.
+- ~~**D5-ad · Qué es la figura de Justin.**~~ Resuelto por el autor (mensaje 47): **su recuerdo** (JUS-07). En la discusión, Cheshire puede decirle: «Solo estás complicando las cosas».
 
 ### Cheshire, Valerie y la foto · AUTOR (mensaje 18)
 
@@ -793,3 +793,11 @@ Sobre la frase de Cheshire en el inicio (primero pregunta si la referencia se no
 ### Mensaje 46 (2026-12-23)
 
 > Un ajuste sobre una vez que la mujer esta ya en el hall, no debe salir descripcion al darle a volver, sino en el pasaje que se este si tiene destino el hall, debe aparecer un parrafo que diga que se escuchan extraños ruidos venir del hall, como lamentos y arañazos contra el suelo
+
+### Mensaje 47 (2026-12-24)
+
+Respuesta a P-15 (¿Justin ya se hacía heridas en secreto antes de conocer a Samantha?), P-16 (qué es la figura de Justin) y P-17 (quién le contó a Hartmann lo de Valerie):
+
+> 1 - no
+> 2 - si, un recuerdo por eso en la discusión con Cheshire uno de los diálogos puede ser "Solo estás complicando las cosas"
+> 3 - Valeria en algún momento de más vulnerabilidad, pensando que el doctor podría decirle cómo ocultarlo, pero cuando Hartman le recomienda soltarlo vuelve a su negación para que no le pueda decir nada a sus padres
