@@ -135,6 +135,12 @@ Misma tipografía en todos los capítulos desde el 3 (Zilla Slab Bold, color hue
 python3 tools/titulo_poster.py "Concept Art/Posters/Capitulo 4/Poster Capitulo 4 v1.0.png" "$S/avance.png" --capitulo 4 --avance --centro 602
 ```
 
+**Anuncio del estreno:** con `--franja "<línea grande>" "<línea pequeña>"`, sobre el póster **con título**; no lleva `--capitulo`. La fecha, con puntos (`01.01.2027`). Se guarda como `Poster Capitulo N - Estreno v1.0.png`.
+
+```bash
+python3 tools/titulo_poster.py "Concept Art/Posters/Capitulo 4/Poster Capitulo 4 - El Exterior v1.0.png" "$S/estreno.png" --franja "It's ready" "Release date 01.01.2027" --centro 602
+```
+
 ## 7. Registro
 
 En `diseno/arte/registro.md`, en la misma sesión:

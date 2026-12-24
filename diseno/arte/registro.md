@@ -24,6 +24,7 @@ Las imágenes anteriores a esta guía no tienen el prompt guardado: valen como r
 | `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 v1.0.png` | póster del cap. 4, sin título; referencia del aspecto exterior de la mansión | poster | ver abajo | `Samantha Anime Style.png`, `Cheshire Anime Style v0.2.png`, `Cheshire - color v1.0.png` | 2026-12-22 |
 | `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 - El Exterior v1.0.png` | póster del cap. 4 con el título «El exterior» | poster + `tools/titulo_poster.py` | ver abajo | — | 2026-12-22 |
 | `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 - Avance v1.0.png` | avance del cap. 4 («Coming Soon»), sin el título del capítulo | poster + franja compuesta con PIL | ver abajo | — | 2026-12-22 |
+| `Concept Art/Posters/Capitulo 4/Poster Capitulo 4 - Estreno v1.0.png` | anuncio del estreno del cap. 4 («IT’S READY», 01.01.2027), con el título del capítulo | póster con título + franja compuesta con PIL | ver abajo | — | 2026-12-24 |
 | `Concept Art/Escenas/Cheshire & Samantha - Campo abierto v1.0.png` | escena del cap. 4: Cheshire busca el dibujo y Samantha la encuentra (`Campo Abierto`) | anime | ver abajo | `Samantha Anime Style.png`, `Cheshire Anime Style v0.2.png`, `Cheshire - color v1.0.png` y `Poster Capitulo 4 v1.0.png` (luz y lugar) | 2026-12-22 |
 | `Concept Art/Escenas/Samantha - La sombra v1.0.png` | escena del cap. 4: algo sigue a Samantha entre los arbustos (la cuenta atrás, `_frag/cap4/cuenta/2` y `3`) | anime | ver abajo | `Samantha Anime Style.png` y `Poster Capitulo 4 v1.0.png` (luz y mansión); **ninguna de Cheshire** | 2026-12-22 |
 | `Concept Art/Personajes/Justin/Dibujo de Justin - Cheshire felina v2.0.png` | el dibujo de Justin (`_frag/comun/dibujo`, caps. 3 y 4); sustituye a la v1.0 | dibujo-justin | ver abajo | `Cheshire Anime Style v0.2.png`, `Cheshire - color v1.0.png` y la v1.0 del dibujo (solo por la técnica) | 2026-12-22 |
@@ -176,3 +177,15 @@ Medidas, para 832×1248 (en otro tamaño, en proporción al ancho):
 Descartada: la misma franja, solo con «COMING SOON», sobre el póster con el título. El quinto inferior queda oscuro y vacío.
 
 832×1248, PNG. Aprobada por el autor (2026-12-22).
+
+### Poster Capitulo 4 - Estreno v1.0
+Sin Gemini: la franja del avance, con otro texto, sobre `Poster Capitulo 4 - El Exterior v1.0.png` (el póster **con** título), a petición del autor. Todo en mayúsculas.
+
+Medidas, para 832×1248:
+- **Franja:** la misma que en `Poster Capitulo 4 - Avance v1.0` (centro en y = 602, 264 px de alto, mismas líneas y sombra).
+- **Texto:** «IT’S READY», tamaño 124, espaciado 8, centro en y = 576; «RELEASE DATE 01.01.2027», tamaño 44, espaciado 5, centro en y = 666. Misma letra, color, sombra y desgaste que los títulos.
+- **Cifras:** en Zilla Slab son de estilo antiguo, y el 0, el 1 y el 2 miden menos que las mayúsculas. Cada cifra se agranda hasta la altura de la «H» y se apoya en la línea base. `capa()` de `tools/titulo_poster.py` solo las sube, así que no sirve para una fecha.
+
+**Fecha:** el autor dejó elegir el formato. Con puntos, porque se lee mejor que con barras, y al ser 1 de enero no hay duda entre día y mes. Descartada: `01/01/2027`.
+
+832×1248, PNG. Aprobada por el autor (2026-12-24).
