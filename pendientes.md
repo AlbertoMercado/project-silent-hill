@@ -37,7 +37,7 @@ _Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el 
 - **La Verdad cambió (ya en `bible/`, M-11 y SAM-15):** fragmentos 3 y 5, diario de Justin; 4, diario sin firma; 6, Hartmann. Siguen siendo 6. Samantha ya no le hace ningún corte a Justin; el suyo fue el único y sin intención (JUS-05).
 - **Cap. 6:** apunte de la nota del vestuario en `diseno/_borrador-estructura-caps4-7.md`.
 - **Hartmann:** no sale en el cap. 5 por ahora (D5-ae).
-- **Ramas:** `capitulo-5` sale de `integration` (cap. 4 aprobado) y está subida, sin fusionar. **PR:** ninguna abierta.
+- **Ramas:** `capitulo-5` sale de `integration` (cap. 4 aprobado) y está subida. **No se fusiona en `integration` hasta que esté el cap. 5** (autor, 2026-12-24). **PR:** ninguna abierta.
 - **Arte del cap. 4:** idea sin empezar, el lago con el reflejo (`_frag/cap4/lago/reflejo`). **Web:** el cap. 4 está como borrador (`draft`) en `web/series.json` (Jorge).
 
 | id | rol responsable | tarea | bloquea a | estado |
