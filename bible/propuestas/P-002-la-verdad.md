@@ -9,11 +9,13 @@ afecta: []                # ningún pasaje escrito cambia (ver «Dependencias»)
 ---
 <!-- T-031. Recoge solo lo que el autor ha decidido en la sesión (2026-11-10). Las lecturas del editor van marcadas como tales. -->
 
+> **Cambiada el 2026-12-23 (autor; T-207).** Las Partes 3 a 6 se han reescrito abajo: los fragmentos 3 y 5 son el diario de Justin; el 4, un diario sin firma; y en el 6 Sam le cuenta a Hartmann lo que pasó. **Samantha ya no le hace ningún corte a Justin.** Origen: `diseno/_borrador-cap5.md`, apartados 9 a 11. El «Informe de revisión» y la «Decisión» se conservan como historia. Donde hablen del diario de Samantha en los fragmentos 3 y 5, de «solo una vez», del sacapuntas o del mensaje como última entrada, manda lo nuevo (SAM-15, SAM-16, M-11).
+
 ## Propuesta (qué se añade o decide)
 
 Historia real de Samantha, tal como la cuentan los fragmentos de la Verdad (M-11). Todo es `[SPOILER-NO-REVELAR]` para quien no lo haya leído en su fragmento. **Seis partes, seis fragmentos, una parte por fragmento y en este orden** (autor, 2026-11-10; M-11).
 
-**Resumen.** Samantha percibe las emociones de los demás, pero no sabe mostrar las suyas. A los 8 años descubre que el daño le da una expresión (fragmento 1). A los 11-12, Hartmann le propone expresarse de otra forma y el tinte negro la saca adelante: así nace Cheshire (fragmento 2). A los 16 conoce a Justin (fragmento 3), pero recae porque no sabe expresar lo que siente por él (fragmento 4). Sin querer le «enseña» a Justin el camino del daño, y él muere por un corte que se le va de las manos (fragmento 5). Tras la muerte de Justin, Samantha ingresa en Blackwood a los 17 y se encierra en la negación durante 4 años; aparece la figura de Cheshire, y Hartmann nunca recomienda el alta (fragmento 6). Con los 6 fragmentos, en una «última sesión» con Hartmann el jugador decide si Samantha admite la Verdad o la niega; si la admite, llega la confrontación con Cheshire, cuyo desenlace depende del tramo de afinidad (Decisión, N6).
+**Resumen.** Samantha percibe las emociones de los demás, pero no sabe mostrar las suyas. A los 8 años descubre que el daño le da una expresión (fragmento 1). A los 11-12, Hartmann le propone expresarse de otra forma y el tinte negro la saca adelante: así nace Cheshire (fragmento 2). A los 16 conoce a Justin (fragmento 3), pasan juntos los meses buenos (fragmento 4), pero recae porque no sabe expresar lo que siente por él (la nota del vestuario, en el cap. 6, y el fragmento 5). Justin ve sus cicatrices, discuten (fragmento 5) y él muere por un corte que se le va de las manos; ella se culpa. Tras su muerte, Samantha ingresa en Blackwood a los 17 y se encierra en la negación durante 4 años; aparece la figura de Cheshire, y Hartmann nunca recomienda el alta (fragmento 6). Con los 6 fragmentos, en una «última sesión» con Hartmann el jugador decide si Samantha admite la Verdad o la niega; si la admite, llega la confrontación con Cheshire, cuyo desenlace depende del tramo de afinidad (Decisión, N6).
 
 ### Línea temporal real `[SPOILER-NO-REVELAR]`
 | Edad de Samantha | Hecho | Fragmento |
@@ -21,8 +23,10 @@ Historia real de Samantha, tal como la cuentan los fragmentos de la Verdad (M-11
 | 8 | primera consulta con Hartmann; el cuchillo, «Ahora soy como los demás» | 1 |
 | 11-12 | acoso en el colegio, vuelve a hacerse daño; Hartmann le propone otra forma de expresarse; primer mechón negro (empieza **la etapa Cheshire**) | 2 |
 | 16 | estilo gótico completo, un par de amigas, defiende a Justin, el dibujo felino | 3 |
-| 16-17 | relación con Justin; el mechón rosa y el espejo; la recaída | 4 |
-| 17 | la azotea; el único corte que ella le hace; las heridas de Justin; el mensaje; su muerte | 5 (el diario se corta en el mensaje) |
+| 16-17 | relación con Justin; el regalo en la azotea | 4 |
+| 16-17 | las camisetas y el mechón rosa; el espejo; la recaída | — (nota del vestuario, cap. 6) |
+| 17 | se aleja; el baño; la azotea, las cicatrices y la discusión | 5 |
+| 17 | el mensaje de reconciliación; la muerte de Justin | 6 (lo que Sam le cuenta a Hartmann) |
 | 17 | el hospital general, el bisturí; ingreso en Blackwood; aparece **la figura Cheshire** | 6 |
 | 17-21 | 4 años encerrada en Blackwood, en negación (MUJ-05); el diario de la planta 2 | 6 |
 | 21 | hoy: el juego | — |
@@ -34,10 +38,10 @@ Historia real de Samantha, tal como la cuentan los fragmentos de la Verdad (M-11
 |---|---|---|---|
 | 1 | Infancia | expediente de Hartmann | ya escrito (cap. 3, Página 1-3; D-18) |
 | 2 | Preadolescencia | grabación de Hartmann (dos sesiones en una cinta; M-11, T-167) | Sus dos sesiones. El colegio, el baño y el tinte entran como lo que Samantha le cuenta; el daño se deduce y nadie nombra el mechón negro (T-169). |
-| 3 | Adolescencia | diario de Samantha | Empieza a escribirlo como otra forma de expresarse. Su voz adolescente recuerda a Cheshire (CHE-06). Describe su estilo y el dibujo felino: completa las pistas de CHE-09 sin decirlo nunca (Decisión, P2). |
-| 4 | Justin y recaída | diario de Samantha | Escenas que solo vive ella (el armario, el espejo, el baño). |
-| 5 | Tragedia | diario de Samantha | Termina en la última entrada, esperanzada: el mensaje de reconciliación de Justin («Perdona lo de ayer. Ven a nuestro sitio, quiero enseñarte algo», orientativo). El diario se corta ahí (Decisión, P3). |
-| 6 | Ingreso y años encerrada | expediente de Hartmann | Solo lo que Hartmann vio y oyó y lo que dice el atestado (la llamada a urgencias, la camiseta, varias heridas antiguas y recientes): el pasillo, el bisturí, Blackwood y los 4 años. Sin el «gracias…» (P4) y sin diagnósticos (P1, N5). Termina con la sesión en la que ella describe a una joven llamada Cheshire. |
+| 3 | Adolescencia | diario de Justin, firmado | La chica gótica que lo defiende y la cafetería. La describe, pero no dice quién es: completa las pistas de CHE-09. |
+| 4 | Los meses buenos | diario de Samantha, sin firma | Las amigas, Justin y el regalo en la azotea. Su nombre no aparece. |
+| 5 | El baño y la discusión | diario de Justin | Lo que oye desde fuera del baño; las cicatrices y la discusión en la azotea. |
+| 6 | La tragedia, el ingreso y los años encerrada | expediente de Hartmann | Lo que Hartmann vio, lo que Sam le contó al calmarse y lo que dice el atestado. Sin el «gracias…» (P4) y sin diagnósticos (P1, N5). Termina con la sesión en la que ella describe a una joven llamada Cheshire. |
 
 *Riesgos señalados en la sesión (para A2):* N1, «diario que lo explica todo»: lo atenúa que el diario sea de una adolescente que omite, que esté repartido en tres fragmentos, que se corte antes del final y que el atestado del 6 no cuente lo mismo que el diario (Decisión, N1). C5: ningún texto dice que Cheshire es Samantha; el lector ata cabos (Decisión, P2). El fragmento 6 conviene cerca del final.
 
@@ -64,39 +68,39 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 - **Figurantes:** Sara y Victoria, compañeras de clase, sin ficha.
 
 ### Parte 3 — Adolescencia (instituto, 16 años) · fragmento 3 · `[SPOILER HASTA EL FRAGMENTO 3]`
-- Estilo gótico completo (CHE-01, CHE-02, CHE-14): pelo teñido de negro con las puntas rubias desteñidas, uñas y labios pintados, camiseta sin mangas con sonrisa y ojos (*Alicia*), shorts vaqueros, medias a rayas negras y moradas, **botas altas de cuero** (CHE-02) y guantes hasta el codo. Lleva **años sin hacerse heridas** (CHE-12).
-- Tiene **un par de amigas** y con ellas sonríe. *Compatibilidad con SAM-05 (autor):* le sigue costando socializar; con quien tiene confianza se suelta, pero eso no la hace llevarse bien con el resto del mundo.
-- Justin (JUS-04): un cabecilla y sus amigos le quitan la carpeta de dibujos, tiran las hojas al suelo y las pisan. Samantha empuja a uno y les grita, a punto de pegarles. Llega un profesor y se marchan. Samantha recoge los dibujos y le dice que dibuja muy bien; él se va sin contestar.
-- Durante días él la mira en clase y huye cuando ella se acerca.
-- En la cafetería, él come solo en una mesa apartada, dibujando, y le tiran bolas de papel. Samantha se sienta con él. Comen en silencio. Ella insiste en ver los dibujos: uno es ella con rasgos felinos (uñas largas, pelo erizado, colmillos). «¿Por eso me mirabas tanto?». Él asiente, sonrojado, y le pide perdón: la recuerda como un felino furioso cuando lo defendió. A ella le encanta el dibujo.
+*Reescrita por el autor el 2026-12-23 (T-207). Antes era el diario de Samantha.*
+- **Diario de Justin, firmado:** es la primera vez que se lee su nombre (JUS-02).
+- Cuenta cómo dibujaba, las burlas de los otros chicos y cómo un día una **chica gótica** se puso delante para defenderlo (JUS-04). En ningún momento dice que es Samantha: solo describe su aspecto (CHE-01, CHE-02), **sin el llavero**, que aún no existía (CHE-16).
+- Desde entonces la observa cada vez más, pero la rehúye cuando ella intenta acercarse.
+- **La cafetería:** está distraído dibujando y el golpe de una bandeja le hace levantar la vista: «¿Puedo sentarme aquí?». Él asiente. Ella se fija en el dibujo, él trata de ocultarlo, ella insiste y él se lo enseña. Le pregunta si así es como la ve; él, avergonzado, solo dice que es la sensación que le transmitió al defenderlo. Ella se ríe: «Así que por eso me mirabas tanto».
+- *De fondo, para quien escribe:* Samantha tiene 16 años, un par de amigas (compatible con SAM-05) y lleva años sin hacerse heridas (CHE-12).
 
-### Parte 4 — Relación con Justin y recaída (16-17 años) · fragmento 4 · `[SPOILER HASTA EL FRAGMENTO 4]`
-- Durante meses pasan mucho tiempo juntos. En cuanto suena la campana, ella va a su mesa a ver sus dibujos nuevos, y Justin siempre se los enseña a ella primero. Los dibujos fascinan a Samantha, aunque transmiten el dolor y la tristeza de quien los hace (siembra de la «conducta depresiva», H-09, JUS-06).
-- Han salido varias veces (al parque, al cine). Ella apenas se ha atrevido a darle la mano. Se sonroja con las bromas de sus amigas. Le pide consejo a Hartmann, con quien sigue en terapia, y él solo sonríe: «cada persona tiene sus tiempos» (HAR-09).
-- Un día prueba ante el espejo del armario un vestido y una camiseta colorida con un gran corazón. Ninguno la convence y se pregunta por qué le importa tanto. Al final se tiñe un mechón de **rosa**. Se mira, se pasa el dedo por él, se enfada consigo misma y **da un golpe al armario**. No quiere romper nada, pero la esquina del espejo **se rompe por accidente** y le hace un pequeño corte. Se queda mirando las gotas de sangre (Decisión, N7).
-- Desde entonces se aleja de sus amigas y de Justin: se marcha en cuanto suena la campana y no contesta cuando la llaman.
-- Un día Justin intenta detenerla y ella lo esquiva. Las amigas le piden explicaciones a él, que dice no haberle hecho nada. Juntos la encuentran llorando en el cubículo más apartado del baño, el mismo refugio que a los 11 años (eco buscado del fragmento 2; Decisión, N7). Ella les grita que se vayan, pero el grito se ahoga en lágrimas. Justin abre la puerta: Samantha está sentada abrazada a las rodillas, con un hilo de sangre en un brazo. Entre lágrimas dice que **solo es un fraude y un fracaso**.
-- Esta es la **recaída** de SAM-11: ocurre siendo aún gótica, en la adolescencia, y nace de algo que no sabe gestionar (lo que siente por Justin).
-- **«Fraude y fracaso» (autor):** siente que nada de lo que hizo (teñirse, vestirse distinto) sirvió para nada. Solo *aparentaba* cambiar, pero seguía siendo la misma. Fracasó porque no consiguió cambiar nada. *Nota de editor:* es una creencia de Samantha, no un hecho del canon. El cambio sí la ayudó (SAM-11, HAR-09, M-09), y Cheshire se lo echará en cara (ver «Cheshire» abajo).
-- **El mechón rosa** desaparece enseguida: o se lo corta con rabia o se lo vuelve a teñir de negro. Las dos versiones son válidas; la elige el texto del fragmento. Por eso Cheshire no lleva rosa (CHE-01).
+### Parte 4 — Los meses buenos y la recaída (16-17 años) · fragmento 4 · `[SPOILER HASTA EL FRAGMENTO 4]`
+*Reescrita por el autor el 2026-12-23 (T-207).*
+- **Diario de Samantha, sin firma y sin su nombre.** Ya no se hace daño, pero le ha quedado «alguna cicatriz pequeña»: lleva guantes largos en lugar de la sudadera. Ha conseguido hacer amigas. Habla de Justin, con quien ha creado un vínculo.
+- **Termina en la azotea:** Justin le regala el peluche del gato (CHE-16). Ella lo coge con nervios y confusión; al ver que él se avergüenza, sonríe, cierra los ojos y lo aprieta contra su pecho. «¡Gracias!».
+- **La nota del vestuario (cap. 6, fuera de los fragmentos):** dos camisetas y una nota sin firma. Se las probó y se tiñó un mechón de **rosa**, buscando expresar lo que sentía por Justin. Termina con rabia.
+- **La recaída (SAM-11), solo para quien escribe:** se conserva lo decidido el 2026-11-16 (el golpe al armario, el espejo roto por accidente, el pequeño corte), pero ya no lo cuenta ningún texto. El rosa desaparece enseguida (CHE-01).
 
-### Parte 5 — La tragedia (17 años) · fragmento 5 · `[SPOILER HASTA EL FRAGMENTO 5]`
-- Tras el baño, Samantha sigue avergonzada. Sus amigas le ofrecen apoyo, y Justin se abre más que antes.
-- En la azotea del instituto, su escondite, Justin tumbado en el regazo de Samantha le pregunta por cada una de sus cicatrices antiguas. Ella, acostumbrada a contarlas en las sesiones con Hartmann, se las cuenta, avergonzada de que la persona que más le importa vea quién es de verdad. Espera que él salga corriendo, pero cada vez le fascinan más: le dice que es increíblemente fuerte y que él nunca se habría atrevido. Por primera vez Justin le cuenta lo suyo: siempre se metieron con él por dibujar, siempre le costó conocer gente, siempre lo llamaron debilucho. Cuando él llora, ella lo besa.
-- Samantha cree que han conectado y que puede recuperar la normalidad. Un día, al subir a la azotea, oye un quejido: Justin esconde la mano con **el filo de su sacapuntas**, sacado de su estuche de dibujo (Decisión, N8). Dice que quería ser igual de fuerte que ella, pero no es capaz. Samantha le contesta que eso no es fortaleza (la réplica se repite y gana peso; el diario registra el halago con incomodidad, nunca con orgullo: Decisión, N8). Él le suplica que le haga un pequeño corte, porque solo necesita sentirlo una vez. Ella se niega y al final cede, pensando que así lo convencerá («solo una vez»). **Ese es su primer error.**
-- Desde entonces encuentra heridas en Justin, y cada vez más profundas. Le dice que es peligroso, que tiene que haber otra forma, y le recuerda los dibujos. Él responde que lleva toda la vida dibujando, pero que solo ahora se siente vivo. Discuten y se alejan.
-- Cuando unos chicos vuelven a meterse con él en la taquilla, ella intenta intervenir y Justin le echa en cara que no necesita su ayuda.
-- Días después, Justin le manda un mensaje **para reconciliarse**: que vaya a su sitio de siempre, que quiere enseñarle algo (qué, sin decidir). Es la última entrada del diario, esperanzada (Decisión, P3). Mientras la espera, Justin se corta y esta vez se le va de las manos. Samantha se cuela en el instituto y sube a la azotea. Justin está medio tumbado, sangra de un brazo y, llorando, **pide ayuda**. Ella intenta tapar la herida con un trozo de su camiseta mientras **llama a urgencias**. Al final, Justin solo dice un pequeño **«gracias…»** (autor, ronda 8: sustituye a la despedida que justificaba la muerte). Esta escena no la cuenta ningún documento: el «gracias…» lo recupera Samantha en la confrontación (Decisión, P4).
-- **Qué pasó de verdad (autor, 2026-11-10) · `[SPOILER-NO-REVELAR]`:**
-  - **No es suicidio.** Es un corte que se le fue de las manos.
-  - **Samantha solo le hizo un pequeño corte**, una vez. Su culpa viene de haberle «enseñado» ese camino. Por eso discutieron: ella le pedía que lo dejara porque veía que sus heridas eran profundas.
-  - El «gracias…» es ambiguo a propósito: ella lo oye como «gracias por enseñármelo». El canon no dice que Justin la culpe.
+### Parte 5 — El baño y la discusión (17 años) · fragmento 5 · `[SPOILER HASTA EL FRAGMENTO 5]`
+*Reescrita por el autor el 2026-12-23 (T-207).*
+- **Diario de Justin.** La chica, otra vez sin nombre, lo esquiva. Un día las amigas lo abordan y le preguntan si le ha hecho algo.
+- **El baño:** desde fuera, Justin solo oye los gritos de ella, pidiendo que la dejen en paz, unos sollozos y, más bajo, **«soy un fraude…»**. *Nota de editor:* es una creencia de Samantha, no un hecho. El cambio sí la ayudó (SAM-11, HAR-09), y Cheshire se lo echará en cara (M-09).
+- **La azotea:** otra página. Él ve sus cicatrices y reacciona fascinado. Trata de decirle que es fuerte; ella responde que eso no es fuerza. Discuten, y ahí termina. El texto nunca le da la razón a Justin (N8).
+
+### La muerte de Justin (17 años) · `[SPOILER-NO-REVELAR]`
+*Ajustada el 2026-12-23 (T-207). La cuenta el fragmento 6, por lo que Sam le dice a Hartmann.*
+- Tras la discusión, Justin le manda un mensaje **para reconciliarse**: que vaya a su sitio de siempre, que quiere enseñarle algo (qué, sin decidir). Mientras la espera en la azotea se corta, y se le va de las manos. Si se había hecho heridas antes, sin decidir (P-15).
+- Ella llega. Él está herido, tiene miedo y **pide ayuda**. Ella tapa la herida con su camiseta y **llama a urgencias**. Lo último que dice Justin es **«gracias…»**: no lo cuenta ningún documento y Samantha lo recupera en la confrontación (P4).
+- **No es suicidio.** **Samantha nunca le hizo daño:** se quita el corte que antes ella le hacía. Su culpa viene de la discusión, de haberle dejado ver las cicatrices y de creer que no supo reaccionar.
+- El «gracias…» es ambiguo a propósito. El canon no dice que Justin la culpe.
 
 ### Parte 6 — Ingreso y años encerrada (desde los 17 años) · fragmento 6 · `[SPOILER HASTA EL FRAGMENTO 6]`
 - En el pasillo de un **hospital general** (no es Blackwood; autor), Samantha tiene las manos manchadas de sangre y temblorosas y la mirada perdida; todo le llega como un eco. Están sus padres, los padres de Justin, la policía y Hartmann.
 - La policía duda: ella era la única que estaba con el chico, y los padres de Justin dicen que su hijo nunca tuvo esa conducta. Hartmann, casi desesperado, asegura que lleva años tratándola y que ella nunca haría algo así. Añade que Justin tenía todos los rasgos de un perfil depresivo y que era cuestión de tiempo. El policía le pregunta si también trataba a Justin. Hartmann reconoce que no: lo deduce de lo que Samantha le contaba (paga JUS-06 y H-09).
-- Samantha repite en voz alta que ella no lo hizo y, a la vez, que tenía que haberle ayudado más (el expediente cuenta lo que Hartmann oye: Decisión, C2). El atestado recoge que ella llamó a urgencias, que la encontraron tapando la herida y que Justin tenía varias heridas, antiguas y recientes (Decisión, N1).
+- Samantha repite en voz alta que ella no lo hizo y, a la vez, que tenía que haberle ayudado más (el expediente cuenta lo que Hartmann oye: Decisión, C2). El atestado recoge que ella llamó a urgencias, que la encontraron tapando la herida y las heridas de Justin (si había antiguas depende de P-15; Decisión, N1).
 - Sin darse cuenta, coge un **bisturí** de un carrito. Hartmann no sabe en qué momento lo cogió: cuando se da cuenta, ella lo tiene en la mano, y él la sujeta por detrás con fuerza y le pide que suelte el filo (eco de HAR-06 y de CHE-13: entregarle el filo a Hartmann). **Es el momento del «evito que te autodestruyas» de Cheshire** (autor). Qué iba a hacer no se cuenta.
+- **Lo que Sam le cuenta (autor, 2026-12-23; T-207):** cuando consigue calmarla, ella le dice que se habían peleado, que al ver el mensaje pensó que era para hacer las paces, y que encontró a Justin herido, con miedo, pidiéndole ayuda, y no supo cómo reaccionar. Es lo que ella cree: sí reaccionó (el atestado). No le cuenta el «gracias…». Después no vuelve a hablar de ello.
 - Después del bisturí, Hartmann pide a los padres que la **ingresen en Blackwood**, en principio **unos días**, para seguirla (autor; HAR-02). La visita cada día, pero cuando intenta hablar del tema, ella solo repite que no hizo nada, con las manos en la cabeza.
 - Pasan los días. **Deja de teñirse**: el rubio vuelve (SAM-01, MUJ-01). Aunque Hartmann insiste en que mantenga sus rutinas, vuelve a la inexpresividad: «¿Qué sentido tiene?».
 - Un día, en sesión, parece más relajada. Dice que no sabe qué hace allí ni cuándo puede irse (SAM-03, SAM-06, el «No debería estar aquí» del cap. 2). Al insistir Hartmann, describe a una joven adolescente a la que llama **Cheshire** y que dice estar ayudándola. **Así empieza la negación**, y aparece la figura de Cheshire como mecanismo de defensa (CHE-10). *Esta frase es para quien escribe:* el expediente no usa esas etiquetas (Decisión, P1).

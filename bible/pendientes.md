@@ -1,7 +1,12 @@
 # Pendientes y contradicciones detectadas (decidir y pasar a canon)
 
 ## Abiertos
-(ninguno)
+- P-15 **¿Justin se hacía heridas antes del día de su muerte?** (T-207). Antes empezaba tras el corte que le hacía Samantha, que ya no existe, y el atestado del fragmento 6 recogía «heridas antiguas y recientes». Opciones:
+  - **A (recomendada):** sí, desde antes de conocerla, en secreto. El atestado lo dice y desmiente la culpa de Samantha: no le enseñó nada. Su fascinación ante las cicatrices se lee después de otra forma.
+  - **B:** empezó tras la discusión. Refuerza la culpa de ella, pero se acerca al contagio que se quiso evitar (N8, P6 de P-002).
+  - **C:** fue la primera vez. Es lo más sencillo, y el atestado deja de mencionar heridas antiguas.
+- P-16 **Qué es la figura de Justin en la mente de Samantha** (T-207). En el cap. 5 discute con Cheshire y le reprocha que lo mantenga en el olvido. Propuesta: es el recuerdo de Justin, que intenta volver; solo para quien escribe.
+- P-17 **Valerie, lo que falta** (T-207; no bloquea el diseño): cómo sabe Hartmann lo de la doble vida que está en su expediente (propuesta: se lo contó ella, ya ingresada, y él no se lo dijo a la familia); cómo sabe Samantha su historia (VAL-05); y por qué quiere salir si fuera la espera la misma casa.
 
 ## Resueltos
 - P-14 **La Verdad completa** → **resuelto** (2026-11-10 y 2026-11-16, autor; P-002, integrada): la historia real de Samantha en 6 partes, una por fragmento (SAM-15); la recaída a los 16-17 años por lo que sentía por Justin (SAM-11); Justin murió por un corte que se le fue de las manos, no por suicidio, y Samantha se culpa de haberle «enseñado» ese camino (JUS-05, SAM-16); ingresó en Blackwood a los 17 y lleva 4 años (HAR-08). Cheshire: etapa y figura, y guarda el recuerdo de Justin (CHE-15, H-16). M-01 pasa a ser regla del narrador; M-09 gana la última sesión y la confrontación por tramos.
