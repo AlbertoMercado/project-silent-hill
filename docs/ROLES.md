@@ -68,7 +68,7 @@ Cada sesión de trabajo tiene **un rol**. Un rol escribe en sus carpetas y en ni
 | implementada | implementacion | pasaje en `fuente/`, lint y build correctos |
 | verificada | implementacion | test de recorridos pasa, y el autor ha jugado el pasaje |
 
-Un rol mueve la ficha **un solo paso**. `python3 tools/comprobar_ficha.py <ficha|carpeta>` comprueba las puertas (con `--contra-git HEAD` también que no se salten pasos); `python3 tools/test_comprobar_ficha.py` prueba el propio comprobador. No se puede generar ni implementar un pasaje sin su `narración` previa.
+Un rol mueve la ficha **un solo paso**. `python3 tools/comprobar_ficha.py <ficha|carpeta>` comprueba las puertas (con `--contra-git HEAD` también que no se salten pasos; la CI lo comprueba en cada subida a una rama de trabajo, no en las fusiones a `integration` y `master`, y en local se ve antes de subir con `BASE=origin/<rama> tools/comprobar_flujo.sh`); `python3 tools/test_comprobar_ficha.py` prueba el propio comprobador. No se puede generar ni implementar un pasaje sin su `narración` previa.
 
 ## Prioridad en el triaje
 1. Un test o una compilación rota (arquitectura / implementacion).
