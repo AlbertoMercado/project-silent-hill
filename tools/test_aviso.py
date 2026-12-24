@@ -7,6 +7,7 @@ pantalla (la de la etiqueta inicio-capitulo, se llame como se llame) y que, sin 
 T-074: que «Continuar» a secas no guarda nada y que «Continuar y no volver a mostrar este aviso» hace que, en el mismo
 navegador, el otro capítulo, una carga nueva y un (restart:) empiecen ya en la primera pantalla; sin inicio-capitulo, el
 error de montaje se sigue viendo.
+T-212: quien ocultó una versión anterior del aviso lo vuelve a ver, y al ocultarlo de nuevo ya no sale.
 Si existe shared/aviso/ (el texto de verdad), comprueba además que define el pasaje «Aviso de contenido», con las etiquetas
 no-hud y escena-sin-titulo (T-073), y que termina con el enlace común.
 
@@ -77,6 +78,12 @@ def estatico():
 CLAVE = 'project-silent-hill/aviso-oculto'   # la de «Aviso de contenido JS» (shared/logic/aviso.twee)
 
 
+def version_aviso():
+    """VERSION del texto del aviso (T-212), leída del script para no repetirla aquí."""
+    with open(os.path.join(RAIZ, 'shared', 'logic', 'aviso.twee'), encoding='utf-8') as f:
+        return int(re.search(r'var VERSION = (\d+);', f.read()).group(1))
+
+
 def abrir(ctx, html):
     pag = ctx.new_page()
     pag.goto('file://' + html)
@@ -92,6 +99,7 @@ def guardado(pag):
 def main():
     from playwright.sync_api import sync_playwright
     estatico()
+    version = version_aviso()
     env = dict(os.environ, TWEEGO_PATH=os.environ.get('TWEEGO_PATH', os.path.join(RAIZ, 'tools', 'storyformats')))
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
         nav = pw.chromium.launch()
@@ -126,7 +134,8 @@ def main():
                 pulsar(pag, 'no volver a mostrar')
                 comprobar('T-074: «no volver a mostrar» lleva a la pantalla con inicio-capitulo', 'PRIMERA-A' in texto(pag),
                           texto(pag))
-                comprobar('T-074: «no volver a mostrar» guarda la preferencia', guardado(pag) == '1', guardado(pag))
+                comprobar('T-074: «no volver a mostrar» guarda la preferencia', guardado(pag) == str(version),
+                          guardado(pag))
                 pag.close()
                 for cap, primera, que in (('cap_b', 'PRIMERA-B', 'el otro capítulo'),
                                           ('cap_a', 'PRIMERA-A', 'una carga nueva del mismo capítulo')):
@@ -147,6 +156,21 @@ def main():
                 comprobar('T-074: con la preferencia, sin inicio-capitulo el error de montaje se sigue viendo',
                           'ERROR DE MONTAJE' in texto(pag), texto(pag))
                 ctx.close()
+                # T-212: la preferencia de un texto anterior (o un valor que no es un número) no oculta el nuevo.
+                for viejo in (str(version - 1), 'x'):
+                    ctx = nav.new_context()
+                    pag = abrir(ctx, htmls['cap_a'])
+                    pag.evaluate(f"() => localStorage.setItem('{CLAVE}', '{viejo}')")
+                    pag.close()
+                    pag = abrir(ctx, htmls['cap_b'])
+                    comprobar(f'T-212: con la preferencia antigua «{viejo}», el aviso vuelve a salir',
+                              'AVISO-RELLENO' in texto(pag), texto(pag))
+                    pulsar(pag, 'no volver a mostrar')
+                    pag.close()
+                    pag = abrir(ctx, htmls['cap_a'])
+                    comprobar(f'T-212: tras ocultarlo de nuevo (antes «{viejo}»), ya no sale',
+                              'PRIMERA-A' in texto(pag) and 'AVISO-RELLENO' not in texto(pag), texto(pag))
+                    ctx.close()
         except Exception as e:
             comprobar('las partidas de prueba llegan al final', False, repr(e)[:300])
         nav.close()

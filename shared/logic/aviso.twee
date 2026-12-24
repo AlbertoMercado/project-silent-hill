@@ -21,15 +21,18 @@
      de que Harlowe cambie de pasaje; el cambio de pasaje lo sigue haciendo Harlowe.
    - Al arrancar, con la preferencia guardada, el aviso se oculta y se pulsa su «Continuar» en cuanto aparece. Harlowe
      elige el pasaje de arranque antes de ejecutar los scripts, así que no se puede cambiar «start»: se salta desde aquí.
+   - VERSION (T-212): número del texto del aviso. Al añadir un tema a shared/aviso/, se sube: quien ocultó un texto anterior
+     vuelve a ver el aviso una vez. 1 = autolesión, muerte y salud mental; 2 = además, sexualidad (T-211).
    La clave es la misma en todos los capítulos (son HTML distintos, pero del mismo sitio) y sobrevive a (restart:), que
    recarga la página. Si localStorage no está disponible, el aviso sale siempre, como antes. */
 (function () {
   var CLAVE = 'project-silent-hill/aviso-oculto';
+  var VERSION = 2;
   function leer() {
-    try { return window.localStorage.getItem(CLAVE) === '1'; } catch (e) { return false; }
+    try { return Number(window.localStorage.getItem(CLAVE)) >= VERSION; } catch (e) { return false; }
   }
   function guardar() {
-    try { window.localStorage.setItem(CLAVE, '1'); } catch (e) { /* sin almacenamiento: no se recuerda */ }
+    try { window.localStorage.setItem(CLAVE, String(VERSION)); } catch (e) { /* sin almacenamiento: no se recuerda */ }
   }
 
   document.addEventListener('click', function (e) {
