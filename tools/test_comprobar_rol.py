@@ -58,6 +58,13 @@ prueba_rutas('arte', ['bible/personajes/marta.md', 'tools/prompt_arte.py', 'web/
 prueba_rutas('diseno-narrativo', ['diseno/arte/personajes/marta.md'], ['diseno/arte/personajes/marta.md'])
 prueba_rutas('arquitectura', ['tools/prompt_arte.py', 'diseno/arte/estilo.md'], ['diseno/arte/estilo.md'])
 
+BORRADORES = ['diseno/_borrador-cap5.md', 'diseno/verdad/_borrador-fragmento-3.md']   # T-209
+prueba_rutas('diseno-capitulos', BORRADORES, [])
+prueba_rutas('diseno-narrativo', BORRADORES, [])
+prueba_rutas('diseno-narrativo', ['diseno/cap4/diseno.md', 'diseno/_plantilla.md'], ['diseno/cap4/diseno.md', 'diseno/_plantilla.md'])
+prueba_rutas('implementacion', ['diseno/_borrador-cap5.md'], ['diseno/_borrador-cap5.md'])
+prueba_rutas('arquitectura', ['diseno/_borrador-cap5.md'], ['diseno/_borrador-cap5.md'])
+
 # --- Coherencia: un prompt de rol por cada rol de roles.json ----------------
 prompts = {f[:-3] for f in os.listdir(os.path.join(cr.ROOT, 'prompts', 'roles')) if f.endswith('.md')}
 comprobar('roles.json y prompts/roles/ tienen los mismos roles', prompts == set(CFG['roles']), (prompts ^ set(CFG['roles'])))

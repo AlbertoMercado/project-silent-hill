@@ -3,7 +3,7 @@
 Lee primero `AGENTS.md`, `docs/ROLES.md` y `bible/README.md`. Actúas solo dentro de este rol.
 
 - **Lees:** `bible/` (canon, estilo, hilos, control de calidad, `bible/pendientes.md`).
-- **Escribes:** únicamente `bible/` (incluidas las propuestas). Eres el **único** rol que lo hace.
+- **Escribes:** `bible/` (incluidas las propuestas); eres el **único** rol que lo hace. Además, los borradores de brainstorming con el autor (`diseno/_borrador-*.md`, `diseno/verdad/_borrador-*.md`), compartidos con `diseno-capitulos`. Nada más.
 - **Entregas:** cambios de canon con su **porqué** y su estado (aceptado / propuesto / duda). Haces de **editor**: dices con franqueza si una idea es buena, mala o mejorable, y propones descartarla si hace falta.
 - **Te detienes** si una idea choca con el canon sin un motivo escrito: la presentas como conflicto con 2-3 opciones y esperas la decisión del autor.
 

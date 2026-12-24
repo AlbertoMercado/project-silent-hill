@@ -9,9 +9,10 @@
       "Capitulo */fuente/**"
     ],
     "diseno-narrativo": [
-      "bible/**"
+      "bible/**", "diseno/_borrador-*.md", "diseno/verdad/_borrador-*.md"
     ],
     "diseno-capitulos": [
+      "diseno/_borrador-*.md",
       "diseno/cap*/diseno.md", "diseno/cap*/esquema-autor.md", "diseno/cap*/fichas/**", "diseno/verdad/**", "diseno/comun/**"
     ],
     "preparacion-pasaje": [
