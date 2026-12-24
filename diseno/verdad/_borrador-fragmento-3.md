@@ -36,11 +36,44 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 
 ## Dudas para el autor
 
-- **F3-1 · ¿Valen las tres hojas?**
+- **F3-1 · ¿Valen las tres hojas?** El autor ha entregado la primera tal como estaba propuesta (2026-12-24), sin decir nada en contra. Se sigue así salvo que diga otra cosa.
 - **F3-2 · Cómo la llama.** Recomendación: en este fragmento, solo «ella» o «la chica gótica», porque todavía no la conoce. El apodo «Cheshire» (D5-ao) nacería después y se decide con el fragmento 5.
 - **F3-3 · La firma.** Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
 - **F3-4 · La reacción al terminar.** Recomendación, con la misma temporal que el fragmento 2 (`_cheshire`, presente o ausente): Samantha piensa en Cheshire («¿Es… ella?»), nunca en sí misma (C5). Si está con ella, Cheshire no se burla: guarda silencio y mira para otro lado (siembra H-16).
 
+- **F3-5 · «Ni siquiera le di las gracias».** El texto del autor se queda en «No me salían las palabras». Propuesta: añadir esa frase al final de la hoja, dicha de pasada.
+- **F3-6 · El aspecto de la chica.** El texto da el pelo oscuro, la camiseta negra, el pantalón vaquero corto y las medias a rayas. Propuesta: sumar la **sonrisa de la camiseta** y los **guantes hasta el codo** (CHE-02), que son lo que más señala a Cheshire. Los ojos, para la cafetería, cuando la tiene cerca.
+- **F3-7 · Los dibujos, rotos o pisoteados.** Aquí se los rompen; JUS-04 dice que se los pisotearon. Propuesta: que el cuaderno caiga a sus pies, uno lo pise y otro lo coja y lo rompa. Así caben las dos cosas y no cambia el canon.
+
+## Notas de editor sobre la hoja 1 · PROPUESTA (para preparacion-pasaje)
+
+- **Funciona:** el tono de quien no se queja («habría sido soportable»); el gato enfurecido, que siembra el dibujo de la cafetería; que ella le devuelva el cuaderno y le pida perdón por las hojas rotas; las dos amigas (SAM-15).
+- **Rima con el fragmento 2, sin subrayarla:** allí Samantha tiende la mano a Sara y la rechazan; aquí vuelve a tenderla, y él la acepta sin poder hablar.
+- **Una sola imagen animal:** «una fiera a punto de saltar contra su presa» y «un gato enfurecido» van seguidas y se restan fuerza. Quedarse con el gato y con la espalda arqueada (JUS-04).
+- **«Mi propia integridad»** suena a informe: «ahora también iban a por mí».
+- **Recortar el principio:** «no sé cómo empezó», «ni podría decir por qué» y «no lo sé» repiten la duda. Con una basta.
+- **Correcciones:** «incapie» → «ponían más empeño» («hincapié» es insistir con palabras); «delante mía» → «delante de mí»; «irnconta» → «ir contra»; «ya no era solo mis cosas» → «ya no eran solo mis cosas»; «cuando pasan» → «cuando pasaban»; «apunto» → «a punto»; «esos solo les hacía» → «eso solo les hacía».
+
 ## Texto del autor
+
+### Hoja 1 · La defensa (literal, 2026-12-24)
+
+"No sé cómo empezó. Ni tampoco podría decir por qué. Supongo que como siempre fui alguien escuálido, poco dado a los deportes, más pálido de lo normal, tal vez, eso hiciera que acabara distanciándome de los demás niños de mi edad. 
+Siempre me gustaron más las artes que los deportes. Desde que puedo hacer memoria siempre he tenido un cuaderno de dibujo en mis manos. Siempre me gustó dibujar, me ayuda a despejarme. Cualquier cosa me vale, un paisaje, un animal o personas. 
+De alguna manera, eso parecía molestar aún más que el hecho de no practicar deportes, o salir con las bicis por la ciudad... No lo sé, pero un día de repente un grupo de chicos decidieron quitarme mi cuaderno, lo escondían por el colegio. O mi mochila. Cualquier cosa les valía... Así es como empezó, si solo hubiera sido eso, habría sido soportable, pero cuando comenzó el instituto... 
+Se volvió una pesadilla. Ya no era solo mis cosas, ahora también les divertía irnconta mi propia integridad. Me empujaban cuando pasan por mi lado, me ponían la zancadilla cuando pasaba. El resto se reía, entonces los demás ponían más incapie en sus acciones.
+Así pasaron los primeros años de instituto. Los peores años de mi vida... y así habrían seguido de no ser por ella. Un día mientras caminaba por el pasillo tropecé con el pie de uno de aquellos chicos que solo buscaba impresionar chicas. Caí de bruces contra el suelo. Mi cuaderno salió disparado hasta sus pies. Uno de ellos lo cogió y empezó a romper mis dibujos. Me levanté, les supliqué que pararan, pero esos solo les hacía más gracia, entonces escuché su voz. Cualquiera la habría escuchado. Una figura se colocó delante mía
+Chica: ¡Ya está bien! ¿Qué demonios creéis que estáis haciendo?
+Los chicos comenzaron a reírse. Incluso uno de ellos intentó empujarla, pero lejos de achantarse, ella respondió al empujon. El chico chocó contra las taquillas. La chica aunque era más pequeña en estatura su postura corporal la hacía parecer una fiera apunto de saltar contra su presa. Su pelo oscuro, su camiseta negra, pantalón vaquero corto con una medias a rayas. Desde mi perspectiva parecía un gato enfurecido. Los chicos que estaban al lado dieron un paso atrás. Ella dio un paso hacia ellos y le arrebató el cuaderno de las manos
+Chica: Y más os vale no volver a molestar a los demás!
+Luego se volvió hasta mi, se agachó para ofrecerme el cuaderno
+Chica: Toma, siento que te hayan roto algunas hojas...
+No me salían las palabras. Ella se incorporó de nuevo cuando otras dos chicas se acercaron. Ella les sonrió mientras hacía gestos de que no había sido nada y se fueron las tres por el pasillo."
+
+### Hoja 2 · Los días siguientes
+
+(pendiente)
+
+### Hoja 3 · La cafetería
 
 (pendiente)
