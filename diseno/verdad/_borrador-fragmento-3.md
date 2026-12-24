@@ -45,8 +45,8 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - ~~**F3-6 · El aspecto de la chica.**~~ **ACORDADO (autor, 2026-12-24).** El texto da el pelo oscuro, la camiseta negra, el pantalón vaquero corto y las medias a rayas. Se suman la **sonrisa de la camiseta** y los **guantes hasta el codo** (CHE-02), que son lo que más señala a Cheshire. Los ojos, para la cafetería, cuando la tiene cerca.
 - ~~**F3-7 · Los dibujos, rotos o pisoteados.**~~ **ACORDADO (autor, 2026-12-24).** Aquí se los rompen; JUS-04 dice que se los pisotearon. El cuaderno cae a sus pies, uno lo pisa y otro lo coge y rompe los dibujos. Así caben las dos cosas y no cambia el canon.
 
-- **F3-8 · Que huya más de una vez.** La hoja 2 cuenta una sola huida, y JUS-04 dice que la rehuía. Propuesta: cerrar la hoja con «No fue la única vez».
-- **F3-9 · Qué es lo que no consigue plasmar.** Propuesta: no decirlo en la hoja 2 y pagarlo en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
+- ~~**F3-8 · Que huya más de una vez.**~~ **ACORDADO (autor, 2026-12-24).** La hoja 2 cuenta una sola huida, y JUS-04 dice que la rehuía. La hoja se cierra con «No fue la única vez».
+- ~~**F3-9 · Qué es lo que no consigue plasmar.**~~ **ACORDADO (autor, 2026-12-24).** No se dice en la hoja 2 y se paga en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
 
 ## Notas de editor sobre la hoja 2 · PROPUESTA (para preparacion-pasaje)
 
