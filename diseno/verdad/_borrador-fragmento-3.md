@@ -41,9 +41,9 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - **F3-3 · La firma.** Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
 - **F3-4 · La reacción al terminar.** Recomendación, con la misma temporal que el fragmento 2 (`_cheshire`, presente o ausente): Samantha piensa en Cheshire («¿Es… ella?»), nunca en sí misma (C5). Si está con ella, Cheshire no se burla: guarda silencio y mira para otro lado (siembra H-16).
 
-- **F3-5 · «Ni siquiera le di las gracias».** El texto del autor se queda en «No me salían las palabras». Propuesta: añadir esa frase al final de la hoja, dicha de pasada.
-- **F3-6 · El aspecto de la chica.** El texto da el pelo oscuro, la camiseta negra, el pantalón vaquero corto y las medias a rayas. Propuesta: sumar la **sonrisa de la camiseta** y los **guantes hasta el codo** (CHE-02), que son lo que más señala a Cheshire. Los ojos, para la cafetería, cuando la tiene cerca.
-- **F3-7 · Los dibujos, rotos o pisoteados.** Aquí se los rompen; JUS-04 dice que se los pisotearon. Propuesta: que el cuaderno caiga a sus pies, uno lo pise y otro lo coja y lo rompa. Así caben las dos cosas y no cambia el canon.
+- ~~**F3-5**~~ **ACORDADO (autor, 2026-12-24):** tras «No me salían las palabras», se añade «Ni siquiera le di las gracias», dicho de pasada.
+- ~~**F3-6 · El aspecto de la chica.**~~ **ACORDADO (autor, 2026-12-24).** El texto da el pelo oscuro, la camiseta negra, el pantalón vaquero corto y las medias a rayas. Se suman la **sonrisa de la camiseta** y los **guantes hasta el codo** (CHE-02), que son lo que más señala a Cheshire. Los ojos, para la cafetería, cuando la tiene cerca.
+- ~~**F3-7 · Los dibujos, rotos o pisoteados.**~~ **ACORDADO (autor, 2026-12-24).** Aquí se los rompen; JUS-04 dice que se los pisotearon. El cuaderno cae a sus pies, uno lo pisa y otro lo coge y rompe los dibujos. Así caben las dos cosas y no cambia el canon.
 
 ## Notas de editor sobre la hoja 1 · PROPUESTA (para preparacion-pasaje)
 
