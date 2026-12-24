@@ -37,8 +37,8 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 ## Dudas para el autor
 
 - **F3-1 · ¿Valen las tres hojas?** El autor ha entregado la primera tal como estaba propuesta (2026-12-24), sin decir nada en contra. Se sigue así salvo que diga otra cosa.
-- **F3-2 · Cómo la llama.** Recomendación: en este fragmento, solo «ella» o «la chica gótica», porque todavía no la conoce. El apodo «Cheshire» (D5-ao) nacería después y se decide con el fragmento 5.
-- **F3-3 · La firma.** Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
+- **F3-2 · Cómo la llama.** El texto del autor lo cumple: «ella» y la etiqueta «Chica:», sin apodo. Recomendación: en este fragmento, solo «ella» o «la chica gótica», porque todavía no la conoce. El apodo «Cheshire» (D5-ao) nacería después y se decide con el fragmento 5.
+- **F3-3 · La firma.** Va firmado (autor, mensaje 21); con F3-10, su nombre solo se lee en la firma. El texto del autor no la incluye: se añade al final. Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
 - **F3-4 · La reacción al terminar.** Recomendación, con la misma temporal que el fragmento 2 (`_cheshire`, presente o ausente): Samantha piensa en Cheshire («¿Es… ella?»), nunca en sí misma (C5). Si está con ella, Cheshire no se burla: guarda silencio y mira para otro lado (siembra H-16).
 
 - ~~**F3-5**~~ **ACORDADO (autor, 2026-12-24):** tras «No me salían las palabras», se añade «Ni siquiera le di las gracias», dicho de pasada.
@@ -48,9 +48,9 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - ~~**F3-8 · Que huya más de una vez.**~~ **ACORDADO (autor, 2026-12-24).** La hoja 2 cuenta una sola huida, y JUS-04 dice que la rehuía. La hoja se cierra con «No fue la única vez».
 - ~~**F3-9 · Qué es lo que no consigue plasmar.**~~ **ACORDADO (autor, 2026-12-24).** No se dice en la hoja 2 y se paga en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
 
-- **F3-10 · La etiqueta «Justin:» en su frase.** Es la primera vez que se leería su nombre, a mitad de la escena, y gasta la firma (F3-3). Propuesta: la etiqueta **«Yo:»**, en su color.
-- **F3-11 · Los ojos (paga F3-9).** El texto ya los describe de cerca. Propuesta: añadir detrás «Eso era lo que le faltaba al dibujo».
-- **F3-12 · La bandeja.** El texto dice «un pequeño golpe en la mesa». Propuesta: «el golpe de una bandeja contra la mesa», como en JUS-04.
+- ~~**F3-10 · La etiqueta «Justin:» en su frase.**~~ **ACORDADO (autor, 2026-12-24).** Es la primera vez que se leería su nombre, a mitad de la escena, y gasta la firma (F3-3). Se usa la etiqueta **«Yo:»**, en su color.
+- ~~**F3-11 · Los ojos (paga F3-9).**~~ **ACORDADO (autor, 2026-12-24).** El texto ya los describe de cerca. Se añade detrás «Eso era lo que le faltaba al dibujo».
+- ~~**F3-12 · La bandeja.**~~ **ACORDADO (autor, 2026-12-24).** El texto dice «un pequeño golpe en la mesa». Queda: «el golpe de una bandeja contra la mesa», como en JUS-04.
 
 ## Notas de editor sobre la hoja 3 · PROPUESTA (para preparacion-pasaje)
 
