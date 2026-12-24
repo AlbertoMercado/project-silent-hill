@@ -45,6 +45,15 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - ~~**F3-6 · El aspecto de la chica.**~~ **ACORDADO (autor, 2026-12-24).** El texto da el pelo oscuro, la camiseta negra, el pantalón vaquero corto y las medias a rayas. Se suman la **sonrisa de la camiseta** y los **guantes hasta el codo** (CHE-02), que son lo que más señala a Cheshire. Los ojos, para la cafetería, cuando la tiene cerca.
 - ~~**F3-7 · Los dibujos, rotos o pisoteados.**~~ **ACORDADO (autor, 2026-12-24).** Aquí se los rompen; JUS-04 dice que se los pisotearon. El cuaderno cae a sus pies, uno lo pisa y otro lo coge y rompe los dibujos. Así caben las dos cosas y no cambia el canon.
 
+- **F3-8 · Que huya más de una vez.** La hoja 2 cuenta una sola huida, y JUS-04 dice que la rehuía. Propuesta: cerrar la hoja con «No fue la única vez».
+- **F3-9 · Qué es lo que no consigue plasmar.** Propuesta: no decirlo en la hoja 2 y pagarlo en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
+
+## Notas de editor sobre la hoja 2 · PROPUESTA (para preparacion-pasaje)
+
+- **Funciona:** «mis manos se movían solas»; que la mire porque el dibujo no le sale, y no porque sí; que ella regañe a sus amigas; que sea corta. Que se ajuste la sudadera y salga andando sin mirar es el mismo gesto del cap. 3 y del epílogo del cap. 4 (JUS-01, D4-34): no se subraya.
+- **Repeticiones:** «los días siguientes… aquel día» y «no podía dejar… no podía evitarlo». Con una de cada basta.
+- **Correcciones:** «Escucha» → «Escuché»; «murmuros» → «murmullos»; «como ella reprochaba a sus amigas por ello» → «cómo ella regañaba a sus amigas»; «final del clase» → «final de la clase»; «No supe reaccionar solo aparté» → «No supe reaccionar; solo aparté»; «hacia mi» → «hacia mí».
+
 ## Notas de editor sobre la hoja 1 · PROPUESTA (para preparacion-pasaje)
 
 - **Funciona:** el tono de quien no se queja («habría sido soportable»); el gato enfurecido, que siembra el dibujo de la cafetería; que ella le devuelva el cuaderno y le pida perdón por las hojas rotas; las dos amigas (SAM-15).
@@ -70,9 +79,9 @@ Luego se volvió hasta mi, se agachó para ofrecerme el cuaderno
 Chica: Toma, siento que te hayan roto algunas hojas...
 No me salían las palabras. Ella se incorporó de nuevo cuando otras dos chicas se acercaron. Ella les sonrió mientras hacía gestos de que no había sido nada y se fueron las tres por el pasillo."
 
-### Hoja 2 · Los días siguientes
+### Hoja 2 · Los días siguientes (literal, 2026-12-24)
 
-(pendiente)
+"Los días siguientes no podía dejar de pensar en aquel día. Cada vez que tenía una hoja delante no podía evitarlo, mis manos se movían solas dibujando aquella figura felina. Pero había algo que no conseguía plasmar. Así que me fijé cada vez más en ella. En clase, en los pasillos, cualquier lugar donde nos cruzáramos. No era ni siquiera consciente de que la observaba hasta que un día sus amigas me pillaron mirando. Al menos me di cuenta cuando las vi señalarme mientras murmuraban. Ella se giró hacia mí. No supe reaccionar solo aparté la mirada. Escucha las risas entre murmuros, pero también como ella reprochaba a sus amigas por ello. Cuando sonó el timbre que marcaba el final del clase, ella se levantó y se acercó hacia mi. Me entró el pánico, nunca había sabido cómo relacionarme con los demás, solo me ajusté la sudadera cogí mis cuadernos y salí andando sin mirar."
 
 ### Hoja 3 · La cafetería
 
