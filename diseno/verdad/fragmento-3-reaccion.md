@@ -54,9 +54,13 @@ Texto plano: la implementación lo traduce a Harlowe. -->
 **Texto común (todos los casos)**
 Samantha se queda mirando la firma. Justin. Repasa el nombre con la yema de los dedos, despacio, letra a letra. No le dice nada y, sin embargo, le cuesta apartar la mano.
 **Caso 1. Con Cheshire y las tres charlas (`_cheshire` es `"presente"`, `_charlas_dibujo` es `"completas"`)**
+
 (text-colour:yellow)[Samantha:] —Él es quien hizo el dibujo, entonces, ¿verdad?
+
 **Caso 2. Con Cheshire, sin las tres charlas (`_cheshire` es `"presente"`, `_charlas_dibujo` es `"incompletas"`)**
+
 (text-colour:yellow)[Samantha:] —¿Habla de ti? —Levanta el diario—. ¿Quién es este chico?
+
 **Casos 1 y 2. La respuesta**
 Cheshire la mira y parpadea un par de veces. Luego mira el diario, y de nuevo a Samantha.
 
