@@ -460,7 +460,7 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
 ### Lo que arrastra
 - ~~**D5-ak · El nombre.**~~ Resuelto por el autor (mensaje 21): el diario **va firmado por Justin**. Es la primera vez que se lee su nombre (JUS-02).
   - **D5-am · Si lo ha leído antes de hablar con él · PROPUESTA:** Samantha le pregunta: «¿Justin?». Él levanta la vista, con esperanza. «Lo leí en un diario…». Y la esperanza se apaga. Sustituye al «Ni después de ver el dibujo» para ese jugador, o se suma a él.
-- **D5-al · Por qué existe ese diario en la mente de Samantha · PROPUESTA:** porque lo leyó. Puede ser lo que Justin quería enseñarle en la azotea («quiero enseñarte algo», SAM-16, sin decidir hasta hoy). No se dice en este capítulo.
+- **D5-al · Por qué existe ese diario en la mente de Samantha · DUDA (no bloquea):** lo que Justin quería enseñarle era su cuaderno de dibujos (mensaje 49, JUS-08), no el diario. Falta decir cómo conoce ella el diario, o dejarlo sin explicar. No se dice en este capítulo.
 - **Los soportes no eligen fragmento (M-11):** cada uno muestra el siguiente sin leer. El diario de Justin puede salir en la biblioteca o en la galería, según lo que traiga el jugador.
 - **Canon (T-207):** M-11 (tabla), SAM-15, CHE-09, CHE-16, JUS-02, JUS-04, H-11, H-13, H-15 y P-002.
 
@@ -514,7 +514,7 @@ La nota del vestuario es una **escena aparte** del cap. 6 y no cuenta como fragm
   - *Valoración:* sigue la regla de M-11 (Hartmann solo escribe lo que vio y oyó) y une la tragedia con el ingreso sin cambiar de voz. Que Justin tenga miedo y pida ayuda deja claro que quería vivir (JUS-05).
   - **Lo que ella cree y lo que pasó · PROPUESTA:** en el canon sí reaccionó: le tapó la herida con su camiseta y llamó a urgencias (SAM-16). Ella dice «no supe qué hacer», y Hartmann anota al lado que la llamada salió de su teléfono. La culpa queda desmentida sin que nadie la discuta.
   - **El hueco del «gracias…» · PROPUESTA:** Hartmann le pregunta qué fue lo último que le dijo Justin, y ella no contesta. Lo guarda Cheshire hasta la confrontación (H-16).
-  - **El cuaderno de Justin · PROPUESTA:** entre lo recogido en la azotea; era lo que quería enseñarle (D5-al).
+  - **El cuaderno de Justin:** era lo que quería enseñarle · ACORDADO (mensaje 49, JUS-08). Que conste entre lo recogido en la azotea · PROPUESTA.
   - PROPUESTA: dos páginas, la noche en el hospital y los años en Blackwood. Aquí se lee por fin el nombre de Samantha.
 - ~~**D5-aq · El corte que ella le hace a Justin.**~~ **Se quita** (autor, mensaje 24): Samantha nunca le hizo daño. Su culpa nace de la discusión y de haberle dejado ver las cicatrices.
 - **Canon (T-207):** M-11, SAM-15, SAM-16, JUS-05 y P-002.
@@ -808,3 +808,9 @@ Sobre cuándo empezó Justin a hacerse heridas (P-15; canon en JUS-05) y quién 
 
 > 1 - no empieza "nunca" es solo la vez que queda con Samantha no es por intencion, quiere hacer las paces con ella, pero en lo que ella tarda en llegar le acaban pudiendo los pensamientos intrusivos
 > 2 - si, la dice Cheshire
+
+### Mensaje 49 (2026-12-24)
+
+Sobre qué quería enseñarle Justin a Samantha en la azotea (P-18; canon en JUS-08):
+
+> Su cuaderno de dibujos me vale

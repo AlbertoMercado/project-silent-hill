@@ -19,7 +19,7 @@ _Actualizado: 2026-12-24, tras pasar al canon lo acordado del cap. 5 (T-207, ram
    - las tres zonas, unidas también por el pasillo del servicio, con **escalera de servicio** a la primera planta (D5-bi). Revisar si el despacho sigue perdiéndose con el hall bloqueado;
    - qué salas dan al hall: en ellas se leen los ruidos de la mujer (D5-bi).
 3. Repasar con él los puntos en PROPUESTA o DUDA. Los que más pesan: si la discusión exige haber hablado con Justin (D5-ab); si la mujer se va del hall con «Medianoche»; si Justin llama «Cheshire» a la chica (D5-ao); si Samantha le dice «¿Justin?» (D5-am); si el trato se acepta bajando al sótano (D5-bc). Menores: D5-aw, D5-bb y D5-bd.
-4. Con el canon ya al día (T-207), preguntar al autor P-18 (qué quería enseñarle Justin; hace falta para el fragmento 6) y P-17 (`bible/pendientes.md`; las escribe diseno-narrativo). Después, `diseno/cap5/esquema-autor.md` (los mensajes literales del borrador), `diseno/cap5/diseno.md` y los esqueletos de ficha.
+4. Con el canon ya al día (T-207), preguntar al autor P-17 (`bible/pendientes.md`; las escribe diseno-narrativo). Después, `diseno/cap5/esquema-autor.md` (los mensajes literales del borrador), `diseno/cap5/diseno.md` y los esqueletos de ficha.
 5. Comprobaciones: `tools/comprobar_flujo.sh`; en el diseño, tabla de recorridos de la cordura, la Verdad y la afinidad aliada (T-038).
 
 **Dónde se quedó:**
