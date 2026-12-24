@@ -1,9 +1,8 @@
 ---
 id: comun/aviso-contenido
 capitulo: aviso
-estado: implementada
+estado: esqueleto
 pasaje: Aviso de contenido
-aprobacion: 2026-12-13
 tipo: escena
 personajes: []
 lugares: []
@@ -20,7 +19,10 @@ De T-039 (decidido por el autor, 2026-11-10 y 2026-11-27): los temas, el recurso
 De diseno/cap3/diseno.md, «Piezas comunes»: en el cap. 3, «Continuar» va a Recapitulación.
 Canon que limita el texto: C5 y N8 (bible/control-calidad.md); M-06, M-07, M-11; JUS-05, SAM-15; bible/estilo.md (anglicismos, moraleja).
 Formato: shared/style/base.css (.titulo y el margen del texto solo con escena-sin-titulo o escena-principal; T-073).
-No hay texto base del autor: ningún deployment tiene aviso.
+REABIERTA por diseno-capitulos (T-208, 2026-12-24): el cap. 5 trata temas sexuales, y el aviso, común a todos los capítulos, tiene que nombrarlos
+(diseno/_borrador-cap5.md, apartado 4, punto 6, acordado con el autor). Vuelve a esqueleto: «Narración» y «Narración enriquecida» son todavía
+el texto anterior (aprobado el 2026-12-13), el que hoy está en shared/aviso/aviso.twee; sirve de base y se cambia en T-211.
+No hay texto base del autor (T-052): ningún deployment tiene aviso.
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor; T-072). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -30,6 +32,7 @@ Antes de empezar cada capítulo, avisar al jugador, fuera de la ficción, de los
 - Empieza con el título «Aviso» con el formato de «FIN CAPÍTULO N»: `<span class="titulo">Aviso</span>` dentro del texto (decidido por el autor, T-052, DUDA-1).
 - Dice que es una obra de ficción, sin ninguna relación con situaciones o personas reales, como en los avisos habituales de este tipo (decidido por el autor, T-052, DUDA-6 b). Es una frase del mundo real, fuera de la ficción: no dice ni da a entender nada sobre lo que es real dentro del juego (M-06, M-07).
 - Nombra los temas de la historia: la autolesión, la muerte y la salud mental (T-039). «La muerte», sin más: no «de un adolescente» ni «de una persona joven», para no apuntar a JUS-05 (decidido por el autor, T-052, DUDA-7 c). Son temas de la obra; no se atribuyen a ningún personaje.
+- Nombra también el **contenido sexual** (T-208; acordado con el autor, `diseno/_borrador-cap5.md`, apartado 4). Como tema de la historia, igual que los otros: sin decir en qué capítulo sale ni a quién afecta. En la obra se sugiere y no se describe.
 - Da un recurso de ayuda **genérico**, sin números de teléfono ni organizaciones: por ejemplo, hablar con alguien de confianza o llamar a los servicios de emergencia de su país (T-039). Va en un párrafo aparte, al final, justo antes de «Continuar» (decidido por el autor, T-052, DUDA-3 b).
 - Tutea al jugador, como las «Normas del juego» del cap. 1 (decidido por el autor, T-052, DUDA-5 a). Habla fuera de la ficción: EST-01 (presente, tercera persona focalizada en Samantha) no se aplica.
 - Es el mismo texto para todos los capítulos y sale al empezar cada uno: no lee estado, no tiene variantes y no da por hecho cuál es el capítulo ni si el jugador ya lo vio (docs/JUEGO.md §6).
@@ -46,7 +49,8 @@ Antes de empezar cada capítulo, avisar al jugador, fuera de la ficción, de los
 - Números de teléfono, organizaciones o recursos de un país concreto (T-039).
 - Etiquetas clínicas o diagnósticos («negación», «alucinación», nombres de trastornos…) (M-07). Los temas de T-039 no cuentan como etiqueta: los decidió el autor para el aviso.
 - Detallar el método o los instrumentos (N8).
-- Tono de spoiler o de reclamo («escalofriante», «perturbador», «no apto para…» como gancho): no se vende el contenido.
+- Adelantar la historia de Valerie (VAL-06, VAL-08): nada de fotos, chantaje, doble vida, fiestas ni mazmorras. Tampoco presentar el sexo como algo malo o vergonzoso: es un tema más.
+- Tono de spoiler o de reclamo («escalofriante», «perturbador», «no apto para…» como gancho): no se vende el contenido. Si el autor quiere una edad recomendada (DUDA-8), se da como dato, en una frase sobria.
 - Anglicismos: «trigger warning», «TW», «spoiler»… (bible/estilo.md).
 - Una moraleja, un sermón o un consejo de vida, más allá del recurso de ayuda (bible/estilo.md, N8).
 - Nada propio de un capítulo: ni número, ni título de capítulo, ni «este capítulo…» (es el mismo texto para todos).
@@ -85,5 +89,13 @@ Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no ti
 Ninguno: el aviso habla fuera de la ficción y su ficha no admite detalles sensoriales, de ambientación ni de lugar.
 
 ## DUDAS
+- **DUDA-8 · ¿Se recomienda una edad?** (T-208; la decide el autor.) Sería una recomendación suya, no una clasificación oficial (PEGI u otra), y el texto no debe parecerlo.
+  - a) **A partir de 16 años** (recomendada): la autolesión y el sexo están, pero sugeridos, sin escenas explícitas.
+  - b) A partir de 18 años: lo más prudente, aunque da a entender un contenido más explícito que el que hay.
+  - c) Sin edad: solo se nombran los temas y decide cada uno.
+- **DUDA-9 · ¿Cómo se nombra?** (T-208; la decide el autor.)
+  - a) **«…la autolesión, la muerte, la salud mental y el contenido sexual, que se sugiere pero no se muestra»** (recomendada): informa mejor a quien duda si jugar.
+  - b) «…la autolesión, la muerte, la salud mental y la sexualidad», sin más.
+
 <!-- Dudas de diseño abiertas (diseno-capitulos); generacion-pasaje añade las suyas, con 2-3 opciones. -->
-Ninguna: el autor decidió DUDA-1 (título «Aviso»), DUDA-2 (etiquetas), DUDA-3 (recurso aparte), DUDA-5 (tuteo), DUDA-6 (aviso de ficción) y DUDA-7 («la muerte», sin más) en T-052, y están en «Hechos obligatorios». DUDA-4 (opción de no volver a mostrar el aviso) es de arquitectura: T-074.
+Resueltas: el autor decidió DUDA-1 (título «Aviso»), DUDA-2 (etiquetas), DUDA-3 (recurso aparte), DUDA-5 (tuteo), DUDA-6 (aviso de ficción) y DUDA-7 («la muerte», sin más) en T-052, y están en «Hechos obligatorios». DUDA-4 (opción de no volver a mostrar el aviso) es de arquitectura: T-074.
