@@ -1,10 +1,10 @@
 :: Aviso de contenido [no-hud escena-sin-titulo]
 <!-- lee: — | escribe: — («Continuar» y «no volver a mostrar» son de _frag/aviso/continuar, shared/logic/aviso.twee, T-074)
      Aviso común al empezar cada capítulo (T-039, docs/JUEGO.md §6). Es el "start" de cada _historia.twee.
-     Ficha: diseno/comun/aviso-contenido.md (T-052, T-072, T-116; T-053). --><span class="titulo">Aviso</span>
+     Ficha: diseno/comun/aviso-contenido.md (T-052, T-072, T-116; T-053, T-211). --><span class="titulo">Aviso</span>
 Esta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.
 
-La historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.
+La historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz una pausa siempre que lo necesites.
 
 Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.
 

@@ -1,8 +1,9 @@
 ---
 id: comun/aviso-contenido
 capitulo: aviso
-estado: preparada
+estado: implementada
 pasaje: Aviso de contenido
+aprobacion: 2026-12-24
 tipo: escena
 personajes: []
 lugares: []
@@ -21,7 +22,7 @@ Canon que limita el texto: C5 y N8 (bible/control-calidad.md); M-06, M-07, M-11;
 Formato: shared/style/base.css (.titulo y el margen del texto solo con escena-sin-titulo o escena-principal; T-073).
 REABIERTA por diseno-capitulos (T-208, 2026-12-24): el cap. 5 trata temas sexuales, y el aviso, común a todos los capítulos, tiene que nombrarlos
 (diseno/_borrador-cap5.md, apartado 4, punto 6, acordado con el autor). «Narración» lleva ya el segundo párrafo nuevo, del autor
-(2026-12-24, T-211; solo tildes y puntuación corregidas). «Narración enriquecida» es todavía el texto anterior, el de shared/aviso/aviso.twee.
+(2026-12-24, T-211; solo tildes y puntuación corregidas). Aprobado por él ese mismo día e implementado en la rama capitulo-5: se publica con el cap. 5.
 No hay texto base del autor (T-052): ningún deployment tiene aviso.
 Siguiente paso: preparacion-pasaje («Narración», con texto del autor; T-072). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
@@ -69,7 +70,7 @@ Ninguna: es el mismo texto en todos los capítulos (docs/JUEGO.md §6).
 <span class="titulo">Aviso</span>
 Esta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.
 
-La historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz las pausas necesarias siempre que lo necesites.
+La historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz una pausa siempre que lo necesites.
 
 Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.
 
@@ -80,7 +81,7 @@ Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no ti
 <span class="titulo">Aviso</span>
 Esta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.
 
-La historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.
+La historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz una pausa siempre que lo necesites.
 
 Si alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.
 

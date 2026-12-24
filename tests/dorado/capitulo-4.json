@@ -1,8 +1,8 @@
 {
 "aristas": {},
-"inicio": "3cfde17207b6",
+"inicio": "7ed7ee6d4b87",
 "pantallas": {
-"3cfde17207b6": {
+"7ed7ee6d4b87": {
 "camino": [],
 "enlaces": [
 "Continuar",
@@ -10,7 +10,7 @@
 ],
 "entrada": false,
 "errores": [],
-"texto": "AVISO\n\nEsta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.\nLa historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.\nSi alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.\nContinuar\nContinuar y no volver a mostrar este aviso",
+"texto": "AVISO\n\nEsta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.\nLa historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz una pausa siempre que lo necesites.\nSi alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.\nContinuar\nContinuar y no volver a mostrar este aviso",
 "vars": {
 "codigo_capitulo_anterior": "an empty string"
 }
@@ -18,7 +18,7 @@
 },
 "paseos": [
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "5a19c7cc282e",
 "4e08cbe3574e",
@@ -49,7 +49,7 @@
 "20e01148336e"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6805ffa37ee1",
 "7608d5359074",
@@ -72,7 +72,7 @@
 "666ecbf1ba6b"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "47e1545596a2",
 "26c37fa25d8d",
@@ -100,7 +100,7 @@
 "66e58a71e782"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "dcdfb974fe9f",
 "a2347d39b66b",
@@ -121,7 +121,7 @@
 "d5857c6d5278"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "47e1545596a2",
 "26c37fa25d8d",
@@ -207,7 +207,7 @@
 "351a86a520d9"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "5a19c7cc282e",
 "4e08cbe3574e",
@@ -273,7 +273,7 @@
 "0ec66fa7937e"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "5a19c7cc282e",
 "4e08cbe3574e",
@@ -303,7 +303,7 @@
 "88969425763d"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6574f6c80315",
 "4e08cbe3574e",
@@ -350,7 +350,7 @@
 "148da303cdc0"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6805ffa37ee1",
 "7608d5359074",
@@ -382,7 +382,7 @@
 "a23b166d1c27"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "5a19c7cc282e",
 "4e08cbe3574e",
@@ -416,7 +416,7 @@
 "d0ea9bbaa5b2"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6805ffa37ee1",
 "7608d5359074",
@@ -437,7 +437,7 @@
 "54c699fc98ea"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "47e1545596a2",
 "26c37fa25d8d",
@@ -472,7 +472,7 @@
 "f07140b788c5"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6574f6c80315",
 "4e08cbe3574e",
@@ -519,7 +519,7 @@
 "4d9eb83a78e2"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "f003ce910ca3",
 "82697bc7898f",
@@ -561,7 +561,7 @@
 "a7ca2ddcfe85"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "f003ce910ca3",
 "82697bc7898f",
@@ -605,7 +605,7 @@
 "70c9661b1c41"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "5a19c7cc282e",
 "4e08cbe3574e",
@@ -636,7 +636,7 @@
 "059ee1e3702d"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6805ffa37ee1",
 "7608d5359074",
@@ -655,7 +655,7 @@
 "9eb122653d68"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "47e1545596a2",
 "26c37fa25d8d",
@@ -691,7 +691,7 @@
 "3ba1e3af7afb"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "d109ca6aa81c",
 "6cdfb47ef74c",
@@ -736,7 +736,7 @@
 "1e3e5488a120"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "7f0a93b0572f",
 "fe7e79491ea4",
@@ -783,7 +783,7 @@
 "4df862602d9c"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "baea2cbf8198",
 "6624eec58a55",
@@ -807,7 +807,7 @@
 "3c191e1cca16"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "47e1545596a2",
 "26c37fa25d8d",
@@ -877,7 +877,7 @@
 "20e01148336e"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "7f0a93b0572f",
 "fe7e79491ea4",
@@ -905,7 +905,7 @@
 "667647ed0c56"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "dcdfb974fe9f",
 "a2347d39b66b",
@@ -939,7 +939,7 @@
 "ad2577763049"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "7f0a93b0572f",
 "fe7e79491ea4",
@@ -964,7 +964,7 @@
 "7277bfa43a01"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "6805ffa37ee1",
 "7608d5359074",
@@ -995,7 +995,7 @@
 "2910c66f1e69"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "7f0a93b0572f",
 "fe7e79491ea4",
@@ -1013,7 +1013,7 @@
 "78db8ee72f2b"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "dcdfb974fe9f",
 "a2347d39b66b",
@@ -1051,7 +1051,7 @@
 "6962d9bd27b6"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "47e1545596a2",
 "26c37fa25d8d",
@@ -1072,7 +1072,7 @@
 "c132892f5851"
 ],
 [
-"59b6619b22e5",
+"2f57fa96eb4d",
 "61c2ebe0e442",
 "d109ca6aa81c",
 "6cdfb47ef74c",
@@ -8596,6 +8596,18 @@
 "estado.verdad": "the number 0"
 }
 },
+"2f57fa96eb4d": {
+"enlaces": [
+"Continuar",
+"Continuar y no volver a mostrar este aviso"
+],
+"entrada": false,
+"errores": [],
+"texto": "AVISO\n\nEsta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.\nLa historia trata temas que requieren madurez a la hora de afrontarlos, como autolesión, muerte, salud mental y sexualidad. Juega a tu ritmo, sin presión, y haz una pausa siempre que lo necesites.\nSi alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.\nContinuar\nContinuar y no volver a mostrar este aviso",
+"vars": {
+"codigo_capitulo_anterior": "an empty string"
+}
+},
 "2ffb0cf5002e": {
 "enlaces": [
 "Subir hacia las luces de la mansión",
@@ -15799,18 +15811,6 @@
 "estado.registro.verdad": "the string \"0\"",
 "estado.verdad": "the number 1",
 "lectura": "a datamap (with \"fragmento\", \"pagina\", \"paginas\", \"completo\", and 1 other dataname)"
-}
-},
-"59b6619b22e5": {
-"enlaces": [
-"Continuar",
-"Continuar y no volver a mostrar este aviso"
-],
-"entrada": false,
-"errores": [],
-"texto": "AVISO\n\nEsta es una obra de ficción. Los personajes y los hechos que se narran no guardan relación con personas ni situaciones reales.\nLa historia trata temas que pueden resultar difíciles: la autolesión, la muerte y la salud mental. Juega a tu ritmo y haz una pausa siempre que lo necesites.\nSi alguno de estos temas te toca de cerca y estás pasando un mal momento, no tienes por qué afrontarlo a solas: habla con alguien de confianza o, si estás en peligro, llama a los servicios de emergencia de tu país.\nContinuar\nContinuar y no volver a mostrar este aviso",
-"vars": {
-"codigo_capitulo_anterior": "an empty string"
 }
 },
 "5a19c7cc282e": {
