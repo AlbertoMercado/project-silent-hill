@@ -48,6 +48,19 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - ~~**F3-8 · Que huya más de una vez.**~~ **ACORDADO (autor, 2026-12-24).** La hoja 2 cuenta una sola huida, y JUS-04 dice que la rehuía. La hoja se cierra con «No fue la única vez».
 - ~~**F3-9 · Qué es lo que no consigue plasmar.**~~ **ACORDADO (autor, 2026-12-24).** No se dice en la hoja 2 y se paga en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
 
+- **F3-10 · La etiqueta «Justin:» en su frase.** Es la primera vez que se leería su nombre, a mitad de la escena, y gasta la firma (F3-3). Propuesta: la etiqueta **«Yo:»**, en su color.
+- **F3-11 · Los ojos (paga F3-9).** El texto ya los describe de cerca. Propuesta: añadir detrás «Eso era lo que le faltaba al dibujo».
+- **F3-12 · La bandeja.** El texto dice «un pequeño golpe en la mesa». Propuesta: «el golpe de una bandeja contra la mesa», como en JUS-04.
+
+## Notas de editor sobre la hoja 3 · PROPUESTA (para preparacion-pasaje)
+
+- **Funciona:** «nadie se mete contigo si no saben que estás ahí»; que ella se siente porque está todo lleno; que se acerque poco a poco; la cola y las orejas, que son las del dibujo del cap. 3 (`shared/comun/dibujo.twee` y su imagen); la risa. No le da las gracias tampoco aquí, y no se señala.
+- **Los rasgos, repartidos:** en la hoja 1, de un vistazo (la sonrisa de la camiseta, los guantes, las medias); aquí, de cerca (las puntas descoloridas, los ojos, el gato de la camiseta). Que no parezca una lista.
+- **«Negué con la cabeza»** responde a «¿te importa?», así que es un sí. JUS-04 no cambia.
+- **«Es solo una representación»** suena a adulto. Propuesta: «Es… es lo que… lo que transmitías aquella vez… cuando te enfrentaste a esos abusones…».
+- **Repeticiones:** «como de costumbre… como siempre… siempre»; «pequeño golpe… pequeño sobresalto»; «Esperaba que se enfadara» después de «Su voz no parecía enfadada»: con una basta.
+- **Correcciones:** «Alce», «mire», «aparte», «observo», «parpadeo» → «Alcé», «miré», «aparté», «observó», «parpadeó»; «y y»; mayúscula al empezar las preguntas; punto final.
+
 ## Notas de editor sobre la hoja 2 · PROPUESTA (para preparacion-pasaje)
 
 - **Funciona:** «mis manos se movían solas»; que la mire porque el dibujo no le sale, y no porque sí; que ella regañe a sus amigas; que sea corta. Que se ajuste la sudadera y salga andando sin mirar es el mismo gesto del cap. 3 y del epílogo del cap. 4 (JUS-01, D4-34): no se subraya.
@@ -83,6 +96,21 @@ No me salían las palabras. Ella se incorporó de nuevo cuando otras dos chicas 
 
 "Los días siguientes no podía dejar de pensar en aquel día. Cada vez que tenía una hoja delante no podía evitarlo, mis manos se movían solas dibujando aquella figura felina. Pero había algo que no conseguía plasmar. Así que me fijé cada vez más en ella. En clase, en los pasillos, cualquier lugar donde nos cruzáramos. No era ni siquiera consciente de que la observaba hasta que un día sus amigas me pillaron mirando. Al menos me di cuenta cuando las vi señalarme mientras murmuraban. Ella se giró hacia mí. No supe reaccionar solo aparté la mirada. Escucha las risas entre murmuros, pero también como ella reprochaba a sus amigas por ello. Cuando sonó el timbre que marcaba el final del clase, ella se levantó y se acercó hacia mi. Me entró el pánico, nunca había sabido cómo relacionarme con los demás, solo me ajusté la sudadera cogí mis cuadernos y salí andando sin mirar."
 
-### Hoja 3 · La cafetería
+### Hoja 3 · La cafetería (literal, 2026-12-24)
 
-(pendiente)
+"El día había sido normal, como de costumbre. Sin darme cuenta me encontraba como siempre en la cafetería apartado en una mesa, nadie se mete contigo si no saben que estás ahí, por eso siempre buscaba la mesa más apartada. Estaba totalmente inmerso en mi cuaderno cuando un pequeño golpe en la mesa me hizo dar un pequeño sobresalto.
+Chica: ¿puedo sentarme aquí?
+Alce la vista y allí estaba. Era ella. La misma chica, tenía su pelo negro que terminaba en unas puntas descoloridas sobre sus hombros, unos guantes que cubrían los brazos hasta los codos, una camiseta sin mangas con un dibujo de un gato sonriendo. 
+Chica: Perdón... pero es que está todo lleno... ¿te importa?
+Repitió la pregunta, mire alrededor y estaba en lo cierto, la cafetería estaba a rebosar. Negué con la cabeza. Ella me sonrió mientras se sentaba. No nos dijimos nada. Ella se puso a comer aunque pude notar que me miraba, trataba de evitar su mirada, mientras seguía con mi dibujo. Entonces de nuevo escuché su voz.
+Chica: ¿puedo ver alguno de tus dibujos?
+De nuevo me sobresalté. Estaba un poco más cerca mientras lo preguntaba y me miraba con unos ojos azules que parecían más grandes debido al maquillaje gótico que decoraba su rostro. Me pudo el nerviosismo, me incliné sobre el dibujo, pero aquello solo despertó más su curiosidad. Se acercó hasta que nuestros brazos se tocaron
+Chica: Por favor, déjame verlos.
+Entonces me aparte y y le dejé. Ella cogió la hoja y la observo. Frunció el ceño por un momento.
+Chica: ¿se supone que soy yo? Parezco... ¿un gato? ¡Incluso has dibujado una cola! ¡Y las orejas!
+Quise disculparme, pero entonces vi su cara muy cerca de la mía
+Chica: ¿así es como me ves?
+Su voz no parecía enfadada
+Justin: Es... es solo una representación... de... de lo que transmitías aquella vez... cuando te enfrentaste a aquellos abusones... 
+Esperaba que se enfadara, pero en su lugar me miró unos segundos parpadeo, luego miró el dibujo. Y se echó a reír.
+Chica: Así que por eso me mirabas tanto"
