@@ -36,13 +36,13 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 
 ## Dudas para el autor
 
-- **F3-1 · ¿Valen las tres hojas?** El autor ha entregado la primera tal como estaba propuesta (2026-12-24), sin decir nada en contra. Se sigue así salvo que diga otra cosa.
+- ~~**F3-1 · ¿Valen las tres hojas?**~~ **RESUELTA (2026-12-24):** el autor ha escrito las tres como estaban propuestas.
 - **F3-2 · Cómo la llama.** El texto del autor lo cumple: «ella» y la etiqueta «Chica:», sin apodo. Recomendación: en este fragmento, solo «ella» o «la chica gótica», porque todavía no la conoce. El apodo «Cheshire» (D5-ao) nacería después y se decide con el fragmento 5.
 - **F3-3 · La firma.** Va firmado (autor, mensaje 21); con F3-10, su nombre solo se lee en la firma. El texto del autor no la incluye: se añade al final. Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
 - ~~**F3-4 · La reacción al terminar.**~~ **ACORDADO (autor, 2026-12-24)** en lo que dice su texto (abajo, «Reacción al terminar»): Samantha repasa el nombre con los dedos; con Cheshire hay dos versiones, según tuvieran o no **las tres charlas** del cap. 4, y la respuesta es la misma, «¿Eso importa?».
   - **Técnica:** las charlas viajan en el código (`charlas_cap4`, 0 a 3). La reacción pide `_cheshire`, como la del fragmento 2, y una temporal nueva con las charlas, que define el capítulo: hay que añadirla a la tabla de `docs/VERDAD.md` §2 y a `tools/test_verdad.py`. Con 0, 1 o 2 charlas sale la segunda versión.
-  - **PROPUESTA · El cierre:** tras «¿Eso importa?», Samantha no contesta y Cheshire ya mira hacia otro lado. Sustituye al «Menudo cursi» propuesto antes, que sobra con esta respuesta.
-  - **PROPUESTA · Sin Cheshire:** «¿Es… ella?», después de repasar el nombre. Nunca piensa en sí misma (C5).
+  - **ACORDADO (autor, 2026-12-24) · El cierre:** tras «¿Eso importa?», Samantha no contesta y Cheshire ya mira hacia otro lado. Sustituye al «Menudo cursi» propuesto antes, que sobra con esta respuesta.
+  - **ACORDADO (autor, 2026-12-24) · Sin Cheshire:** «¿Es… ella?», después de repasar el nombre. Nunca piensa en sí misma (C5).
 
 - ~~**F3-5**~~ **ACORDADO (autor, 2026-12-24):** tras «No me salían las palabras», se añade «Ni siquiera le di las gracias», dicho de pasada.
 - ~~**F3-6 · El aspecto de la chica.**~~ **ACORDADO (autor, 2026-12-24).** El texto da el pelo oscuro, la camiseta negra, el pantalón vaquero corto y las medias a rayas. Se suman la **sonrisa de la camiseta** y los **guantes hasta el codo** (CHE-02), que son lo que más señala a Cheshire. Los ojos, para la cafetería, cuando la tiene cerca.
@@ -125,3 +125,25 @@ Chica: Así que por eso me mirabas tanto"
 Y en la de reacción con Cheshire, si tuvieron las tres charlas en el capítulo anterior Smanathan diga "él es quien hizo el dibujo entonces verdad?"
 Cheshire la mira parpadeando un par de veces, luego mira el diario, y de nuevo a Samantha. "Eso importa?"
 Y si no tuvieron las charlas, Samantha pregunté si el diario habla de ella y quién es el chico. La respuesta de Cheshire puede ser la misma"
+
+### Reacción al terminar · texto montado, aceptado por el autor (2026-12-24)
+
+Con el texto del autor y las frases propuestas por la IA para unirlo.
+
+**Siempre**
+Samantha se queda mirando la firma. Justin. Repasa el nombre con la yema de los dedos, despacio, letra a letra. No le dice nada y, sin embargo, le cuesta apartar la mano.
+
+**Con Cheshire, si tuvieron las tres charlas**
+Samantha: —Él es quien hizo el dibujo, entonces, ¿verdad?
+
+**Con Cheshire, si no las tuvieron todas**
+Samantha: —¿Habla de ti? —Levanta el diario—. ¿Quién es este chico?
+
+**La respuesta, igual en las dos**
+Cheshire la mira y parpadea un par de veces. Luego mira el diario, y de nuevo a Samantha.
+Cheshire: —¿Eso importa?
+Samantha no sabe qué contestar. Cheshire ya está mirando hacia otro lado.
+
+**Sin Cheshire**
+Vuelve atrás, a la chica de las puntas descoloridas y los guantes hasta el codo.
+Samantha: —¿Es… ella?

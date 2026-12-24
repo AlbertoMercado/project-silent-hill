@@ -8,15 +8,15 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 _Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el aviso de contenido (T-208, T-211 a T-213) y el arranque del fragmento 3 (T-214). Rama `capitulo-5`._
 
-**Abre con:** `Rol: diseno-capitulos. Tarea: T-214`. Si el autor trae ya el croquis de la mansión, `Rol: diseno-capitulos. Tarea: T-038` (`tools/pendientes.py` recomienda T-038, pero su mapa espera al croquis).
+**Abre con:** `Rol: preparacion-pasaje. Tarea: T-216`. Si el autor trae ya el croquis de la mansión, `Rol: diseno-capitulos. Tarea: T-038` (`tools/pendientes.py` recomienda T-038, pero su mapa espera al croquis).
 
-**Qué es T-214:** el fragmento 3 de la Verdad, el diario de Justin. No depende del croquis.
+**Qué es T-216:** poner el texto del autor en las fichas del fragmento 3 de la Verdad, el diario de Justin. No depende del croquis.
 
-**Proceso de T-214:**
-1. Leer `docs/ROLES.md`, `prompts/roles/diseno-capitulos.md`, `diseno/verdad/_borrador-fragmento-3.md` entero y, como modelo, `diseno/verdad/_borrador-fragmento-2.md` y las fichas del fragmento 2. Canon: M-11, SAM-15, JUS-02, JUS-04, CHE-01, CHE-02 y P-002 Parte 3.
-2. Las **tres hojas** ya tienen el texto del autor (2026-12-24). Los retoques F3-5 a F3-12 están aceptados. La reacción (F3-4) ya tiene el texto del autor; **falta su visto bueno al cierre y a la versión sin Cheshire**. F3-2 y F3-3 quedan resueltas con lo hablado. Después, los esqueletos de las fichas. Se guarda literal en el borrador.
-3. Esqueletos de ficha (`fragmento-3-pagina-P.md`, `fragmento-3-reaccion.md`) y tareas para preparacion-pasaje, generacion-pasaje, el autor e implementacion, como T-170 a T-175. Si la reacción usa `_cheshire`, fila nueva en la tabla de `docs/VERDAD.md` (arquitectura).
-4. Comprobaciones: `tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py diseno-capitulos --contra <rama base>`.
+**Proceso de T-216:**
+1. Leer `docs/ROLES.md`, `prompts/roles/preparacion-pasaje.md`, `diseno/verdad/_borrador-fragmento-3.md` entero y las cuatro fichas `diseno/verdad/fragmento-3-*.md`. De modelo, las del fragmento 2.
+2. Aplicar al texto literal los retoques aceptados (F3-5 a F3-12). Las notas de editor son PROPUESTA: enseñar al autor cada hoja pulida y preguntarle la cabecera antes de fijar `narración`.
+3. Fichas en `preparada` y tarea para generacion-pasaje. Un solo estado por subida.
+4. Comprobaciones: `BASE=origin/capitulo-5 tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py preparacion-pasaje --contra HEAD`.
 
 **Proceso de T-038 (cap. 5, «Secretos Ocultos»), cuando haya croquis:**
 1. Leer `diseno/_borrador-cap5.md` entero (la trama, de la llegada al epílogo; los hechos ya están en `bible/`), `diseno/_borrador-estructura-caps4-7.md` y `diseno/cap4/diseno.md` como modelo.
@@ -44,4 +44,5 @@ _Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el 
 |---|---|---|---|---|
 | T-038 | diseno-capitulos | Verdad en fragmentos desde el cap. 4 (M-11 y su tabla; P-002; P-11 = 6). **Cap. 4 hecho** (D4-17 a D4-20: un solo soporte, excepción del autor). Queda el reparto de los caps. 5-7: cada uno con al menos un soporte más de los fragmentos que reparte, compensar a quien sale del cap. 4 con 0 o 1, y el 6 legible en el cap. 7 para quien llegue con 5; el diseño lo demuestra con una tabla de recorridos. Se hace con el diseño de cada capítulo | — | abierta |
 | T-204 | diseno-capitulos | Al diseñar el cap. 5, decidir si la torre de la mansión (EXT-09, visible en el póster y en el avance) se visita o queda cerrada: quien la vea querrá subir. El interior no está fijado en la biblia | — | abierta |
-| T-214 | diseno-capitulos | Fragmento 3 de la Verdad, el diario de Justin: brainstorming con el autor en `diseno/verdad/_borrador-fragmento-3.md` (estructura, voz, reacción y su texto) y, con eso, los esqueletos de ficha (`diseno/verdad/fragmento-3-pagina-P.md` y `fragmento-3-reaccion.md`). Después, los pasos de siempre, como el fragmento 2 (T-170 a T-175) | — | abierta |
+| T-216 | preparacion-pasaje | `narración` de las cuatro fichas del fragmento 3 con el texto literal del autor de `diseno/verdad/_borrador-fragmento-3.md`, los retoques aceptados (F3-5 a F3-12) y las notas de editor, que decide él; DUDA para el autor: la cabecera de las hojas. Después, narración enriquecida, aprobación e implementación, como T-173 a T-175 | — | abierta |
+| T-217 | arquitectura | `docs/VERDAD.md`, tabla de temporales: fila del fragmento 3 con `_cheshire` (`"presente"` o `"ausente"`) y `_charlas_dibujo` (`"completas"` si `charlas_cap4` es 3, `"incompletas"` si no; ficha `diseno/verdad/fragmento-3-reaccion.md`). Comprobar que el cap. 5 recibe las charlas en `$estado's registro`. Los casos de `tools/test_verdad.py`, con la implementación | — | abierta |
