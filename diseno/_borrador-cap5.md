@@ -341,7 +341,7 @@
 ```
 
 - **Con el hall libre** se llega a todo menos al sótano, que solo tiene entrada por el pasillo del servicio: hay que descubrir la parte de atrás de la casa.
-- **Con el hall bloqueado** se sigue llegando a la biblioteca, la habitación, el salón y el sótano. **Solo se pierde el despacho** (la pista del padre), hasta que la mujer se vaya. Abrir la puerta tiene un coste real, pero nadie se queda atascado.
+- **Con el hall bloqueado** se sigue llegando a la biblioteca, la habitación, el salón y el sótano. **Solo se pierde el despacho** (la pista del padre), hasta que la mujer se vaya. *Por revisar con el mapa nuevo:* se puede huir a las tres zonas, y todas tienen que dar al servicio (D5-bi). Abrir la puerta tiene un coste real, pero nadie se queda atascado.
 - **La escalera aparece en el hall,** detrás del cuadro de la entreplanta (D5-be), en el sitio más visible de la casa. El temblor espanta a la mujer y deja el paso libre.
 - **La habitación de Valerie** tiene acceso por los dos lados, para que el descanso esté siempre disponible.
 - **Lo que fija el mensaje 34 (el esquema de arriba aún no lo recoge):** el hall tiene un ala izquierda y un ala derecha en la planta baja, y una primera planta a la que se sube por la gran escalera. PROPUESTA hasta que llegue el croquis: biblioteca y despacho, a la izquierda; salón de baile, a la derecha; habitación de Valerie y galería, arriba.
