@@ -336,7 +336,44 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - **DUDA D5-bj · Los dos tramos:** ¿llevan a la misma galería o a dos zonas separadas de la primera planta? Si son dos, el hall pasa de cinco opciones a seis (D5-ba) y las dos zonas tienen que comunicarse con el pasillo del servicio (D5-bi). **PROPUESTA:** esperar a la hoja de la primera planta.
 - **PROPUESTA D5-bk · El hueco de la torre** cabe detrás del cuadro si este baja hasta el suelo del descansillo, como en el dibujo: se entra andando, sin trepar (D5-be).
 
-### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
+### Croquis del autor · planta baja · AUTOR (mensaje 52, 2026-12-25)
+
+```
+                              [Cocina] ———— [Despensa]
+                                  |
+ [Despacho   (esc. serv. izq.)————+————(esc. serv. dcha.)
+ Sir Faust]        |      pasillo de servicio     |
+     |             |                              |
+ [Biblioteca]——————+                              |
+     |      \————————— [HALL PRINCIPAL] ————— [Salón de baile]
+ (bajada al            (subida a la torre,        (salida secreta)
+  sótano)               tras el cuadro)
+```
+
+- **Hall principal:** a la izquierda, la biblioteca; a la derecha, el salón de baile. La **subida a la torre**, al fondo, donde está el cuadro (D5-be).
+- **Biblioteca:** da al hall, al despacho de Sir Faust y al pasillo de servicio. En un rincón, la **bajada al sótano**.
+- **Despacho de Sir Faust:** solo se entra por la biblioteca.
+- **Salón de baile:** da al hall y al pasillo de servicio. En la pared exterior, la **salida secreta**.
+- **Pasillo de servicio:** une por detrás la biblioteca, la cocina y el salón de baile. En cada extremo, una **escalera de servicio** a la primera planta.
+- **Cocina** (nueva): da al pasillo de servicio y a la **despensa** (nueva), que no tiene otra puerta.
+
+**Comprobado contra lo acordado:**
+- **Las huidas del ataque (D5-bi):** la izquierda y la derecha dan al servicio, y las dos escaleras suben a la primera planta. Falta ver en su croquis que arriba se llegue a ellas.
+- **Con el hall bloqueado no se pierde nada** de la planta baja: el despacho está tras la biblioteca. *Cambia* la propuesta antigua, en la que se perdía.
+- **Los cuatro lugares (D5-w):** sótano, salón y despacho, en su sitio; la habitación de Valerie, arriba.
+- **La biblioteca a la izquierda** encaja con el golpe y con la carrera de Cheshire (D5-ax).
+- **Salas que dan al hall** y muestran los ruidos de la mujer: biblioteca, salón de baile y primera planta.
+
+**Valoración:**
+- **El sótano bajo la biblioteca:** Valerie golpea las paredes a unos pasos de la bajada que evita. Busca por dónde subir al lado de por donde hay que bajar. *Cambia* la idea de que solo se entrara por el servicio: el pasillo deja de ser obligatorio y pasa a ser el camino de quien abre la puerta de la calle, y el de la cocina.
+- **La salida secreta en el salón de baile:** la sala donde la casa se exhibe es por donde ella se escapaba (D5-l).
+
+**Por decidir:**
+- **D5-bl · La rampa del carbón (D5-r)** estaba «al fondo del pasillo del servicio», y el croquis no la tiene. **PROPUESTA:** en la **despensa**, la sala más apartada y sin otro uso todavía.
+- **D5-bm · Cómo se ve la bajada al sótano:** a la vista o escondida. **PROPUESTA:** una puerta corriente en un rincón, a la vista; lo que la señala es que Valerie no la mira ni se acerca.
+- **D5-bn · Para qué sirve la cocina.** PROPUESTA: la norma de la casa escrita para el servicio, o la llegada de Cheshire hambrienta. Sin decidir.
+
+### Mapa de la mansión · PROPUESTA antigua (la sustituyen los croquis del autor)
 
 ```
                         [Torre]
@@ -837,3 +874,7 @@ Sobre los detalles del cuaderno de Justin (JUS-08):
 > pasamos a los croquis, te paso uno del hall principal
 
 (Con la imagen del croquis: descrita en «Croquis del autor · hall principal».)
+
+### Mensaje 52 (2026-12-25)
+
+(Solo la imagen del croquis de la planta baja: descrita en «Croquis del autor · planta baja». Leyenda literal: «Pasillo de Servicio», «Escaleras de Servicio para ir a la primera planta», «Salida secreta», «Subida a la torre», «Bajada al sótano».)
