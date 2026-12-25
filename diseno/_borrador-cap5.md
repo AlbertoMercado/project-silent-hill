@@ -146,6 +146,7 @@
 - ~~**Aviso por el cuerpo «obeso»**~~: el autor lo cambia por un hombre alto (mensaje 10).
 - **El monstruo cambia en 4 fases** (AUTOR, mensaje 10). Samantha tiene que convencer a Valerie para detenerlo; cada acierto lo transforma. Empieza como un hombre alto con máscara de cuero y ropa de ese ambiente, y la última fase es una representación de **su padre, que la mira con desaprobación y decepción**. Las dos centrales, en D5-s: al autor le gusta la idea (mensaje 11).
   - *Valoración:* resuelve el riesgo N8 sin explicaciones. Debajo de la máscara de cuero estaba la mirada del padre: el miedo nunca fue la mazmorra. Cuatro fases y cuatro ataduras encajan una a una. **Sustituye** a la mecánica de turnos y al final «nadie debajo de la máscara», propuestos antes por la IA.
+- **AVISO: el orden de la tabla D5-s, su puesta en escena y D5-v están sustituidos** por «La torre, escena a escena» (mensaje 58).
 - **D5-s · Las fases · ACORDADO** (mensaje 11; las frases son orientativas) (de fuera hacia dentro, de lo desconocido a lo más íntimo):
 
   | Fase | Aspecto | De qué se avergüenza | Lo que Valerie llega a decir (orientativo) |
@@ -437,11 +438,68 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - **Las fotos de familia** pueden heredar la pista del despacho: Sir Faust de niño junto a su propio padre, con la misma mirada de decepción.
 
 **Por decidir:**
-- **D5-bu · El orden de las fases · DUDA.** Las pistas del autor van tocadiscos (1), máscara de cuero (2), sobre (3) y familia (4). Las fases acordadas (D5-s) van cuero (1), cámara (2), invitados (3) y padre (4). **PROPUESTA:** cambiar las fases al orden de las pistas: invitados, cuero, cámara, padre. Va de lo que dicen los demás, a lo que ella hizo, a lo que le hicieron y a su padre. *Lo que cuesta:* el monstruo ya no empieza con la máscara de cuero (mensaje 10).
+- ~~**D5-bu · El orden de las fases.**~~ **ACORDADO (mensaje 58): el de las pistas:** 1, los invitados (la melodía); 2, el cuero; 3, la cámara; 4, el padre. *Sustituye* al orden de D5-s y a que el monstruo empiece con la máscara de cuero (mensaje 10).
 - **D5-bv · Los «recap» · PROPUESTA:** no son un resumen, sino los fragmentos que falten, con su texto fijo (M-11). Invitados y H3 se ofrecen siempre; el despacho, solo a quien entra en el capítulo con Verdad 0 o 1; H1, solo a quien entra con 0. Cada soporte muestra el siguiente sin leer. Quien llega con 2 lee el 3 y el 4 en dos salas; con 1, tres salas; con 0, cuatro. **Todos pueden salir con 4** (T-038).
 - **D5-bw · Dónde dibuja Justin · PROPUESTA:** en el **comedor**, solo, al fondo de una mesa enorme, como en la cafetería. Si estuviera en la habitación de invitados, al encontrar allí el diario se sabría de quién es antes de leerlo, y eso va contra F3-13. *Sustituye* a la propuesta D5-bp.
 - **D5-bx · La sala de reuniones** no tiene acceso con la mujer en el hall, así que la pista 3 se pierde hasta «Medianoche», cuando ella se va. PROPUESTA: dejarlo así, como coste de abrir la puerta; quedan otras tres pistas, que bastan para el final 1 (D5-as).
 - **D5-by · Qué enseña el tocadiscos** (idea para la frase de esa fase): por decidir. PROPUESTA: al ponerlo, el salón se llena de voces que murmuran sobre alguien y enseguida pasan a otra persona; al levantar la aguja, callan.
+
+### La torre, escena a escena · AUTOR (mensaje 58, 2026-12-25)
+
+**Antes del jefe**
+
+| Paso | Qué pasa | Opciones |
+|---|---|---|
+| 1. La llegada | la torre es la **torre del reloj**: campanadas insoportables. Ve el mecanismo a un lado. Valerie grita que lo apague, sin que se la vea | acercarse al mecanismo · marcharse |
+| 2. El mecanismo | varios engranajes girando; basta quitar uno | quitar un engranaje · marcharse |
+| 3. El silencio | cuesta, pero sale. Las campanas paran. Valerie está en el centro, en una silla, con las manos a la espalda | acercarse a Valerie · marcharse |
+| 4. Las ataduras | tobillos atados a las patas; manos atadas entre sí y a la silla. «¡Desátame ya!» | desatarla · cortar las cuerdas (con cuchillo) · marcharse |
+| 5. Se aprietan | las dos formas fallan igual: las cuerdas se aprietan más. Un golpe seco: la entrada se ha cerrado | seguir intentándolo (−cordura, se puede repetir) · comprobar la entrada |
+
+**El jefe**
+
+| Fase | Empieza | Qué se ve y se oye | Al superarla se suelta |
+|---|---|---|---|
+| 1, los invitados | al comprobar la entrada | una melodía sin origen que sube hasta doler; quien oyó el tocadiscos la reconoce | las muñecas, de la silla |
+| 2, el cuero | la melodía se corta | un hombre con máscara de cuero, arnés y látigo; no habla, se acerca | las muñecas entre sí: Valerie grita «¡Medianoche!» y él se detiene |
+| 3, la cámara | una risa: «¿Crees que así acaba todo, verdad?» | destellos, clics y miles de fotos que caen del techo | un tobillo |
+| 4, el padre | las fotos se juntan en una figura | Sir Faust, con desprecio y decepción, camina hacia ella: «Valerie…». Quien vio el cuadro lo reconoce | el otro tobillo |
+
+- En la fase 1, además de los diálogos: ayudar a Valerie o intentar abrir (−cordura las dos). En la 2, defenderse con el cuchillo (−1).
+- En cada fase, una sola frase es la buena. Las demás empeoran lo que haya (en la 1, sube el volumen) y cuestan cordura.
+
+**Valoración:**
+- **«Medianoche» no lo arregla todo, y eso es lo mejor de la escena.** La palabra detiene lo que ella eligió (el cuero), pero no lo que le hicieron (las fotos) ni lo que espera su padre. «Una palabra acaba con todo» resulta ser mentira.
+- **Cuatro fases y cuatro nudos** siguen encajando, y es Valerie quien se suelta los últimos: Samantha no la salva, la ayuda.
+- **Las campanadas** enlazan con la palabra que abrió la torre (D5-q). *Cambia:* se paran al quitar el engranaje, no al repetir la palabra.
+- **Poder marcharse cuatro veces** da peso al final 3: se la deja allí sabiendo que pide ayuda. Encaja con su terror en el epílogo (D5-ar).
+
+**Por ajustar:**
+- **D5-bz · Los diálogos · PROPUESTA** (tres frases por fase; el orden en pantalla varía):
+
+  | Fase | La buena (aceptar) | Trampa amable (negar) | Trampa que juzga | Valerie, si acierta |
+  |---|---|---|---|---|
+  | 1 | «Que hablen. Mañana hablarán de otra persona.» | «No pueden hablar de ti. No lo sabe nadie.» | «¿Qué has hecho para que hablen así?» | «Que hablen… ¡Que hablen!» |
+  | 2 | «Tú elegiste estar allí. Y tú decides cuándo termina.» | «Esa no eras tú. Tú no eres así.» | «¿Cómo pudiste meterte en algo así?» | «¡Medianoche! ¡Medianoche!» |
+  | 3 | «Tú no hiciste nada malo. Lo hizo quien te las sacó a escondidas.» | «¡No mires! Haz como si no existieran.» | «No tendrías que haberte dejado ver.» | «Eso… ¡eso me lo hicieron a mí!» |
+  | 4 | «No tienes que ser la hija que él quería.» | «Dile que la de las fotos no eres tú.» | «Pídele perdón. Es tu padre.» | «No necesito que lo apruebes.» |
+
+- **D5-ca · Los errores · PROPUESTA** (−1 cada uno; la frase fallada desaparece, así que hay dos fallos como mucho por fase):
+
+  | Fase | Al negar | Al juzgar |
+  |---|---|---|
+  | 1 | Valerie: «¡Sí que lo saben! ¿No los oyes?». Sube el volumen | Valerie aparta la cara. Entre la música se oye una risa. Sube el volumen |
+  | 2 | Valerie: «Eso es lo que digo siempre…». El látigo suena más cerca | Valerie baja la cabeza, y el hombre asiente despacio. Un paso más |
+  | 3 | Valerie cierra los ojos; los destellos se ven igual. Caen más fotos | Voz: «¿Lo ves? Hasta tu amiga lo dice». Una ráfaga de destellos |
+  | 4 | Valerie: «No soy yo, padre…». Él no la cree. Un paso más | Valerie: «Perdón… perdón…». Él no contesta. Un paso más |
+
+- **D5-cb · Murmullos bajo la melodía · PROPUESTA:** en la fase 1 y en el tocadiscos, voces que cuchichean y pasan enseguida a hablar de otra persona. Con la melodía sola no se puede deducir la frase buena, y la escena no sería justa.
+- **D5-cc · Marcharse · PROPUESTA:** hasta que se cierra la entrada se puede salir y volver, sin coste, y todo sigue como estaba. Solo es el final 3 si después se va por la rampa. El cierre es el punto sin retorno, y el golpe seco ya lo marca.
+- **D5-cd · La cordura · PROPUESTA:** el primer intento de desatarla no cuesta; repetirlo, −1. Con 4 de máximo (M-05) hay que comprobarlo en la tabla de recorridos. Conviene un aviso al subir: la cama de Valerie es el último descanso.
+- **D5-ce · El cuchillo · DUDA:** en la fase 2, ¿la herida de él sale en el antebrazo de Samantha (M-15), como en D5-au? PROPUESTA: sí. Al cortar las cuerdas no hay herida, porque no se hiere a nadie.
+- **D5-cf · El final de la fase 4 · PROPUESTA:** Sir Faust llega hasta ella con la mano levantada. Valerie se suelta el último nudo, se pone en pie y le sostiene la mirada: «No necesito que lo apruebes». Él no cambia de cara; se deshace en fotos, que caen del revés, en blanco. La entrada se abre. Queda el antifaz en el suelo, y Valerie cae de rodillas: enlaza con los finales 1 y 2 (mensaje 26). *Sustituye* a D5-v, donde decía la palabra.
+- **D5-cg · La voz de la fase 3 · PROPUESTA:** no se dice de quién es. Suena a quien hizo las fotos, y el canon tampoco dice quién fue.
+- **Canon (diseno-narrativo):** EXT-09 no dice que la torre tenga un reloj.
 
 ### Mapa de la mansión · PROPUESTA antigua (la sustituyen los croquis del autor)
 
@@ -976,3 +1034,66 @@ Sobre cómo se encuentra la bajada al sótano (D5-bo):
 > me he equivocado al pegar una cosa, perdon, esta es la buena
 
 (Con la imagen de la hoja «Objetos clave»: transcrita en «Objetos clave por sala». El autor pegó antes, por error, otra vez el croquis de la primera planta.)
+
+### Mensaje 58 (2026-12-25)
+
+> Si, el jefe cambia
+>
+> Samantha llega a la torre del reloj, con campanadas sonados que casi parecen querer reventar los timpanos, llevandose las manos a las orejas, trata de fijare en la habitacion tratando de localizar el mecanismo que esta provocando semejante ruido. Samantha puede ver le mecanismo en un lad de la habitación. Por encima de la voz se puede escuchar un grito.
+> Valerie: ¡Apagalo!
+> Samantha trata de mirar por la sala pero no localiza el origen de su voz. Los sonidos se hacen mas intensos. Samantha tiene que apoyar una rodilla en el suelo mientras se aprieta mas las orejas. Els onido es insoportable, aunque no puede verla sigue tambien escuchando los gritos de Valeria pidiendola que apague el sonido.
+> (Samantha puede acercarse al mecanismo o marcharse del lugar)
+>
+> Si samantha se acerca al mecanismo.
+> Samantha corre como puede hasta el mecanismo del reloj. Ve varios engranajes girando con perferta sincronización. Solo tiene que quitar uno y el circuito se romperia.
+> Valerie: ¡Apagalo ya!
+> (Samantha puede quitar un engranaje o marcharse del lugar)
+>
+> Si Samantha quita el engranaje
+> Samantha agarra uno de los engranajes y tira. Tiene que poner casi todo su empeño, pero el engranaje cede y sale. Inmediatamente el sonido atronador de las campanas se detiene. Samantha puede relajarse.
+> Valerie: ¡Aqui!
+> La voz de valirie vuelve a escucharse en el lugar, mas cercana, mas desperada. SAmantha se gira y en la mitad de la habitación puede ver sentada en una silla son las manos a la espalda a Valerie.
+> (Samantha puede acercarse a Valerie o marcharse del lugar)
+>
+> Si Samantha se acerca a Valerie
+> Samanhta se acerca y peude ver mejor la situacion en la que s eencuentra la chica. Sus tobillos estan atados a las patas de la silla. Al girar a su espalda, ve sus manos tambein atadas, entre ellas y a la silla en diferentes nudos.
+> Samantha: ¿Que ha ocurrido?
+> VAlerie: Desatame, vamos desatame ya!
+> (Samantha puede intentar desatarla, si tiene el cuchillo puede tener otra opcion de cortar las cuerdas o marcharse)
+>
+> Si Samantha ayuda a Valerie (ya sea intentando deshacer los nudos o cortarlos)
+> Samantha hace su mayor esfuerzo por deshacer los nudos / Samantha saca su cuchillo bien guardado en su cintura y trata de cortar las cuerdas.
+> El esfuerzo es inutil. En su lugar las cuerdas parecen apretarse mas, haciando que la joven pelirroja suelte un gemido de dolor.
+> Valerie: ¿Que estas haciendo? Tienes que desatarme -grita desesperada mirandola por encima del hombro.
+> Samantha: Lo intento! - dice Samantha nerviosa - Pero no hay manera...
+> Entonces un golpe seco resuena, dejando la pequeña discusión entre ambas en silencio. Ambas alzan la cabeza la entrada a la torre se ha cerrado
+> (Samantha puede seguir intentando desatar a Valerie o comprobar la entrada)
+>
+> Si Samantha sigue intentandolo, no hay mucho cambio, vuelve a intentarlo, Valerie la recrimina de nuevo (este nuevo intento penaliza cordura). Las opciones son las mismas seguir intentando con su coste o ir a la entrada
+>
+> Si samantha va a comprobar la entrada (Comienza el Jefe - Fase 1)
+> Samantha corre por un momento hacia la entrada, el hueco esta totalmente cerrado. Samantha apoya sus manos en la pared fria. Trata de empujar pero no hay manera, la estructura no cede de nuevo.
+> Samantha: Estamos atrapadas...
+> La ansiedad comienza a apoderarse de ella cuando en la sala comienza a escucharse una melodia. (si samantha conoce la pista del salon de baile) Es la misma melodia que ha escuchado antes, pero aqui no sabe ubicar de donde procede.
+> Valerie: ¿Y ahora que?
+> La melodia va incrementando su intensidad. En un momento el volumen vuelve a ser tan alto que resulta hasta doloroso.
+> Valerie: ¡Haz algo!
+> (Las opciones vuelven a ser ayudar a Valerie (coste de cordura), intentar abrir (coste de cordura), otraas opciones de dialogo, donde solo 1 sera la buena, las demas solo provocan que aumente el volumen costando cordura)
+>
+> Fase 2
+> La melodia se para tan repentinamente como ha comenzado a sonar. Samantha jadea. VAlerie suelta un pequeño suspiro, sus muñecas siguen atadas entre ellas pero ahora separadas de la silla. Antes de que puedan siquiera ser consicientes, se escucha otro golpe. Un restañeo contra el suelo. Samantha se gira, de la oscuridad surge una figura imponete. Viste una mascara de cuero que le cubre el rostro, un arnes sobre sobre su pecho y un pantalon de cuero ajustado. Lleva en las manos un latigo que hace resonar contra el suelo.
+> Samantha: ¿Quien eres tu?
+> El hombre no responde. Solo se acerca mientras sigue a cada paso haciendo golpear el latigo contra el suelo. Cada golpe hace crujir la madera.
+> (Aqui entre las opciones se puede añadir una de defenderse con el cuchilo si se tiene, que costara 1 de cordura)
+>
+> Fase 3
+> Valeria: ¡Medianoche! - grita Valerie desesperada - ¡Medianoche! ¡Medianoche!
+> El hombre se detiene. Mientras Valeria nota como sus muñecas se sueltan. SE alivia por un momento las muñecas y luego comienza a forcejear con las ataduras de sus tobillos que aun la retienen. Entonces se escucha una risa.
+> Voz: ¿Crees que asi acaba todo verdad?
+> Un flash. El hombre ha desaparecido. VAlerie y Samantha tienen que parpadear para recupera la visibildiad, pero cuando apenas pueden volver a distinguir algo entre la oscuridad. Otro flash. Y otro. Y otro. Asi a medida que la risa aumenta, los fogonazos de flash y pequeño sonido de una camara llena el lugar. Mils de fotos empiezan a caer del techo. Cada nuevo click y flash libera una nueva foto.
+>
+> Fase 4
+> Los flashes se apagan, el sonido de las fotos se detiene. Valerie consigue soltar uno de sus tobillos. Se masaje por un momento el tobillo mientras suspira, luego pone sus esfuerzos en el último. Una brisa de aire se levanta. Las footos que inundar el suelo se elevan y se juntan formando una figura un humana. Tras un nuevo golpe de aire, las fotos desaparecen y aparece la imagen de un hombre maduro de gesto serio. (Si samantha a revisado el cuadro), El rosotr inconfundible de Sir Faust se erige ante ellas. La cara de Valerie es de puro espanto, mientras lucha con mas ainco en desatarse. Sir Faust no hace mucho, mira con una mezcla de desprecio y decepcion y comienza a caminar hacia ella lentamente.
+> Sir Faust: Valerie....
+>
+> Faltaria definir los dialogos concretos que provocan los cambios de fase asi como los errores
