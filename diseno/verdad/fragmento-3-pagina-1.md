@@ -1,8 +1,8 @@
 ---
 id: verdad/3/pagina/1
 capitulo: verdad
-estado: aprobada
-pasaje:
+estado: implementada
+pasaje: _frag/verdad/3/pagina/1
 aprobacion: 2026-12-25
 tipo: fragmento
 personajes: [justin]

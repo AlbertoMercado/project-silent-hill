@@ -8,11 +8,9 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 _Actualizado: 2026-12-25, al cerrar la sesión del canon del cap. 5 (T-207), el aviso de contenido (T-208, T-211 a T-213) y el arranque del fragmento 3 (T-214). Rama `capitulo-5`._
 
-**Abre con:** `Rol: arquitectura. Tarea: T-217` y, después, `Rol: implementacion. Tarea: T-221`. Ninguna necesita al autor. Si el autor trae ya el croquis de la mansión, `Rol: diseno-capitulos. Tarea: T-038` (`tools/pendientes.py` recomienda T-038, pero su mapa espera al croquis).
+**Abre con:** `Rol: diseno-capitulos. Tarea: T-038` si el autor trae ya el croquis de la mansión. Sin croquis: el fragmento 4 de la Verdad, el diario sin firma (aún sin tarea: abrirla al empezar), con el mismo proceso que el 3 (T-214 a T-221): borrador con el texto literal del autor, esqueletos, `narración`, enriquecida, aprobación e implementación.
 
-**Qué falta del fragmento 3 (el diario de Justin; fichas aprobadas el 2026-12-25):**
-1. T-217 (arquitectura): la fila de `_cheshire` y `_charlas_dibujo` en `docs/VERDAD.md`.
-2. T-221 (implementacion): `shared/verdad/fragmento-3.twee`, con `python3 tools/test_verdad.py` y `python3 tools/comprobar_pasaje.py diseno`. Un solo estado de ficha por subida.
+**Fragmento 3 (el diario de Justin):** implementado. Falta su soporte, en el diseño del cap. 5: el cierre define `_cheshire` y `_charlas_dibujo` (`docs/VERDAD.md` §2) y el soporte no dice de quién es el diario.
 
 **Proceso de T-038 (cap. 5, «Secretos Ocultos»), cuando haya croquis:**
 1. Leer `diseno/_borrador-cap5.md` entero (la trama, de la llegada al epílogo; los hechos ya están en `bible/`), `diseno/_borrador-estructura-caps4-7.md` y `diseno/cap4/diseno.md` como modelo.
@@ -40,5 +38,4 @@ _Actualizado: 2026-12-25, al cerrar la sesión del canon del cap. 5 (T-207), el 
 |---|---|---|---|---|
 | T-038 | diseno-capitulos | Verdad en fragmentos desde el cap. 4 (M-11 y su tabla; P-002; P-11 = 6). **Cap. 4 hecho** (D4-17 a D4-20: un solo soporte, excepción del autor). Queda el reparto de los caps. 5-7: cada uno con al menos un soporte más de los fragmentos que reparte, compensar a quien sale del cap. 4 con 0 o 1, y el 6 legible en el cap. 7 para quien llegue con 5; el diseño lo demuestra con una tabla de recorridos. Se hace con el diseño de cada capítulo | — | abierta |
 | T-204 | diseno-capitulos | Al diseñar el cap. 5, decidir si la torre de la mansión (EXT-09, visible en el póster y en el avance) se visita o queda cerrada: quien la vea querrá subir. El interior no está fijado en la biblia | — | abierta |
-| T-221 | implementacion | Fragmento 3 en `shared/verdad/fragmento-3.twee` (`_frag/verdad/3/pagina/1` a `/3` y `_frag/verdad/3/reaccion`) desde las fichas aprobadas de `diseno/verdad/`, con su test, como T-175. La reacción lee `_cheshire` y `_charlas_dibujo` (T-217). Mirar si los caps. 3 y 4 pueden llegar a ofrecerlo y qué cambia en sus HTML y dorados | — | abierta |
 | T-219 | diseno-narrativo | `bible/estilo.md`: anotar que sobre el papel de la Verdad (`.pagina-libro`) la etiqueta de Justin va en `#8a5018`, como el ocre de Samantha (`#c0803a` no se lee bien) | — | abierta |
