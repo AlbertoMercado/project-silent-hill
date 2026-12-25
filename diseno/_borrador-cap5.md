@@ -333,7 +333,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - En la pared del descansillo, el **cuadro familiar**, muy alto: el dibujo no llega a su borde superior. En la base del marco, una placa: «Inscripción nombre: Sir Faust, Lady Sophie, Valerie».
 - Del descansillo salen **dos escaleras** a la primera planta: «hacia la primera planta por la izquierda» y «hacia la primera planta por la derecha».
 - No dibuja las dos puertas dobles de la planta baja ni la puerta de la calle; siguen valiendo los mensajes 34 y 35 (D5-az).
-- **DUDA D5-bj · Los dos tramos:** ¿llevan a la misma galería o a dos zonas separadas de la primera planta? Si son dos, el hall pasa de cinco opciones a seis (D5-ba) y las dos zonas tienen que comunicarse con el pasillo del servicio (D5-bi). **PROPUESTA:** esperar a la hoja de la primera planta.
+- ~~**D5-bj · Los dos tramos.**~~ Resuelto por el croquis de la primera planta (mensaje 56): llevan a **dos alas separadas**, izquierda y derecha. El hall pasa de cinco opciones a seis (D5-ba).
 - **PROPUESTA D5-bk · El hueco de la torre** cabe detrás del cuadro si este baja hasta el suelo del descansillo, como en el dibujo: se entra andando, sin trepar (D5-be).
 
 ### Croquis del autor · planta baja · AUTOR (mensaje 52, 2026-12-25)
@@ -378,6 +378,39 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - Una vez abierta, se queda abierta. La opción de examinarla no desaparece hasta que se abre, para que nadie se quede atascado.
   - *Descartado (IA):* que Valerie diga dónde está; un puzle propio con la pista en el despacho.
   - PROPUESTA: el lomo del libro falso, «La Cenicienta», como el cuento de su habitación (D5-q).
+
+### Croquis del autor · primera planta · AUTOR (mensaje 56, 2026-12-25)
+
+```
+ [Baño]        [Baño]                              [Baño]
+    |             |                                   |
+ [Habitación  [Habitación                        [Habitación   [H1]   [H2]
+  de Valerie]  principal]                         invitados]     |      |
+    |             |                                   |          |      |
+ ===== pasillo izquierdo (#) =====[HALL: los]===== pasillo derecho (#) =====
+          |                       [dos tramos]                          |
+      [Comedor] ——————————————————[          ]————[Sala de reuniones]  [H3]
+```
+
+(#) es la escalera de servicio.
+
+- **Ala izquierda:** un pasillo con la habitación de Valerie y la habitación principal, cada una con su baño, el comedor y la escalera de servicio. El comedor da también al hall.
+- **Ala derecha:** un pasillo con la habitación de invitados, con baño, tres habitaciones más (H1, H2 y H3) y la escalera de servicio. La **sala de reuniones** solo da al hall.
+- Las dos alas no se comunican arriba: se cruza por el hall o bajando al pasillo de servicio.
+
+**Comprobado contra lo acordado:**
+- **La huida hacia arriba (D5-bi):** cada pasillo tiene su escalera de servicio, así que nadie queda encerrado. **Todo lo que exigía el mapa se cumple.**
+- **El descanso (D5-x):** a la habitación de Valerie se llega siempre, también con el hall bloqueado.
+- **La sala de reuniones es la única que se pierde con la mujer en el hall:** en ella no puede ir nada imprescindible (ni una pista de fase, ni la Verdad).
+- **Salas que dan al hall** y muestran los ruidos de la mujer: biblioteca, salón de baile, los dos pasillos de arriba, comedor y sala de reuniones.
+- **La galería de retratos no está en el croquis.** En ella iban Justin dibujando (apartado 7) y el segundo soporte de la Verdad (D5-ai).
+
+**Por decidir:**
+- **D5-bp · Dónde va lo de la galería. PROPUESTA:** en la **habitación de invitados**, en el ala derecha. Justin es alguien de paso en una casa que no es la suya; está lejos del sótano (apartado 4) y se llega con el hall bloqueado, así que la Verdad no se pierde.
+- **D5-bq · H1, H2 y H3. PROPUESTA:** dos cerradas con llave y la tercera, H3, entreabierta: la de la discusión (apartado 7). Entre puertas cerradas, la entreabierta llama sola. Las cerradas son una frase en el pasillo, no un pasaje.
+- **D5-br · Comedor. PROPUESTA:** la mesa puesta y las normas de una señorita (postura, silencio, sonrisa), el reverso de la tarjeta del sótano (D5-n). Ayuda a entender a Valerie y no es una pista de fase.
+- **D5-bs · Habitación principal y sala de reuniones · DUDA:** sin función todavía. PROPUESTA: la principal, cerrada con llave; la sala de reuniones, para la escena B (Cheshire se burla de Valerie con la foto) si el hall está libre, y si no, en el pasillo izquierdo.
+- **D5-bt · Los baños. PROPUESTA:** sin pasaje propio; como mucho, una interacción dentro de su habitación.
 
 ### Mapa de la mansión · PROPUESTA antigua (la sustituyen los croquis del autor)
 
@@ -902,3 +935,7 @@ Sobre si la bajada al sótano está a la vista o escondida (D5-bm):
 Sobre cómo se encuentra la bajada al sótano (D5-bo):
 
 > Sí, la estantería
+
+### Mensaje 56 (2026-12-25)
+
+(Solo la imagen del croquis de la primera planta: descrita en «Croquis del autor · primera planta».)
