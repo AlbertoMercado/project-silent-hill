@@ -127,7 +127,7 @@
 
 ### Tras la palabra: la torre o irse · AUTOR (mensaje 8)
 - **El lector elige:** ir a la torre o seguir buscando otra forma de salir.
-- **D5-r · La otra salida · ACORDADO** (mensaje 29): la **rampa del carbón**, en una carbonera al fondo del pasillo del servicio. Estrecha, sucia y sin secretos: por ahí se sale sin haber conocido a nadie. Da al mismo pasillo del cap. 6.
+- **D5-r · La otra salida · ACORDADO** (mensaje 29): la **rampa del carbón**, en la **despensa**, tras la cocina (mensaje 53; antes, una carbonera al fondo del pasillo del servicio). Estrecha, sucia y sin secretos: por ahí se sale sin haber conocido a nadie. Da al mismo pasillo del cap. 6.
   - **Con Cheshire** (cómplice o aliada): ella la ha encontrado («buscando un modo de salir de aquí») y la tiene abierta. Es el camino rápido, y no cuesta nada.
   - **Sin su ayuda** (recelosa u hostil): Samantha tiene que encontrarla y apartar lo que la tapa. El ruido atrae a la mujer: −1 de cordura (M-16).
   - **Antes de salir,** el texto recuerda la torre una vez, sin reproche: una luz bajo una puerta, un silencio. Después no hay ninguna escena con Valerie (mensaje 26).
@@ -369,7 +369,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - **La salida secreta en el salón de baile:** la sala donde la casa se exhibe es por donde ella se escapaba (D5-l).
 
 **Por decidir:**
-- **D5-bl · La rampa del carbón (D5-r)** estaba «al fondo del pasillo del servicio», y el croquis no la tiene. **PROPUESTA:** en la **despensa**, la sala más apartada y sin otro uso todavía.
+- ~~**D5-bl · La rampa del carbón (D5-r).**~~ **ACORDADO (mensaje 53): en la despensa**, la sala más apartada. *Valoración:* las dos salidas quedan en puntas opuestas de la vida de la casa: la de Valerie, en el salón donde se exhibe; la otra, donde solo entra el servicio.
 - **D5-bm · Cómo se ve la bajada al sótano:** a la vista o escondida. **PROPUESTA:** una puerta corriente en un rincón, a la vista; lo que la señala es que Valerie no la mira ni se acerca.
 - **D5-bn · Para qué sirve la cocina.** PROPUESTA: la norma de la casa escrita para el servicio, o la llegada de Cheshire hambrienta. Sin decidir.
 
@@ -878,3 +878,9 @@ Sobre los detalles del cuaderno de Justin (JUS-08):
 ### Mensaje 52 (2026-12-25)
 
 (Solo la imagen del croquis de la planta baja: descrita en «Croquis del autor · planta baja». Leyenda literal: «Pasillo de Servicio», «Escaleras de Servicio para ir a la primera planta», «Salida secreta», «Subida a la torre», «Bajada al sótano».)
+
+### Mensaje 53 (2026-12-25)
+
+Sobre dónde va la rampa del carbón (D5-bl):
+
+> Sí, en la despensa
