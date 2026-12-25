@@ -6,7 +6,7 @@
 
 ## Lo que ya está decidido · ACORDADO (mensajes 20 y 21 de `diseno/_borrador-cap5.md`)
 
-- **Forma:** diario de Justin, **firmado**. Es la primera vez que se lee su nombre. Primera persona y en pasado (EST-01: es un documento).
+- **Forma:** diario de Justin, ~~firmado~~ con su nombre en la parte de atrás (F3-13). Es la primera vez que se lee su nombre. Primera persona y en pasado (EST-01: es un documento).
 - **Qué cuenta, en orden:**
   1. Cómo dibujaba y las burlas de los otros chicos.
   2. Un día, una chica gótica se pone delante para defenderlo.
@@ -51,6 +51,9 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - ~~**F3-8 · Que huya más de una vez.**~~ **ACORDADO (autor, 2026-12-24).** La hoja 2 cuenta una sola huida, y JUS-04 dice que la rehuía. La hoja se cierra con «No fue la única vez».
 - ~~**F3-9 · Qué es lo que no consigue plasmar.**~~ **ACORDADO (autor, 2026-12-24).** No se dice en la hoja 2 y se paga en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
 
+- **F3-13 · El nombre, en la parte de atrás. ACORDADO (autor, 2026-12-25; sustituye a F3-3):** «quitar la firma del contenido y dejarlo en la reaccion, como un nombre en la parte de atras del diario que Samantha vea cuando lo ha cerrado, quien no lo lea entero no sabra de quien es». La hoja 3 termina en «Así que por eso me mirabas tanto». El soporte no puede enseñar la parte de atrás ni decir que hay un nombre.
+  - **PROPUESTA · Texto común de la reacción:** «Samantha cierra el diario. Al darle la vuelta, ve un nombre escrito a lápiz en la parte de atrás, en una esquina: Justin. Lo repasa con la yema de los dedos, despacio, letra a letra; el trazo ha dejado un surco leve en la tapa. No le dice nada y, sin embargo, le cuesta apartar la mano.»
+  - **PROPUESTA · Sin Cheshire** (el diario ya está cerrado): «Vuelve a abrirlo y busca, con un crujido de hojas, a la chica de las puntas descoloridas y los guantes hasta el codo.»
 - ~~**F3-10 · La etiqueta «Justin:» en su frase.**~~ **ACORDADO (autor, 2026-12-24).** Es la primera vez que se leería su nombre, a mitad de la escena, y gasta la firma (F3-3). Se usa la etiqueta **«Yo:»**, en su color.
 - ~~**F3-11 · Los ojos (paga F3-9).**~~ **ACORDADO (autor, 2026-12-24).** El texto ya los describe de cerca. Se añade detrás «Eso era lo que le faltaba al dibujo».
 - ~~**F3-12 · La bandeja.**~~ **ACORDADO (autor, 2026-12-24).** El texto dice «un pequeño golpe en la mesa». Queda: «el golpe de una bandeja contra la mesa», como en JUS-04.

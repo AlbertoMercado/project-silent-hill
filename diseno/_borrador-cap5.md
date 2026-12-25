@@ -458,7 +458,7 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
   - es una escena tierna entre adolescentes, sin nada más.
 
 ### Lo que arrastra
-- ~~**D5-ak · El nombre.**~~ Resuelto por el autor (mensaje 21): el diario **va firmado por Justin**. Es la primera vez que se lee su nombre (JUS-02).
+- ~~**D5-ak · El nombre.**~~ Resuelto por el autor (mensaje 21): el diario **va firmado por Justin** (cambiado el 2026-12-25: sin firma en las hojas; el nombre está en la parte de atrás, JUS-02). Es la primera vez que se lee su nombre (JUS-02).
   - **D5-am · Si lo ha leído antes de hablar con él · PROPUESTA:** Samantha le pregunta: «¿Justin?». Él levanta la vista, con esperanza. «Lo leí en un diario…». Y la esperanza se apaga. Sustituye al «Ni después de ver el dibujo» para ese jugador, o se suma a él.
 - **D5-al · Por qué existe ese diario en la mente de Samantha · DUDA (no bloquea):** lo que Justin quería enseñarle era su cuaderno de dibujos (mensaje 49, JUS-08), no el diario. Falta decir cómo conoce ella el diario, o dejarlo sin explicar. No se dice en este capítulo.
 - **Los soportes no eligen fragmento (M-11):** cada uno muestra el siguiente sin leer. El diario de Justin puede salir en la biblioteca o en la galería, según lo que traiga el jugador.

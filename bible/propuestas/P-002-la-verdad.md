@@ -38,7 +38,7 @@ Historia real de Samantha, tal como la cuentan los fragmentos de la Verdad (M-11
 |---|---|---|---|
 | 1 | Infancia | expediente de Hartmann | ya escrito (cap. 3, Página 1-3; D-18) |
 | 2 | Preadolescencia | grabación de Hartmann (dos sesiones en una cinta; M-11, T-167) | Sus dos sesiones. El colegio, el baño y el tinte entran como lo que Samantha le cuenta; el daño se deduce y nadie nombra el mechón negro (T-169). |
-| 3 | Adolescencia | diario de Justin, firmado | La chica gótica que lo defiende y la cafetería. La describe, pero no dice quién es: completa las pistas de CHE-09. |
+| 3 | Adolescencia | diario de Justin, con el nombre en la parte de atrás | La chica gótica que lo defiende y la cafetería. La describe, pero no dice quién es: completa las pistas de CHE-09. |
 | 4 | Los meses buenos | diario de Samantha, sin firma | Las amigas, Justin y el regalo en la azotea. Su nombre no aparece. |
 | 5 | El baño y la discusión | diario de Justin | Lo que oye desde fuera del baño; las cicatrices y la discusión en la azotea. |
 | 6 | La tragedia, el ingreso y los años encerrada | expediente de Hartmann | Lo que Hartmann vio, lo que Sam le contó al calmarse y lo que dice el atestado. Sin el «gracias…» (P4) y sin diagnósticos (P1, N5). Termina con la sesión en la que ella describe a una joven llamada Cheshire. |
@@ -69,7 +69,7 @@ Ya canon: SAM-07, HAR-07, MAR-06. **El texto es el expediente del cap. 3 (Págin
 
 ### Parte 3 — Adolescencia (instituto, 16 años) · fragmento 3 · `[SPOILER HASTA EL FRAGMENTO 3]`
 *Reescrita por el autor el 2026-12-23 (T-207). Antes era el diario de Samantha.*
-- **Diario de Justin, firmado:** es la primera vez que se lee su nombre (JUS-02).
+- **Diario de Justin:** las hojas no llevan firma. Su nombre está escrito en la parte de atrás, y Samantha lo ve al cerrarlo si lo ha leído entero; es la primera vez que se lee (autor, 2026-12-25; JUS-02).
 - Cuenta cómo dibujaba, las burlas de los otros chicos y cómo un día una **chica gótica** se puso delante para defenderlo (JUS-04). En ningún momento dice que es Samantha: solo describe su aspecto (CHE-01, CHE-02), **sin el llavero**, que aún no existía (CHE-16).
 - Desde entonces la observa cada vez más, pero la rehúye cuando ella intenta acercarse.
 - **La cafetería:** está distraído dibujando y el golpe de una bandeja le hace levantar la vista: «¿Puedo sentarme aquí?». Él asiente. Ella se fija en el dibujo, él trata de ocultarlo, ella insiste y él se lo enseña. Le pregunta si así es como la ve; él, avergonzado, solo dice que es la sensación que le transmitió al defenderlo. Ella se ríe: «Así que por eso me mirabas tanto».

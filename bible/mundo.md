@@ -76,7 +76,7 @@
     |---|---|---|---|
     | 1 | Infancia (8 años) | expediente de Hartmann | ya escrito: cap. 3, Página 1-3 (D-18) |
     | 2 | Preadolescencia (11) | grabación de Hartmann (dos sesiones en una cinta) | lo que ella le cuenta: el colegio, el baño y el tinte; el daño no se cuenta, se deduce; nadie nombra el mechón negro |
-    | 3 | Adolescencia (16) | diario de **Justin**, firmado | la chica gótica lo defiende; la cafetería. Se la describe (CHE-01, CHE-02, sin el llavero), sin nombre ni pista de que sea Samantha; completa las pistas de CHE-09. La reacción de Samantha se queda en Cheshire |
+    | 3 | Adolescencia (16) | diario de **Justin**; su nombre, solo en la parte de atrás (JUS-02) | la chica gótica lo defiende; la cafetería. Se la describe (CHE-01, CHE-02, sin el llavero), sin nombre ni pista de que sea Samantha; completa las pistas de CHE-09. La reacción de Samantha se queda en Cheshire |
     | 4 | Los meses buenos (16-17) | diario de Samantha, **sin firma** | su nombre no aparece; voz que recuerda a Cheshire; termina con el regalo en la azotea y «¡Gracias!» |
     | 5 | El baño y la discusión (17) | diario de **Justin** | ella sin nombre; en el baño, solo lo que él oye; las cicatrices no se describen, y el texto nunca le da la razón a él en lo de la fuerza; termina en la discusión |
     | 6 | La tragedia, el ingreso y los años encerrada (17-21) | expediente de Hartmann | solo lo que él vio, lo que **Sam le cuenta** al calmarse tras el bisturí, y el atestado; sin el «gracias…»; sin diagnósticos |
