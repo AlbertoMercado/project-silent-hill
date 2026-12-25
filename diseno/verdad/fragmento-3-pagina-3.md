@@ -1,9 +1,9 @@
 ---
 id: verdad/3/pagina/3
 capitulo: verdad
-estado: enriquecida
+estado: aprobada
 pasaje:
-aprobacion:
+aprobacion: 2026-12-25
 tipo: fragmento
 personajes: [justin]
 lugares: []
