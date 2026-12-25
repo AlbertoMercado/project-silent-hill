@@ -1,7 +1,7 @@
 ---
 id: verdad/3/pagina/3
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -57,7 +57,44 @@ Tímido y observador. Se fija en lo que dibujaría antes que en lo que siente, y
 Ninguna. Forma fija (M-11): el mismo texto en cualquier capítulo que muestre el fragmento 3.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-24, `diseno/verdad/_borrador-fragmento-3.md`), preparado en T-216 con los retoques F3-9 a F3-12 y la firma (F3-3), las notas de editor y la ortografía. Versión pulida aprobada por él (2026-12-25). Sin cabecera (autor).
+Etiquetas: `Chica:` en morado, el color de Cheshire, como antes de presentarse (bible/estilo.md); `Yo:` en el marrón de Justin oscurecido, `#8a5018`, porque `#c0803a` no se lee bien sobre el papel (como el ocre de Samantha).
+Texto plano: la implementación lo traduce a Harlowe. -->
+<div class="pagina-libro">
+El día había sido normal. Estaba en la cafetería, en la mesa más apartada, como siempre. Nadie se mete contigo si no saben que estás ahí. Estaba totalmente inmerso en mi cuaderno cuando el golpe de una bandeja contra la mesa me sobresaltó.
+
+(text-colour:purple)[Chica:] —¿Puedo sentarme aquí?
+
+Alcé la vista y allí estaba. Era ella. El pelo negro le terminaba en unas puntas descoloridas sobre los hombros. Llevaba los mismos guantes hasta los codos y una camiseta sin mangas con un gato que sonreía.
+
+(text-colour:purple)[Chica:] —Perdón… pero es que está todo lleno… ¿Te importa?
+
+Miré alrededor. Estaba en lo cierto: la cafetería estaba a rebosar. Negué con la cabeza. Ella me sonrió mientras se sentaba. No nos dijimos nada. Se puso a comer, aunque pude notar que me miraba. Yo trataba de evitar su mirada y seguía con mi dibujo. Entonces, de nuevo, escuché su voz.
+
+(text-colour:purple)[Chica:] —¿Puedo ver alguno de tus dibujos?
+
+Estaba un poco más cerca, y me miraba con unos ojos azules que parecían más grandes debido al maquillaje oscuro. Eso era lo que le faltaba al dibujo. Me pudo el nerviosismo y me incliné sobre la hoja, pero aquello solo despertó más su curiosidad. Se acercó hasta que nuestros brazos se tocaron.
+
+(text-colour:purple)[Chica:] —Por favor, déjame verlos.
+
+Me aparté y la dejé. Ella cogió la hoja y la observó. Frunció el ceño por un momento.
+
+(text-colour:purple)[Chica:] —¿Se supone que soy yo? Parezco… ¿un gato? ¡Incluso has dibujado una cola! ¡Y las orejas!
+
+Quise disculparme, pero entonces vi su cara muy cerca de la mía.
+
+(text-colour:purple)[Chica:] —¿Así es como me ves?
+
+Su voz no parecía enfadada.
+
+(text-colour:#8a5018)[Yo:] —Es… es lo que… lo que transmitías aquella vez… cuando te enfrentaste a aquellos abusones…
+
+Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
+
+(text-colour:purple)[Chica:] —Así que por eso me mirabas tanto.
+
+Justin
+</div>
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

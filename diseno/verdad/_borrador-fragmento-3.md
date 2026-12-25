@@ -148,9 +148,9 @@ Samantha no sabe qué contestar. Cheshire ya está mirando hacia otro lado.
 Vuelve atrás, a la chica de las puntas descoloridas y los guantes hasta el codo.
 Samantha: —¿Es… ella?
 
-## Hojas pulidas · PROPUESTA (T-216, preparacion-pasaje, 2026-12-24)
+## Hojas pulidas · ACORDADO (autor, 2026-12-25; T-216)
 
-El texto literal del autor con los retoques aceptados (F3-5 a F3-12) y las notas de editor aplicadas. Pasa a `narración` cuando él lo acepte. **Sin cabecera** (ACORDADO, autor, 2026-12-24).
+El texto literal del autor con los retoques aceptados (F3-5 a F3-12) y las notas de editor aplicadas. Ya está en la `narración` de las fichas, que es la versión que manda. **Sin cabecera** (ACORDADO, autor, 2026-12-24).
 
 ### Hoja 1, pulida
 

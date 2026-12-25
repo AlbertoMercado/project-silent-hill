@@ -1,7 +1,7 @@
 ---
 id: verdad/3/pagina/2
 capitulo: verdad
-estado: esqueleto
+estado: preparada
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -48,7 +48,14 @@ Tímido y observador. Se fija en lo que dibujaría antes que en lo que siente, y
 Ninguna. Forma fija (M-11): el mismo texto en cualquier capítulo que muestre el fragmento 3.
 
 ## Narración
-<!-- Texto del autor. La IA no lo inventa. Lo rellena preparacion-pasaje. -->
+<!-- Texto del autor (2026-12-24, `diseno/verdad/_borrador-fragmento-3.md`), preparado en T-216 con los retoques F3-8 y F3-9, las notas de editor y la ortografía. Versión pulida aprobada por él (2026-12-25). Sin cabecera (autor).
+Texto plano: la implementación lo traduce a Harlowe. -->
+<div class="pagina-libro">
+Los días siguientes no pude dejar de pensar en ella. Cada vez que tenía una hoja delante, mis manos se movían solas, dibujando aquella figura felina. Pero había algo que no conseguía plasmar. Así que me fijé cada vez más en ella. En clase, en los pasillos, en cualquier lugar donde nos cruzáramos.
+No era ni siquiera consciente de que la observaba, hasta que un día sus amigas me pillaron mirando. Me di cuenta cuando las vi señalarme mientras murmuraban. Ella se giró hacia mí. No supe reaccionar; solo aparté la mirada. Escuché las risas entre murmullos, pero también cómo ella regañaba a sus amigas.
+Cuando sonó el timbre que marcaba el final de la clase, ella se levantó y se acercó hacia mí. Me entró el pánico. Nunca había sabido cómo relacionarme con los demás. Solo me ajusté la sudadera, cogí mis cuadernos y salí andando sin mirar.
+No fue la única vez.
+</div>
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->

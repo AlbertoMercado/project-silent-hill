@@ -6,17 +6,17 @@ Estados: `abierta` · `en curso` · `bloqueada` · `hecha`. Quien detecta algo f
 
 ## Siguiente sesión
 
-_Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el aviso de contenido (T-208, T-211 a T-213) y el arranque del fragmento 3 (T-214). Rama `capitulo-5`._
+_Actualizado: 2026-12-25, al cerrar la sesión del canon del cap. 5 (T-207), el aviso de contenido (T-208, T-211 a T-213) y el arranque del fragmento 3 (T-214). Rama `capitulo-5`._
 
-**Abre con:** `Rol: preparacion-pasaje. Tarea: T-216`. Si el autor trae ya el croquis de la mansión, `Rol: diseno-capitulos. Tarea: T-038` (`tools/pendientes.py` recomienda T-038, pero su mapa espera al croquis).
+**Abre con:** `Rol: generacion-pasaje. Tarea: T-218`. Si el autor trae ya el croquis de la mansión, `Rol: diseno-capitulos. Tarea: T-038` (`tools/pendientes.py` recomienda T-038, pero su mapa espera al croquis).
 
-**Qué es T-216:** poner el texto del autor en las fichas del fragmento 3 de la Verdad, el diario de Justin. No depende del croquis.
+**Qué es T-218:** la `narración enriquecida` del fragmento 3 de la Verdad, el diario de Justin. No depende del croquis.
 
-**Proceso de T-216:**
-1. Leer `docs/ROLES.md`, `prompts/roles/preparacion-pasaje.md`, `diseno/verdad/_borrador-fragmento-3.md` entero y las cuatro fichas `diseno/verdad/fragmento-3-*.md`. De modelo, las del fragmento 2.
-2. Aplicar al texto literal los retoques aceptados (F3-5 a F3-12). Las notas de editor son PROPUESTA: las tres hojas ya están pulidas en el borrador («Hojas pulidas»), **a la espera del visto bueno del autor**; entonces pasan a `narración`. Sin cabecera (autor). La reacción ya está en `preparada`.
-3. Fichas en `preparada` y tarea para generacion-pasaje. Un solo estado por subida.
-4. Comprobaciones: `BASE=origin/capitulo-5 tools/comprobar_flujo.sh` y `python3 tools/comprobar_rol.py preparacion-pasaje --contra HEAD`.
+**Proceso de T-218:**
+1. Leer `docs/ROLES.md`, `prompts/roles/generacion-pasaje.md`, `bible/estilo.md` y las cuatro fichas `diseno/verdad/fragmento-3-*.md`. De modelo, las del fragmento 2.
+2. Adiciones mínimas, cada una en AÑADIDOS; lo que haya que suponer, en DUDAS.
+3. `python3 tools/revisar_texto.py <ficha>` sin BLOQUEA, y enseñar el resultado al autor para que lo apruebe.
+4. Comprobaciones: `BASE=origin/capitulo-5 tools/comprobar_flujo.sh` (un solo estado por subida) y `python3 tools/comprobar_rol.py generacion-pasaje --contra HEAD`.
 
 **Proceso de T-038 (cap. 5, «Secretos Ocultos»), cuando haya croquis:**
 1. Leer `diseno/_borrador-cap5.md` entero (la trama, de la llegada al epílogo; los hechos ya están en `bible/`), `diseno/_borrador-estructura-caps4-7.md` y `diseno/cap4/diseno.md` como modelo.
@@ -44,5 +44,6 @@ _Actualizado: 2026-12-24, al cerrar la sesión del canon del cap. 5 (T-207), el 
 |---|---|---|---|---|
 | T-038 | diseno-capitulos | Verdad en fragmentos desde el cap. 4 (M-11 y su tabla; P-002; P-11 = 6). **Cap. 4 hecho** (D4-17 a D4-20: un solo soporte, excepción del autor). Queda el reparto de los caps. 5-7: cada uno con al menos un soporte más de los fragmentos que reparte, compensar a quien sale del cap. 4 con 0 o 1, y el 6 legible en el cap. 7 para quien llegue con 5; el diseño lo demuestra con una tabla de recorridos. Se hace con el diseño de cada capítulo | — | abierta |
 | T-204 | diseno-capitulos | Al diseñar el cap. 5, decidir si la torre de la mansión (EXT-09, visible en el póster y en el avance) se visita o queda cerrada: quien la vea querrá subir. El interior no está fijado en la biblia | — | abierta |
-| T-216 | preparacion-pasaje | `narración` de las cuatro fichas del fragmento 3 con el texto literal del autor de `diseno/verdad/_borrador-fragmento-3.md`, los retoques aceptados (F3-5 a F3-12) y las notas de editor, que decide él; DUDA para el autor: la cabecera de las hojas. Después, narración enriquecida, aprobación e implementación, como T-173 a T-175 | — | abierta |
+| T-218 | generacion-pasaje | `narración enriquecida` (con AÑADIDOS y DUDAS) de las cuatro fichas del fragmento 3 en `diseno/verdad/`. Es un diario ya pulido y aprobado por el autor: adiciones mínimas, con la voz de Justin; la firma sigue siendo lo último. Después, la aprobación del autor y la implementación, como T-174 y T-175 | — | abierta |
+| T-219 | diseno-narrativo | `bible/estilo.md`: anotar que sobre el papel de la Verdad (`.pagina-libro`) la etiqueta de Justin va en `#8a5018`, como el ocre de Samantha (`#c0803a` no se lee bien) | — | abierta |
 | T-217 | arquitectura | `docs/VERDAD.md`, tabla de temporales: fila del fragmento 3 con `_cheshire` (`"presente"` o `"ausente"`) y `_charlas_dibujo` (`"completas"` si `charlas_cap4` es 3, `"incompletas"` si no; ficha `diseno/verdad/fragmento-3-reaccion.md`). Comprobar que el cap. 5 recibe las charlas en `$estado's registro`. Los casos de `tools/test_verdad.py`, con la implementación | — | abierta |
