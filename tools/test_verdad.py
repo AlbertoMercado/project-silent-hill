@@ -9,7 +9,8 @@ del fragmento (con la temporal _brazos que le pasa el cierre, T-069) y qué pasa
 Después (T-177) compila el mismo arnés con los fragmentos reales de shared/verdad/ y los lee enteros, en orden:
 cada página sin `tw-error`, las acotaciones entre corchetes de la fuente (//`[clic]`//, docs/HARLOWE-TRAMPAS.md)
 visibles con sus corchetes, y cada reacción con los dos valores de su temporal: _brazos «marcados» y «limpios»
-(fragmento 1) y _cheshire «presente» y «ausente» (fragmento 2). Un fragmento nuevo en shared/verdad/ se lee solo;
+(fragmento 1), _cheshire «presente» y «ausente» (fragmento 2) y las tres versiones del 3 (_cheshire y
+_charlas_dibujo). Un fragmento nuevo en shared/verdad/ se lee solo;
 su reacción, si tiene temporal, necesita su caso en REACCIONES.
 
 Uso: python3 tools/test_verdad.py     (código de salida 0 = todo bien)
@@ -111,6 +112,10 @@ REACCIONES = {
         ('Recargar limpios', '_brazos «limpios»', 'Pero su piel está limpia')],
     2: [(None, '_cheshire «presente»', '¿Qué ocurre?'),
         ('Recargar ausente', '_cheshire «ausente»', '¿Un tinte?')],
+    # Llega con _cheshire «ausente», como lo dejó el fragmento 2 (T-217).
+    3: [(None, '_cheshire «ausente»', '¿Es… ella?'),
+        ('Recargar presente', '_cheshire «presente» y _charlas_dibujo «completas»', 'Él es quien hizo el dibujo'),
+        ('Recargar incompletas', '_cheshire «presente» y _charlas_dibujo «incompletas»', '¿Habla de ti?')],
 }
 PAGINA_RE = re.compile(r'^:: _frag/verdad/(\d+)/pagina/(\d+)\b(.*?)(?=^:: |\Z)', re.M | re.S)
 

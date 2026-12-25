@@ -46,6 +46,7 @@ Estado: `$estado's verdad` (fragmentos leídos completos, 0-6; no existe hasta q
 |---|---|---|---|
 | 1 | `_brazos` | `"marcados"` o `"limpios"` (V-4; ficha `diseno/verdad/fragmento-1-reaccion.md`) | en el cap. 3, «Expediente Completo», según D-15 |
 | 2 | `_cheshire` | `"presente"` o `"ausente"` (ficha `diseno/verdad/fragmento-2-reaccion.md`, T-170) | el cierre de cada soporte de la grabadora (desde el cap. 4), según si Cheshire acompaña a Samantha en ese momento (T-038) |
+| 3 | `_cheshire` y `_charlas_dibujo` | `_cheshire`, como en el 2. `_charlas_dibujo`: `"completas"` si tuvieron las tres charlas del cap. 4, `"incompletas"` si no (ficha `diseno/verdad/fragmento-3-reaccion.md`, T-217). Las dos siempre, aunque Cheshire no esté | el cierre de cada soporte del diario (desde el cap. 5): `(set:_charlas_dibujo to (cond:$estado's registro's charlas_cap4 is "3", "completas", "incompletas"))`; con `desconocido` sale «incompletas» |
 
 Regla para el capítulo: **el pasaje de cierre define, antes de `(display:"_frag/verdad/reaccion")`, las temporales de todo fragmento que se pueda leer en ese capítulo.** Si falta una, Harlowe pinta un error en pantalla (§3). Un fragmento nuevo cuya reacción pida otra temporal se añade a esta tabla, y los capítulos donde se pueda leer la definen.
 
@@ -92,7 +93,7 @@ Ejemplo de soporte en un capítulo:
 Después compila el mismo arnés con los **fragmentos reales** de `shared/verdad/` (en lugar de los de prueba) y los lee enteros, en orden (T-177):
 - cada página, sin `tw-error`;
 - las acotaciones entre corchetes de la fuente (`//\`[clic]\`//`), visibles con sus corchetes; una sin escapar hace fallar la prueba;
-- cada reacción con los dos valores de su temporal: `_brazos` «marcados» y «limpios» (fragmento 1) y `_cheshire` «presente» y «ausente» (fragmento 2).
+- cada reacción con los dos valores de su temporal: `_brazos` «marcados» y «limpios» (fragmento 1) `_cheshire` «presente» y «ausente» (fragmento 2), y las tres versiones del fragmento 3 (`_cheshire` y `_charlas_dibujo`).
 
 Un fragmento nuevo se lee solo; si su reacción usa una temporal, hay que añadir sus casos a `REACCIONES` en `tools/test_verdad.py` y su enlace al arnés (`tests/verdad/arnes.twee`).
 
