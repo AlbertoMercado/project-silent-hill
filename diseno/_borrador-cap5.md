@@ -372,11 +372,12 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - ~~**D5-bl · La rampa del carbón (D5-r).**~~ **ACORDADO (mensaje 53): en la despensa**, la sala más apartada. *Valoración:* las dos salidas quedan en puntas opuestas de la vida de la casa: la de Valerie, en el salón donde se exhibe; la otra, donde solo entra el servicio.
 - ~~**D5-bm · Cómo se ve la bajada al sótano.**~~ **ACORDADO (mensaje 54): escondida.** *Descartado:* una puerta corriente a la vista (IA).
   - *Valoración:* la casa esconde lo que no quiere que se vea, igual que la torre tras el cuadro. **Lo que exige:** el sótano hace falta para los finales 1 y 2, así que nadie puede quedarse atascado buscándolo.
-- **D5-bo · Cómo se encuentra · DUDA.** Opciones:
-  - (1) **PROPUESTA:** tras el trato. Valerie admite que hay algo ahí abajo, no dice dónde y evita mirar una estantería. Entonces aparece «Examinar la estantería»: es la única sin polvo, y un libro falso la abre. Antes del trato, la estantería no llama la atención;
-  - (2) Valerie le dice dónde está y cómo se abre, sin acercarse;
-  - (3) un puzle propio, con la pista en el despacho de su padre: más largo, y el despacho dejaría de ser opcional (D5-w).
-- **D5-bn · Para qué sirve la cocina.** PROPUESTA: la norma de la casa escrita para el servicio, o la llegada de Cheshire hambrienta. Sin decidir.
+- ~~**D5-bo · Cómo se encuentra.**~~ **ACORDADO (mensaje 55): la estantería que Valerie evita mirar.**
+  - Al proponer el trato, Valerie admite que hay algo ahí abajo, no dice dónde y evita mirar una estantería. Desde entonces aparece «Examinar la estantería»: es la única sin polvo, y un libro falso la abre.
+  - Antes del trato, la estantería no llama la atención: nadie baja sin haber conocido a Valerie.
+  - Una vez abierta, se queda abierta. La opción de examinarla no desaparece hasta que se abre, para que nadie se quede atascado.
+  - *Descartado (IA):* que Valerie diga dónde está; un puzle propio con la pista en el despacho.
+  - PROPUESTA: el lomo del libro falso, «La Cenicienta», como el cuento de su habitación (D5-q).
 
 ### Mapa de la mansión · PROPUESTA antigua (la sustituyen los croquis del autor)
 
@@ -895,3 +896,9 @@ Sobre dónde va la rampa del carbón (D5-bl):
 Sobre si la bajada al sótano está a la vista o escondida (D5-bm):
 
 > Bajada escondida
+
+### Mensaje 55 (2026-12-25)
+
+Sobre cómo se encuentra la bajada al sótano (D5-bo):
+
+> Sí, la estantería
