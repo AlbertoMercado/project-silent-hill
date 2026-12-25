@@ -576,7 +576,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
   - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
-- **D5-ci · La discusión, por la rendija · PROPUESTA** (solo si se oyeron voces y se acerca en silencio):
+- **D5-ci · La discusión, por la rendija · ACORDADO** (mensaje 66; solo si se oyeron voces y se acerca en silencio):
 
   > Justin: —¿Hasta cuándo?
   > Cheshire: —Baja la voz.
@@ -621,7 +621,13 @@ Dos escenas; salta una u otra según cómo haya avanzado el jugador.
 - **Encaja con el fragmento 2.** Allí Samantha tendió la mano a Sara, que lloraba tras un balonazo, y Victoria, una de las populares, hizo que Sara la rechazara. Para Cheshire, Valerie es otra Victoria: la chica perfecta. Para Samantha, es otra Sara. Así su burla tiene motivo y no es maldad (N2, N8).
 - **La ironía:** al burlarse, Cheshire hace lo que Victoria les hizo a ellas. No se comenta.
 - **La burla va contra la fachada** («señorita perfecta»), nunca contra su sexualidad.
-- **D5-af · Cuándo salta cada una · PROPUESTA:** A, si Samantha encuentra el sobre en la habitación. B, si llega a la conversación de la palabra sin haberlo encontrado. En B también se saca la pista de la fase 2, o se pierde: por decidir.
+- **D5-af · Cuándo y dónde salta cada una · PROPUESTA nueva** (el sobre está ahora en la sala de reuniones, mensaje 57):
+  - **A, en la sala de reuniones:** Samantha encuentra el sobre, y Cheshire se asoma por encima de su hombro. Cuenta como pista de la fase 3.
+  - **B, en la biblioteca:** al subir del sótano con la tarjeta, si no encontró el sobre. Cheshire se le ha adelantado y se burla de Valerie con una foto en la mano. Va justo antes de la conversación de la palabra.
+  - **B no cuenta como pista:** Samantha ve la foto de lejos y a Valerie negándolo todo, pero no el sobre. Si contara, la tendrían todos, y conocer a Valerie dejaría de depender de explorar (D5-as). Aun así, la idea se puede deducir.
+  - Tras B, el sobre de la sala de reuniones está vacío.
+  - Una de las dos salta siempre, así que quien no entró con Cheshire la encuentra seguro antes de la torre (D5-ac).
+  - *Sustituye* a la anterior, con el sobre en la habitación de Valerie, y a la parte de D5-bs que llevaba B a la sala de reuniones.
 - **Reprochárselo · PROPUESTA:** −5 de afinidad (D5-ag). Callar: 0. Cambia cómo responde Valerie en ese momento.
 
 ### Recompensar la ayuda · AUTOR (mensaje 18)
@@ -1197,3 +1203,9 @@ Sobre la reacción de Justin a su nombre (D5-am):
 Sobre la conversación con Justin en el comedor (D5-ch):
 
 > Me vale la conversación
+
+### Mensaje 66 (2026-12-25)
+
+Sobre la discusión de Cheshire y Justin en H3 (D5-ci):
+
+> Me vale la discusión
