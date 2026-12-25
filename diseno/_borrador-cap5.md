@@ -576,6 +576,22 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
   - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
+- **D5-ci · La discusión, por la rendija · PROPUESTA** (solo si se oyeron voces y se acerca en silencio):
+
+  > Justin: —¿Hasta cuándo?
+  > Cheshire: —Baja la voz.
+  > *(si en el comedor no sabía su nombre)* Justin: —Ni siquiera sabe quién soy.
+  > *(si lo sabía)* Justin: —Sabe cómo me llamo, y no le dice nada.
+  > Cheshire: —Mejor así.
+  > Justin: —¿Mejor para quién?
+  > Cheshire no contesta. Por la rendija, Samantha solo le ve la mano, cerrada con fuerza alrededor del llavero.
+  > Cheshire: —No tendrías que estar aquí. Solo estás complicando las cosas.
+  > Justin: —A ti también te duele.
+  > Cheshire: —¡Cállate!
+  > Una tabla cruje bajo el pie de Samantha. Dentro, se hace el silencio.
+
+  - Sin «olvidar», sin muerte y sin motivo (C5, M-09). La etiqueta es `[Justin:]`, porque H3 solo se abre con el diario leído.
+  - Después solo queda entrar, y dentro está Cheshire sola (D5-aa).
 - **D5-ab · Orden · AUTOR (mensaje 63).** *Sustituye* al mensaje 62 (que H3 dependiera de hablar con Justin).
   - **El diario no exige haber visto a Justin.** Si se lee antes, Samantha ya sabe su nombre al encontrarlo, y él reacciona (D5-am).
   - **H3 está cerrada hasta que se lee el diario de Justin.** Después se ve entreabierta, con luz dentro.
@@ -664,7 +680,7 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
       > Justin: —Ah. Claro.
 
     - La etiqueta pasa de `[Chico:]` a `[Justin:]` en ese punto.
-  - **D5-ch · La conversación del comedor · PROPUESTA** (para todos; si sabe su nombre, va después de lo anterior):
+  - **D5-ch · La conversación del comedor · ACORDADO** (mensaje 65; para todos; si sabe su nombre, va después de lo anterior):
 
     > Samantha: —¿Qué haces aquí solo?
     > Chico: —Dibujar. —No levanta el lápiz—. ¿Y tú?
@@ -1175,3 +1191,9 @@ Sobre si la discusión de H3 exige haber hablado antes con Justin (D5-ab):
 Sobre la reacción de Justin a su nombre (D5-am):
 
 > Me vale la reacción
+
+### Mensaje 65 (2026-12-25)
+
+Sobre la conversación con Justin en el comedor (D5-ch):
+
+> Me vale la conversación
