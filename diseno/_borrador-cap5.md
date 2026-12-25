@@ -370,7 +370,12 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 
 **Por decidir:**
 - ~~**D5-bl · La rampa del carbón (D5-r).**~~ **ACORDADO (mensaje 53): en la despensa**, la sala más apartada. *Valoración:* las dos salidas quedan en puntas opuestas de la vida de la casa: la de Valerie, en el salón donde se exhibe; la otra, donde solo entra el servicio.
-- **D5-bm · Cómo se ve la bajada al sótano:** a la vista o escondida. **PROPUESTA:** una puerta corriente en un rincón, a la vista; lo que la señala es que Valerie no la mira ni se acerca.
+- ~~**D5-bm · Cómo se ve la bajada al sótano.**~~ **ACORDADO (mensaje 54): escondida.** *Descartado:* una puerta corriente a la vista (IA).
+  - *Valoración:* la casa esconde lo que no quiere que se vea, igual que la torre tras el cuadro. **Lo que exige:** el sótano hace falta para los finales 1 y 2, así que nadie puede quedarse atascado buscándolo.
+- **D5-bo · Cómo se encuentra · DUDA.** Opciones:
+  - (1) **PROPUESTA:** tras el trato. Valerie admite que hay algo ahí abajo, no dice dónde y evita mirar una estantería. Entonces aparece «Examinar la estantería»: es la única sin polvo, y un libro falso la abre. Antes del trato, la estantería no llama la atención;
+  - (2) Valerie le dice dónde está y cómo se abre, sin acercarse;
+  - (3) un puzle propio, con la pista en el despacho de su padre: más largo, y el despacho dejaría de ser opcional (D5-w).
 - **D5-bn · Para qué sirve la cocina.** PROPUESTA: la norma de la casa escrita para el servicio, o la llegada de Cheshire hambrienta. Sin decidir.
 
 ### Mapa de la mansión · PROPUESTA antigua (la sustituyen los croquis del autor)
@@ -884,3 +889,9 @@ Sobre los detalles del cuaderno de Justin (JUS-08):
 Sobre dónde va la rampa del carbón (D5-bl):
 
 > Sí, en la despensa
+
+### Mensaje 54 (2026-12-25)
+
+Sobre si la bajada al sótano está a la vista o escondida (D5-bm):
+
+> Bajada escondida
