@@ -17,7 +17,7 @@ Esqueleto de diseno-capitulos (T-214, 2026-12-24). Pasaje: «_frag/verdad/3/pagi
 De docs/VERDAD.md: el lector común (shared/logic/verdad.twee) pagina, decide «completo» (llegar a la hoja 3) y suma la Verdad: la hoja no lee ni escribe estado.
 Canon: M-11, P-002 Parte 3, SAM-15, JUS-02, JUS-04, CHE-01, CHE-02; P2; N8 (bible/control-calidad.md).
 Texto del autor, retoques aceptados (F3-1, F3-5, F3-6, F3-7) y notas de editor: diseno/verdad/_borrador-fragmento-3.md, «Hoja 1».
-El marco (encontrar el diario y abrirlo) es del soporte de cada capítulo, no de esta hoja; el soporte no puede decir de quién es, porque el nombre se lee en la firma (F3-3).
+El marco (encontrar el diario y abrirlo) es del soporte de cada capítulo, no de esta hoja; el soporte no puede decir de quién es ni que hay un nombre detrás: se ve al cerrarlo, en la reacción (F3-13).
 Siguiente paso: preparacion-pasaje («Narración», T-216). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)

@@ -10,7 +10,7 @@ _Actualizado: 2026-12-25, al cerrar la sesión del canon del cap. 5 (T-207), el 
 
 **Abre con:** `Rol: diseno-capitulos. Tarea: T-038` si el autor trae ya el croquis de la mansión. Sin croquis: el fragmento 4 de la Verdad, el diario sin firma (aún sin tarea: abrirla al empezar), con el mismo proceso que el 3 (T-214 a T-221): borrador con el texto literal del autor, esqueletos, `narración`, enriquecida, aprobación e implementación.
 
-**Fragmento 3 (el diario de Justin):** implementado. Falta su soporte, en el diseño del cap. 5: el cierre define `_cheshire` y `_charlas_dibujo` (`docs/VERDAD.md` §2) y el soporte no dice de quién es el diario.
+**Fragmento 3 (el diario de Justin):** implementado. Falta su soporte, en el diseño del cap. 5: el cierre define `_cheshire` y `_charlas_dibujo` (`docs/VERDAD.md` §2) y el soporte no dice de quién es el diario ni que hay un nombre detrás (F3-13).
 
 **Proceso de T-038 (cap. 5, «Secretos Ocultos»), cuando haya croquis:**
 1. Leer `diseno/_borrador-cap5.md` entero (la trama, de la llegada al epílogo; los hechos ya están en `bible/`), `diseno/_borrador-estructura-caps4-7.md` y `diseno/cap4/diseno.md` como modelo.
@@ -39,4 +39,3 @@ _Actualizado: 2026-12-25, al cerrar la sesión del canon del cap. 5 (T-207), el 
 | T-038 | diseno-capitulos | Verdad en fragmentos desde el cap. 4 (M-11 y su tabla; P-002; P-11 = 6). **Cap. 4 hecho** (D4-17 a D4-20: un solo soporte, excepción del autor). Queda el reparto de los caps. 5-7: cada uno con al menos un soporte más de los fragmentos que reparte, compensar a quien sale del cap. 4 con 0 o 1, y el 6 legible en el cap. 7 para quien llegue con 5; el diseño lo demuestra con una tabla de recorridos. Se hace con el diseño de cada capítulo | — | abierta |
 | T-204 | diseno-capitulos | Al diseñar el cap. 5, decidir si la torre de la mansión (EXT-09, visible en el póster y en el avance) se visita o queda cerrada: quien la vea querrá subir. El interior no está fijado en la biblia | — | abierta |
 | T-219 | diseno-narrativo | `bible/estilo.md`: anotar que sobre el papel de la Verdad (`.pagina-libro`) la etiqueta de Justin va en `#8a5018`, como el ocre de Samantha (`#c0803a` no se lee bien) | — | abierta |
-| T-222 | implementacion | Fragmento 3: quitar la firma de la hoja 3 y poner el nombre en la reacción, al cerrar el diario (F3-13, `diseno/verdad/_borrador-fragmento-3.md`), en las fichas y en `shared/verdad/fragmento-3.twee`. Espera la aprobación del autor al texto propuesto | — | abierta |

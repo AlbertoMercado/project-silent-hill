@@ -17,7 +17,7 @@ Esqueleto de diseno-capitulos (T-214, 2026-12-24). Pasaje: «_frag/verdad/3/pagi
 De docs/VERDAD.md: el lector común (shared/logic/verdad.twee) pagina, decide «completo» (llegar a la hoja 3) y suma la Verdad: la hoja no lee ni escribe estado.
 Canon: M-11, P-002 Parte 3, SAM-15, JUS-01, JUS-02, JUS-04, CHE-01, CHE-02; P2; N8 (bible/control-calidad.md). El dibujo es el de shared/comun/dibujo.twee (caps. 3 y 4).
 Texto del autor, retoques aceptados (F3-3, F3-9 a F3-12) y notas de editor: diseno/verdad/_borrador-fragmento-3.md, «Hoja 3».
-El marco (encontrar el diario y abrirlo) es del soporte de cada capítulo, no de esta hoja; el soporte no puede decir de quién es, porque el nombre se lee en la firma (F3-3).
+El marco (encontrar el diario y abrirlo) es del soporte de cada capítulo, no de esta hoja; el soporte no puede decir de quién es ni que hay un nombre detrás: se ve al cerrarlo, en la reacción (F3-13).
 Siguiente paso: preparacion-pasaje («Narración», T-216). Comprobar: python3 tools/comprobar_ficha.py <ficha.md>
 -->
 ## Objetivo narrativo (una frase)
@@ -34,7 +34,7 @@ En la cafetería, la chica se sienta con Justin, descubre que la ha dibujado com
 - Ella coge la hoja y frunce el ceño: ¿es ella?, ¿un gato?, con cola y orejas. «¿Así es como me ves?» No suena enfadada.
 - Él, tartamudeando: es lo que transmitía aquella vez, cuando se enfrentó a los abusones. Su etiqueta es **`Yo:`**, nunca `Justin:` (F3-10).
 - Ella lo mira unos segundos, parpadea, mira el dibujo y **se echa a reír**: «Así que por eso me mirabas tanto».
-- **La firma, «Justin»**, sin apellido, es lo último que se lee (F3-3, JUS-02). Es la primera vez que aparece su nombre.
+- La hoja termina ahí, **sin firma**: su nombre está en la parte de atrás del diario y se ve en la reacción (F3-13, JUS-02).
 
 ## Detalles permitidos (opcional: si no se listan, solo detalles neutros)
 - Los del texto del autor (borrador).
@@ -44,7 +44,7 @@ En la cafetería, la chica se sienta con Justin, descubre que la ha dibujado com
 - El **llavero** (CHE-16) y el mechón rosa: aún no existen.
 - Las cicatrices de ella y lo que tapan los guantes; cualquier pista de heridas o de la muerte de Justin (JUS-05, N8).
 - La palabra «acoso» y las etiquetas clínicas (M-07): se cuenta lo que hacen.
-- Su nombre antes de la firma.
+- Su nombre, en cualquier parte de la hoja.
 - Señalar que tampoco esta vez le da las gracias.
 - Nada romántico más allá de la cercanía y la vergüenza: es una escena tierna entre adolescentes.
 - Contradecir el dibujo que ya se vio (orejas, ojos rasgados, sonrisa ancha), o decir que es el mismo papel.
@@ -57,7 +57,7 @@ Tímido y observador. Se fija en lo que dibujaría antes que en lo que siente, y
 Ninguna. Forma fija (M-11): el mismo texto en cualquier capítulo que muestre el fragmento 3.
 
 ## Narración
-<!-- Texto del autor (2026-12-24, `diseno/verdad/_borrador-fragmento-3.md`), preparado en T-216 con los retoques F3-9 a F3-12 y la firma (F3-3), las notas de editor y la ortografía. Versión pulida aprobada por él (2026-12-25). Sin cabecera (autor).
+<!-- Texto del autor (2026-12-24, `diseno/verdad/_borrador-fragmento-3.md`), preparado en T-216 con los retoques F3-9 a F3-12, las notas de editor y la ortografía. Versión pulida aprobada por él (2026-12-25). Sin cabecera ni firma (autor; F3-13).
 Etiquetas: `Chica:` en morado, el color de Cheshire, como antes de presentarse (bible/estilo.md); `Yo:` en el marrón de Justin oscurecido, `#8a5018`, porque `#c0803a` no se lee bien sobre el papel (como el ocre de Samantha).
 Texto plano: la implementación lo traduce a Harlowe. -->
 <div class="pagina-libro">
@@ -92,8 +92,6 @@ Su voz no parecía enfadada.
 Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
 
 (text-colour:purple)[Chica:] —Así que por eso me mirabas tanto.
-
-Justin
 </div>
 
 ## Narración enriquecida
@@ -130,8 +128,6 @@ Su voz no parecía enfadada.
 Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
 
 (text-colour:purple)[Chica:] —Así que por eso me mirabas tanto.
-
-Justin
 </div>
 
 ## AÑADIDOS

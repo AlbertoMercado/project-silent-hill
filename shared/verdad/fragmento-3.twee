@@ -38,7 +38,7 @@ No fue la única vez.
 
 :: _frag/verdad/3/pagina/3 [biblioteca fragmento]
 <!-- lee: — | escribe: —
-     Fragmento 3 de la Verdad (M-11), hoja 3 de 3 del diario de Justin: la cafetería; termina con la firma, lo último que se lee. La muestra el
+     Fragmento 3 de la Verdad (M-11), hoja 3 de 3 del diario de Justin: la cafetería, sin firma (F3-13). La muestra el
      lector común (_frag/verdad/pagina, shared/logic/verdad.twee, docs/VERDAD.md).
      Ficha: diseno/verdad/fragmento-3-pagina-3.md (T-221). --><div class="pagina-libro">
 El día había sido normal. Estaba en la cafetería, en la mesa más apartada, como siempre. Nadie se mete contigo si no saben que estás ahí. Estaba totalmente inmerso en mi cuaderno cuando el golpe de una bandeja contra la mesa me sobresaltó.
@@ -72,16 +72,14 @@ Su voz no parecía enfadada.
 Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
 
 (text-colour:purple)[Chica:] —Así que por eso me mirabas tanto.
-
-Justin
 </div>
 
 
 :: _frag/verdad/3/reaccion [biblioteca fragmento]
 <!-- lee: _cheshire ("presente" o "ausente") y _charlas_dibujo ("completas" o "incompletas") (temporales de quien muestra _frag/verdad/reaccion, docs/VERDAD.md §2) | escribe: —
-     Reacción al fragmento 3 leído completo: Samantha repasa la firma. Con «presente», le pregunta a Cheshire, según
+     Reacción al fragmento 3 leído completo: Samantha ve el nombre en la parte de atrás. Con «presente», le pregunta a Cheshire, según
      tuvieran o no las tres charlas del cap. 4, y la respuesta es la misma; con «ausente», murmura a solas.
-     Ficha: diseno/verdad/fragmento-3-reaccion.md (T-221). -->Samantha se queda mirando la firma. Justin. Repasa el nombre con la yema de los dedos, despacio, letra a letra; el trazo ha dejado un surco leve en el papel. No le dice nada y, sin embargo, le cuesta apartar la mano.
+     Ficha: diseno/verdad/fragmento-3-reaccion.md (T-221). -->Samantha cierra el diario. Al darle la vuelta, ve un nombre escrito a lápiz en la parte de atrás, en una esquina: Justin. Lo repasa con la yema de los dedos, despacio, letra a letra; el trazo ha dejado un surco leve en la tapa. No le dice nada y, sin embargo, le cuesta apartar la mano.
 (if: _cheshire is "presente")[
 (if: _charlas_dibujo is "completas")[(text-colour:yellow)[Samantha:] —Él es quien hizo el dibujo, entonces, ¿verdad?]\
 (else:)[(text-colour:yellow)[Samantha:] —¿Habla de ti? —Levanta el diario—. ¿Quién es este chico?]
@@ -91,6 +89,6 @@ Cheshire la mira y parpadea un par de veces. Luego mira el diario, y de nuevo a 
 (text-colour:purple)[Cheshire: ] —¿Eso importa?
 
 Samantha no sabe qué contestar. Cheshire ya está mirando hacia otro lado.]\
-(else:)[Vuelve atrás, con un crujido de hojas, a la chica de las puntas descoloridas y los guantes hasta el codo.
+(else:)[Vuelve a abrirlo y busca, con un crujido de hojas, a la chica de las puntas descoloridas y los guantes hasta el codo.
 
 (text-colour:yellow)[Samantha:] —¿Es… ella?]

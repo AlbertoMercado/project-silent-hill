@@ -38,7 +38,7 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 
 - ~~**F3-1 · ¿Valen las tres hojas?**~~ **RESUELTA (2026-12-24):** el autor ha escrito las tres como estaban propuestas.
 - **F3-2 · Cómo la llama.** El texto del autor lo cumple: «ella» y la etiqueta «Chica:», sin apodo. Recomendación: en este fragmento, solo «ella» o «la chica gótica», porque todavía no la conoce. El apodo «Cheshire» (D5-ao) nacería después y se decide con el fragmento 5.
-- **F3-3 · La firma.** Va firmado (autor, mensaje 21); con F3-10, su nombre solo se lee en la firma. El texto del autor no la incluye: se añade al final. Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
+- ~~**F3-3 · La firma.**~~ **SUSTITUIDA por F3-13.** Va firmado (autor, mensaje 21); con F3-10, su nombre solo se lee en la firma. El texto del autor no la incluye: se añade al final. Recomendación: «Justin», sin apellido, al final de la última hoja, para que el nombre sea lo último que se lee.
 - ~~**F3-4 · La reacción al terminar.**~~ **ACORDADO (autor, 2026-12-24)** en lo que dice su texto (abajo, «Reacción al terminar»): Samantha repasa el nombre con los dedos; con Cheshire hay dos versiones, según tuvieran o no **las tres charlas** del cap. 4, y la respuesta es la misma, «¿Eso importa?».
   - **Técnica:** las charlas viajan en el código (`charlas_cap4`, 0 a 3). La reacción pide `_cheshire`, como la del fragmento 2, y una temporal nueva con las charlas, que define el capítulo: hay que añadirla a la tabla de `docs/VERDAD.md` §2 y a `tools/test_verdad.py`. Con 0, 1 o 2 charlas sale la segunda versión.
   - **ACORDADO (autor, 2026-12-24) · El cierre:** tras «¿Eso importa?», Samantha no contesta y Cheshire ya mira hacia otro lado. Sustituye al «Menudo cursi» propuesto antes, que sobra con esta respuesta.
@@ -52,8 +52,8 @@ Tímido y observador. Frases cortas, se corrige a sí mismo, se fija en lo que s
 - ~~**F3-9 · Qué es lo que no consigue plasmar.**~~ **ACORDADO (autor, 2026-12-24).** No se dice en la hoja 2 y se paga en la 3: son **los ojos**. En la cafetería la tiene cerca por primera vez y los ve bien (azules, con maquillaje oscuro: CHE-01).
 
 - **F3-13 · El nombre, en la parte de atrás. ACORDADO (autor, 2026-12-25; sustituye a F3-3):** «quitar la firma del contenido y dejarlo en la reaccion, como un nombre en la parte de atras del diario que Samantha vea cuando lo ha cerrado, quien no lo lea entero no sabra de quien es». La hoja 3 termina en «Así que por eso me mirabas tanto». El soporte no puede enseñar la parte de atrás ni decir que hay un nombre.
-  - **PROPUESTA · Texto común de la reacción:** «Samantha cierra el diario. Al darle la vuelta, ve un nombre escrito a lápiz en la parte de atrás, en una esquina: Justin. Lo repasa con la yema de los dedos, despacio, letra a letra; el trazo ha dejado un surco leve en la tapa. No le dice nada y, sin embargo, le cuesta apartar la mano.»
-  - **PROPUESTA · Sin Cheshire** (el diario ya está cerrado): «Vuelve a abrirlo y busca, con un crujido de hojas, a la chica de las puntas descoloridas y los guantes hasta el codo.»
+  - **ACORDADO (autor, 2026-12-25) · Texto común de la reacción:** «Samantha cierra el diario. Al darle la vuelta, ve un nombre escrito a lápiz en la parte de atrás, en una esquina: Justin. Lo repasa con la yema de los dedos, despacio, letra a letra; el trazo ha dejado un surco leve en la tapa. No le dice nada y, sin embargo, le cuesta apartar la mano.»
+  - **ACORDADO (autor, 2026-12-25) · Sin Cheshire** (el diario ya está cerrado): «Vuelve a abrirlo y busca, con un crujido de hojas, a la chica de las puntas descoloridas y los guantes hasta el codo.»
 - ~~**F3-10 · La etiqueta «Justin:» en su frase.**~~ **ACORDADO (autor, 2026-12-24).** Es la primera vez que se leería su nombre, a mitad de la escena, y gasta la firma (F3-3). Se usa la etiqueta **«Yo:»**, en su color.
 - ~~**F3-11 · Los ojos (paga F3-9).**~~ **ACORDADO (autor, 2026-12-24).** El texto ya los describe de cerca. Se añade detrás «Eso era lo que le faltaba al dibujo».
 - ~~**F3-12 · La bandeja.**~~ **ACORDADO (autor, 2026-12-24).** El texto dice «un pequeño golpe en la mesa». Queda: «el golpe de una bandeja contra la mesa», como en JUS-04.
@@ -133,7 +133,7 @@ Y si no tuvieron las charlas, Samantha pregunté si el diario habla de ella y qu
 
 Con el texto del autor y las frases propuestas por la IA para unirlo.
 
-**Siempre**
+**Siempre** (cambiado después: F3-13)
 Samantha se queda mirando la firma. Justin. Repasa el nombre con la yema de los dedos, despacio, letra a letra. No le dice nada y, sin embargo, le cuesta apartar la mano.
 
 **Con Cheshire, si tuvieron las tres charlas**
@@ -216,5 +216,3 @@ Yo: —Es… es lo que… lo que transmitías aquella vez… cuando te enfrentas
 Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
 
 Chica: —Así que por eso me mirabas tanto.
-
-Justin
