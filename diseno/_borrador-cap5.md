@@ -325,6 +325,17 @@
   - *Valoración:* el cuadro pasa a ser una interacción propia, así que puede sembrar la familia de Valerie (D5-ay) y cambiar al volver, según lo que se sepa de ella.
   - **D5-bb · Si Cheshire corrió a la izquierda y Samantha va a otro sitio · DUDA:** si tiene consecuencia. PROPUESTA: ninguna en la afinidad; como mucho, una pulla cuando se reencuentren.
 
+### Croquis del autor · hall principal · AUTOR (mensaje 51, 2026-12-25)
+
+La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no está en el repo.
+
+- Una **gran escalera central**, ancha abajo, con un remate en espiral a cada lado, y que se estrecha al subir hasta el descansillo (la entreplanta).
+- En la pared del descansillo, el **cuadro familiar**, muy alto: el dibujo no llega a su borde superior. En la base del marco, una placa: «Inscripción nombre: Sir Faust, Lady Sophie, Valerie».
+- Del descansillo salen **dos escaleras** a la primera planta: «hacia la primera planta por la izquierda» y «hacia la primera planta por la derecha».
+- No dibuja las dos puertas dobles de la planta baja ni la puerta de la calle; siguen valiendo los mensajes 34 y 35 (D5-az).
+- **DUDA D5-bj · Los dos tramos:** ¿llevan a la misma galería o a dos zonas separadas de la primera planta? Si son dos, el hall pasa de cinco opciones a seis (D5-ba) y las dos zonas tienen que comunicarse con el pasillo del servicio (D5-bi). **PROPUESTA:** esperar a la hoja de la primera planta.
+- **PROPUESTA D5-bk · El hueco de la torre** cabe detrás del cuadro si este baja hasta el suelo del descansillo, como en el dibujo: se entra andando, sin trepar (D5-be).
+
 ### Mapa de la mansión · PROPUESTA (el autor traerá un croquis que puede cambiarlo, mensaje 15)
 
 ```
@@ -820,3 +831,9 @@ Sobre qué quería enseñarle Justin a Samantha en la azotea (P-18; canon en JUS
 Sobre los detalles del cuaderno de Justin (JUS-08):
 
 > Sí, apruebo los detalles del cuaderno
+
+### Mensaje 51 (2026-12-25)
+
+> pasamos a los croquis, te paso uno del hall principal
+
+(Con la imagen del croquis: descrita en «Croquis del autor · hall principal».)
