@@ -576,10 +576,10 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
   - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
-- **D5-ab · Orden · PROPUESTA nueva:** la discusión de H3 **no exige** haber hablado antes con Justin. *Porqué:* en H3 está también el fragmento 4 (mensaje 57), y quien no pase por el comedor lo perdería.
-  - Si habló con él: la discusión nace de ese encuentro, y él lo menciona («Ni siquiera sabe quién soy»).
-  - Si no: discuten igual. Después, en el comedor solo queda la silla apartada y unas virutas de lápiz.
-  - *Sustituye* a la anterior, que exigía hablar antes con él.
+- ~~**D5-ab · Orden.**~~ **ACORDADO (mensaje 62): la discusión de H3 solo ocurre después de hablar con Justin** en el comedor. Él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
+  - *Descartado (IA):* que ocurriera siempre.
+  - **Consecuencia:** el fragmento 4, que está en H3 (mensaje 57), también depende del comedor. Al comedor se llega siempre, también con la mujer en el hall, así que nadie se queda sin poder leerlo; quien no explore lo pierde.
+  - **La puerta · PROPUESTA:** antes, H3 está cerrada, como H1 y H2, y Samantha solo prueba el pomo. Después de Justin, al pasar por el pasillo derecho está entreabierta y se oyen voces: el cambio avisa a quien ya la había probado.
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
   - **Si entraron juntas, resuelto por el autor** (mensaje 34): Cheshire echa a correr hacia el ala izquierda al oír el golpe. Sustituye a «va a buscar otra salida»; que la encuentre después (D5-r) sigue valiendo.
   - **Si no entraron juntas · AUTOR (mensaje 35):** aparece más tarde, en una de estas tres escenas: la discusión con Justin, la burla a Valerie (B) o el momento en que Samantha descubre la foto (A). PROPUESTA: la que llegue antes, sin explicar cómo entró (M-07).
@@ -1124,3 +1124,9 @@ Sobre el final de la fase 4 (D5-cf):
 Sobre dónde se encuentra a Justin dibujando (D5-bw):
 
 > Justin en el comedor
+
+### Mensaje 62 (2026-12-25)
+
+Sobre si la discusión de H3 exige haber hablado antes con Justin (D5-ab):
+
+> Solo tras hablar con él
