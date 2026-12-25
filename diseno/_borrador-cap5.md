@@ -475,7 +475,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - **Poder marcharse cuatro veces** da peso al final 3: se la deja allí sabiendo que pide ayuda. Encaja con su terror en el epílogo (D5-ar).
 
 **Por ajustar:**
-- **D5-bz · Los diálogos · PROPUESTA** (tres frases por fase; el orden en pantalla varía):
+- **D5-bz · Los diálogos · ACORDADO** (mensaje 59) (tres frases por fase; el orden en pantalla varía):
 
   | Fase | La buena (aceptar) | Trampa amable (negar) | Trampa que juzga | Valerie, si acierta |
   |---|---|---|---|---|
@@ -1097,3 +1097,9 @@ Sobre cómo se encuentra la bajada al sótano (D5-bo):
 > Sir Faust: Valerie....
 >
 > Faltaria definir los dialogos concretos que provocan los cambios de fase asi como los errores
+
+### Mensaje 59 (2026-12-25)
+
+Sobre los diálogos de las cuatro fases de la torre (D5-bz):
+
+> Me valen los diálogos
