@@ -439,7 +439,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 
 **Por decidir:**
 - ~~**D5-bu · El orden de las fases.**~~ **ACORDADO (mensaje 58): el de las pistas:** 1, los invitados (la melodía); 2, el cuero; 3, la cámara; 4, el padre. *Sustituye* al orden de D5-s y a que el monstruo empiece con la máscara de cuero (mensaje 10).
-- **D5-bv · Los «recap» · PROPUESTA:** no son un resumen, sino los fragmentos que falten, con su texto fijo (M-11). Invitados y H3 se ofrecen siempre; el despacho, solo a quien entra en el capítulo con Verdad 0 o 1; H1, solo a quien entra con 0. Cada soporte muestra el siguiente sin leer. Quien llega con 2 lee el 3 y el 4 en dos salas; con 1, tres salas; con 0, cuatro. **Todos pueden salir con 4** (T-038).
+- **D5-bv · Los «recap» · ACORDADO** (mensaje 63)**:** no son un resumen, sino los fragmentos que falten, con su texto fijo (M-11). Invitados se ofrece siempre, y H3 cuando se abre (D5-ab); el despacho, solo a quien entra en el capítulo con Verdad 0 o 1; H1, solo a quien entra con 0. Cada soporte muestra el siguiente sin leer. Quien llega con 2 lee el 3 y el 4 en dos salas; con 1, tres salas; con 0, cuatro. **Todos pueden salir con 4** (T-038).
 - **D5-bw · Dónde dibuja Justin · ACORDADO** (mensaje 61)**:** en el **comedor**, solo, al fondo de una mesa enorme, como en la cafetería. Si estuviera en la habitación de invitados, al encontrar allí el diario se sabría de quién es antes de leerlo, y eso va contra F3-13. *Sustituye* a la propuesta D5-bp.
 - **D5-bx · La sala de reuniones** no tiene acceso con la mujer en el hall, así que la pista 3 se pierde hasta «Medianoche», cuando ella se va. PROPUESTA: dejarlo así, como coste de abrir la puerta; quedan otras tres pistas, que bastan para el final 1 (D5-as).
 - **D5-by · Qué enseña el tocadiscos** (idea para la frase de esa fase): por decidir. PROPUESTA: al ponerlo, el salón se llena de voces que murmuran sobre alguien y enseguida pasan a otra persona; al levantar la aguja, callan.
@@ -576,10 +576,19 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
   - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
-- ~~**D5-ab · Orden.**~~ **ACORDADO (mensaje 62): la discusión de H3 solo ocurre después de hablar con Justin** en el comedor. Él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
-  - *Descartado (IA):* que ocurriera siempre.
-  - **Consecuencia:** el fragmento 4, que está en H3 (mensaje 57), también depende del comedor. Al comedor se llega siempre, también con la mujer en el hall, así que nadie se queda sin poder leerlo; quien no explore lo pierde.
-  - **La puerta · PROPUESTA:** antes, H3 está cerrada, como H1 y H2, y Samantha solo prueba el pomo. Después de Justin, al pasar por el pasillo derecho está entreabierta y se oyen voces: el cambio avisa a quien ya la había probado.
+- **D5-ab · Orden · AUTOR (mensaje 63).** *Sustituye* al mensaje 62 (que H3 dependiera de hablar con Justin).
+  - **El diario no exige haber visto a Justin.** Si se lee antes, Samantha ya sabe su nombre al encontrarlo, y él reacciona (D5-am).
+  - **H3 está cerrada hasta que se lee el diario de Justin.** Después se ve entreabierta, con luz dentro.
+
+    | Leído el diario… | En el pasillo | Opciones | Dentro |
+    |---|---|---|---|
+    | y visto a Justin en el comedor | además, se oyen voces en la habitación | acercarse en silencio (oye la discusión) · entrar | Cheshire sola |
+    | sin haberlo visto | solo la luz | entrar | Cheshire sola |
+
+  - *Valoración:* cada sala lleva a la otra sin obligar. Quien no pase por el comedor pierde la discusión, pero no el fragmento 4.
+  - **Una sola condición · PROPUESTA:** «leído el diario» es `$estado's verdad` ≥ 3, que solo sube con la lectura completa (`docs/VERDAD.md`). No hace falta un dato nuevo, y en H3 siempre está el fragmento 4, también para quien llega atrasado. Leerlo a medias no abre la puerta.
+  - **Sin voces, otra conversación con Cheshire · PROPUESTA:** sus cuatro mentiras («pensando en voz alta…») responden a los gritos, así que solo valen si se oyeron. Si no, Samantha la encuentra con el diario sin nombre cerca, y Cheshire disimula: «¿No sabes llamar?».
+  - **El comedor después · PROPUESTA:** tras las voces, Justin ya no está; quedan la silla apartada y unas virutas de lápiz.
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
   - **Si entraron juntas, resuelto por el autor** (mensaje 34): Cheshire echa a correr hacia el ala izquierda al oír el golpe. Sustituye a «va a buscar otra salida»; que la encuentre después (D5-r) sigue valiendo.
   - **Si no entraron juntas · AUTOR (mensaje 35):** aparece más tarde, en una de estas tres escenas: la discusión con Justin, la burla a Valerie (B) o el momento en que Samantha descubre la foto (A). PROPUESTA: la que llegue antes, sin explicar cómo entró (M-07).
@@ -644,7 +653,7 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
 
 ### Lo que arrastra
 - ~~**D5-ak · El nombre.**~~ Resuelto por el autor (mensaje 21): el diario **va firmado por Justin** (cambiado el 2026-12-25: sin firma en las hojas; el nombre está en la parte de atrás, JUS-02). Es la primera vez que se lee su nombre (JUS-02).
-  - **D5-am · Si lo ha leído antes de hablar con él · PROPUESTA:** Samantha le pregunta: «¿Justin?». Él levanta la vista, con esperanza. «Lo leí en un diario…». Y la esperanza se apaga. Sustituye al «Ni después de ver el dibujo» para ese jugador, o se suma a él.
+  - **D5-am · Si lo ha leído antes de hablar con él · AUTOR (mensaje 63): él reacciona a su nombre.** Texto, PROPUESTA: Samantha le pregunta: «¿Justin?». Él levanta la vista, con esperanza. «Lo leí en un diario…». Y la esperanza se apaga. Sustituye al «Ni después de ver el dibujo» para ese jugador, o se suma a él.
 - **D5-al · Por qué existe ese diario en la mente de Samantha · DUDA (no bloquea):** lo que Justin quería enseñarle era su cuaderno de dibujos (mensaje 49, JUS-08), no el diario. Falta decir cómo conoce ella el diario, o dejarlo sin explicar. No se dice en este capítulo.
 - **Los soportes no eligen fragmento (M-11):** cada uno muestra el siguiente sin leer. El diario de Justin puede salir en la biblioteca o en la galería, según lo que traiga el jugador.
 - **Canon (T-207):** M-11 (tabla), SAM-15, CHE-09, CHE-16, JUS-02, JUS-04, H-11, H-13, H-15 y P-002.
@@ -1130,3 +1139,11 @@ Sobre dónde se encuentra a Justin dibujando (D5-bw):
 Sobre si la discusión de H3 exige haber hablado antes con Justin (D5-ab):
 
 > Solo tras hablar con él
+
+### Mensaje 63 (2026-12-25)
+
+> Si, son los fragmentos.
+>
+> Otra cosa, el diario de Justin en la habitacion de invitados no requiere haberle visto primero. Porque si se lee el diario se puede saber su nombre, que este reacciona a él.
+>
+> H3 cerrada hasta que se lee el diario de Justin. Luego se puede ver entreabierta con luz dentro. Si se vio a Justin en el comedor, al volver a ese pasillo se añade que de la habitacion se escuchan voces y aparece la opcion de acercarse en silencio. Sino simplemente esta la opcion de entrar y esta solo Cheshire
