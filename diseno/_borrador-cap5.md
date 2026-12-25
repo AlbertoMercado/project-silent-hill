@@ -654,6 +654,28 @@ Antes era el diario de Samantha a los 16 años (M-11, SAM-15). Aún no está esc
 ### Lo que arrastra
 - ~~**D5-ak · El nombre.**~~ Resuelto por el autor (mensaje 21): el diario **va firmado por Justin** (cambiado el 2026-12-25: sin firma en las hojas; el nombre está en la parte de atrás, JUS-02). Es la primera vez que se lee su nombre (JUS-02).
   - **D5-am · Si lo ha leído antes de hablar con él · AUTOR (mensaje 63): él reacciona a su nombre.** Texto, PROPUESTA: Samantha le pregunta: «¿Justin?». Él levanta la vista, con esperanza. «Lo leí en un diario…». Y la esperanza se apaga. Sustituye al «Ni después de ver el dibujo» para ese jugador, o se suma a él.
+    - **El texto · ACORDADO** (mensaje 64). *Sustituye* al de arriba:
+
+      > Samantha: —¿Justin?
+      > Él levanta la vista de golpe. Por un momento, parece que va a sonreír.
+      > Chico: —¿Te acuerdas?
+      > Samantha: —Lo leí… en un diario.
+      > La sonrisa no llega. Baja la mirada al cuaderno.
+      > Justin: —Ah. Claro.
+
+    - La etiqueta pasa de `[Chico:]` a `[Justin:]` en ese punto.
+  - **D5-ch · La conversación del comedor · PROPUESTA** (para todos; si sabe su nombre, va después de lo anterior):
+
+    > Samantha: —¿Qué haces aquí solo?
+    > Chico: —Dibujar. —No levanta el lápiz—. ¿Y tú?
+    > Samantha: —Busco la salida.
+    > Chico: —Todos buscáis la salida. ¿No te has preguntado cómo entraste?
+    > Samantha abre la boca para contestar, y no encuentra nada que decir.
+    > *(si recogió el dibujo en el cap. 3)* Chico: —Ni después de ver el dibujo… —murmura, casi para sí.
+    > Cierra el cuaderno, se cubre con la capucha y sale sin hacer ruido.
+
+    - Pregunta él, no ella (N7), y la pregunta apunta a la negación sin decir nada (C5).
+    - Se va siempre al terminar: así puede estar después en H3, y la silla vacía vale desde ese momento.
 - **D5-al · Por qué existe ese diario en la mente de Samantha · DUDA (no bloquea):** lo que Justin quería enseñarle era su cuaderno de dibujos (mensaje 49, JUS-08), no el diario. Falta decir cómo conoce ella el diario, o dejarlo sin explicar. No se dice en este capítulo.
 - **Los soportes no eligen fragmento (M-11):** cada uno muestra el siguiente sin leer. El diario de Justin puede salir en la biblioteca o en la galería, según lo que traiga el jugador.
 - **Canon (T-207):** M-11 (tabla), SAM-15, CHE-09, CHE-16, JUS-02, JUS-04, H-11, H-13, H-15 y P-002.
@@ -1147,3 +1169,9 @@ Sobre si la discusión de H3 exige haber hablado antes con Justin (D5-ab):
 > Otra cosa, el diario de Justin en la habitacion de invitados no requiere haberle visto primero. Porque si se lee el diario se puede saber su nombre, que este reacciona a él.
 >
 > H3 cerrada hasta que se lee el diario de Justin. Luego se puede ver entreabierta con luz dentro. Si se vio a Justin en el comedor, al volver a ese pasillo se añade que de la habitacion se escuchan voces y aparece la opcion de acercarse en silencio. Sino simplemente esta la opcion de entrar y esta solo Cheshire
+
+### Mensaje 64 (2026-12-25)
+
+Sobre la reacción de Justin a su nombre (D5-am):
+
+> Me vale la reacción
