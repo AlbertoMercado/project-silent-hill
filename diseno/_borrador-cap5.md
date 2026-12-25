@@ -470,7 +470,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 
 **Valoración:**
 - **«Medianoche» no lo arregla todo, y eso es lo mejor de la escena.** La palabra detiene lo que ella eligió (el cuero), pero no lo que le hicieron (las fotos) ni lo que espera su padre. «Una palabra acaba con todo» resulta ser mentira.
-- **Cuatro fases y cuatro nudos** siguen encajando, y es Valerie quien se suelta los últimos: Samantha no la salva, la ayuda.
+- **Cuatro fases y cuatro nudos** siguen encajando, y ninguno lo desata Samantha: la ayuda, pero no la salva. El último cae solo, cuando el padre desaparece (D5-cf).
 - **Las campanadas** enlazan con la palabra que abrió la torre (D5-q). *Cambia:* se paran al quitar el engranaje, no al repetir la palabra.
 - **Poder marcharse cuatro veces** da peso al final 3: se la deja allí sabiendo que pide ayuda. Encaja con su terror en el epílogo (D5-ar).
 
@@ -493,11 +493,17 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   | 3 | Valerie cierra los ojos; los destellos se ven igual. Caen más fotos | Voz: «¿Lo ves? Hasta tu amiga lo dice». Una ráfaga de destellos |
   | 4 | Valerie: «No soy yo, padre…». Él no la cree. Un paso más | Valerie: «Perdón… perdón…». Él no contesta. Un paso más |
 
-- **D5-cb · Murmullos bajo la melodía · PROPUESTA:** en la fase 1 y en el tocadiscos, voces que cuchichean y pasan enseguida a hablar de otra persona. Con la melodía sola no se puede deducir la frase buena, y la escena no sería justa.
-- **D5-cc · Marcharse · PROPUESTA:** hasta que se cierra la entrada se puede salir y volver, sin coste, y todo sigue como estaba. Solo es el final 3 si después se va por la rampa. El cierre es el punto sin retorno, y el golpe seco ya lo marca.
-- **D5-cd · La cordura · PROPUESTA:** el primer intento de desatarla no cuesta; repetirlo, −1. Con 4 de máximo (M-05) hay que comprobarlo en la tabla de recorridos. Conviene un aviso al subir: la cama de Valerie es el último descanso.
+- **D5-cb · Murmullos bajo la melodía · ACORDADO** (propuesto con el mensaje 60, sin objeción del autor)**:** en la fase 1 y en el tocadiscos, voces que cuchichean y pasan enseguida a hablar de otra persona. Con la melodía sola no se puede deducir la frase buena, y la escena no sería justa.
+- **D5-cc · Marcharse · ACORDADO** (propuesto con el mensaje 60, sin objeción del autor)**:** hasta que se cierra la entrada se puede salir y volver, sin coste, y todo sigue como estaba. Solo es el final 3 si después se va por la rampa. El cierre es el punto sin retorno, y el golpe seco ya lo marca.
+- **D5-cd · La cordura · ACORDADO** (propuesto con el mensaje 60, sin objeción del autor)**:** el primer intento de desatarla no cuesta; repetirlo, −1. Con 4 de máximo (M-05) hay que comprobarlo en la tabla de recorridos. Conviene un aviso al subir: la cama de Valerie es el último descanso.
 - **D5-ce · El cuchillo · DUDA:** en la fase 2, ¿la herida de él sale en el antebrazo de Samantha (M-15), como en D5-au? PROPUESTA: sí. Al cortar las cuerdas no hay herida, porque no se hiere a nadie.
-- **D5-cf · El final de la fase 4 · PROPUESTA:** Sir Faust llega hasta ella con la mano levantada. Valerie se suelta el último nudo, se pone en pie y le sostiene la mirada: «No necesito que lo apruebes». Él no cambia de cara; se deshace en fotos, que caen del revés, en blanco. La entrada se abre. Queda el antifaz en el suelo, y Valerie cae de rodillas: enlaza con los finales 1 y 2 (mensaje 26). *Sustituye* a D5-v, donde decía la palabra.
+- **D5-cf · El final de la fase 4 · ACORDADO, con un ajuste del autor** (mensaje 60). *Sustituye* a D5-v, donde decía la palabra.
+  1. Sir Faust llega hasta Valerie con la mano levantada. Ella sigue en la silla, sujeta por un tobillo.
+  2. Deja de forcejear y le sostiene la mirada por primera vez: «No necesito que lo apruebes».
+  3. Él no cambia de cara: sigue decepcionado. Se deshace en fotos, que caen en blanco.
+  4. **Solo cuando ha desaparecido se desata el último nudo** (AUTOR), y Valerie cae al suelo de rodillas, jadeando.
+  5. La entrada se abre. En el suelo quedan el antifaz y **una sola foto con imagen**, la que rompe en los finales 1 y 2 (mensaje 26).
+  - *Valoración:* el nudo no cede por fuerza, sino porque ella ha dejado de pelear con él. Y la caída enlaza sin corte con la mano tendida.
 - **D5-cg · La voz de la fase 3 · PROPUESTA:** no se dice de quién es. Suena a quien hizo las fotos, y el canon tampoco dice quién fue.
 - **Canon (diseno-narrativo):** EXT-09 no dice que la torre tenga un reloj.
 
@@ -1103,3 +1109,9 @@ Sobre cómo se encuentra la bajada al sótano (D5-bo):
 Sobre los diálogos de las cuatro fases de la torre (D5-bz):
 
 > Me valen los diálogos
+
+### Mensaje 60 (2026-12-25)
+
+Sobre el final de la fase 4 (D5-cf):
+
+> Un ajuste, el nudo solo se desata cuando el padre ha desaparecido, haciendola caer al suelo de rodillas y jadeando
