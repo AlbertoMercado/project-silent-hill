@@ -412,6 +412,37 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - **D5-bs · Habitación principal y sala de reuniones · DUDA:** sin función todavía. PROPUESTA: la principal, cerrada con llave; la sala de reuniones, para la escena B (Cheshire se burla de Valerie con la foto) si el hall está libre, y si no, en el pasillo izquierdo.
 - **D5-bt · Los baños. PROPUESTA:** sin pasaje propio; como mucho, una interacción dentro de su habitación.
 
+### Objetos clave por sala · AUTOR (mensaje 57, 2026-12-25)
+
+| Sala | Qué hay (autor) | Para qué |
+|---|---|---|
+| Despacho de Sir Faust | «recap de la verdad si alguien no va al día» | Verdad |
+| Salón de baile | un tocadiscos | pista 1 del jefe |
+| Sótano | la tarjeta del club de máscaras, con la pista detrás: «Una palabra acaba con todo»; una máscara de cuero | la palabra; pista 2 del jefe |
+| Sala de reuniones | el sobre con las fotos de Valerie | pista de la fase 3 |
+| Habitación principal | máscaras antiguas de fiesta; fotos de familia (pista) | pista de la fase 4 |
+| Habitación de invitados | el fragmento 3, diario de Justin | Verdad |
+| H3 | la discusión de Cheshire y Justin; el fragmento 4, diario sin nombre | escena y Verdad |
+| H1 o H2 | «para otro recap si fuera necesario» | Verdad |
+
+**Lo que cambia respecto a lo acordado:**
+- **D5-w (los cuatro lugares):** el sobre pasa de la habitación de Valerie a la sala de reuniones, y la pista del padre, del despacho a la habitación principal. La frase de la tarjeta pasa de «lo detiene todo» a «acaba con todo».
+- **D5-ai (los soportes):** habitación de invitados y H3, en lugar de biblioteca y galería. Resuelve D5-bp en lo que toca a la Verdad.
+- **D5-bq y D5-bs:** la habitación principal se visita y H3 es la de la discusión.
+
+**Valoración:**
+- **La habitación de Valerie queda solo para el descanso,** con el cuento de Cenicienta: más tranquila, como pedía D5-y.
+- **Las máscaras antiguas en el cuarto de los padres:** ellos también se ponían una. No se comenta.
+- **El diario sin nombre en H3,** donde acaba de estar Cheshire: refuerza que parezca suyo (M-11).
+- **Las fotos de familia** pueden heredar la pista del despacho: Sir Faust de niño junto a su propio padre, con la misma mirada de decepción.
+
+**Por decidir:**
+- **D5-bu · El orden de las fases · DUDA.** Las pistas del autor van tocadiscos (1), máscara de cuero (2), sobre (3) y familia (4). Las fases acordadas (D5-s) van cuero (1), cámara (2), invitados (3) y padre (4). **PROPUESTA:** cambiar las fases al orden de las pistas: invitados, cuero, cámara, padre. Va de lo que dicen los demás, a lo que ella hizo, a lo que le hicieron y a su padre. *Lo que cuesta:* el monstruo ya no empieza con la máscara de cuero (mensaje 10).
+- **D5-bv · Los «recap» · PROPUESTA:** no son un resumen, sino los fragmentos que falten, con su texto fijo (M-11). Invitados y H3 se ofrecen siempre; el despacho, solo a quien entra en el capítulo con Verdad 0 o 1; H1, solo a quien entra con 0. Cada soporte muestra el siguiente sin leer. Quien llega con 2 lee el 3 y el 4 en dos salas; con 1, tres salas; con 0, cuatro. **Todos pueden salir con 4** (T-038).
+- **D5-bw · Dónde dibuja Justin · PROPUESTA:** en el **comedor**, solo, al fondo de una mesa enorme, como en la cafetería. Si estuviera en la habitación de invitados, al encontrar allí el diario se sabría de quién es antes de leerlo, y eso va contra F3-13. *Sustituye* a la propuesta D5-bp.
+- **D5-bx · La sala de reuniones** no tiene acceso con la mujer en el hall, así que la pista 3 se pierde hasta «Medianoche», cuando ella se va. PROPUESTA: dejarlo así, como coste de abrir la puerta; quedan otras tres pistas, que bastan para el final 1 (D5-as).
+- **D5-by · Qué enseña el tocadiscos** (idea para la frase de esa fase): por decidir. PROPUESTA: al ponerlo, el salón se llena de voces que murmuran sobre alguien y enseguida pasan a otra persona; al levantar la aguja, callan.
+
 ### Mapa de la mansión · PROPUESTA antigua (la sustituyen los croquis del autor)
 
 ```
@@ -939,3 +970,9 @@ Sobre cómo se encuentra la bajada al sótano (D5-bo):
 ### Mensaje 56 (2026-12-25)
 
 (Solo la imagen del croquis de la primera planta: descrita en «Croquis del autor · primera planta».)
+
+### Mensaje 57 (2026-12-25)
+
+> me he equivocado al pegar una cosa, perdon, esta es la buena
+
+(Con la imagen de la hoja «Objetos clave»: transcrita en «Objetos clave por sala». El autor pegó antes, por error, otra vez el croquis de la primera planta.)
