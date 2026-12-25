@@ -1,7 +1,7 @@
 ---
 id: verdad/3/reaccion
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -74,9 +74,32 @@ Vuelve atrás, a la chica de las puntas descoloridas y los guantes hasta el codo
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+**Texto común (todos los casos)**
+Samantha se queda mirando la firma. Justin. Repasa el nombre con la yema de los dedos, despacio, letra a letra; el trazo ha dejado un surco leve en el papel. No le dice nada y, sin embargo, le cuesta apartar la mano.
+**Caso 1. Con Cheshire y las tres charlas (`_cheshire` es `"presente"`, `_charlas_dibujo` es `"completas"`)**
+
+(text-colour:yellow)[Samantha:] —Él es quien hizo el dibujo, entonces, ¿verdad?
+
+**Caso 2. Con Cheshire, sin las tres charlas (`_cheshire` es `"presente"`, `_charlas_dibujo` es `"incompletas"`)**
+
+(text-colour:yellow)[Samantha:] —¿Habla de ti? —Levanta el diario—. ¿Quién es este chico?
+
+**Casos 1 y 2. La respuesta**
+Cheshire la mira y parpadea un par de veces. Luego mira el diario, y de nuevo a Samantha.
+
+(text-colour:purple)[Cheshire: ] —¿Eso importa?
+
+Samantha no sabe qué contestar. Cheshire ya está mirando hacia otro lado.
+**Caso 3. Sin Cheshire (`_cheshire` es `"ausente"`)**
+Vuelve atrás, con un crujido de hojas, a la chica de las puntas descoloridas y los guantes hasta el codo.
+
+(text-colour:yellow)[Samantha:] —¿Es… ella?
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- Texto común: «el trazo ha dejado un surco leve en el papel» (tacto).
+- Caso 3: «con un crujido de hojas», al volver atrás en el diario (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

@@ -1,7 +1,7 @@
 ---
 id: verdad/3/pagina/1
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -80,9 +80,34 @@ No me salían las palabras. Ni siquiera le di las gracias. Ella se incorporó cu
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+<div class="pagina-libro">
+No sé cómo empezó. Supongo que, como siempre fui alguien escuálido, poco dado a los deportes y más pálido de lo normal, acabé distanciándome de los demás niños de mi edad.
+Siempre me gustaron más las artes. Desde que puedo hacer memoria he tenido un cuaderno de dibujo en las manos. Dibujar me ayuda a despejarme; me basta con el ruido del lápiz sobre el papel. Cualquier cosa me vale: un paisaje, un animal, una persona.
+De alguna manera, eso parecía molestar aún más que el hecho de no practicar deportes o no salir con las bicis por la ciudad. Un día, de repente, un grupo de chicos decidió quitarme el cuaderno. Lo escondían por el colegio. O la mochila. Cualquier cosa les valía… Si solo hubiera sido eso, habría sido soportable. Pero entonces comenzó el instituto.
+Se volvió una pesadilla. Ya no eran solo mis cosas: ahora también iban a por mí. Me empujaban al pasar por mi lado, me ponían la zancadilla. El resto se reía, y entonces ellos ponían más empeño.
+Así pasaron los primeros años de instituto. Los peores años de mi vida… Y así habrían seguido de no ser por ella.
+Un día, mientras caminaba por el pasillo, tropecé con el pie de uno de aquellos chicos, que solo buscaba impresionar a las chicas. Caí de bruces contra el suelo, que estaba helado. Mi cuaderno salió disparado hasta sus pies. Uno lo pisó. Otro lo cogió y empezó a romper mis dibujos. Todavía me acuerdo del ruido que hacía el papel. Me levanté y les supliqué que pararan, pero eso solo les hacía más gracia. Entonces escuché su voz. Cualquiera la habría escuchado. Una figura se colocó delante de mí.
+
+(text-colour:purple)[Chica:] —¡Ya está bien! ¿Qué demonios creéis que estáis haciendo?
+
+Los chicos comenzaron a reírse. Uno de ellos incluso intentó empujarla, pero, lejos de achantarse, ella respondió al empujón. El chico chocó contra las taquillas, y la chapa retumbó por todo el pasillo. Ella era más pequeña que cualquiera de ellos. El pelo oscuro, una camiseta negra con una gran sonrisa, guantes hasta el codo, un pantalón vaquero corto y medias a rayas. Desde donde yo estaba, parecía un gato enfurecido, con la espalda arqueada. Los que estaban al lado dieron un paso atrás. Ella dio un paso hacia ellos y les arrebató el cuaderno de las manos.
+
+(text-colour:purple)[Chica:] —¡Y más os vale no volver a molestar a los demás!
+
+Luego se volvió hacia mí y se agachó para ofrecerme el cuaderno.
+
+(text-colour:purple)[Chica:] —Toma. Siento que te hayan roto algunas hojas…
+
+No me salían las palabras. Ni siquiera le di las gracias. Ella se incorporó cuando otras dos chicas se acercaron. Les sonrió, haciendo gestos de que no había sido nada, y se fueron las tres por el pasillo.
+</div>
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «me basta con el ruido del lápiz sobre el papel» (sonido).
+- «que estaba helado», el suelo del pasillo (tacto).
+- «Todavía me acuerdo del ruido que hacía el papel», al romperle los dibujos (sonido; no dice lo que sintió, lo deja ver).
+- «y la chapa retumbó por todo el pasillo», el golpe contra las taquillas (sonido).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.

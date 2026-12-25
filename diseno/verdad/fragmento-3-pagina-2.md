@@ -1,7 +1,7 @@
 ---
 id: verdad/3/pagina/2
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -59,9 +59,18 @@ No fue la única vez.
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+<div class="pagina-libro">
+Los días siguientes no pude dejar de pensar en ella. Cada vez que tenía una hoja delante, aunque fuera la de los apuntes, mis manos se movían solas, dibujando aquella figura felina. Pero había algo que no conseguía plasmar. Así que me fijé cada vez más en ella. En clase, en los pasillos, en cualquier lugar donde nos cruzáramos.
+No era ni siquiera consciente de que la observaba, hasta que un día sus amigas me pillaron mirando. Me di cuenta cuando las vi señalarme mientras murmuraban. Ella se giró hacia mí. No supe reaccionar; solo aparté la mirada. Escuché las risas entre murmullos, pero también cómo ella regañaba a sus amigas.
+Cuando sonó el timbre que marcaba el final de la clase, ella se levantó y se acercó hacia mí. Me entró el pánico. Nunca había sabido cómo relacionarme con los demás. Solo me ajusté la sudadera, cogí mis cuadernos y salí andando sin mirar. Creo que me dejé un lápiz en la mesa.
+No fue la única vez.
+</div>
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «aunque fuera la de los apuntes» (detalle neutro, con algo de humor).
+- «Creo que me dejé un lápiz en la mesa», al huir de la clase (hecho nuevo, elegido por el autor, 2026-12-25; ver DUDAS).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+- **Un toque de humor en la huida (resuelta, autor, 2026-12-25, T-218):** se añade «Creo que me dejé un lápiz en la mesa».

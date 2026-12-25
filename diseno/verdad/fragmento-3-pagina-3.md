@@ -1,7 +1,7 @@
 ---
 id: verdad/3/pagina/3
 capitulo: verdad
-estado: preparada
+estado: enriquecida
 pasaje:
 aprobacion:
 tipo: fragmento
@@ -98,9 +98,47 @@ Justin
 
 ## Narración enriquecida
 <!-- Lo rellena generacion-pasaje a partir de "Narración". Lo aprueba el autor. -->
+<div class="pagina-libro">
+El día había sido normal. Estaba en la cafetería, en la mesa más apartada, como siempre. Nadie se mete contigo si no saben que estás ahí. Estaba totalmente inmerso en mi cuaderno cuando el golpe de una bandeja contra la mesa me sobresaltó.
+
+(text-colour:purple)[Chica:] —¿Puedo sentarme aquí?
+
+Alcé la vista y allí estaba. Era ella. El pelo negro le terminaba en unas puntas descoloridas sobre los hombros. Llevaba los mismos guantes hasta los codos y una camiseta sin mangas con un gato que sonreía.
+
+(text-colour:purple)[Chica:] —Perdón… pero es que está todo lleno… ¿Te importa?
+
+Miré alrededor. Estaba en lo cierto: la cafetería estaba a rebosar, y el ruido de los cubiertos lo llenaba todo. Negué con la cabeza. Ella me sonrió mientras se sentaba. No nos dijimos nada. Se puso a comer, aunque pude notar que me miraba. Yo trataba de evitar su mirada y seguía con mi dibujo. Entonces, de nuevo, escuché su voz.
+
+(text-colour:purple)[Chica:] —¿Puedo ver alguno de tus dibujos?
+
+Estaba un poco más cerca, y me miraba con unos ojos azules que parecían más grandes debido al maquillaje oscuro. Eso era lo que le faltaba al dibujo. Me pudo el nerviosismo y me incliné sobre la hoja, pero aquello solo despertó más su curiosidad. Se acercó hasta que nuestros brazos se tocaron. El lápiz se me quedó quieto entre los dedos.
+
+(text-colour:purple)[Chica:] —Por favor, déjame verlos.
+
+Me aparté y la dejé. Ella cogió la hoja y la observó. Frunció el ceño por un momento.
+
+(text-colour:purple)[Chica:] —¿Se supone que soy yo? Parezco… ¿un gato? ¡Incluso has dibujado una cola! ¡Y las orejas!
+
+Quise disculparme, pero entonces vi su cara muy cerca de la mía.
+
+(text-colour:purple)[Chica:] —¿Así es como me ves?
+
+Su voz no parecía enfadada.
+
+(text-colour:#8a5018)[Yo:] —Es… es lo que… lo que transmitías aquella vez… cuando te enfrentaste a aquellos abusones…
+
+Me miró unos segundos. Parpadeó. Luego miró el dibujo. Y se echó a reír.
+
+(text-colour:purple)[Chica:] —Así que por eso me mirabas tanto.
+
+Justin
+</div>
 
 ## AÑADIDOS
 <!-- Lo rellena generacion-pasaje. -->
+- «y el ruido de los cubiertos lo llenaba todo», en la cafetería (sonido).
+- «El lápiz se me quedó quieto entre los dedos», cuando sus brazos se tocan (gesto; deja ver los nervios sin nombrarlos).
 
 ## DUDAS
 <!-- Lo rellena generacion-pasaje. -->
+Ninguna.
