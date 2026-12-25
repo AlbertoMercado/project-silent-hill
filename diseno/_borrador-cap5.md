@@ -440,7 +440,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 **Por decidir:**
 - ~~**D5-bu · El orden de las fases.**~~ **ACORDADO (mensaje 58): el de las pistas:** 1, los invitados (la melodía); 2, el cuero; 3, la cámara; 4, el padre. *Sustituye* al orden de D5-s y a que el monstruo empiece con la máscara de cuero (mensaje 10).
 - **D5-bv · Los «recap» · PROPUESTA:** no son un resumen, sino los fragmentos que falten, con su texto fijo (M-11). Invitados y H3 se ofrecen siempre; el despacho, solo a quien entra en el capítulo con Verdad 0 o 1; H1, solo a quien entra con 0. Cada soporte muestra el siguiente sin leer. Quien llega con 2 lee el 3 y el 4 en dos salas; con 1, tres salas; con 0, cuatro. **Todos pueden salir con 4** (T-038).
-- **D5-bw · Dónde dibuja Justin · PROPUESTA:** en el **comedor**, solo, al fondo de una mesa enorme, como en la cafetería. Si estuviera en la habitación de invitados, al encontrar allí el diario se sabría de quién es antes de leerlo, y eso va contra F3-13. *Sustituye* a la propuesta D5-bp.
+- **D5-bw · Dónde dibuja Justin · ACORDADO** (mensaje 61)**:** en el **comedor**, solo, al fondo de una mesa enorme, como en la cafetería. Si estuviera en la habitación de invitados, al encontrar allí el diario se sabría de quién es antes de leerlo, y eso va contra F3-13. *Sustituye* a la propuesta D5-bp.
 - **D5-bx · La sala de reuniones** no tiene acceso con la mujer en el hall, así que la pista 3 se pierde hasta «Medianoche», cuando ella se va. PROPUESTA: dejarlo así, como coste de abrir la puerta; quedan otras tres pistas, que bastan para el final 1 (D5-as).
 - **D5-by · Qué enseña el tocadiscos** (idea para la frase de esa fase): por decidir. PROPUESTA: al ponerlo, el salón se llena de voces que murmuran sobre alguien y enseguida pasan a otra persona; al levantar la aguja, callan.
 
@@ -496,7 +496,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
 - **D5-cb · Murmullos bajo la melodía · ACORDADO** (propuesto con el mensaje 60, sin objeción del autor)**:** en la fase 1 y en el tocadiscos, voces que cuchichean y pasan enseguida a hablar de otra persona. Con la melodía sola no se puede deducir la frase buena, y la escena no sería justa.
 - **D5-cc · Marcharse · ACORDADO** (propuesto con el mensaje 60, sin objeción del autor)**:** hasta que se cierra la entrada se puede salir y volver, sin coste, y todo sigue como estaba. Solo es el final 3 si después se va por la rampa. El cierre es el punto sin retorno, y el golpe seco ya lo marca.
 - **D5-cd · La cordura · ACORDADO** (propuesto con el mensaje 60, sin objeción del autor)**:** el primer intento de desatarla no cuesta; repetirlo, −1. Con 4 de máximo (M-05) hay que comprobarlo en la tabla de recorridos. Conviene un aviso al subir: la cama de Valerie es el último descanso.
-- **D5-ce · El cuchillo · DUDA:** en la fase 2, ¿la herida de él sale en el antebrazo de Samantha (M-15), como en D5-au? PROPUESTA: sí. Al cortar las cuerdas no hay herida, porque no se hiere a nadie.
+- **D5-ce · El cuchillo · ACORDADO** (propuesto con el mensaje 61, sin objeción del autor)**:** en la fase 2, la herida de él sale en el antebrazo de Samantha (M-15), como en D5-au. Al cortar las cuerdas no hay herida, porque no se hiere a nadie.
 - **D5-cf · El final de la fase 4 · ACORDADO, con un ajuste del autor** (mensaje 60). *Sustituye* a D5-v, donde decía la palabra.
   1. Sir Faust llega hasta Valerie con la mano levantada. Ella sigue en la silla, sujeta por un tobillo.
   2. Deja de forcejear y le sostiene la mirada por primera vez: «No necesito que lo apruebes».
@@ -548,7 +548,7 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - **Ajuste (EST-01):** el narrador no puede contar lo que él piensa. Que lo **murmure**, casi para sí, y Samantha lo oiga sin entenderlo.
   - **Sin nombre** (JUS-02): etiqueta `[Chico:]`.
   - **No repetir el cap. 3 (N7):** allí preguntaba ella. Aquí puede preguntar él.
-  - **Dónde · PROPUESTA:** una galería de retratos, dibujando. Nunca cerca del sótano (apartado 4).
+  - **Dónde · ACORDADO** (mensaje 61)**:** en el comedor, dibujando (antes, una galería de retratos). Nunca cerca del sótano (apartado 4).
 
 ### La puerta entreabierta
 - Samantha encuentra una puerta entreabierta y oye gritos. Puede **asomarse** o **entrar**.
@@ -576,7 +576,10 @@ La primera hoja de un cuaderno de tres. Se describe aquí porque la imagen no es
   - **Que se note la grieta · PROPUESTA:** Cheshire miente para protegerla, no por crueldad (N8). Un detalle la desmiente y nadie lo comenta: los ojos brillantes, o un lápiz en el suelo.
   - **Coherencia con el cap. 4:** si Samantha le preguntó por el chico o por quién hizo el dibujo (charla 2), Cheshire ya se quedó paralizada. Aquí puede cortarla antes.
   - **Afinidad · PROPUESTA:** insistir, −5; dejarlo estar, +5. El narrador no la llama mentirosa.
-- **D5-ab · Orden:** ¿la discusión solo aparece después de hablar con Justin? PROPUESTA: sí, él sale afectado de ese encuentro y va a reprochárselo a Cheshire.
+- **D5-ab · Orden · PROPUESTA nueva:** la discusión de H3 **no exige** haber hablado antes con Justin. *Porqué:* en H3 está también el fragmento 4 (mensaje 57), y quien no pase por el comedor lo perdería.
+  - Si habló con él: la discusión nace de ese encuentro, y él lo menciona («Ni siquiera sabe quién soy»).
+  - Si no: discuten igual. Después, en el comedor solo queda la silla apartada y unas virutas de lápiz.
+  - *Sustituye* a la anterior, que exigía hablar antes con él.
 - **D5-ac · Cheshire tiene que haberse separado de Samantha,** aunque entraran juntas (cap. 4, dibujo dado). PROPUESTA: al principio del capítulo dice que va a buscar otra salida. Así puede enseñarla después (D5-r). Vale también si estaba enfadada: entró por su cuenta.
   - **Si entraron juntas, resuelto por el autor** (mensaje 34): Cheshire echa a correr hacia el ala izquierda al oír el golpe. Sustituye a «va a buscar otra salida»; que la encuentre después (D5-r) sigue valiendo.
   - **Si no entraron juntas · AUTOR (mensaje 35):** aparece más tarde, en una de estas tres escenas: la discusión con Justin, la burla a Valerie (B) o el momento en que Samantha descubre la foto (A). PROPUESTA: la que llegue antes, sin explicar cómo entró (M-07).
@@ -1115,3 +1118,9 @@ Sobre los diálogos de las cuatro fases de la torre (D5-bz):
 Sobre el final de la fase 4 (D5-cf):
 
 > Un ajuste, el nudo solo se desata cuando el padre ha desaparecido, haciendola caer al suelo de rodillas y jadeando
+
+### Mensaje 61 (2026-12-25)
+
+Sobre dónde se encuentra a Justin dibujando (D5-bw):
+
+> Justin en el comedor
